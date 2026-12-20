@@ -32,8 +32,7 @@ segments:
       apply.[@drugs23] Above 56 g, private personal-use constitutional protection is a separate,
       fact-dependent question alongside later legislation; the ticket threshold alone does not
       establish that every private possession is criminal.[@judgment,drugs23]
-      The 56 g line dates to 2020, raised from
-      15 g.(/history/saint-kitts-56-grams-2020/)
+      The [2020 amendment](/history/saint-kitts-56-grams-2020/) raised the threshold from 15 g to 56 g.
     sources:
       - judgment
       - drugs23
@@ -59,10 +58,10 @@ segments:
       while leaving Parliament power to set limits.[@judgment] The 2023 amendment provides an
       EC$50 ticket for unlicensed growing of up to five plants in a secured private home; the
       grower retains the plants. This statutory band and the constitutional private-use protection
-      are separate questions.[@drugs23,judgment] Adults can also apply under the 2023 Freedom of
-      Conscience (Cannabis) Act for a licence to grow up to five secured home plants; application
-      forms became available in April
-      2026.[@conscience23,gov26](/history/saint-kitts-freedom-of-conscience-2023/)
+      are separate questions.[@drugs23,judgment] Adults can also apply under the [2023 Freedom of
+      Conscience (Cannabis) Act](/history/saint-kitts-freedom-of-conscience-2023/) for a licence to
+      grow up to five secured home plants. Application forms became available in April
+      2026.[@conscience23,gov26]
     sources:
       - judgment
       - drugs23
@@ -122,8 +121,8 @@ segments:
     text: >-
       No adult-use shops. The Cannabis Act, fully brought into force in April 2023, sets up a
       Medicinal Cannabis Authority to license supply to patients with qualifying conditions; the
-      authority was only launched in 2025. The Act began as the 2020 Cannabis
-      Bill.(/history/saint-kitts-cannabis-bill-2020/)
+      authority was launched in 2025. The Act began as the [2020 Cannabis
+      Bill](/history/saint-kitts-cannabis-bill-2020/).[@sknis23,wiki]
     sources:
       - sknis23
       - wiki
@@ -132,12 +131,12 @@ context:
     text: >-
       Private personal use by adults is constitutionally protected since the 2019 High Court
       ruling.[@judgment] The statute adds EC$50 ticket bands: up to 56 g of cannabis or 15 g
-      of resin — raised from 15 g in
-      2020(/history/saint-kitts-56-grams-2020/) — and up to five secured home plants, with the
+      of resin ([the flower threshold rose from 15 g in 2020](/history/saint-kitts-56-grams-2020/))
+      and up to five secured home plants, with the
       holder keeping the cannabis or
-      plants.[@drugs23] A Freedom of Conscience licence route for five home plants opened
-      forms in April
-      2026.[@conscience23,gov26](/history/saint-kitts-freedom-of-conscience-2023/) Public smoking
+      plants.[@drugs23] Applications for the [Freedom of Conscience
+      licence](/history/saint-kitts-freedom-of-conscience-2023/) opened in April
+      2026.[@conscience23,gov26] Public smoking
       carries an EC$500 ticket, and
       supply stays criminal outside registered worship use.[@drugs23,sknis19]
     sources:
@@ -157,22 +156,31 @@ context:
     sources:
       - growers26
       - sknis23
+  hemp:
+    status: none
+    text: >-
+      The Medicinal Cannabis Authority identifies the medicinal framework as the only legal
+      route for commercial cannabis cultivation. There is no separate industrial hemp growing
+      programme.[@mca26]
+    sources:
+      - mca26
   medical:
     text: >-
-      Legal under the Cannabis Act for people with a qualifying medical condition, through the
-      Medicinal Cannabis Authority; medicinal products move through the licensed system as it rolls
-      out, otherwise home-grown only. The system is new and access is still limited. The 2020
-      Cannabis Bill created the Authority and became the Cannabis Act, No. 8 of
-      2020.(/history/saint-kitts-cannabis-bill-2020/)
+      The [Cannabis Act, No. 8 of 2020](/history/saint-kitts-cannabis-bill-2020/) created the
+      Medicinal Cannabis Authority and provides for access for patients with qualifying
+      conditions.[@sknis23,cannabis_bill] The government reported the first seven licence
+      approvals in December 2026.[@growers26]
     sources:
       - sknis23
+      - cannabis_bill
+      - growers26
   culture:
     text: >-
       For [Rastafari](/culture/traditions/rastafari-sacrament/) the island wrote recognition into
       law: parliament approved the Rastafari Rights Recognition Bill and the prime minister issued
       a formal apology to the community.[@jo23] A companion conscience
-      law licences five home plants, limited public carrying and smoking in designated
-      areas.[@conscience23](/history/saint-kitts-freedom-of-conscience-2023/)
+      [law licences five home plants, limited public carrying and smoking in designated
+      areas](/history/saint-kitts-freedom-of-conscience-2023/).[@conscience23]
     sources:
       - jo23
       - conscience23
@@ -265,6 +273,9 @@ answers:
     answer: limited
     text: Licensed use in designated public places or authorised religious use; other public smoking carries an EC$500 ticket
 sources:
+  mca26:
+    title: SKNIS — Medicinal Cannabis Authority launches Responsible Use Campaign (11 June 2026)
+    url: https://sknis.gov.kn/2026/06/11/skn-medicinal-cannabis-authority-launches-responsible-use-campaign/
   growers26:
     title: "SKNIS — Traditional Cannabis Growers Among First to Benefit From Emerging Medicinal Cannabis Industry, 17 December 2026"
     url: "https://www.sknis.gov.kn/2026/12/18/traditional-cannabis-growers-among-first-to-benefit-from-emerging-medicinal-cannabis-industry/"

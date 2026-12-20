@@ -68,10 +68,9 @@ segments:
   sharing: Giving 7 g or less without payment is a misdemeanour with up to 180 days.[@1]
   consumption: Illegal.
   access: >-
-    A restricted low-THC medical programme, widened in 2025. Hemp-derived THC products are sold
-    widely in a legal grey zone.[@1,4]
-    [The 2018 farm bill opened hemp federally.](/history/us-farm-bill-2018/)
-    [Congress closed the hemp loophole in 2025.](/history/us-hemp-thc-limit-enacted-2025/)
+    Texas widened its restricted low-THC medical programme in 2025.[@4] State regulators continue
+    to apply Texas consumable-hemp rules. Sales that comply with those rules can still fall outside
+    the [federal hemp exemption narrowed in December 2026](/history/us-hemp-ban-takes-effect-2026/).[@8,9]
 context:
   medical:
     text: >-
@@ -106,6 +105,10 @@ sources:
     url: https://norml.org/blog/2010/11/28/willie-nelson-after-his-most-recent-pot-arrest-lets-start-a-tea-pot-party/
   - title: "Is Weed Legal in Texas — Is weed legal in Houston? What Prop A and Harris County rules mean"
     url: https://isweedlegalintexas.com/news/is-weed-legal-in-houston/
+  - title: Texas Alcoholic Beverage Commission — Federal changes to the definition of hemp (10 December 2026)
+    url: https://www.tabc.texas.gov/news/articles/industry-notice-federal-changes-to-the-definition-of-hemp-2026/
+  - title: NBC 5 Dallas–Fort Worth — Federal THC restrictions leave Texas hemp businesses in uncertainty (18 December 2026)
+    url: https://www.nbcdfw.com/news/local/one-week-into-federal-thc-restrictions-texas-hemp-businesses-navigate-legal-uncertainty/4119896/
 use:
   note: Includes vaping; a model-based estimate.
   share: 16.4

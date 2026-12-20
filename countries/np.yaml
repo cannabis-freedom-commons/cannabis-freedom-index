@@ -184,12 +184,13 @@ context:
   production:
     status: none
     text: >-
-      The 2024/25 federal budget proposed commercial cultivation for medicine.[@b360] The [Supreme
+      Nepal has no operating commercial cannabis programme. The 2024/25 federal budget proposed
+      commercial cultivation for medicine.[@b360] The [Supreme
       Court ordered national licensing rules](/history/nepal-supreme-court-cannabis-rules-2025/) for
       medical, scientific and industrial production in May 2025, giving the government three months
       from receipt of the order.[@courtRules] The full judgment emerged in late 2026.[@courtRules]
-      Gandaki approved its own cultivation law in August 2026, but growers still need the province to
-      bring it into force and issue rules.[@ktm12,png]
+      Gandaki [approved its own cultivation law](/history/nepal-gandaki-cannabis-law-2026/) in August
+      2026. Growers still need the province to bring it into force and issue rules.[@ktm12,png]
     sources:
       - b360
       - courtRules

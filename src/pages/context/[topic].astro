@@ -34,7 +34,7 @@ const isDeath = topic.key === "death_penalty";
 const tipOf = (row) => !row ? "" : `${row.c.name}: ${isStatus ? row.status?.label ?? "not researched" : row.state === "filled" ? "written" : row.state === "not_applicable" ? "not applicable" : "not researched yet"}`;
 // the hover box's line: the section's first sentence, or its opening if that runs long
 const firstLine = (t) => { if (!t) return ""; const m = t.match(/^.{20,170}?[.;](?=\s|$)/); return m ? m[0] : t.length > 150 ? `${t.slice(0, 150).replace(/\s+\S*$/, "")}…` : t; };
-const sectionHref = (c) => `${base}country/${c.slug}/#seg-ctx-${topic.key}`;
+const sectionHref = (row) => `${base}country/${row.c.slug}/${row.hasSection ? `#seg-ctx-${topic.key}` : ""}`;
 // the map's key
 const legend = isDeath
   ? [["var(--t0)", "Provided for by law"], ["var(--map-na)", "Explained as not applicable"], ["hatch", "Not researched yet"]]
@@ -67,7 +67,7 @@ const description = `${topic.name} in every country: ${topic.help.charAt(0).toLo
     <section class="section ctxp-map-sec" aria-labelledby="ctxpMap">
       <div class="section-head"><div>
         <h2 id="ctxpMap">{isStatus ? topic.scheme.title : isDeath ? "Where the law provides for it" : "Where it is written"}, on the map</h2>
-        <p class="sub">Select a country for its section.{topic.mapView && <> <a href={`${base}map/${topic.mapView.slug}/`}>The interactive map&nbsp;→</a></>}</p>
+        <p class="sub">Select a country to open its profile.{topic.mapView && <> <a href={`${base}map/${topic.mapView.slug}/`}>The interactive map&nbsp;→</a></>}</p>
       </div></div>
       {/* the same hover box and zoom buttons as the home page's map (src/lib/unit-map-tip.js, d3-zoom) */}
       <figure class="card map-card map-wrap ctxp-map" data-ctxp-map data-map-tips>
@@ -80,12 +80,12 @@ const description = `${topic.name} in every country: ${topic.help.charAt(0).toLo
             {map.shapes.map((s) => {
               const row = s.c ? rowOf.get(s.c.id) : null;
               return row
-                ? <a href={sectionHref(row.c)} data-tip={row.c.id} aria-label={tipOf(row)}><path class="country-shape has-data" d={s.d} style={`fill:${mapFill(topic, row)}`} /></a>
+                ? <a href={sectionHref(row)} data-tip={row.c.id} aria-label={tipOf(row)}><path class="country-shape has-data" d={s.d} style={`fill:${mapFill(topic, row)}`} /></a>
                 : <path class:list={["country-shape", { "land-only": s.antarctica }]} d={s.d} style={`fill:${s.antarctica ? "var(--land)" : "url(#hatch)"}`} />;
             })}
             {map.dots.map((d) => {
               const row = rowOf.get(d.c.id);
-              return row && <a href={sectionHref(row.c)} data-tip={row.c.id} aria-hidden="true" tabindex="-1"><circle class="country-shape has-data tiny-dot" cx={d.x} cy={d.y} r={map.r} style={`fill:${mapFill(topic, row)}`} /></a>;
+              return row && <a href={sectionHref(row)} data-tip={row.c.id} aria-hidden="true" tabindex="-1"><circle class="country-shape has-data tiny-dot" cx={d.x} cy={d.y} r={map.r} style={`fill:${mapFill(topic, row)}`} /></a>;
             })}
           </g>
         </svg>
@@ -146,7 +146,7 @@ const description = `${topic.name} in every country: ${topic.help.charAt(0).toLo
         <tbody>
           {topic.rows.map((r) => (
             <tr data-state={r.state} data-region={r.c.region} hidden={r.state !== "filled"}>
-              <td class="ctxp-country"><a href={sectionHref(r.c)}><span aria-hidden="true">{r.c.flag}</span> {r.c.name}</a><small>{r.c.region}</small></td>
+              <td class="ctxp-country"><a href={sectionHref(r)}><span aria-hidden="true">{r.c.flag}</span> {r.c.name}</a><small>{r.c.region}</small></td>
               {isStatus && <td>{r.status ? <span class={`chip s-${r.status.tone}`}>{r.status.label}</span> : <span class="ctxp-none">—</span>}</td>}
               <td class="ctxp-summary">{r.state === "filled" ? r.summary : r.state === "not_applicable" ? <span class="ctxp-na">Not applicable: {r.reason}</span> : <span class="ctxp-none">Not researched yet</span>}</td>
             </tr>

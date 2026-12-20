@@ -114,13 +114,22 @@ context:
       for medical supply only.
     sources:
       - idpc2
+  hemp:
+    status: none
+    text: >-
+      The Cannabis Act includes industrial use in the Authority's remit. Its
+      published licences cover medicinal cannabis and include no separate industrial hemp growing
+      category.[@act21,mcaLicences]
+    sources:
+      - act21
+      - mcaLicences
   medical:
     text: >-
       Medical cannabis is legal under the Cannabis Act 2018, on a practitioner's recommendation,
       through licensed dispensaries;[@wiki,idpc2] licensed medical products move through dispensaries,
-      otherwise only what you grow yourself.[@idpc2] In 2023 the Authority issued sacramental authorizations
-      to three Rastafari communities for religious cultivation and
-      use.(/history/antigua-rastafari-sacramental-authorizations-2023/)
+      otherwise only what you grow yourself.[@idpc2] In 2023 the Authority issued
+      [sacramental authorizations](/history/antigua-rastafari-sacramental-authorizations-2023/)
+      to three Rastafari communities for religious cultivation and use.[@idpc2]
     sources:
       - idpc2
       - wiki
@@ -128,21 +137,19 @@ context:
     text: >-
       For [Rastafari](/culture/traditions/rastafari-sacrament/) cannabis is a sacrament the law now
       accommodates: registered adherents may exceed the possession and growing thresholds, dispense
-      at sacramental dispensaries, and three communities hold 2023
-      authorizations.[@idpc2](/history/antigua-rastafari-sacramental-authorizations-2023/) The
-      country's drug law descends from the Leeward Islands' 1937
-      Act.(/history/leeward-islands-dangerous-drugs-act-1937-antigua/) A 2025 plan would pardon
-      sub-15 g possession convictions and expunge
-      records.(/history/antigua-pardons-plan-2025/)
+      at sacramental dispensaries, and three communities hold [2023
+      authorizations](/history/antigua-rastafari-sacramental-authorizations-2023/).[@idpc2]
     sources:
       - idpc2
   consequences:
     text: >-
-      Convictions for small amounts were to be expunged as part of the reform, and the government
-      formally apologised to the Rastafari community for past persecution.
+      The 2018 amendment treats pre-reform convictions involving up to 15 g of cannabis or resin
+      as spent and directs that they be expunged.[@act3] In June 2025 Cabinet [proposed a further
+      bill](/history/antigua-pardons-plan-2025/) to pardon and expunge convictions for possession
+      of less than 15 g.[@pardons25]
     sources:
-      - idpc1
-      - wiki
+      - act3
+      - pardons25
   planting:
     seeds: grey
     seeds_trade: unclear
@@ -205,6 +212,16 @@ context:
     sources:
       - unodc_szr
 sources:
+  pardons25:
+    title: Antigua News — Cabinet report on the meeting of 4 June 2025
+    url: https://antigua.news/2025/06/05/cabinet-reports-of-wednesday-4th-june-2025
+  act21:
+    title: Antigua and Barbuda — Cannabis (Amendment) Act 6 of 2021
+    url: https://laws.gov.ag/wp-content/uploads/2022/01/No.-6-of-2021-Cannabis-Amendment-Act-2021.pdf
+    locator: Section 3(a), defining the Authority's remit
+  mcaLicences:
+    title: Antigua and Barbuda Medicinal Cannabis Authority — License Info
+    url: https://mca.gov.ag/license-info/
   smoking24:
     title: "Antigua and Barbuda — Misuse of Drugs (Amendment) Act 21 of 2024"
     url: "https://laws.gov.ag/wp-content/uploads/2025/01/No.-21-of-2024-Misuse-of-Drugs-Amendment-Act-2024.pdf"

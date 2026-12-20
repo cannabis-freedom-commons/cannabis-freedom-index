@@ -97,7 +97,8 @@ segments:
       - label: Supply (conviction on indictment)
         treatment: criminal
         term: Supply of a controlled drug
-        note: Unlimited fine and/or up to life imprisonment
+        life: possible
+        note: The court sets the fine and may combine it with a shorter prison term
   consumption:
     text: Use is prosecuted through the possession offence.[@gov,ll]
     sources:

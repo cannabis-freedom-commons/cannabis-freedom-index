@@ -66,8 +66,8 @@ segments:
       intent can still lead to prosecution below that weight. Cultivation, supply and unauthorised
       imports or use remain offences. The government’s fact sheet says the earlier caution policy
       for less than three grams ceased to have effect.[@fact] Cannabis resin is separately defined and
-      controlled,[@drugs] and stop-and-search powers date to
-      1966.(/history/bermuda-warrantless-drug-search-powers-1966/)
+      controlled,[@drugs] and [stop-and-search powers date to
+      1966](/history/bermuda-warrantless-drug-search-powers-1966/).
     sources:
       - decrim
       - drugs
@@ -114,22 +114,23 @@ context:
   production:
     status: none
     text: >-
-      The 2020 policy proposed licences for personal and commercial growing, manufacturing and
-      retail. The UK instructed Bermuda’s governor not to assent to the resulting cannabis licensing
-      bill in 2022. Cultivation still requires legal authorisation under the existing drug law.
+      Bermuda has no commercial cannabis growing programme. The UK instructed the governor to
+      withhold assent to the licensing bill in 2022, and cultivation still requires authorisation
+      under the existing drug law.[@plan,blocked,drugs] The December 2026 medical draft would expand
+      pharmacy access to imported products.[@consult26]
     sources:
       - plan
       - blocked
       - drugs
+      - consult26
   hemp:
     status: high
     text: >-
       Since November 2019, the drug law defines hemp as cannabis sativa, or any part of it, with
-      no more than 1% THC and excludes it from the definition of cannabis. In July 2026, the
-      government proposed clearer compliance rules for hemp-derived consumer products already
-      being sold, with drafting instructions for hemp reforms and initial implementation targeted
-      for the final quarter of the
-      year.(/history/bermuda-medical-hemp-reform-timetable-2026/)
+      no more than 1% THC and excludes it from the definition of cannabis.[@hemp,drugs] In July
+      2026, the government [proposed clearer rules for hemp-derived consumer
+      products](/history/bermuda-medical-hemp-reform-timetable-2026/) and announced a fourth-quarter
+      target for initial implementation.[@future]
     sources:
       - hemp
       - drugs

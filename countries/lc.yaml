@@ -36,8 +36,8 @@ segments:
         note: Section 12 ban plus rebuttable supply presumption; interaction with section 8A unresolved
   cultivation:
     text: >-
-      Up to four plants per dwelling-house are
-      permitted.[@cult_regs](/history/saint-lucia-home-growing-regulations-2021/) Cultivation in or
+      [Up to four plants per dwelling-house are
+      permitted](/history/saint-lucia-home-growing-regulations-2021/).[@cult_regs] Cultivation in or
       within 100 yards of school premises is prohibited, including nursery schools, universities
       and their off-site playing fields.[@schoolgrow]
     sources:
@@ -101,13 +101,14 @@ context:
   production:
     status: none
     text: >-
-      The [Regulated Substances Authority](/history/saint-lucia-regulated-substances-authority-2023/)
+      Saint Lucia has no operating commercial cannabis programme. The [Regulated Substances
+      Authority](/history/saint-lucia-regulated-substances-authority-2023/)
       dates to 2023.[@rsa_act] A [public
       consultation](/history/saint-lucia-cannabis-bill-consultation-2025/) followed in January
       2025.[@bill_review] The [bills passed in December
-      2026](/history/saint-lucia-cannabis-bills-passed-2026/) would license growers, processors and
-      dispensaries and offer an amnesty to eligible growers and suppliers who disclose their
-      operations.[@bills26]
+      2026](/history/saint-lucia-cannabis-bills-passed-2026/) would let growers, processors and
+      dispensaries apply for approval once the framework takes effect. They would also offer an
+      amnesty to eligible growers and suppliers who disclose their operations.[@bills26]
     sources:
       - rsa_act
       - bill_review
@@ -122,10 +123,10 @@ context:
       - bills26
   black_market:
     text: >-
-      A 2011 narcotics-control report found cannabis was the only drug grown locally in Saint
+      A [2011 narcotics-control report](/history/saint-lucia-local-supply-2011/) found cannabis was the only drug grown locally in Saint
       Lucia, meeting about 20 percent of local demand; the rest came from Jamaica, Saint Vincent,
       the United States and South
-      America.[@wiki](/history/saint-lucia-local-supply-2011/)
+      America.[@wiki]
     sources:
       - wiki
   medical:

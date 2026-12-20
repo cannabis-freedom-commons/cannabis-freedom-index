@@ -66,7 +66,7 @@ export const contextTopics = CONTEXT.filter(([key]) => key !== "products").map((
     const value = sc.kind === "status" ? sc.of(c) : null;
     const status = value != null ? sc.values.find((v) => v.value === value) ?? null : null;
     const text = block ? (block.items ? block.items.map((it) => it.title).join(" · ") : block.t) : "";
-    return { c, state, status, summary: excerpt(text), reason: state === "not_applicable" ? section.reason : "" };
+    return { c, state, status, hasSection: Boolean(block), summary: excerpt(text), reason: state === "not_applicable" ? section.reason : "" };
   }).sort((a, b) => a.c.name.localeCompare(b.c.name));
   const count = (state) => rows.filter((r) => r.state === state).length;
   const statuses = sc.kind === "status"

@@ -73,15 +73,22 @@ segments:
       - tni
       - act24
       - legalaid
+    currency: TTD
     penalties:
       - upto: 4 plants
         treatment: legal
         term: Home growing
         note: Per adult, at home
-      - over: 4 plants
+      - label: Over 4 plants (summary conviction)
         treatment: criminal
-        term: TT$750,000 and ten years on summary conviction
-        note: On indictment, TT$2 million or ten times the street value, and up to life imprisonment
+        term: Unauthorised cultivation
+        prison: 10 years
+        fine: 750000
+      - label: Over 4 plants (conviction on indictment)
+        treatment: criminal
+        term: Unauthorised cultivation
+        life: possible
+        note: The alternative is a TT$2 million fine, or ten times the proven street value if higher
   enforcement:
     text: >-
       The quantity exemption applies in permitted settings.[@act24] Section 5C(b) carries five years
