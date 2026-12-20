@@ -4,6 +4,7 @@
 // and, on "Submit", hands the answers to src/lib/survey-client.js. Someone who has already submitted gets their
 // answers back to edit.
 import Base from "../../layouts/Base.astro";
+import { surveyDiscoverable } from "../../lib/survey-visibility.js";
 import { survey, submitConfig, currencyOf } from "../../lib/survey.js";
 import Question from "../../components/Question.astro";
 import { countries, subunitsOf } from "../../lib/countries.js";
@@ -13,7 +14,7 @@ const base = import.meta.env.BASE_URL;
 const regions = Object.fromEntries(countries.filter((c) => subunitsOf(c.id)).map((c) => [c.id, subunitsOf(c.id).units.map((u) => [u.id, u.name]).sort((a, b) => a[1].localeCompare(b[1]))]));
 const cond = (x) => (x.if ? JSON.stringify(x.if) : undefined);
 ---
-<Base title={`Take the survey: ${survey.title}`} description="Answer the State of Cannabis survey: no account, encrypted, about ten minutes. Describe how you use, grow or think about cannabis, and what the countries you know are like.">
+<Base noindex={!surveyDiscoverable} title={`Take the survey: ${survey.title}`} description="Answer the State of Cannabis survey: no account, encrypted, about ten minutes. Describe how you use, grow or think about cannabis, and what the countries you know are like.">
   <main class="changes-page survey sv-take">
     <section class="hero hero-sm">
       <p class="eyebrow"><a href={`${base}survey/`}>State of Cannabis</a> <span>{survey.edition} edition</span></p>

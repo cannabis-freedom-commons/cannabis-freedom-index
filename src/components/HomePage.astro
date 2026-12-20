@@ -6,6 +6,7 @@ import Changes from "../components/Changes.astro";
 import AboutHint from "../components/AboutHint.astro";
 import Tools from "./Tools.astro";
 import { survey } from "../lib/survey.js";
+import { surveyDiscoverable } from "../lib/survey-visibility.js";
 import AverageChart from "../components/AverageChart.astro";
 import { useShareLabel, USE_COMPARISON_NOTE } from "../lib/use-labels.js";
 import { useAges, SEGMENTS, DATA_SNAPSHOT, REC_LABEL, REC_ORDER, REC_HELP, MED_LABEL, MED_HELP, countries, regions, worldAvg, lastUpdated, formatDate, subunitsOf, places, trendOf, changeDate, TREND_YEARS, estimateNote } from "../lib/countries.js";
@@ -209,7 +210,7 @@ const columnGroups = [["Shown by default", BASE_COLUMNS], ...["Score segments", 
     {!view && <section class="front">
       {/* While the yearly survey is open, the page starts with an invitation to it. A browser that
           has already answered is shown the way back to its answers instead (see the script). */}
-      {survey.open && (
+      {surveyDiscoverable && survey.open && (
         <a class="front-call" id="frontCall" href={`${base}survey/take/`} data-edition={survey.edition}>
           <span class="fc-tag">New · {survey.edition}</span>
           <span class="fc-text"><strong>State of Cannabis is open.</strong> <span data-fc-more>Tell us how cannabis really is where you live: ten minutes, no account, answers encrypted.</span></span>
@@ -489,7 +490,7 @@ const columnGroups = [["Shown by default", BASE_COLUMNS], ...["Score segments", 
       </div>
     </section>}
 
-    {!view && survey.open && (
+    {!view && surveyDiscoverable && survey.open && (
       <script is:inline>
         // Someone who has already answered the survey gets a link to their answers, not an invitation.
         (function () {

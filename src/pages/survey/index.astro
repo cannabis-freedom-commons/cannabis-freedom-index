@@ -1,8 +1,8 @@
 ---
 // State of Cannabis: the results of the current survey edition. Everything shown is a count read
 // from survey/results-<year>.json; the filter buttons switch between the groups counted there.
-// The page is in the main menu, after History.
 import Base from "../../layouts/Base.astro";
+import { surveyDiscoverable } from "../../lib/survey-visibility.js";
 import { survey, results, counted } from "../../lib/survey.js";
 import { countries } from "../../lib/countries.js";
 import { tierColor } from "../../lib/tiers.js";
@@ -40,7 +40,7 @@ const fmt = (v) => (v == null ? "–" : v.toFixed(1));
 const need = results.thresholds.territory;
 const waiting = `No country has ${need} ${need === 1 ? "report" : "reports"} yet, which is the least we publish. ${num(results.observations)} place ${results.observations === 1 ? "report" : "reports"} and ${num(results.price_reports)} price ${results.price_reports === 1 ? "report" : "reports"} have come in so far, for ${results.countries_described} ${results.countries_described === 1 ? "country" : "countries"}.`;
 ---
-<Base title={survey.title} description={`${survey.title}: a pseudonymous community survey of how people use, grow and think about cannabis, set against the law in each country.`}>
+<Base noindex={!surveyDiscoverable} title={survey.title} description={`${survey.title}: a pseudonymous community survey of how people use, grow and think about cannabis, set against the law in each country.`}>
   <main class="changes-page survey">
     <div class="sv-hero">
       <section class="hero hero-sm">

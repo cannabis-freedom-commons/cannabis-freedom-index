@@ -8,6 +8,7 @@ import fontDisplayItalic from "@fontsource/instrument-serif/files/instrument-ser
 import Leaf from "../components/Leaf.astro";
 import { Icon } from "astro-icon/components";
 import { RESULT_KIND_ICONS } from "../lib/search-icons.js";
+import { surveyDiscoverable } from "../lib/survey-visibility.js";
 import { build } from "../lib/build-info.js";
 
 // `seoTitle` replaces the whole <title> (search-result wording); `jsonld` is one schema.org
@@ -94,7 +95,7 @@ const schemas = jsonld ? [jsonld].flat() : [];
       <a href={`${base}history/`}>History</a>
       <a href={`${base}charts/`}>Charts</a>
       <a href={`${base}culture/`}>Culture</a>
-      <a href={`${base}survey/`}>Survey</a>
+      {surveyDiscoverable && <a href={`${base}survey/`}>Survey</a>}
     </nav>
     <a class="icon-btn" href={repo} target="_blank" rel="noopener noreferrer" aria-label="Source code on GitHub" title="Source code on GitHub">
       <Icon name="iconoir:github" class="ico" aria-hidden="true" />

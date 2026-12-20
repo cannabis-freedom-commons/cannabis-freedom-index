@@ -3,6 +3,7 @@
 // one part of Culture. Nothing is collected here yet: the page says what the project asks and
 // how the material will be gathered.
 import Base from "../../layouts/Base.astro";
+import { surveyDiscoverable } from "../../lib/survey-visibility.js";
 
 const base = import.meta.env.BASE_URL;
 // What the project wants to understand, in the owner's own terms.
@@ -41,7 +42,7 @@ const themes = [
         <p class="sub">Three kinds of material, gathered from the people who live with these laws. None of it is open yet; this page will say when it is.</p>
       </div></div>
       <dl class="culture-themes three">
-        <div><dt>Anonymous surveys</dt><dd>Short sets of questions, the same in every country, so that answers can be compared with each other and with the index. The first, <a href={`${base}survey/`}>State of Cannabis</a>, can already be previewed.</dd></div>
+        <div><dt>Anonymous surveys</dt><dd>Short sets of questions, the same in every country, so that answers can be compared with each other and with the index. {surveyDiscoverable && <>The first, <a href={`${base}survey/`}>State of Cannabis</a>, can already be previewed.</>}</dd></div>
         <div><dt>Personal stories</dt><dd>Accounts in a person's own words: an arrest, a family argument, a harvest, a ritual.</dd></div>
         <div><dt>Community research</dt><dd>Local knowledge that no statute records, collected and checked by people who know the place.</dd></div>
       </dl>

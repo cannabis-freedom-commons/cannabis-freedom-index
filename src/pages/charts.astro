@@ -7,6 +7,7 @@
 import { firstRestrictionSample, HISTORY_TOPICS, topicCounts, DEVELOPMENT_MEASURES, matchedPriceWage, matchedThcPanel, policeTrend, annualTreatment } from "../lib/chart-semantics.js";
 import { useAges, useShareLabel, USE_COMPARISON_NOTE } from "../lib/use-labels.js";
 import Base from "../layouts/Base.astro";
+import { surveyDiscoverable } from "../lib/survey-visibility.js";
 import AverageChart from "../components/AverageChart.astro";
 import { countries, changes, DATA_SNAPSHOT, REC_LABEL, REC_ORDER, MED_LABEL, SEGMENTS, segAvg } from "../lib/countries.js";
 import { panelRows, mapRows } from "../lib/exports.js";
@@ -1642,7 +1643,7 @@ const kick = (id) => { const i = sections.findIndex(([x]) => x === id); return `
         <p class="ch-axis-label">Say using marijuana is acceptable or not a moral issue</p>
       </div>
       <p class="ch-source">{PEW.title}; {PEW.when}. <a href={`${base}sources/#dataset-pew_marijuana`}>About the dataset</a>.</p>
-      <p class="ch-more"><a href={`${base}map/marijuana-morality/`}>The survey on the map →</a> <a href={`${base}survey/`}>Our own survey →</a></p>
+      <p class="ch-more"><a href={`${base}map/marijuana-morality/`}>The survey on the map →</a> {surveyDiscoverable && <a href={`${base}survey/`}>Our own survey →</a>}</p>
     </section>
     {chapterAt.has("parties") && <h2 class="ch-chapter">{chapterAt.get("parties")}</h2>}
     <section class="ch" id="parties">

@@ -9,6 +9,7 @@
 // stands for them, and a date that is not the page's own would mislead. No <priority>: search
 // engines ignore it. Pages marked noindex (research, the survey scanner, "your submissions") are
 // left out. scripts/seo-audit.mjs checks after the build that this list and the site agree.
+import { surveyDiscoverable } from "../lib/survey-visibility.js";
 import { openExhibitions, exhibitionPath } from "../lib/exhibitions.js";
 import { places, countries, changes, articles, subunitsOf, historyPeriods, CHANGE_CATEGORIES, CHANGE_TAGS } from "../lib/countries.js";
 import { SITE } from "../lib/exports.js";
@@ -47,8 +48,10 @@ export function GET({ site }) {
     ...countries.flatMap((c) => (subunitsOf(c.id)?.units ?? []).map((sub) => [`country/${c.slug}/${sub.id}/`, sub.reviewed])),
     // pages whose text is their own file
     ["about/", page("about.astro")],
-    ["survey/", page("survey/index.astro")],
-    ["survey/take/", page("survey/take.astro")],
+    ...(surveyDiscoverable ? [
+      ["survey/", page("survey/index.astro")],
+      ["survey/take/", page("survey/take.astro")],
+    ] : []),
     ["culture/stories/", page("culture/stories.astro")],
     ...openExhibitions.map((e) => [exhibitionPath(e), null]),
     // hubs and lists
