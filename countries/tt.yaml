@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 780
 recreational: legal
 medical: limited
-updated: 2026-10-25
+updated: '2026-12-20'
 summary: Adults may ordinarily hold up to 30 g and grow four plants, but possession around children at specified premises or on school buses can bring five years in prison. There is no legal market.
 # the search-result description, where the generated one runs long (src/lib/seo.js)
 seo_description: >-
@@ -128,10 +128,15 @@ context:
       and school buses and children's-activity premises carry five-year sentences even for small
       amounts.[@act24] The 2019 reform is traced in the [decriminalisation
       decision](/history/trinidad-decriminalisation-2019/).
+      The president [signed new restrictions for people under
+      25](/history/trinidad-cannabis-act-assented-2026/) in November 2026, but Parliament still lists
+      them as awaiting proclamation.[@age26,status26]
     sources:
+      - age26
       - act24
       - wiki
       - cca22
+      - status26
   hemp:
     status: none
     text: >-
@@ -250,6 +255,13 @@ context:
     sources:
       - wiki
 sources:
+  age26:
+    title: "Trinidad and Tobago — Act No. 25 of 2026"
+    url: "https://www.ttparliament.org/wp-content/uploads/2026/09/a2026-25g.pdf"
+    locator: "Sections 2 and 3, Gazette of 20 November 2026"
+  status26:
+    title: "Parliament of Trinidad and Tobago — Bill status, assent awaiting proclamation"
+    url: "https://www.ttparliament.org/publication/the-miscellaneous-provisions-alcohol-cannabis-dangerous-drugs-gambling-and-tobacco-bill-2026/"
   legalaid:
     title: Legal Aid and Advisory Authority — marijuana reform guidance (12 August 2024; statutory text controls)
     url: https://laaa.org.tt/news-and-events/148-the-decriminalization-of-marijuana-the-dos-and-donts

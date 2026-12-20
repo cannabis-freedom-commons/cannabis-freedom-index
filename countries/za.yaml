@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 710
 recreational: legal
 medical: limited
-updated: '2026-10-27'
+updated: '2026-12-20'
 summary: >-
   A 2018 Constitutional Court ruling protects adult possession, use and cultivation in private, and
   the 2024 Cannabis for Private Purposes Act writes that into law. The Act is not yet in force:
@@ -157,7 +157,11 @@ context:
       export cannabis for medical use by late 2025, but these cover raw material, not sales to
       patients.[@gray25] The 2024 Act would let a responsible adult give a child cannabis prescribed
       by a doctor, and it has not come into force.[@act]
+      In November 2026 the regulator [confirmed a
+      review](/history/south-africa-section-21-review-2026/) of applications over suspected
+      non-medical use and said it would still consider genuine patient requests.[@review26]
     sources:
+      - review26
       - gray25
       - sahpra_cbd
       - act
@@ -359,6 +363,9 @@ context:
         - gray25
         - chats25
 sources:
+  review26:
+    title: "Cannabiz Africa — SAHPRA explains its review of Section 21, 18 November 2026"
+    url: "https://cannabiz-africa.com/sahpra-confirms-halting-all-21-applications-the-system-has-been-abused-and-will-be-reviewed/"
   prince:
     title: "Constitutional Court — Minister of Justice and Constitutional Development v Prince [2018] ZACC 30, 18 September 2018 (PDF)"
     url: https://collections.concourt.org.za/bitstreams/37f05063-5402-45ef-bed8-ceb66730ed3d/download

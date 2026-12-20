@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 752
 recreational: illegal
 medical: limited
-updated: 2026-10-27
+updated: '2026-12-20'
 summary: "Zero-tolerance model: use itself is criminal and police can compel drug tests."
 scores:
   possession: 1
@@ -109,9 +109,13 @@ context:
       Agriculture — about 1,740 hectares in 2025.[@cannintel,axf] CBD for oral use or inhalation
       counts as a medicine and needs Medical Products Agency approval; the Supreme Court ruled
       in 2019 that CBD oil containing THC is not legal.[@cannintel]
+      Sweden [classified delta-9-THCA-A as a narcotic](/history/sweden-thca-banned-2026/) on 14 July
+      2026.[@thca2026] The classification applies to the acid itself, before any heating converts it
+      to THC.[@thca2026]
     sources:
       - cannintel
       - axf
+      - thca2026
   research:
     status: restricted
     text: >-
@@ -134,19 +138,15 @@ context:
     sources:
       - nordic
       - cannintel
-  products:
-    text: >-
-      Two approved cannabinoid medicines. Delta-9-THCA-A became a narcotic on 14 July 2026 under SFS
-      2026:1109; products marketed as THCA do not escape control merely because the acid converts to
-      THC when heated.[@thca2026] This classification is distinct from the rules for CBD.[@lva]
-    sources:
-      - lva
-      - thca2026
   medical:
     text: >-
       Limited to two approved prescription medicines; anything else requires an individual licence
       application by the patient's doctor to the Medical Products Agency, rarely granted.[@scan,lva]
+      Since [1 December 2026](/history/sweden-compounded-cannabis-reimbursement-2026/), patients pay
+      the full cost of oral dronabinol or cannabidiol solutions compounded for them by a
+      pharmacy.[@tlv26]
     sources:
+      - tlv26
       - scan
       - lva
   consequences:
@@ -224,6 +224,9 @@ context:
     sources:
       - bra26
 sources:
+  tlv26:
+    title: "Swedish reimbursement agency TLV — Exclusion of compounded dronabinol and cannabidiol oral solutions, 24 August 2026"
+    url: "https://www.tlv.se/beslut/beslut-lakemedel/avslag-och-uteslutningar/arkiv/2026-08-24-extemporelakemedel-med-substanserna-dronabinol-och-cannabidiol-utesluts-ur-hogkostnadsskyddet-efter-omprovning.html?open.12_2d24f53418120eae3ff19aa6=true"
   thca2026:
     title: Swedish Government — narcotics classifications effective 14 July 2026 (11 June 2026)
     url: https://www.regeringen.se/pressmeddelanden/2026/06/regeringen-narkotikaklassar-18-substanser/

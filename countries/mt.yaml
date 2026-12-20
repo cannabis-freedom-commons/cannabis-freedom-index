@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 470
 recreational: legal
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   First EU country to legalise (2021): 7 g in public, 50 g at home, four plants per household,
   and licensed non-profit associations. Public consumption remains prohibited.
@@ -225,7 +225,10 @@ context:
       [March 2026 parliamentary answers](/history/malta-cbd-import-controls-2026/), customs
       explained that non-medical CBD products also need compliance with their own product
       regulations and documentation.[@customs26]
+      A [November 2026 proposal](/history/malta-low-thc-product-bill-2026/) would require businesses
+      to register each product below 0.2% THC with the regulator and bar sales to under-18s.[@low26]
     sources:
+      - low26
       - cap101
       - cap537
       - customs26
@@ -256,7 +259,10 @@ context:
       centres.[@cap537,mi25] The [February 2026 stock rules](/history/malta-association-stock-limits-2026/)
       cap distribution-site inventory by permit category at 350 g–3.5 kg and require written
       authorisation for association transport.[@stock26]
+      Reports [presented to Parliament in 2026](/history/malta-association-distribution-report-2026/)
+      put the total distributed in the first year, 2024, at 273.5 kg.[@report26]
     sources:
+      - report26
       - chras
       - aruc
       - cap537
@@ -323,6 +329,13 @@ context:
     sources:
       - euda_szr
 sources:
+  report26:
+    title: "Newsweed — Malta’s first year of cannabis distribution, 26 November 2026"
+    url: "https://www.newsweed.fr/malte-273-kilos-cannabis-2024/"
+  low26:
+    title: "European Commission — Maltese notification 2026/0615/MT"
+    url: "https://technical-regulation-information-system.ec.europa.eu/en/notification/30045"
+    locator: "Message 001, 10 November, points 6–9"
   stock26:
     title: Malta — Association cannabis stock regulations, Legal Notice 45/2026
     url: https://parlament.mt/media/137662/06583.pdf

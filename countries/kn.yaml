@@ -9,7 +9,7 @@ words:
     meaning: The attorney general's word at the medicinal authority's launch — the days of buying a bag of weed without knowing what is in it are over
     sources:
       - mca25
-updated: 2026-10-27
+updated: '2026-12-20'
 summary: >-
   A 2019 ruling protects adults' private personal use and growing. Later laws set ticket and
   licence rules; 56 g is the statutory ticket threshold, not the court's privacy test.
@@ -150,8 +150,12 @@ context:
     status: medical
     text: >-
       The Cannabis Act provides licences for cultivation, production and supply of medicinal
-      cannabis only.
+      cannabis only.[@sknis23]
+      The government announced the [first seven
+      approvals](/history/saint-kitts-first-medicinal-licences-2026/) on 17 December
+      2026.[@growers26] Traditional cannabis growers were the first beneficiaries.[@growers26]
     sources:
+      - growers26
       - sknis23
   medical:
     text: >-
@@ -261,6 +265,9 @@ answers:
     answer: limited
     text: Licensed use in designated public places or authorised religious use; other public smoking carries an EC$500 ticket
 sources:
+  growers26:
+    title: "SKNIS — Traditional Cannabis Growers Among First to Benefit From Emerging Medicinal Cannabis Industry, 17 December 2026"
+    url: "https://www.sknis.gov.kn/2026/12/18/traditional-cannabis-growers-among-first-to-benefit-from-emerging-medicinal-cannabis-industry/"
   judgment:
     title: Eastern Caribbean Supreme Court High Court — Ras Sankofa Maccabbee v Commissioner of Police, 3 May 2019
     url: https://www.worldcourts.com/ecsc/eng/decisions/2019.05.03_Maccabbee_v_Commissioner_Police.htm

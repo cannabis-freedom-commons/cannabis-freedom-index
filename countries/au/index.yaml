@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 36
 recreational: partial
 medical: legal
-updated: 2026-10-28
+updated: '2026-12-20'
 summary: >-
   In the ACT an adult is outside the local small-possession and one-or-two-plant offences, within
   the limits ACT Policing states. Elsewhere, infringement notices, expiation fees, cautions and
@@ -39,8 +39,8 @@ segments:
       may be given an infringement notice for cannabis plant material of less than the 50 g
       traffickable quantity, and only if the quantity does not exceed the 50 g listed for that
       notice. The prescribed amount is 2 penalty units. The same notice is available when that
-      quantity is possessed in a public place.[@ntact] Queensland must offer an eligible person
-      diversion for not more than 50 g, and diversion does not decriminalise possession.[@qldpol]
+      quantity is possessed in a public place.[@ntact] Queensland must offer eligible people
+      caught with up to 50 g for personal use [one lifetime diversion offer](/history/queensland-single-cannabis-diversion-2026/).[@qldpol,qldDiversion26]
       New South Wales police may caution an adult for not more than 30 g of dried cannabis, at most
       twice. Living plants are outside that scheme.[@nswguide] Victoria Legal Aid describes a small
       quantity on a first offence as usually drawing a caution if the person agrees to
@@ -57,6 +57,7 @@ segments:
       - sareg
       - ntact
       - qldpol
+      - qldDiversion26
       - nswguide
       - viclegalaid
       - tasact
@@ -228,15 +229,15 @@ context:
       March 2025.[@aap26] NSW Act 33 of 2026 received assent on 23 September 2026, but commencement of its
       patient scheme was not established in this review.[@nswReform26,nswParliament26] The announced scheme requires a
       prescription, registration and education, excludes learner, provisional and commercial
-      drivers, and retains a 24-hour ban after a positive roadside test.[@nswReform26] Queensland Act 23 of 2026
-      received assent on 21 September 2026, with new presence-offence fine provisions commencing on
-      1 December 2026.[@qldAct26,qldCommence26]
+      drivers, and retains a 24-hour ban after a positive roadside test.[@nswReform26]
+      Queensland [increased minimum disqualification
+      periods](/history/queensland-combined-drink-drug-driving-2026/) on 1 December 2026 and
+      introduced minimum fines for certain drink and drug driving offences.[@qldRules26]
     sources:
       - aap26
       - nswReform26
       - nswParliament26
-      - qldAct26
-      - qldCommence26
+      - qldRules26
   planting:
     seeds: illegal
     seeds_trade: banned
@@ -278,17 +279,17 @@ context:
       THC below 50 ng/ml would bring no further action; the first two detections at or above that
       level within two years would bring warnings, and the third a $722 fine and a minimum
       three-month suspension.[@nswReform26] Impaired driving and mixed-drug offences remain punishable.[@aap26]
-      Queensland Act 23/2026 received assent on 21 September, with new presence-offence
-      fine provisions commencing on 1 December 2026.[@qldAct26,qldCommence26] Its further testing and suspension
-      amendments still awaited proclamation in the reviewed legislative history.[@qldCommence26]
+      In Queensland, drivers over their legal alcohol limit who test positive for THC face a
+      [combined offence](/history/queensland-combined-drink-drug-driving-2026/) with heavier
+      penalties than either offence alone, in force since 1 December 2026.[@qldRules26,qldReview26]
       Tasmania is the exception: a patient whose medicinal cannabis was prescribed and dispensed
       there may drive if unimpaired.[@tasDriving26]
     sources:
       - aap26
       - nswReform26
       - nswParliament26
-      - qldAct26
-      - qldCommence26
+      - qldRules26
+      - qldReview26
       - tasDriving26
   clubs:
     status: none
@@ -333,6 +334,16 @@ context:
     sources:
       - unodc_szr
 sources:
+  qldDiversion26:
+    title: Queensland — Expanding Adult Crime, Adult Time and Taking a Strong Stance on Drugs and Anti-Social Behaviour Amendment Act 2026
+    url: https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-007
+    locator: Section 24, new Police Powers and Responsibilities Act sections 378A–378E
+  qldReview26:
+    title: "Queensland Government — Drug Driving Review, recommendation 4"
+    url: "https://www.qld.gov.au/transport/safety/road-safety/drink-driving/drugs/queensland-drug-driving-review"
+  qldRules26:
+    title: "Queensland Department of Transport and Main Roads — Stronger drink and drug driving laws, 9 December 2026"
+    url: "https://www.tmr.qld.gov.au/_/media/aboutus/newsmedia/2026/ms---stronger-drink-and-drug-driving-laws-hit-queensland-roads.pdf?extension=pdf&hash=0BA2E42F537C99F40998833730322615&rev=00e803be37ea433eaa9eca15b324995e&sc_lang=en&size=179534"
   tasDriving26:
     title: "The Conversation — Can I drive when taking medicinal cannabis? Is it safe? (29 March 2026)"
     url: https://theconversation.com/can-i-drive-when-taking-medicinal-cannabis-is-it-safe-271090

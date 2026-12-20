@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 591
 recreational: illegal
 medical: limited
-updated: 2026-10-25
+updated: '2026-12-20'
 summary: Medical cannabis has a legal framework dating from 2021; licensed CBD sales began in 2026. Recreational cannabis remains illegal.
 scores:
   possession: 1
@@ -106,7 +106,11 @@ context:
       [Medical cannabis became law in 2021.](/history/panama-medical-2021/)
       [The first pharmacy opened in 2026.](/history/panama-first-cannabis-pharmacy-2026/)
       [Patient registration was set out in 2026.](/history/panama-patient-registration-2026/)
+      In December 2026 the ministry [set a registration
+      procedure](/history/panama-medical-cannabis-registration-2026/) for finished products
+      containing plant-derived CBD, THC or other cannabinoids.[@resolution126]
     sources:
+      - resolution126
       - decree2025
       - registration2026
       - register2026
@@ -209,6 +213,10 @@ context:
     sources:
       - wikipa
 sources:
+  resolution126:
+    title: "Panama Ministry of Health — Resolution 126, Gaceta Oficial 30669, 9 December 2026"
+    url: "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30669/GacetaNo_30669_20261209.pdf"
+    locator: "Preamble and articles 1–2"
   sales2023:
     title: MINSA — cannabis-product distribution and sale remain prohibited (22 July 2023)
     url: >-

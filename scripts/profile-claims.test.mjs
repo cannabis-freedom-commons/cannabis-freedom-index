@@ -79,7 +79,7 @@ test('Trinidad quick answers retain the location offence and US firearm claims r
   const us = country('us/index').context.consequences.text;
   assert.match(us, /Hemani/);
   assert.match(us, /did not decide purchases or transfers/);
-  assert.match(country('se').context.products.text, /14 July 2026/);
+  assert.match(country('se').context.hemp.text, /14 July 2026/);
 });
 
 test('New Zealand planting statuses include conditional hemp plant supply (#137)', () => {

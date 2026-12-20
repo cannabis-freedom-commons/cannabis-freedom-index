@@ -3,11 +3,12 @@ region: Asia
 iso_numeric: 704
 recreational: death
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   A first detection of use brings administrative monitoring; repeat detection can lead to addiction
   assessment. Criminal use penalties depend on specified rehabilitation-related statuses. Illegal
-  sale carries three to seven years, rising to life or death in the highest cannabis weight bands.
+  sale carries three to seven years, rising to life. Producing large amounts of resin can still
+  bring a death sentence.
 scores:
   possession: 1
   cultivation: 0
@@ -87,14 +88,14 @@ segments:
         note: Also organised cultivation or dangerous recidivism; additional fine VND 5–50 million
   enforcement:
     text: >-
-      Illegal cannabis sale can bring life imprisonment or death from 30 kg of resin or 150 kg
-      of the listed plant parts under Article 251, as amended from 1 July 2025.[@a251] The
-      preceding band, from 5 kg of resin or 75 kg of those plant parts, carries twenty years
-      or life.[@a251] Production and transport are separate offences: the 2025 law removed death for
-      transport, while production reaches life or death only from 30 kg of cannabis resin and has no
-      separate plant-parts tier.[@law86]
+      Courts [stopped imposing death sentences for drug
+      sales](/history/vietnam-drug-sales-death-penalty-2026/) on 3 December 2026.[@court26] Illegal
+      production remains a capital offence.[@code26] For cannabis, the production penalty reaches
+      life imprisonment or death at 30 kg of resin, with no separate threshold for plant
+      parts.[@law86]
     sources:
-      - a251
+      - court26
+      - code26
       - law86
   sharing:
     text: >-
@@ -103,10 +104,12 @@ segments:
       the sentence is seven to fifteen years; from 1 kg to under 5 kg of resin, or 25 kg to under
       75 kg of plant parts, it is fifteen to twenty years.[@a251] From 5 kg to under 30 kg of resin,
       or 75 kg to under 150 kg of plant parts, it is twenty years or life; from 30 kg of resin, or
-      150 kg of those plant parts, it is life or death.[@a251] An additional fine of VND 5–500
+      150 kg of those plant parts, the maximum is now life imprisonment after the December 2026
+      change.[@a251,court26] An additional fine of VND 5–500
       million can be imposed.[@a251]
     sources:
       - a251
+      - court26
     currency: VND
     penalties:
       - label: Illegal sale, base
@@ -127,13 +130,13 @@ segments:
       - label: 5 kg to under 30 kg resin, or 75 kg to under 150 kg plant parts
         treatment: criminal
         term: Sale
+        prison_min: 20 years
         prison: 20 years
-        note: Twenty years or life
+        life: possible
       - label: 30 kg or more resin, or 150 kg or more plant parts
         treatment: criminal
         term: Sale
-        death: true
-        note: Life or death; death is alternative, not required
+        life: mandatory
   consumption:
     text: >-
       Illegal use can bring a warning or a fine of VND 1–2 million, confiscation of the drug and
@@ -179,28 +182,31 @@ segments:
 context:
   recreational:
     text: >-
-      All recreational use is prohibited. Possession starts at three to five years, sale at
-      three to seven years rising to life or death in the highest weight bands, and use brings
-      monitoring, rehabilitation or prison depending on status.[@a249,a251,a256,decree282]
+      Possession starts at three to five years in prison.[@a249] Illegal sale starts at three to
+      seven years and can bring life imprisonment.[@a251,court26] Use can lead to monitoring,
+      rehabilitation or prison depending on the person’s treatment history.[@a256,decree282]
     sources:
       - a249
       - a251
+      - court26
       - a256
       - decree282
   death_penalty:
     text: >-
-      From 1 July 2025, illegal sale of 5 kg to under 30 kg of cannabis resin, or 75 kg to under
-      150 kg of the listed plant parts, is twenty years or life.[@a251] Life or death applies from
-      30 kg of resin or 150 kg of those plant parts.[@a251] Death is an alternative sentence in that
-      bracket, not a required one.[@a251] Production reaches life or death from 30 kg of cannabis
-      resin, with no plant-parts tier, while the same law removed the death penalty for illegal
-      transport.[@law86,mps25] Death sentences imposed before 1 July 2025 were commuted to life where
-      the quantity was at or below the new top-band floor, or where the offender was not a
-      mastermind and fewer than two aggravating circumstances applied.[@law86]
+      Producing 30 kg or more of cannabis resin can still bring life imprisonment or
+      death.[@law86,code26] Vietnam removed the death penalty for illegal transport in July
+      2025.[@law86,mps25] Sale of at least 30 kg of resin or 150 kg of the listed plant parts still
+      carried a possible death sentence until [3 December
+      2026](/history/vietnam-drug-sales-death-penalty-2026/).[@a251,court26] Courts must send
+      outstanding death sentences for sale to the chief justice for conversion to life
+      imprisonment.[@court26] The rest of the revised code is due to take effect on 1 March
+      2027.[@court26]
     sources:
       - a251
       - law86
       - mps25
+      - court26
+      - code26
   production:
     status: none
     text: >-
@@ -245,9 +251,8 @@ context:
   clubs:
     status: none
     text: >-
-      No cannabis clubs are known, and the law leaves no room for them: growing cannabis and
-      supplying it to another person are both prohibited, and the law provides for the death
-      penalty for the most serious drug offences.[@l120,a251]
+      There is no lawful route for cannabis clubs. Growing cannabis and supplying it to another
+      person are both prohibited.[@l120,a251]
     sources:
       - l120
       - a251
@@ -329,6 +334,13 @@ context:
       - vn_wiki
       - l120
 sources:
+  code26:
+    title: "Voice of Vietnam — Revised Penal Code abolishes death penalty for six offences, 11 December 2026"
+    url: "https://english.vov.vn/en/politics/domestic/revised-penal-code-abolishes-death-penalty-for-six-offences-post1357598.vov"
+  court26:
+    title: "Supreme People’s Court of Vietnam — Instructions 732/TANDTC-PC, 3 December 2026"
+    url: "https://thuvienphapluat.vn/cong-van/Trach-nhiem-hinh-su/Cong-van-732-TANDTC-PC-2026-ap-dung-mot-so-quy-dinh-cua-Bo-luat-Hinh-su-va-Bo-luat-To-tung-hinh-su-736691.aspx?tab=3"
+    locator: "Part I, points 1–2 and 7, implementing Resolution 54/2026/QH16, Article 1(11)"
   code:
     title: "Vietnam — Penal Code 100/2015/QH13, consolidated text 11/VBHN-VPQH (24 February 2025, AZVLAW English)"
     url: https://azvlaw.vn/en/criminal-code/

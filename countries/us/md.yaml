@@ -1,7 +1,7 @@
 name: Maryland
 recreational: legal
 medical: legal
-updated: 2026-10-27
+updated: '2026-12-20'
 summary: >-
   Adults 21+ may hold 1.5 oz flower, 12 g concentrate or products with 750 mg delta-9-THC.
   An ordinary household may grow two plants; qualifying medical patients 21+ may grow four.
@@ -41,14 +41,15 @@ segments:
     tied to another purchase or reciprocal transaction, including advertised purchase-linked
     gifts.[@4,7]
   consumption: Private only; public smoking is a $50 civil fine for a first offence ($150 after).[@8]
-  access: Licensed shops since July 2023, though towns can ban them; Question 8 on the 3 November 2026 ballot would end recreational sales.[@3,9]
+  access: Adults aged 21 or older can buy cannabis at licensed dispensaries.[@3,9]
 context:
   recreational:
     text: >-
-      Question 4 (November 2022) legalised adult use; licensed shops opened on 1 July 2023. The
-      personal-use limit doubled in April 2026, but Question 8 on the November 2026 ballot would
-      end recreational sales while keeping up to 1 oz legal.[@2,3,9]
-    sources: [2, 3, 9]
+      Maryland voters approved adult use in November 2022 and licensed sales began on 1 July
+      2023.[@9] The personal-use limits for adults aged 21 or older are 1.5 oz of flower, 12 g of
+      concentrate or 750 mg of delta-9 THC in cannabis products.[@3,4] Medical patients may possess
+      the amount in their written certification.[@2,6]
+    sources: [2, 3, 4, 6, 9]
 answers:
   carry:
     answer: yes

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 764
 recreational: illegal
 medical: legal
-updated: '2026-10-27'
+updated: '2026-12-20'
 summary: >-
   Flower has been a controlled herb since November 2022 and since June 2025 requires a prescription,
   which narrowed the dispensary boom to medical supply. From 2026 licences are limited to qualifying
@@ -126,9 +126,12 @@ segments:
       herbal-product businesses, extract licensees, folk healers and cultivation sites selling to a
       licensee, with at least one DTAM-trained staff member on duty.[@premises26] Of 18,433 outlets at
       the end of 2025, 8,636 licences expired, 1,339 were renewed and 7,297 closed, leaving 11,136.[@straits26]
-      The cabinet approved a draft Cannabis Control Act on 22 September 2026; it had not passed by
-      late October.[@nation,edge]
+      The cabinet approved a draft Cannabis Control Act on 22 September 2026.[@nation,edge] The
+      [Council of State reviewed the bill](/history/thailand-cannabis-control-bill-review-2026/) in
+      November, clearing a proposal for medical and health use only to go to the prime minister’s
+      office.[@review26]
     sources:
+      - review26
       - edge
       - nation
       - premises26
@@ -268,6 +271,9 @@ context:
     sources:
       - pm26
 sources:
+  review26:
+    title: "Thairath — Traditional medicine department reports Council of State review of the Cannabis Control Bill"
+    url: "https://en.thairath.co.th/scoop/theissue/2975240"
   dtam:
     title: "Thailand DTAM — medical cannabis questions and answers (2026)"
     url: https://med-cannabis.dtam.moph.go.th/q-and-a-faq

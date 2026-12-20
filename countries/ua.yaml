@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 804
 recreational: decriminalised
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   Possession of up to 5 g is an administrative offence. Medical cannabis became legal in August
   2024; the first patients received prescribed capsules on 11 June 2026.
@@ -198,7 +198,11 @@ context:
       licences and compounding quotas.[@dispensing2026] The Health Ministry continued preparing
       digital tools for wider pharmacy compounding in [July
       2026](/history/ukraine-medical-digital-tools-2026/).[@digital26]
+      A [November 2026 cabinet decision](/history/ukraine-medical-pharmacy-dispensing-2026/) will let
+      patients collect a preparation from another pharmacy held by the same licensee, starting two
+      months after official publication.[@pharmacy26]
     sources:
+      - pharmacy26
       - dispensing2026
       - digital26
   consequences:
@@ -329,6 +333,9 @@ context:
       - hemptransition
       - narcotics
 sources:
+  pharmacy26:
+    title: "Kyiv24 — Ukraine updates licensing rules for cannabis and OST medicines, November 2026"
+    url: "https://kyiv24.com/en/cabinet-changes-rules-for-medical/"
   dispensing2026:
     title: Ukraine Ministry of Health — First dispensing of medical cannabis medicines, 11 June 2026
     url: >-

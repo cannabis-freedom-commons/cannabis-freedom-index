@@ -1,3 +1,1231 @@
+- id: germany-insurance-medicine-priority-2026
+  date: "2026-12-18"
+  category: medical
+  country: de
+  title: Germany drops the fixed six-month trial before funded cannabis extracts
+  description: >-
+    Doctors can now prescribe a reimbursable cannabis extract, dronabinol or nabilone without first
+    trying a finished cannabis medicine if none is approved for the patient’s condition.[@1] Where a
+    suitable medicine is approved, the trial still comes first, but the law no longer fixes it at
+    six months.[@1]
+  unscored: "Reimbursement conditions changed for existing medicines. The prescription route and the exclusion of flower remain in place."
+  checked: true
+  sources:
+    - title: Germany — Social Code V, section 31(6), versions before and from 18 December 2026
+      url: https://www.buzer.de/gesetz/2497/al255718-0.htm
+      locator: Article 1 of the emergency care reform, BGBl. 2026 I No. 383
+
+- id: bahamas-metrc-track-and-trace-2026
+  date: "2026-12-18"
+  category: medical
+  country: bs
+  title: The Bahamas picks a tracking system for its medical cannabis programme
+  description: >-
+    The Bahamas Cannabis Authority selected Metrc to track medical cannabis through the supply
+    chain.[@1] The company said it expected the regulated programme to start in 2027.[@1]
+  unscored: "The tracking contract precedes the opening of patient supply."
+  checked: true
+  sources:
+    - title: >-
+        Metrc — Metrc Announces Contract with Commonwealth of The Bahamas to Support Regulated Medical
+        Cannabis Program, 18 December 2026
+      url: https://www.metrc.com/news/metrc-announces-contract-with-commonwealth-of-the-bahamas-to-support-regulated-medical-cannabis-program/
+
+- id: dea-judge-schedule-i-recommendation-2026
+  date: "2026-12-18"
+  category: debate
+  country: us
+  tags: [court]
+  title: US judge recommends keeping non-medical cannabis in Schedule I
+  description: >-
+    The DEA’s administrative law judge recommended against moving the rest of the country’s
+    marijuana to Schedule III.[@1] The judge’s recommendation concerns only marijuana still in
+    Schedule I after the earlier change for medical products.[@1]
+  checked: true
+  sources:
+    - title: >-
+        US Drug Enforcement Administration — Recommended decision on proposed marijuana rescheduling, 18
+        December 2026
+      url: https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_RD.pdf
+      locator: Docket 1362, introduction and recommendation
+
+- id: irs-notice-280e-medical-2026
+  date: "2026-12-18"
+  category: medical
+  country: us
+  tags: [taxes, patients]
+  title: US tax guidance allows deductions for qualifying medical cannabis sales
+  description: >-
+    Businesses selling qualifying Schedule III marijuana can apply the new tax treatment from the
+    start of the tax year that includes the April rescheduling.[@1] The IRS explained how firms that
+    also sell adult-use cannabis can separate the two businesses to claim deductions for the medical
+    side.[@1]
+  unscored: "Tax deductions for sellers leave patient eligibility and retail access unchanged."
+  checked: true
+  sources:
+    - title: Internal Revenue Service — Notice 2027-6, transitional guidance on section 280E
+      url: https://www.irs.gov/pub/irs-drop/n-27-06.pdf
+      locator: Sections 3–4
+
+- id: cms-medicare-cannabis-incentive-2026
+  date: "2026-12-18"
+  category: debate
+  country: us
+  tags: [patients]
+  title: US Medicare agency withdraws wording on medical cannabis incentives
+  description: >-
+    The agency published plans to include qualifying state-licensed medical marijuana in a voluntary
+    incentive from June 2027, then removed that wording.[@1] Participating organisations would have
+    paid for the products themselves under the proposed expansion.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Marijuana Moment — Trump Administration Expands Medicare Hemp Program To Include State-Licensed
+        Medical Marijuana Products
+      url: https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/
+
+- id: andorra-agriculture-reform-cannabis-2026
+  date: "2026-12-17"
+  category: debate
+  country: ad
+  title: Andorra opens debate on cannabis as a crop alongside tobacco
+  description: >-
+    Parliament unanimously backed farming reforms to help growers earn a living from high-value
+    crops as the country reduces its dependence on tobacco.[@1] The agriculture minister said
+    cannabis cultivation would need separate legislation in the next parliamentary term.[@1]
+  checked: true
+  sources:
+    - title: >-
+        La Veu Lliure — Andorra opens the door to cannabis cultivation with unanimous political support,
+        17 December 2026
+      url: https://laveulliure.ad/en/news/andorra-opens-door-cannabis-cultivation-unanimous-support
+
+- id: saint-kitts-first-medicinal-licences-2026
+  date: "2026-12-17"
+  category: medical
+  country: kn
+  title: Saint Kitts approves its first seven medicinal cannabis licences
+  description: >-
+    Traditional growers were the first to receive approval to join the medicinal cannabis
+    industry.[@1] Agriculture minister Samal Duggins announced the seven licence approvals during
+    the budget debate.[@1]
+  unscored: "The first grower approvals do not establish a change in patient supply."
+  checked: true
+  sources:
+    - title: >-
+        SKNIS — Traditional Cannabis Growers Among First to Benefit From Emerging Medicinal Cannabis
+        Industry, 17 December 2026
+      url: https://www.sknis.gov.kn/2026/12/18/traditional-cannabis-growers-among-first-to-benefit-from-emerging-medicinal-cannabis-industry/
+
+- id: saint-lucia-cannabis-bills-passed-2026
+  date: "2026-12-17"
+  category: debate
+  country: lc
+  tags: [amnesty]
+  title: Saint Lucia’s parliament backs cannabis licences and a growers’ amnesty
+  description: >-
+    Growers and suppliers seeking protection from prosecution for certain offences would have to
+    disclose the location of their farms and the quantities they held.[@1] A second bill would
+    license the growing, processing, transport and dispensing of medicinal cannabis and regulate
+    industrial hemp.[@1] The Senate passed both bills two days after the House vote.[@1]
+  checked: true
+  sources:
+    - title: St. Lucia Times — Parliament passes landmark cannabis laws, 18 December 2026
+      url: https://stluciatimes.com/186905/2026/12/parliament-passes-landmark-cannabis-laws/
+
+- id: switzerland-grashaus-extension-2026
+  date: "2026-12-16"
+  category: other
+  country: ch
+  tags: [retail]
+  title: Switzerland extends Basel-Landschaft’s cannabis trial to 2030
+  description: >-
+    About 2,000 registered participants can continue buying cannabis from the trial shops in
+    Allschwil and Liestal beyond the original 2028 end date.[@1] The operator announced federal
+    approval for the extension and said eligible residents with previous cannabis experience could
+    still enrol.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Sanity Group — Grashaus Projects extended: FOPH approves continuation of Basel-Landschaft
+        cannabis pilot trial, 16 December 2026
+      url: https://sanitygroup.com/en/press-release/grashaus-projects-extended/
+
+- id: virginia-retail-regulations-2026
+  date: "2026-12-16"
+  category: other
+  country: us
+  tags: [retail]
+  subunit: va
+  title: Virginia approves rules for an initial 163 cannabis shops
+  description: >-
+    Virginia’s cannabis regulator approved a first round of up to 163 retail licences, below the
+    statutory ceiling of 350.[@1] The board adopted the revised December draft after reducing the
+    allocation for central Virginia from 57 shops to 54.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Virginia Adopts Final Adult-Use Cannabis Regulations: How Many Licenses and When Can You Apply? •
+        Vicente LLP
+      url: https://vicentellp.com/insights/virginia-final-cannabis-regulations-license-caps-fees/
+
+- id: bermuda-medical-cannabis-draft-2026
+  date: "2026-12-16"
+  category: debate
+  country: bm
+  tags: [patients]
+  title: Bermuda proposes pharmacy access without a separate cannabis permit
+  description: >-
+    Patients could fill a doctor’s prescription at a licensed pharmacy or authorised medical
+    institution without getting individual government approval.[@1] The draft would let those
+    providers import and stock qualifying products before receiving a prescription.[@1] The
+    government invited public comments until 16 January 2027.[@1]
+  checked: true
+  sources:
+    - title: Introduction of the Draft Medical Cannabis Bill 2026 for Consultation - Government of Bermuda
+      url: https://www.gov.bm/news/introduction-of-the-draft-medical-cannabis-bill-2026-for-consultation
+
+- id: north-carolina-advisory-council-retail-2026
+  date: "2026-12-15"
+  category: debate
+  country: us
+  tags: [retail]
+  subunit: nc
+  title: North Carolina advisers propose state-run cannabis shops
+  description: >-
+    The governor’s advisory council recommended limiting sales to people aged 21 or older through
+    state-controlled shops modelled on liquor stores.[@1] It proposed regulating products by THC
+    content regardless of whether they came from hemp or marijuana, with restrictions on advertising
+    to young people.[@1]
+  checked: true
+  sources:
+    - title: Axios Raleigh — N.C. task force wants state-run cannabis market, 15 December 2026
+      url: https://www.axios.com/local/raleigh/2026/12/15/nc-task-force-recommends-regulated-cannabis-market
+
+- id: uk-acmd-cbpm-review-2026
+  date: "2026-12-15"
+  category: debate
+  country: gb
+  title: UK drugs advisers call for clearer rules on cannabis prescribing
+  description: >-
+    Government advisers asked ministers to clarify which specialists may prescribe cannabis and
+    review the rules for unlicensed medicines.[@1] They said those rules were written for a
+    different scale of prescribing and called for clinical trials to test safety and
+    effectiveness.[@1]
+  checked: true
+  sources:
+    - title: ACMD publishes new report on cannabis-based medicines - GOV.UK
+      url: https://www.gov.uk/government/news/acmd-publishes-new-report-on-cannabis-based-medicines
+
+- id: czechia-drugs-report-2026
+  date: "2026-12-15"
+  category: culture
+  country: cz
+  title: Czech survey estimates up to 700,000 people used cannabis for self-care
+  description: >-
+    An estimated 440,000 to 700,000 people aged 15 or older used cannabis to treat themselves in the
+    past year, according to surveys conducted in 2025.[@1] Between 150,000 and 300,000 used it
+    exclusively for health reasons.[@1] The government’s addiction policy council approved the
+    report in December 2026.[@2]
+  checked: true
+  sources:
+    - title: Czech national monitoring centre — Zpráva o nelegálních drogách v ČR 2026
+      url: https://mzd.gov.cz/wp-content/uploads/2026/12/Zprava-drogy-2026_web261215.pdf
+      locator: Self-medication, table 3-7
+    - title: Green Ark — Czechia’s annual drugs report, 17 December 2026
+      url: https://www.greenark.io/articles/czechia-legalised-home-growing-its-drugs-report-shows-what-the-law-walked-into
+
+- id: uk-cbd-food-transition-2026
+  date: "2026-12"
+  category: debate
+  country: gb
+  tags: [cbd, food]
+  title: UK food regulator sets out a transition for approved CBD foods
+  description: >-
+    The Food Standards Agency outlined how Great Britain would handle CBD foods during the switch to
+    shared food rules with the EU.[@1] Products authorised before 1 March 2028 could still be placed
+    on the market until 31 October 2029, and retailers could sell remaining stock after that
+    date.[@1]
+  checked: true
+  sources:
+    - title: UK Food Standards Agency — December 2026 board paper on the UK–EU sanitary agreement
+      url: https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting/programme-update-uk-eu-sps-agreement-december-2026?cachebust=1795696968
+      locator: Section 7 and Annex A, transitional arrangements for novel foods
+
+- id: europe-hemp-flower-associations-2026
+  date: "2026-12-14"
+  category: debate
+  tags: [hemp]
+  title: European hemp groups ask for common rules on flowers sold for inhalation
+  description: >-
+    Sixteen associations from twelve countries asked the European Commission to set a common THC
+    threshold for hemp flower sold for inhaling or vaporising.[@1] The Spanish group AECANI
+    submitted the request, which also sought protection for specialist shops and an exemption from
+    tobacco excise duties.[@1]
+  checked: true
+  sources:
+    - title: Canapa Sativa Italia — Joint letter from 16 hemp associations, 16 December 2026
+      url: https://www.canapasativaitalia.org/infiorescenze-canapa-16-associazioni-commissione-europea/
+
+- id: nebraska-medical-fees-review-2026
+  date: "2026-12-14"
+  category: debate
+  country: us
+  tags: [patients]
+  subunit: ne
+  title: Nebraska sends proposed medical cannabis fees to the governor
+  description: >-
+    Nebraska’s attorney general cleared a proposal for a $5,000 application fee and annual licence
+    fees of $10,000 to $28,500.[@1] Regulators had held back on licensing manufacturers and
+    dispensaries while the rules were under review.[@1] The proposal still needed the governor’s
+    approval.[@1]
+  checked: true
+  sources:
+    - title: Nebraska AG signs off on amendments to medical cannabis regulations • Nebraska Examiner
+      url: https://nebraskaexaminer.com/2026/12/14/nebraska-ag-signs-off-on-amendments-to-medical-cannabis-regulations/
+
+- id: queensland-single-cannabis-diversion-2026
+  date: "2026-12-14"
+  category: tightening
+  country: au
+  tags: [enforcement]
+  subunit: qld
+  title: Queensland limits cannabis possession diversion to one offer
+  description: >-
+    People caught with 50 g or less for personal use now qualify for at most one police diversion
+    offer.[@1,2] Police must offer eligible people a health appointment in place of court, but
+    anyone already offered an appointment under the earlier system or found guilty of a specified
+    drug offence is excluded.[@1] The programme replaced the three-stage diversion scheme on 14
+    December.[@1,3]
+  unscored: "Queensland’s enforcement score falls. The change in one state does not move Australia’s national score by a full point."
+  checked: true
+  sources:
+    - title: Queensland Police Service — Police Drug Diversion
+      url: https://www.police.qld.gov.au/drugs-and-alcohol/police-drug-diversion-program
+    - title: >-
+        Queensland — Expanding Adult Crime, Adult Time and Taking a Strong Stance on Drugs and
+        Anti-Social Behaviour Amendment Act 2026
+      url: https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-007
+      locator: Section 24, new Police Powers and Responsibilities Act sections 378A–378E
+    - title: Queensland — Proclamation No. 3 commencing the remaining provisions
+      url: https://www.legislation.qld.gov.au/view/html/asmade/sl-2026-0177
+      locator: Commencement 14 December 2026
+
+- id: antigua-public-smoking-enforcement-2026
+  date: "2026-12-12"
+  category: enforcement
+  country: ag
+  title: Antigua and Barbuda police warn of arrests for public cannabis smoking
+  description: >-
+    Police said officers would start arresting people caught smoking cannabis in public after a
+    period of warnings.[@1] They reported that no one had yet gone to court under the
+    initiative.[@1] Public smoking already carried a fine of up to EC$2,000.[@2]
+  checked: true
+  sources:
+    - title: >-
+        Caribbean News Central — Antigua Police Warn of Arrests for Public Smoking as Authorities Prepare
+        to Get Tough, 12 December 2026
+      url: https://caribbeannewscentral.com/articles/339
+    - title: Antigua and Barbuda — Misuse of Drugs (Amendment) Act 21 of 2024
+      url: https://laws.gov.ag/wp-content/uploads/2025/01/No.-21-of-2024-Misuse-of-Drugs-Amendment-Act-2024.pdf
+      locator: Gazette of 1 October, sections 3–5
+
+- id: us-hemp-ban-takes-effect-2026
+  date: "2026-12-11"
+  category: tightening
+  country: us
+  tags: [hemp]
+  title: US caps THC in finished hemp products at 0.4 mg per container
+  description: >-
+    Most intoxicating hemp drinks, gummies and vapes lost their federal hemp exemption as the new
+    limit took effect.[@1,2] The 0.4 mg cap counts total THC and other cannabinoids with similar
+    effects across the entire container.[@2] Even some full-spectrum CBD products exceeded it, while
+    sellers reported uncertainty over enforcement in the first week.[@1]
+  unscored: "The federal hemp exemption narrowed. State-licensed adult flower markets and the federal classification of non-medical marijuana are unchanged."
+  checked: true
+  sources:
+    - title: >-
+        US Intoxicating Hemp Ban Hits $30bn Industry, but Enforcement Remains on Hold — Business of
+        Cannabis
+      url: https://businessofcannabis.com/us-intoxicating-hemp-ban/
+    - title: Congressional Research Service — Changes to the Statutory Definition of Hemp, IF13136
+      url: https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html
+
+- id: germany-green-cannabis-bill-reading-2026
+  date: "2026-12-10"
+  category: debate
+  country: de
+  tags: [hemp]
+  title: Germany’s Greens propose letting hemp farmers grow indoors
+  description: >-
+    A bill before the Bundestag would allow indoor hemp growing and raise the THC ceiling to 1% for
+    plants outside the human food chain.[@1] The Greens also proposed dropping the requirement to
+    rule out possible misuse for intoxication.[@1] Parliament held its first reading on 10
+    December.[@2]
+  checked: true
+  sources:
+    - title: Bundestag — Bill 21/8942, 4 November 2026
+      url: https://dserver.bundestag.de/btd/21/089/2108942.pdf
+    - title: Bundestag — 115th sitting, item 12, 10 December 2026
+      url: https://www.bundestag.de/mediathek/video?videoid=7669399
+
+- id: ireland-medical-review-update-2026
+  date: "2026-12-10"
+  category: debate
+  country: ie
+  title: Ireland reports just three new medical cannabis registrations in 2026
+  description: >-
+    Only three patients joined the Medical Cannabis Access Programme in 2026 by the time the health
+    department reported its figures, bringing registrations since 2021 to 76.[@1] Another 27
+    patients held individual ministerial licences.[@1] Officials expected the review of access to
+    finish in June 2027.[@1]
+  checked: true
+  sources:
+    - title: >-
+        The Marijuana Herald — Ireland to Complete Medical Marijuana Access Review in June 2027, 10
+        December 2026
+      url: https://themarijuanaherald.com/2026/12/ireland-to-complete-medical-marijuana-access-review-in-june-2027/
+
+- id: panama-medical-cannabis-registration-2026
+  date: "2026-12-09"
+  category: medical
+  country: pa
+  title: Panama sets registration rules for finished medical cannabis products
+  description: >-
+    Manufacturers now have a dedicated procedure to register finished medicines containing
+    plant-derived CBD, THC or other cannabinoids.[@1] The ministry excluded synthetic,
+    semi-synthetic and biosynthetic cannabinoids from this route.[@1] An earlier decree already
+    required health registration for finished products.[@1]
+  unscored: "The rules implement existing product registration requirements."
+  checked: true
+  sources:
+    - title: Panama Ministry of Health — Resolution 126, Gaceta Oficial 30669, 9 December 2026
+      url: https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30669/GacetaNo_30669_20261209.pdf
+      locator: Preamble and articles 1–2
+
+- id: bahamas-cannabis-rollout-2027-announced-2026
+  date: "2026-12-08"
+  category: debate
+  country: bs
+  tags: [retail]
+  title: The Bahamas sets its cannabis rollout for early 2027
+  description: >-
+    Health minister Michael Darville said the government aimed to start the regulated cannabis
+    industry in the first quarter of 2027.[@1] Staff training was complete, and the Cannabis
+    Authority was preparing its offices and computer systems.[@1]
+  checked: true
+  sources:
+    - title: ZNS Bahamas — Cannabis Rollout Set For 1st Quarter of 2027, 8 December 2026
+      url: https://znsbahamas.com/cannabis-rollout-set-for-1st-quarter-of-2027/
+
+- id: us-dea-supply-rules-restored-2026
+  date: "2026-12-08"
+  category: medical
+  country: us
+  tags: [court]
+  title: US appeals court lifts its pause on medical cannabis supply rules
+  description: >-
+    Registered businesses again faced federal restrictions on trading with suppliers outside the DEA
+    registration process.[@1] A three-judge panel lifted its temporary block without deciding
+    whether the rule was lawful.[@1] On 17 December the full court refused to reinstate the block at
+    the request of four companies.[@2]
+  unscored: "The ruling concerns supply contracts. Patient eligibility and dispensary access have no documented national change."
+  checked: true
+  sources:
+    - title: >-
+        Federal Court Lifts Block On DEA Medical Marijuana Rules That Companies And States Say Will Upend
+        Markets And Patient Access - Marijuana Moment
+      url: https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/
+    - title: >-
+        Full Federal Appeals Court Rejects Medical Marijuana Companies' Emergency Bid To Halt DEA Supply
+        Chain Restrictions - Marijuana Moment
+      url: https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/
+
+- id: eu-hemp-variety-testing-2026
+  date: "2026-12-07"
+  category: hemp
+  title: EU gives hemp varieties grown for flower their own testing category
+  description: >-
+    Hemp breeders will have separate variety tests for plants grown for flowers and plants
+    propagated from cuttings.[@1] The European Commission adopted the revised testing rules in
+    December and set 1 July 2027 as the date for countries to apply them.[@1,2]
+  checked: true
+  sources:
+    - title: >-
+        CannaReporter — EU: New hemp variety testing protocol creates categories for flowers and
+        cuttings, 17 December 2026
+      url: https://cannareporter.eu/en/2026/12/17/New-testing-protocol-for-hemp-varieties-creates-categories-for-flowers-and-cuttings./
+    - title: European Commission — Implementing Directive (EU) 2026/2671 of 7 December 2026
+      url: https://eur-lex.europa.eu/eli/dir_impl/2026/2671/oj/eng
+
+- id: iarc-cannabis-smoking-assessment-2026
+  date: "2026-12-04"
+  category: international
+  title: WHO cancer agency classifies cannabis smoking as probably carcinogenic
+  description: >-
+    The International Agency for Research on Cancer placed smoking cannabis in Group 2A after
+    reviewing studies in humans and evidence about how smoke can cause cancer.[@1] The panel found
+    limited human evidence for testicular germ cell tumours and strong evidence for mechanisms
+    linked to cancer.[@1] The classification describes the strength of evidence for a hazard and
+    gives no estimate of an individual smoker’s risk.[@1]
+  checked: true
+  sources:
+    - title: IARC — Monographs evaluate the carcinogenicity of cannabis smoking, 4 December 2026
+      url: https://www.iarc.who.int/wp-content/uploads/2026/11/pr390_E.pdf
+      locator: Press release 390, Monographs volume 143
+
+- id: vietnam-drug-sales-death-penalty-2026
+  date: "2026-12-03"
+  category: death
+  country: vn
+  tags: [trafficking, sentencing]
+  title: Vietnam ends the death penalty for drug sales
+  description: >-
+    Judges can no longer sentence someone to death for selling drugs, including cannabis.[@1] Courts
+    must identify people still awaiting execution for that offence and send their cases to the chief
+    justice for conversion to life imprisonment.[@1] Parliament passed the new code on 20 November
+    and made this protection apply from promulgation, ahead of the general start on 1 March
+    2027.[@1] Illegal drug production remains punishable by death.[@2]
+  unscored: "Production still carries death and sale can still bring life. Both enforcement and sharing remain at the bottom of their scales."
+  checked: true
+  sources:
+    - title: Supreme People’s Court of Vietnam — Instructions 732/TANDTC-PC, 3 December 2026
+      url: https://thuvienphapluat.vn/cong-van/Trach-nhiem-hinh-su/Cong-van-732-TANDTC-PC-2026-ap-dung-mot-so-quy-dinh-cua-Bo-luat-Hinh-su-va-Bo-luat-To-tung-hinh-su-736691.aspx?tab=3
+      locator: Part I, points 1–2 and 7, implementing Resolution 54/2026/QH16, Article 1(11)
+    - title: Voice of Vietnam — Revised Penal Code abolishes death penalty for six offences, 11 December 2026
+      url: https://english.vov.vn/en/politics/domestic/revised-penal-code-abolishes-death-penalty-for-six-offences-post1357598.vov
+
+- id: israel-canada-provisional-cannabis-duty-2026
+  date: "2026-12-02"
+  category: medical
+  country: il
+  tags: [trade]
+  title: Israel imposes temporary duties on Canadian medical cannabis flower
+  description: >-
+    Importers of Canadian medical flower faced duties of up to 246.3% for six months.[@1] Most
+    producers who cooperated with the inquiry faced rates between 10.9% and 51.4%.[@1] Three Israeli
+    manufacturers had complained that Canadian suppliers were selling below fair value.[@1]
+  unscored: "The duty affects import costs. Patients retain the same routes to a prescription and supply."
+  checked: true
+  sources:
+    - title: The Jerusalem Post — Interim duties on Canadian medical cannabis, 2 December 2026
+      url: https://www.jpost.com/business-and-innovation/all-news/article-916907
+
+- id: us-fourth-circuit-hhc-rule-2026
+  date: "2026-12-02"
+  category: hemp
+  country: us
+  tags: [court]
+  title: US appeals court strikes down the DEA’s rule listing HHC in Schedule I
+  description: >-
+    A federal appeals court set aside the DEA rule that added hexahydrocannabinol, or HHC, to
+    Schedule I.[@1] Bluestar had stopped its HHC business after the rule appeared in May.[@1] The
+    judges found that the rule conflicted with the 2018 Farm Bill and left open how the new hemp
+    exclusions would apply to Bluestar’s products.[@1]
+  checked: true
+  sources:
+    - title: US Court of Appeals for the Fourth Circuit — Bluestar Operations v. DEA, 2 December 2026
+      url: https://www.ca4.uscourts.gov/opinions/261691.P.pdf
+      locator: No. 26-1691, majority opinion, parts I–III
+
+- id: queensland-combined-drink-drug-driving-2026
+  date: "2026-12-01"
+  category: tightening
+  country: au
+  tags: [driving]
+  subunit: qld
+  title: Queensland raises penalties for driving with THC and alcohol
+  description: >-
+    Queensland drivers over their alcohol limit who also test positive for THC now face a combined
+    offence with heavier penalties than either offence alone.[@1,2] The state also increased minimum
+    licence disqualification periods for drug driving and introduced minimum fines for specified
+    offences.[@1] A state review had recommended the combined offence because of the added risk of
+    using both substances.[@1,2]
+  unscored: "Driving is tracked separately and the change is confined to Queensland."
+  checked: true
+  sources:
+    - title: >-
+        Queensland Department of Transport and Main Roads — Stronger drink and drug driving laws, 9
+        December 2026
+      url: https://www.tmr.qld.gov.au/_/media/aboutus/newsmedia/2026/ms---stronger-drink-and-drug-driving-laws-hit-queensland-roads.pdf?extension=pdf&hash=0BA2E42F537C99F40998833730322615&rev=00e803be37ea433eaa9eca15b324995e&sc_lang=en&size=179534
+    - title: Queensland Government — Drug Driving Review, recommendation 4
+      url: https://www.qld.gov.au/transport/safety/road-safety/drink-driving/drugs/queensland-drug-driving-review
+
+- id: sweden-compounded-cannabis-reimbursement-2026
+  date: "2026-12-01"
+  category: medical
+  country: se
+  title: Sweden ends cost protection for pharmacy-made THC and CBD solutions
+  description: >-
+    Patients now bear the full cost of oral dronabinol or cannabidiol solutions made up by a
+    pharmacy for an individual prescription.[@1] Sweden’s reimbursement agency announced the
+    decision in August and gave patients and pharmacies three months to prepare.[@1]
+  unscored: "This changes payment for two preparations within the existing limited prescription route."
+  checked: true
+  sources:
+    - title: >-
+        Swedish reimbursement agency TLV — Exclusion of compounded dronabinol and cannabidiol oral
+        solutions, 24 August 2026
+      url: https://www.tlv.se/beslut/beslut-lakemedel/avslag-och-uteslutningar/arkiv/2026-08-24-extemporelakemedel-med-substanserna-dronabinol-och-cannabidiol-utesluts-ur-hogkostnadsskyddet-efter-omprovning.html?open.12_2d24f53418120eae3ff19aa6=true
+
+- id: ontario-bill-143-cannabis-powers-2026
+  date: "2026-11-30"
+  category: other
+  country: ca
+  tags: [police-powers, enforcement]
+  subunit: on
+  title: Ontario approves new powers to investigate illegal cannabis sales
+  description: >-
+    Ontario authorised investigators to search vehicles and boats without a warrant where they have
+    reasonable grounds to believe they contain evidence of a violation.[@1] The law received royal
+    assent on 30 November and left the start date for the cannabis provisions to a separate
+    order.[@2]
+  checked: true
+  sources:
+    - title: Legislative Assembly of Ontario — Bill 143, explanatory note on cannabis enforcement
+      url: https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-143/status
+    - title: >-
+        Law Times News via Open Legal Blog Archive — Plan to Protect Ontario budget measures law gets
+        Royal Assent
+      url: https://www.openlegalblogarchive.org/2026/12/17/plan-to-protect-ontario-budget-measures-law-gets-royal-assent/
+
+- id: denmark-dutch-flower-supply-warning-2026
+  date: "2026-11-27"
+  category: medical
+  country: dk
+  tags: [trade]
+  title: Denmark warns patients of possible shortages of Dutch cannabis flower
+  description: >-
+    Patients using Dutch cannabis for tea or inhalation could have fewer products to choose from in
+    early or mid-2027.[@1] The Danish Medicines Agency asked Dutch officials to keep exports going
+    during a change to their supply system and urged manufacturers to look for alternatives.[@1]
+  unscored: "The regulator warned of a possible future shortage."
+  checked: true
+  sources:
+    - title: >-
+        Danish Medicines Agency — Possible supply problems for medical cannabis products from 2027, 27
+        November 2026
+      url: https://laegemiddelstyrelsen.dk/da/nyheder/2026/forventede-leveringsproblemer-for-visse-medicinske-cannabisprodukter-fra-2027/
+
+- id: canada-common-stamp-proposed-2026
+  date: "2026-11-26"
+  category: debate
+  country: ca
+  tags: [taxes]
+  title: Canada proposes a common cannabis excise stamp
+  description: >-
+    Producers could use one stamp on cannabis sold in participating provinces and territories from
+    January 2028 under the federal budget proposal.[@1] They would still have to report each
+    shipment’s destination and pay the duty applicable there.[@1] The finance minister introduced
+    the first budget bill on 26 November.[@2]
+  checked: true
+  sources:
+    - title: Finance Canada — Budget 2026, Cannabis Excise Duty Stamp
+      url: https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
+    - title: Finance Canada — Introduction of Bill C-43, 26 November 2026
+      url: https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-introduces-legislation-to-implement-budget-2026-masters-of-our-destiny.html
+
+- id: us-dea-supply-rules-paused-2026
+  date: "2026-11-25"
+  category: medical
+  country: us
+  tags: [court]
+  title: US appeals court pauses limits on medical cannabis suppliers
+  description: >-
+    A federal court temporarily stopped the DEA from enforcing its new restrictions on whom medical
+    cannabis companies could trade with.[@1] Businesses in three lawsuits had sought relief before
+    the 29 November deadline to source products only from registered firms or those that applied on
+    time.[@1]
+  unscored: "The temporary order concerned suppliers to existing dispensaries."
+  checked: true
+  sources:
+    - title: >-
+        Federal Court Pauses DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets
+        And Patient Access - Marijuana Moment
+      url: https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/
+
+- id: france-patient-extension-update-2026
+  date: "2026-11-24"
+  category: debate
+  country: fr
+  tags: [patients]
+  title: France says about 400 patients still receive cannabis under its trial
+  description: >-
+    About 400 patients could continue treatment with exceptional public funding, but the programme
+    remained closed to new patients.[@1] Health minister Stéphanie Rist told deputies that the
+    decree on assessing cannabis medicines would go to the Council of State in January 2027.[@1]
+  checked: true
+  sources:
+    - title: French National Assembly — Second sitting, 24 November 2026
+      url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-24-novembre-2026
+      locator: Cannabis thérapeutique, reply by health minister Stéphanie Rist
+
+- id: nigeria-crop-substitution-plan-2026
+  date: "2026-11-23"
+  category: enforcement
+  country: ng
+  tags: [eradication]
+  title: Nigeria makes alternatives to illicit crops part of its drug plan
+  description: >-
+    Farmers growing illicit crops could get help switching to legal crops under Nigeria’s new
+    five-year drug plan.[@1] The vice president pointed to a pilot in three Ondo communities as the
+    government made alternative livelihoods one of six priorities for 2026–30.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Voice of Nigeria — Nigeria seeks urgent implementation of national drug control plan, 23 November
+        2026
+      url: https://von.gov.ng/nigeria-seeks-urgent-implementation-of-national-drug-control-plan/
+
+- id: chile-drug-list-deadline-2026
+  date: "2026-11-23"
+  category: debate
+  country: cl
+  title: Chile misses its deadline to list drugs subject to tougher penalties
+  description: >-
+    The deadline passed without the government naming any drug whose sale in small quantities would
+    automatically bring the higher trafficking penalties.[@1] The security ministry confirmed in
+    December that it was still drafting the list, leaving the classification of individual cases to
+    judges.[@1]
+  checked: true
+  sources:
+    - title: >-
+        BioBioChile — Ministry confirms implementing regulations for Law 21.817 still in draft, 14
+        December 2026
+      url: https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/14/steinert-la-firmo-y-bajo-arrau-vencio-el-plazo-ley-contra-el-fentanilo-sigue-sin-reglamento.shtml
+
+- id: italy-budget-legalisation-amendments-2026
+  date: "2026-11-23"
+  category: debate
+  country: it
+  title: Italian MPs propose legal cannabis sales in the 2027 budget
+  description: >-
+    Two opposition proposals would let adults buy cannabis legally and grow it at home.[@1] One
+    would allow three plants and the other up to five female plants under a state-controlled
+    system.[@1] The lower house budget committee published both amendments to the 2027 budget in
+    November.[@1]
+  checked: true
+  sources:
+    - title: Cannactually — Italy's 2027 budget bill and cannabis legalisation amendments, 1 December 2026
+      url: https://cannactually.com/en/news/italy-budget-2027-cannabis-legalisation-amendments/
+
+- id: colombia-rastafari-ritual-cannabis-ruling-2026
+  date: "2026-11-20"
+  category: other
+  country: co
+  tags: [court, religion]
+  title: Colombia’s top court orders recognition of a Rastafari church
+  description: >-
+    The Interior Ministry must register the Ministerio Rastafari de Jehová within ten days of
+    notification.[@1] Officials had objected to its use of cannabis as a sacrament on public health
+    grounds.[@1] The court urged the church to set rules for worship that respect existing law and
+    asked Congress to regulate ritual use.[@1]
+  checked: true
+  sources:
+    - title: Colombia — Corte Constitucional, Sentencia T-380/26, 20 November 2026
+      url: https://www.corteconstitucional.gov.co/relatoria/2026/T-380-26.htm
+
+- id: trinidad-cannabis-act-assented-2026
+  date: "2026-11-20"
+  category: tightening
+  country: tt
+  tags: [youth]
+  title: Trinidad and Tobago approves age restrictions on cannabis
+  description: >-
+    The new law would restrict the personal cannabis exemptions to people the text describes as over
+    25.[@1] It would also require police to ask for photo identification when they reasonably
+    suspect someone claiming an exemption is under 25.[@1] The president signed the law on 20
+    November, but Parliament still listed the proclamation needed to start it as pending in
+    December.[@1,2]
+  unscored: "Presidential proclamation is still required."
+  checked: true
+  sources:
+    - title: Trinidad and Tobago — Act No. 25 of 2026
+      url: https://www.ttparliament.org/wp-content/uploads/2026/09/a2026-25g.pdf
+      locator: Sections 2 and 3, Gazette of 20 November 2026
+    - title: Parliament of Trinidad and Tobago — Bill status, assent awaiting proclamation
+      url: https://www.ttparliament.org/publication/the-miscellaneous-provisions-alcohol-cannabis-dangerous-drugs-gambling-and-tobacco-bill-2026/
+
+- id: india-himachal-cannabis-licences-2026
+  date: "2026-11-19"
+  category: medical
+  country: in
+  tags: [seeds]
+  title: India’s Himachal Pradesh reports two cannabis licences
+  description: >-
+    A seed supplier in Kangra and a horticultural university in Solan received the state’s two
+    licences for the 2026–27 financial year.[@1] The university will grow cannabis for research
+    under rules the state revised during the summer.[@1]
+  unscored: "Two licences for seed supply and research in one state leave personal growing and access unchanged."
+  checked: true
+  sources:
+    - title: Moneycontrol — Himachal Pradesh issues two cannabis licences, 19 November 2026
+      url: https://www.moneycontrol.com/news/business/himachal-pradesh-allows-legal-cannabis-cultivation-two-licences-issued-for-fy27-14085123.html/amp
+
+- id: new-zealand-health-survey-cannabis-2026
+  date: "2026-11-18"
+  category: culture
+  country: nz
+  title: New Zealand survey puts adult cannabis use at 14%
+  description: >-
+    Cannabis was the most commonly reported illicit drug among adults in the 2025/26 New Zealand
+    Health Survey.[@1] The Ministry of Health put use at 14.0%, compared with 4.2% for ecstasy or
+    MDMA and 2.8% for cocaine.[@1] Researchers surveyed 8,833 adults between July 2025 and July
+    2026.[@1]
+  checked: true
+  sources:
+    - title: New Zealand Ministry of Health — Annual Update of Key Results 2025/26, 18 November 2026
+      url: https://www.health.govt.nz/publications/annual-update-of-key-results-202526-new-zealand-health-survey
+      locator: Survey sample and illicit drug use
+
+- id: south-africa-section-21-review-2026
+  date: "2026-11-18"
+  category: medical
+  country: za
+  tags: [patients]
+  title: South Africa reviews requests for unregistered cannabis medicines
+  description: >-
+    Doctors seeking cannabis medicines for individual patients faced closer scrutiny as the
+    regulator reviewed its special approval process.[@1] A senior official said the agency had found
+    people using the route for non-medical purposes and would still consider genuine medical
+    requests.[@1]
+  unscored: "Individual authorisation was already required. The review gives no new eligibility rule."
+  checked: true
+  sources:
+    - title: Cannabiz Africa — SAHPRA explains its review of Section 21, 18 November 2026
+      url: https://cannabiz-africa.com/sahpra-confirms-halting-all-21-applications-the-system-has-been-abused-and-will-be-reviewed/
+
+- id: houston-proposition-a-2026
+  date: "2026-11-17"
+  category: easing
+  country: us
+  tags: [referendum, enforcement]
+  subunit: tx
+  title: Houston makes minor cannabis possession its lowest police priority
+  description: >-
+    Houston police must give misdemeanour cannabis possession the lowest enforcement priority under
+    a charter amendment approved by voters on 3 November.[@1] The city council added the amendment
+    to the charter on 17 November, while possession remained an offence under Texas law.[@1]
+  unscored: "A city police priority leaves state offences and the national score unchanged."
+  checked: true
+  sources:
+    - title: Is Weed Legal in Texas — Is weed legal in Houston? What Prop A and Harris County rules mean
+      url: https://isweedlegalintexas.com/news/is-weed-legal-in-houston/
+
+- id: uk-boots-medical-cannabis-service-2026
+  date: "2026-11-16"
+  category: medical
+  country: gb
+  tags: [patients]
+  title: UK pharmacy chain Boots opens a private cannabis clinic online
+  description: >-
+    Patients aged 25 or older with certain chronic pain conditions, generalised anxiety or insomnia
+    could start an assessment through Boots Online Doctor.[@1] Its new SureLeaf service offered a
+    video consultation with a specialist for eligible patients whose usual treatments had given too
+    little relief.[@1]
+  unscored: "One provider joined the existing private prescribing system."
+  checked: true
+  sources:
+    - title: Boots UK — Boots Online Doctor launches SureLeaf, 16 November 2026
+      url: https://www.boots-uk.com/newsroom/news-item/boots-online-doctor-launches-new-specialist-medical-cannabis-service-to-support-patients-living-with-long-term-health-conditions
+
+- id: france-senate-medical-report-2026
+  date: "2026-11-16"
+  category: debate
+  country: fr
+  title: France's Senate demands a timetable for medical cannabis
+  description: >-
+    Senators voted to ask the government when patients could expect permanent access to medical
+    cannabis under the 2023 law.[@1] Their amendment sought a timetable for the missing rules and an
+    estimate of the cost of the delay.[@1] The health minister said she hoped to send the decree on
+    assessing reimbursement to the Council of State in January 2027.[@1]
+  checked: true
+  sources:
+    - title: Business of Cannabis — French Senate Demands Answers on Medical Cannabis Delays, 20 November 2026
+      url: https://businessofcannabis.com/french-senate-demands-answers-on-medical-cannabis-delays/
+
+- id: thailand-cannabis-control-bill-review-2026
+  date: "2026-11"
+  category: debate
+  country: th
+  title: Thailand’s legal advisers clear a medical-only cannabis bill
+  description: >-
+    Thailand’s proposed licensing rules would cover the journey from cultivation to sale and
+    restrict cannabis use to medical and health purposes.[@1] The Council of State finished its
+    review after meetings with health and drug control officials between 6 October and 17
+    November.[@1] The health department said it was preparing to send the draft to the prime
+    minister’s office.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Thairath — Traditional medicine department reports Council of State review of the Cannabis
+        Control Bill
+      url: https://en.thairath.co.th/scoop/theissue/2975240
+
+- id: malta-association-distribution-report-2026
+  date: "2026-11"
+  category: culture
+  country: mt
+  tags: [clubs]
+  title: Malta reports 273.5 kg distributed in the first year of cannabis clubs
+  description: >-
+    Members received 839 grams in January 2024 and more than 42 kg in December, according to the
+    regulator’s reports presented to Parliament.[@1] By the end of that first year eight
+    associations were operating with about 2,170 members.[@1]
+  checked: true
+  sources:
+    - title: Newsweed — Malta’s first year of cannabis distribution, 26 November 2026
+      url: https://www.newsweed.fr/malte-273-kilos-cannabis-2024/
+
+- id: us-hemp-synthetic-exclusion-2026
+  date: "2026-11-12"
+  category: hemp
+  country: us
+  title: US excludes cannabinoids the plant cannot make from federal hemp rules
+  description: >-
+    Intermediate and finished hemp products containing cannabinoids the cannabis plant cannot
+    produce naturally lost their federal hemp exemption.[@1,2] Congress had delayed the other parts
+    of the new definition, including the limit per container, until 11 December.[@1,2]
+  checked: true
+  sources:
+    - title: Congressional Research Service — Changes to the Statutory Definition of Hemp, 28 September 2026
+      url: https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html
+      locator: IF13136, effective dates under Public Laws 119-37 and 119-103
+    - title: US Court of Appeals for the Fourth Circuit — Bluestar Operations v. DEA, 2 December 2026
+      url: https://www.ca4.uscourts.gov/opinions/261691.P.pdf
+      locator: No. 26-1691, majority opinion, parts I–III
+
+- id: costa-rica-cannabis-applications-online-2026
+  date: "2026-11-12"
+  category: medical
+  country: cr
+  tags: [hemp]
+  title: Costa Rica moves new hemp and medical growing applications online
+  description: >-
+    Growers applying to the agriculture ministry for hemp or medical cannabis authorisation now have
+    to use the single investment portal.[@1] Applicants who had already filed could finish under the
+    old procedure.[@1]
+  unscored: "Only the filing procedure changed."
+  checked: true
+  sources:
+    - title: >-
+        El Mundo CR — Trámites para producción de cáñamo y cannabis se gestionarán exclusivamente en la
+        VUI, 12 November 2026
+      url: https://elmundo.cr/costa-rica/tramites-para-produccion-de-canamo-y-cannabis-se-gestionaran-exclusivamente-en-la-vui/
+
+- id: illinois-hemp-act-takes-effect-2026
+  date: "2026-11-12"
+  category: tightening
+  country: us
+  tags: [hemp, retail]
+  subunit: il
+  title: Illinois moves hemp products over 0.4 mg THC into licensed dispensaries only
+  description: >-
+    Only licensed cannabis dispensaries may sell consumers edible or topical products with more than
+    0.4 mg of total THC per container.[@1] Illinois now treats those products as cannabis and counts
+    THCA towards the limit.[@1]
+  unscored: "The change covers one state’s hemp products and leaves its adult cannabis shops open."
+  checked: true
+  sources:
+    - title: Illinois Department of Revenue — FY 2027-04, Hemp Product Changes, Effective November 12, 2026
+      url: https://tax.illinois.gov/research/publications/bulletins/fy-2027-04.html
+
+- id: netherlands-edibles-review-2026
+  date: "2026-11-11"
+  category: debate
+  country: nl
+  tags: [food, retail]
+  title: Netherlands reviews edibles in the regulated cannabis trial
+  description: >-
+    The share of participating coffeeshops selling edibles rose from 34% to 94%, according to an
+    interim evaluation.[@1] Health Minister Sophie Hermans told MPs the cabinet would review their
+    sale and wanted evidence of extra harm before considering a ban.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Business of Cannabis / Cannabisindustrie.nl — Dutch Cabinet to Review Prevalence of Edibles in
+        Coffeeshop Pilot, 13 November 2026
+      url: https://businessofcannabis.com/dutch-cabinet-to-review-prevalence-of-edibles-in-coffeeshop-pilot/
+
+- id: ukraine-medical-pharmacy-dispensing-2026
+  date: "2026-11-11"
+  category: medical
+  country: ua
+  title: Ukraine approves wider pharmacy collection for cannabis medicines
+  description: >-
+    Patients will be able to collect a cannabis medicine made up for them at another pharmacy run by
+    the same licence holder.[@1] The cabinet kept transport and storage safeguards in place and set
+    the change to start two months after official publication.[@1]
+  unscored: "The two-month delay puts commencement outside this review period."
+  checked: true
+  sources:
+    - title: Kyiv24 — Ukraine updates licensing rules for cannabis and OST medicines, November 2026
+      url: https://kyiv24.com/en/cabinet-changes-rules-for-medical/
+
+- id: malta-low-thc-product-bill-2026
+  date: "2026-11-10"
+  category: debate
+  country: mt
+  tags: [retail, youth]
+  title: Malta proposes licences and an age limit for low-THC products
+  description: >-
+    Shops selling cannabis products below 0.2% THC would need a licence, report each product to the
+    regulator and refuse sales to anyone under 18.[@1] Malta notified the European Commission of the
+    draft, which would also keep new shops at least 250 metres from schools and other facilities for
+    children.[@1] Parliament debated the motion on 23 November.[@2]
+  checked: true
+  sources:
+    - title: European Commission — Maltese notification 2026/0615/MT
+      url: https://technical-regulation-information-system.ec.europa.eu/en/notification/30045
+      locator: Message 001, 10 November, points 6–9
+    - title: Parliament of Malta - Regulation of Cannabis Products with Low-THC Bill
+      url: https://www.parlament.mt/en/15th-leg/motions/motion-076-cannabis-products/
+
+- id: botswana-provisional-hemp-licences-2026
+  date: "2026-11-09"
+  category: hemp
+  country: bw
+  title: Botswana reports four provisional licences for cannabis and hemp
+  description: >-
+    Four of fourteen proposals had received provisional licences by September in the regulated
+    cannabis and hemp industry.[@1,2] President Duma Boko reported the licences in his November
+    address after initial cultivation trials.[@1,2] The government put proposed investment across
+    the four projects at about 290 million pula.[@1,2]
+  checked: true
+  sources:
+    - title: Botswana Development Corporation — 2026 Strategic Impact Report on National Transformation
+      url: https://www.bdc.bw/sites/default/files/2026-11/Botswana%20Impact%20Report%202026_.pdf#page=55
+      locator: An emerging regulated crop industry, medicinal cannabis and hemp
+    - title: Botswana DailyNews — State of the Nation Address coverage, 10 November 2026
+      url: https://dailynews.gov.bw/common_up/dailynews/dailynews_pdf/10-11-2026_07-43-31_1794289411_dailynews_pdf.pdf#page=4
+
+- id: mexico-senate-debate-revived-2026
+  date: "2026-11-05"
+  category: debate
+  country: mx
+  title: Mexico’s Senate considers reopening talks on cannabis sales
+  description: >-
+    Senate official Fernando Cárcamo Díaz Rivera proposed bringing lawmakers, health specialists,
+    businesses and civil groups together to discuss rules for growing, selling and using
+    cannabis.[@1] Congress had left the question of a legal market unresolved since the Supreme
+    Court’s 2021 decision on personal use.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Infobae — ¿Se legalizará la marihuana en México? Senado busca retomar una discusión pendiente
+        desde 2021, 5 November 2026
+      url: https://www.infobae.com/mexico/2026/11/05/se-legalizara-la-marihuana-en-mexico-senado-busca-retomar-una-discusion-pendiente-desde-2021/
+
+- id: morocco-illegal-cannabis-area-2026
+  date: "2026-11-04"
+  category: enforcement
+  country: ma
+  tags: [eradication]
+  title: Morocco reports a further fall in illegal cannabis growing
+  description: >-
+    The interior ministry put the area under illegal cannabis cultivation at 15,496 hectares in
+    2026, down from about 134,000 hectares in 2003.[@1] It credited provincial teams working to stop
+    illegal growing and reported seizures of more than 274 tonnes of hashish through August
+    2026.[@1]
+  checked: true
+  sources:
+    - title: Hespress — Morocco cuts illegal cannabis cultivation by over 88% since 2003, 4 November 2026
+      url: https://en.hespress.com/148542-morocco-cuts-illegal-cannabis-cultivation-by-over-88-since-2003.html
+
+- id: uruguay-smoking-children-spaces-2026
+  date: "2026-11-03"
+  category: debate
+  country: uy
+  tags: [youth]
+  title: Uruguay’s lower house votes to ban smoking in children’s play areas
+  description: >-
+    Deputies voted to extend smoke-free rules to outdoor spaces set aside for children’s recreation
+    and sport.[@1] The proposal would cover cannabis as well as tobacco because Uruguay’s cannabis
+    law applies the same smoking restrictions to both.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Montevideo Portal — Diputados aprobó prohibir fumar en plazas y espacios recreativos o deportivos
+        para menores, 4 November 2026
+      url: https://www.montevideo.com.uy/Noticias/Diputados-aprobo-prohibir-fumar-en-plazas-y-espacios-recreativos-o-deportivos-para-menores-uc980966
+
+- id: massachusetts-question-8-rejected-2026
+  date: "2026-11-03"
+  category: debate
+  country: us
+  tags: [referendum, retail]
+  subunit: ma
+  title: Massachusetts voters reject a bid to end adult-use cannabis sales
+  description: >-
+    Adults can keep buying cannabis in licensed shops after voters rejected Question 8.[@1] The
+    proposal would have ended recreational retail sales and reduced the amount adults could legally
+    possess to one ounce, including at most five grams of concentrate.[@2]
+  checked: true
+  sources:
+    - title: >-
+        Massachusetts voters reject cannabis legalization rollback measure (Newsletter: November 4, 2026)
+        - Marijuana Moment
+      url: https://www.marijuanamoment.net/massachusetts-voters-reject-cannabis-legalization-rollback-measure-newsletter-november-4-2026/
+    - title: Secretary of the Commonwealth of Massachusetts — 2026 ballot questions
+      url: https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-ballot-questions.htm
+      locator: Question 8, summary and effect of a no vote
+
+- id: idaho-hjr4-rejected-2026
+  date: "2026-11-03"
+  category: debate
+  country: us
+  tags: [referendum]
+  subunit: id
+  title: Idaho keeps the right to put cannabis legalisation on the ballot
+  description: >-
+    Voters rejected a constitutional amendment that would have reserved decisions on legalising
+    cannabis to the legislature.[@1] By nearly two votes to one they kept the option of a future
+    citizen initiative on medical or recreational use.[@1]
+  checked: true
+  sources:
+    - title: NORML — Idaho voters reject HJR 4, 4 November 2026
+      url: https://norml.org/blog/2026/11/04/idaho-voters-reject-effort-hjr-4-to-ban-future-voter-initiated-marijuana-legalization-campaigns/
+
+- id: oklahoma-medical-rules-2026
+  date: "2026-11-01"
+  category: medical
+  country: us
+  tags: [patients]
+  subunit: ok
+  title: Oklahoma changes labels for medical cannabis products
+  description: >-
+    Dispensaries can still sell stock they held on 31 October under the old labels.[@1] Processors
+    must meet the new requirements for goods made, packaged or sent to a dispensary from 1
+    November.[@1] Edibles and drinks must show the number of servings and THC per serving.[@2]
+  unscored: "Product labelling in one state leaves national access unchanged."
+  checked: true
+  sources:
+    - title: Oklahoma Medical Marijuana Authority — HB 4454 clarification for processors and dispensaries
+      url: https://oklahoma.gov/omma/about/news/2026/hb-4454-clarification-processor-and-dispensary-requirements.html
+    - title: Okie MMJ Doctor — 3 New Oklahoma Marijuana Laws Take Effect November 1, 2026
+      url: https://okiemmjdoctor.com/new-oklahoma-marijuana-laws-november-2026/
+
+- id: sri-lanka-cannabis-manufacture-2026
+  date: "2026-10-30"
+  category: tightening
+  country: lk
+  tags: [sentencing]
+  title: Sri Lanka sets new fines and prison terms for cannabis manufacture
+  description: >-
+    People convicted of unlawfully manufacturing cannabis now face ten to twenty years in prison, a
+    fine of 200,000 to 500,000 rupees, or both.[@1] The law names Cannabis sativa and its medicinal
+    preparations alongside the flowering and fruiting tops in the dangerous drugs list.[@1] A second
+    law requires investigators to send a sample of seized cannabis for testing and destroy the rest
+    on a magistrate’s order.[@2]
+  unscored: "Manufacture has its own penalty. The rules for personal growing, possession and sharing remain in place."
+  checked: true
+  sources:
+    - title: Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act No. 27 of 2026
+      url: https://documents.gov.lk/api/content-file-proxy?file=%2Fact-content%2FPl+15932%5BE%5D_1793879018.pdf
+      locator: Certified 30 October, sections 2 and 5, Group B items 26–27
+    - title: Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act No. 26 of 2026
+      url: https://documents.gov.lk/api/content-file-proxy?file=%2Fact-content%2FAct26E_1794543964.pdf
+      locator: Certified 30 October, amended section 77A(1B)
+
+- id: us-dea-first-dispensary-registrations-2026
+  date: "2026-10-30"
+  category: medical
+  country: us
+  tags: [retail]
+  title: US registers more than 900 medical cannabis dispensaries
+  description: >-
+    Dispensaries in seven states received the first federal registrations under the medical
+    marijuana rescheduling rules.[@1] The Drug Enforcement Administration warned registrants that
+    trading with suppliers who had neither registered nor applied on time could put their
+    registration at risk.[@2]
+  unscored: "Federal registration covers existing state dispensaries and leaves state patient eligibility in place."
+  checked: true
+  sources:
+    - title: >-
+        DEA Officially Grants Federal Registration And Protections To More Than 900 Medical Marijuana
+        Dispensaries - Marijuana Moment
+      url: https://www.marijuanamoment.net/dea-officially-grants-federal-registration-and-protections-to-more-than-900-medical-marijuana-dispensaries/
+    - title: >-
+        DEA Warns Medical Marijuana Businesses To Only Obtain Products From Federally Registered
+        Companies - Marijuana Moment
+      url: https://www.marijuanamoment.net/dea-warns-medical-marijuana-businesses-to-only-obtain-products-from-federally-registered-companies/
+
+- id: argentina-chubut-cannabis-pharmacies-2026
+  date: "2026-10-28"
+  category: medical
+  country: ar
+  tags: [patients, home-growing]
+  title: Argentina’s Chubut sets rules for pharmacies to dispense cannabis flower
+  description: >-
+    Chubut’s rules allow pharmacies and other approved outlets to source flower and extracts from
+    authorised producers for registered patients with a medical recommendation.[@1] The province
+    also provided for patients to grow their own plants or have someone grow for them, with support
+    from associations and foundations.[@1]
+  unscored: "The rules implement medical access in one province."
+  checked: true
+  sources:
+    - title: Chubut Health Secretariat — Ley Salomé and Decree 1680/2026, 28 October 2026
+      url: https://secretariadesalud.chubut.gov.ar/notices/1765
+
+- id: mozambique-maputo-declaration-cannabis-2026
+  date: "2026-10-21"
+  category: debate
+  country: mz
+  title: Mozambique’s drug conference calls for regulated cannabis cultivation
+  description: >-
+    Delegates proposed allowing controlled cannabis growing, sale and use for medical, scientific
+    and economic purposes.[@1] Government officials, civil society groups and international experts
+    met in Maputo, where the closing declaration also called for drug prevention in schools and
+    better access to treatment.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Mocnotícias — Conferência antidrogas propõe regulamentação da cannabis em Moçambique, 21 October
+        2026
+      url: https://mocnoticias.com/2026/10/21/conferencia-antidrogas-propoe-regulamentacao-da-cannabis-em-mocambique/
+
+- id: nepal-supreme-court-cannabis-rules-2025
+  date: "2025-05-18"
+  category: medical
+  country: np
+  tags: [court, hemp]
+  title: Nepal’s top court orders rules for licensed cannabis farms
+  description: >-
+    Nepal’s Supreme Court gave the government three months from receipt of its order to write
+    licensing and inspection rules for commercial cannabis growers.[@1] The judges said officials
+    had left the 1976 law unused for too long and called for rules covering medical, scientific,
+    agricultural, horticultural and industrial production.[@1] They called for wider consultation on
+    recreational use.[@1] The full judgment became public shortly before the Kathmandu Post reported
+    it in November 2026.[@1]
+  unscored: "The judgment directs the government to write rules. It issues no grower licences or patient authorisations."
+  checked: true
+  sources:
+    - title: >-
+        The Kathmandu Post — Supreme Court orders government to regulate cannabis cultivation, 1 November
+        2026
+      url: https://kathmandupost.com/national/2026/11/01/supreme-court-orders-government-to-regulate-cannabis-cultivation-for-medicinal-and-industrial-use
+
+- id: antigua-public-smoking-fine-2024
+  date: "2024-10-01"
+  category: tightening
+  country: ag
+  tags: [sentencing]
+  title: Antigua and Barbuda raises the fine for public cannabis smoking
+  description: >-
+    Smoking cannabis in public can bring a fine of up to EC$2,000 on conviction.[@1] The amendment
+    removed the earlier sequence of a police warning, a ticket and a court fine for repeat
+    offences.[@1,2] People managing public premises face the same maximum if they knowingly allow
+    cannabis sales, supply or smoking there.[@1]
+  unscored: "Public smoking was already illegal. The penalty remains a fine and private use remains lawful."
+  checked: true
+  sources:
+    - title: Antigua and Barbuda — Misuse of Drugs (Amendment) Act 21 of 2024
+      url: https://laws.gov.ag/wp-content/uploads/2025/01/No.-21-of-2024-Misuse-of-Drugs-Amendment-Act-2024.pdf
+      locator: Gazette of 1 October, sections 3–5
+    - title: Antigua and Barbuda — Misuse of Drugs (Amendment) Act 3 of 2018
+      url: https://laws.gov.ag/wp-content/uploads/2019/02/No.-3-of-2018-Misuse-of-Drugs-Amendment-Act-2018.pdf
+      locator: Former section 6B(2)
+
 - id: suriname-industrial-hemp-2023
   date: "2023-09-15"
   category: hemp
@@ -43809,18 +45037,18 @@
   country: us
   title: The US Congress closes the hemp loophole for intoxicating products
   description: >-
-    A spending law, the Continuing Appropriations and Extensions Act for 2026, rewrote the hemp
-    definition of the 2018 Farm Bill. From 12 November 2026 hemp means cannabis with no more
-    than 0.3 per cent total THC, counting THCA and not only delta-9; cannabinoids made outside
-    the plant, such as delta-8 converted from CBD, fall outside it; and a finished product may
-    hold no more than 0.4 milligrams of total THC per container. Hemp grown for fibre, seed oil
-    and other uses that are not about cannabinoids stays legal. Lawyers expected the change to
-    close most state markets in hemp-derived THC products and to bring litigation.
-  related: [us-hemp-definition-delay-2026]
+    Congress narrowed the federal exemption for hemp so that most intoxicating drinks, gummies and
+    vapes would fall outside it.[@1,2] The new definition counts THCA in the plant's total THC,
+    excludes cannabinoids made outside the plant and limits finished products to 0.4 mg of THC and
+    similarly acting cannabinoids combined per container.[@2] Congress set an initial start date of
+    12 November 2026 and later delayed most of the changes until 11 December.[@2]
+  related: [us-hemp-definition-delay-2026, us-hemp-synthetic-exclusion-2026, us-hemp-ban-takes-effect-2026]
   checked: true
   sources:
     - title: "DLA Piper — New federal restrictions on hemp and hemp-derived products, 18 November 2025"
       url: https://www.dlapiper.com/insights/publications/2025/11/new-federal-restrictions-on-hemp-and-hemp-derived-products
+    - title: Congressional Research Service — Changes to the Statutory Definition of Hemp, 28 September 2026
+      url: https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html
 
 - id: linnaeus-names-cannabis-sativa-1753
   date: "1753"

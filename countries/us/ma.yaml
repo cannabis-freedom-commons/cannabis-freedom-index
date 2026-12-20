@@ -1,12 +1,11 @@
 name: Massachusetts
 recreational: legal
 medical: legal
-updated: "2026-10-27"
+updated: '2026-12-20'
 summary: >-
   Since April 2026, adults may hold 2 oz of flower or the Commission-defined product equivalent
   (10 oz plus lawful homegrown harvest at home); six plants per
-  adult, twelve per household. Licensed shops since 2018, but a November 2026 ballot question would
-  end recreational sales.
+  adult, twelve per household. Voters kept licensed adult-use sales in November 2026.
 scores:
   possession: 6
   cultivation: 4
@@ -44,16 +43,16 @@ segments:
     THC conversion in the Commission’s rules directly governs retail sales.[@5,6]
   consumption: Private only; social consumption sites have been approved in principle.[@7]
   access: >-
-    Licensed shops since November 2018; towns can ban them. Question 8 on the 3 November 2026
-    ballot would prohibit recreational sales while keeping possession of up to 1 oz
-    legal.[@3,8]
+    Licensed shops opened in November 2018.[@8] Voters [rejected Question
+    8](/history/massachusetts-question-8-rejected-2026/) on 3 November 2026, keeping adult-use sales
+    legal.[@9]
 context:
   recreational:
     text: >-
-      Question 4 (November 2016) legalised adult use; the first shops opened on 20 November
-      2018. The possession limit doubled to 2 oz in April 2026, but Question 8 on the November
-      2026 ballot would end recreational sales while keeping up to 1 oz legal.[@2,3,8]
-    sources: [2, 3, 8]
+      The first shops opened on 20 November 2018 after voters legalised adult use in 2016.[@3,8] The
+      possession limit doubled to 2 oz in April 2026.[@2] In November voters [rejected a proposal to
+      end recreational sales](/history/massachusetts-question-8-rejected-2026/).[@9]
+    sources: [2, 3, 8, 9]
 answers:
   carry:
     answer: yes
@@ -78,6 +77,8 @@ sources:
     url: https://masscannabiscontrol.com/2025/12/massachusetts-cannabis-control-commission-unanimously-approves-final-social-consumption-regulations/
   - title: WAMC/NPR — Recreational pot shops now open in Massachusetts (20 November 2018, AP)
     url: https://www.wamc.org/2018-11-20/recreational-pot-shops-now-open-for-business-in-massachusetts
+  - title: "Massachusetts voters reject cannabis legalization rollback measure (Newsletter: November 4, 2026) - Marijuana Moment"
+    url: https://www.marijuanamoment.net/massachusetts-voters-reject-cannabis-legalization-rollback-measure-newsletter-november-4-2026/
 use:
   note: Includes vaping; a model-based estimate.
   share: 29.7

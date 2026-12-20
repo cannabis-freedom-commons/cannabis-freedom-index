@@ -16,7 +16,7 @@ words:
     meaning: The word the 1969 inquiry into the 1968 disturbances used for the drug when it found search powers interpreted too widely in marijuana policing
     sources:
       - wooding69
-updated: '2026-10-22'
+updated: '2026-12-20'
 summary: >-
   Simple possession of seven grams of cannabis or less has been decriminalised since 20 December
   2017, while police may seize it and unauthorised use, growing and supply remain offences.
@@ -136,19 +136,22 @@ context:
       - future
   medical:
     text: >-
-      Named cannabinoid medicines have a prescription route under the 2014 pharmaceutical law,
-      alongside the minister’s personal-import licensing powers. A 2019 proposal for locally
-      produced cannabis for medical
-      inhalation(/history/bermuda-medical-consultation-2019/) became part of the wider licensing
-      debate that produced the 2020 adult-use plan, blocked in
-      2022.(/history/bermuda-adult-use-licensing-plan-2020/) In July 2026, the government targeted
-      a further medical and hemp framework for the final quarter of the
-      year.(/history/bermuda-medical-hemp-reform-timetable-2026/)
+      Patients can get specified cannabinoid medicines on prescription under the 2014 law and apply
+      for individual import permission.[@meds,court] A [2019
+      consultation](/history/bermuda-medical-consultation-2019/) considered local production, and the
+      UK [blocked a wider licensing bill](/history/bermuda-adult-use-licensing-plan-2020/) in
+      2022.[@medicalDraft,blocked] In July 2026 the government [promised a new medical
+      proposal](/history/bermuda-medical-hemp-reform-timetable-2026/).[@future] The [December
+      draft](/history/bermuda-medical-cannabis-draft-2026/) would let pharmacies stock qualifying
+      products in advance and dispense them on prescription without a separate patient
+      permit.[@consult26] Public comments are open until 16 January 2027.[@consult26]
     sources:
       - meds
       - court
       - medicalDraft
+      - blocked
       - future
+      - consult26
   consequences:
     text: >-
       People with qualifying cannabis possession convictions predating 20 December 2017 can apply
@@ -182,6 +185,9 @@ context:
       - decrim
       - court
 sources:
+  consult26:
+    title: "Introduction of the Draft Medical Cannabis Bill 2026 for Consultation - Government of Bermuda"
+    url: "https://www.gov.bm/news/introduction-of-the-draft-medical-cannabis-bill-2026-for-consultation"
   meds:
     type: law
     title: Bermuda Laws — Cannabinoid Pharmaceutical Products Act 2014

@@ -1,7 +1,7 @@
 name: Texas
 recreational: illegal
 medical: limited
-updated: 2026-10-04
+updated: '2026-12-20'
 summary: >-
   2 oz or less is a misdemeanour with up to 180 days in jail; several cities no longer enforce it. A
   restricted low-THC medical programme was widened in 2025.
@@ -62,6 +62,8 @@ segments:
   enforcement: >-
     Jail is possible, but Austin voters barred arrests and citations for misdemeanour possession
     in 2022 and Dallas voters did the same for up to 4 oz in 2024.[@2,3]
+    In November 2026 [Houston made misdemeanour possession](/history/houston-proposition-a-2026/) its
+    lowest police priority.[@7]
     [Texas replaced its harshest-in-the-country law in 1973.](/history/us-texas-penalty-reform-1973/)
   sharing: Giving 7 g or less without payment is a misdemeanour with up to 180 days.[@1]
   consumption: Illegal.
@@ -102,6 +104,8 @@ sources:
     url: https://www.texasmonthly.com/articles/lee-otis-free/
   - title: Allen St. Pierre / NORML — Willie Nelson After His Most Recent Pot Arrest (28 November 2010)
     url: https://norml.org/blog/2010/11/28/willie-nelson-after-his-most-recent-pot-arrest-lets-start-a-tea-pot-party/
+  - title: "Is Weed Legal in Texas — Is weed legal in Houston? What Prop A and Harris County rules mean"
+    url: https://isweedlegalintexas.com/news/is-weed-legal-in-houston/
 use:
   note: Includes vaping; a model-based estimate.
   share: 16.4

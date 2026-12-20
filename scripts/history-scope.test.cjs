@@ -322,8 +322,10 @@ test("2026 backfill records the licences, bills and delays without moving scores
   assert.match(delay.description, /11 December/);
   assert.match(delay.description, /12 November/);
   assert.match(delay.unscored, /not repealed/);
-  assert.match(us.context.products.text, /passed/);
-  assert.doesNotMatch(us.context.products.text, /signed/);
+  assert.equal(byId["us-hemp-synthetic-exclusion-2026"].date, "2026-11-12");
+  assert.equal(byId["us-hemp-ban-takes-effect-2026"].date, "2026-12-11");
+  assert.match(us.context.hemp.text, /0\.4 mg/);
+  assert.match(us.context.planting.text, /parent plant/);
   assert.equal(us.scores.possession, 4);
   assert.equal(bill.category, "debate");
   assert.equal(bill.date, "2026-07-20");
@@ -865,11 +867,12 @@ test("Nunavut housing, Atlantic and Yukon consumption places, and Queensland div
   assert.doesNotMatch(yt.segments.consumption, /residences only/);
   assert.equal(yt.scores.consumption, 3);
   assert.match(qld.segments.possession, /not more than 50 g/);
-  assert.match(qld.segments.possession, /three lifetime/);
+  assert.match(qld.segments.enforcement, /one offer.*lifetime/);
   assert.doesNotMatch(qld.summary, /must offer a warning or a diversion programme for small amounts/);
   assert.doesNotMatch(qld.segments.possession, /under 50 g/);
   assert.equal(qld.scores.possession, 2);
-  assert.equal(qld.scores.enforcement, 4);
+  assert.equal(qld.scores.enforcement, 3);
+  assert.equal(byId["queensland-single-cannabis-diversion-2026"].date, "2026-12-14");
   assert.equal(housing.date, "2023-05-31");
   assert.equal(housing.subunit, "nu");
   assert.equal(housing.before, undefined);
@@ -877,6 +880,7 @@ test("Nunavut housing, Atlantic and Yukon consumption places, and Queensland div
   assert.equal(diversion.date, "2024-05-03");
   assert.equal(diversion.subunit, "qld");
   assert.equal(diversion.before, undefined);
+  assert.match(diversion.description, /three lifetime/);
 });
 
 test("Maldives quantity presumptions, Kuwait decree-law 159, and Japan cultivation follow the texts that were read", () => {

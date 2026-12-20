@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 372
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   Since September 2026, eligible first-time possession cases can receive a health referral. The
   Medical Cannabis Access Programme covers only a few conditions.
@@ -149,9 +149,13 @@ context:
       has failed, prescribed by consultants; other patients need an individual ministerial licence.[@gov]
       In an October 2026 parliamentary answer, the minister said a review of access, possible
       additional conditions and individual licences was expected to take about twelve months
-      from its first meeting on 27 May 2026.[@review2026] This review has not itself expanded eligibility.[@review2026]
+      from its first meeting on 27 May 2026.[@review2026]
       [The first medical licence was issued in 2016.](/history/ireland-first-medical-licence-2016/)
+      The department [reported three new registrations](/history/ireland-medical-review-update-2026/)
+      by December 2026, bringing the total since 2021 to 76, and expected the review to finish in
+      June 2027.[@registrations26]
     sources:
+      - registrations26
       - gov
       - review2026
   consequences:
@@ -252,6 +256,9 @@ context:
       sources:
         - hrs2026
 sources:
+  registrations26:
+    title: "The Marijuana Herald — Ireland to Complete Medical Marijuana Access Review in June 2027, 10 December 2026"
+    url: "https://themarijuanaherald.com/2026/12/ireland-to-complete-medical-marijuana-access-review-in-june-2027/"
   hrs2026:
     title: An Garda Síochána — Health Referral Scheme begins 1 September 2026
     url: https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2026/september/31-08-2026-an-garda-siochana-will-implement-the-health-referral-scheme-from-1st-september-2026.html

@@ -1,7 +1,7 @@
 name: Idaho
 recreational: illegal
 medical: none
-updated: 2026-10-04
+updated: '2026-12-20'
 summary: >-
   No medical programme and no decriminalisation: under 3 oz is a misdemeanour with up to a year in
   jail and a mandatory minimum fine.
@@ -54,14 +54,17 @@ segments:
         fine: 15000
   consumption: Illegal.[@1]
   access: >-
-    None. Even CBD products must contain no THC at all. A medical cannabis initiative failed to
-    qualify for the November 2026 ballot; voters will instead decide a constitutional amendment
-    giving the legislature sole authority to legalise cannabis, which would block future initiatives.[@2]
+    Even CBD products must contain no THC.[@1] A medical cannabis initiative failed to qualify for
+    the 2026 ballot.[@2] In November, voters [rejected a constitutional
+    amendment](/history/idaho-hjr4-rejected-2026/) that would have blocked future citizen initiatives
+    to legalise cannabis.[@3]
 sources:
   - title: NORML — Idaho laws and penalties
     url: https://norml.org/laws/idaho-penalties/
   - title: MPP — 2026 cannabis ballot measures
     url: https://blog.mpp.org/blog/2026-cannabis-ballot-measures-will-progress-be-pushed-forward-or-rolled-back/
+  - title: "NORML — Idaho voters reject HJR 4, 4 November 2026"
+    url: https://norml.org/blog/2026/11/04/idaho-voters-reject-effort-hjr-4-to-ban-future-voter-initiated-marijuana-legalization-campaigns/
 use:
   note: Includes vaping; a model-based estimate.
   share: 19.5

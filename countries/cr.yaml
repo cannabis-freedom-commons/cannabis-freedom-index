@@ -9,7 +9,7 @@ words:
     meaning: The standard Spanish word in Costa Rican press and law debates, from legalisation interviews to the 2024 court ruling coverage
     sources:
       - obs
-updated: '2026-10-26'
+updated: '2026-12-20'
 summary: >-
   Personal possession is not penalised, and courts require evidence of trafficking before
   punishing home cultivation. A 2022 law legalised medical cannabis and hemp.
@@ -117,7 +117,11 @@ context:
       Law 10113 of March 2022 created licences for medicinal cannabis cultivation and processing,
       and freed hemp for food and industrial use.[@law10113,mag]
       [Medical cannabis became law in 2022.](/history/costa-rica-medical-2022/)
+      Since [12 November 2026](/history/costa-rica-cannabis-applications-online-2026/), growers must
+      submit new hemp and medical cannabis applications to the agriculture ministry through the
+      single investment portal.[@vui26]
     sources:
+      - vui26
       - law10113
       - mag
   medical:
@@ -243,6 +247,9 @@ context:
       - leafly
       - mjbiz
 sources:
+  vui26:
+    title: "El Mundo CR — Trámites para producción de cáñamo y cannabis se gestionarán exclusivamente en la VUI, 12 November 2026"
+    url: "https://elmundo.cr/costa-rica/tramites-para-produccion-de-canamo-y-cannabis-se-gestionaran-exclusivamente-en-la-vui/"
   trafficpenal:
     title: "Costa Rica Procuraduría / SINALEVI — Penal Code, current version"
     url: https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=5027&param2=151473&param3=1

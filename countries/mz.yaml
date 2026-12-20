@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 508
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-20'
 summary: >-
   Use and personal possession carry up to two years plus a fine, with possible waivers for
   occasional users. More than three days' personal supply brings a one-year minimum.
@@ -132,9 +132,13 @@ context:
       - court24
   medical:
     text: >-
-      The sources reviewed establish no operating medical cannabis programme:
-      treatment provisions address dependent users, not patient supply.[@law97]
+      Patients have no operating medical cannabis programme.[@law97] The drug law provides
+      treatment for people with dependence.[@law97]
+      The [Maputo declaration](/history/mozambique-maputo-declaration-cannabis-2026/) in October 2026
+      called for controlled cultivation, sale and use for medical, scientific and economic
+      purposes.[@maputo26]
     sources:
+      - maputo26
       - law97
   hemp:
     status: none
@@ -224,6 +228,9 @@ context:
     sources:
       - duvall19
 sources:
+  maputo26:
+    title: "Mocnotícias — Conferência antidrogas propõe regulamentação da cannabis em Moçambique, 21 October 2026"
+    url: "https://mocnoticias.com/2026/10/21/conferencia-antidrogas-propoe-regulamentacao-da-cannabis-em-mocambique/"
   law97:
     title: "Mozambique — Law 3/97 of 13 March 1997, original gazette (Articles 33–36, 55–59 read via OCR in the October 2026 pass and reconfirmed here)"
     url: https://reformar.co.mz/documentos-diversos/lei-3-97-de-13-de-marco-criacao-da-lei-de-psicotropicos-e-estupefacientes.pdf/@@download/file/Lei%203.97%20de%2013%20de%20Mar%C3%A7o.pdf

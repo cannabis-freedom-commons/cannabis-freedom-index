@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 554
 recreational: illegal
 medical: legal
-updated: 2026-10-28
+updated: '2026-12-20'
 summary: >-
   Illegal, but since 2019 police must consider a health-based response before prosecuting. A
   legalisation referendum narrowly failed in 2020; the medical scheme has operated since.
@@ -152,7 +152,10 @@ context:
       a small foil-wrapped deal — remains the street-level unit, sold from ordinary-looking tinny
       houses; researchers found their young, often Maori buyers showed no wider drug
       escalation.[@nzdf07]
+      The [2025/26 New Zealand Health Survey](/history/new-zealand-health-survey-cannabis-2026/) put
+      adult cannabis use at 14%, the highest figure for any illicit drug in the survey.[@survey26]
     sources:
+      - survey26
       - moh
       - ref
       - nzdf07
@@ -279,6 +282,10 @@ context:
       - beryl25
       - blackout26
 sources:
+  survey26:
+    title: "New Zealand Ministry of Health — Annual Update of Key Results 2025/26, 18 November 2026"
+    url: "https://www.health.govt.nz/publications/annual-update-of-key-results-202526-new-zealand-health-survey"
+    locator: "Survey sample and illicit drug use"
   lab2025:
     title: New Zealand — Land Transport (Concentration Level of Listed Qualifying Drugs) Notice 2025
     url: https://www.legislation.govt.nz/regulation/public/2025/0247/latest/whole.html

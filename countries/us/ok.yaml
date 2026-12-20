@@ -1,7 +1,7 @@
 name: Oklahoma
 recreational: illegal
 medical: legal
-updated: 2026-10-23
+updated: '2026-12-20'
 summary: >-
   Without a card, possession is a misdemeanour. The medical programme has no list of qualifying
   conditions. Sharing less than 3 grams of medical marijuana without payment is a $400
@@ -45,6 +45,8 @@ segments:
   access: >-
     Medical only, but the programme has no list of qualifying conditions and dispensaries are
     everywhere.[@1,5]
+    [New labelling rules](/history/oklahoma-medical-rules-2026/) apply to products transferred to
+    dispensaries from 1 November 2026, but shops can sell through their old stock.[@6]
 context:
   medical:
     text: >-
@@ -63,6 +65,8 @@ sources:
     url: https://regulations.justia.com/states/oklahoma/title-442/chapter-10/subchapter-2/section-442-10-2-9/
   - title: Ballotpedia — Oklahoma State Question 788, Medical Marijuana Legalization Initiative (June 2018)
     url: https://ballotpedia.org/Oklahoma_State_Question_788,_Medical_Marijuana_Legalization_Initiative_(June_2018)
+  - title: "Oklahoma Medical Marijuana Authority — HB 4454 clarification for processors and dispensaries"
+    url: https://oklahoma.gov/omma/about/news/2026/hb-4454-clarification-processor-and-dispensary-requirements.html
 use:
   note: Includes vaping; a model-based estimate.
   share: 26.4

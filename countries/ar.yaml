@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 32
 recreational: decriminalised
 medical: legal
-updated: '2026-10-27'
+updated: '2026-12-20'
 summary: >-
   The Supreme Court's Arriola ruling (2009) protects private personal use. The REPROCANN registry
   lets patients grow their own or use a designated grower.
@@ -140,7 +140,11 @@ context:
       [The licensing agency launched in 2023.](/history/argentina-cannabis-agency-2023/)
       [Medicinal seeds got a licence in 2026.](/history/argentina-medicinal-propagation-licence-2026/)
       [Horticultural hemp got licences in 2026.](/history/argentina-horticultural-hemp-licences-2026/)
+      In October 2026 [Chubut set rules](/history/argentina-chubut-cannabis-pharmacies-2026/) for
+      pharmacies to obtain flower from authorised producers for registered patients with a medical
+      recommendation.[@chubut26]
     sources:
+      - chubut26
       - sechat
       - res41
       - res69
@@ -276,6 +280,9 @@ context:
       - thc23
       - lanacion
 sources:
+  chubut26:
+    title: "Chubut Health Secretariat — Ley Salomé and Decree 1680/2026, 28 October 2026"
+    url: "https://secretariadesalud.chubut.gov.ar/notices/1765"
   reprocann_faq:
     title: Argentina Ministry of Health — REPROCANN frequently asked questions
     url: https://www.argentina.gob.ar/salud/cannabis-medicinal/frecuentes

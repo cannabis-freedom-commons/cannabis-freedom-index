@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 276
 recreational: legal
 medical: legal
-updated: 2026-10-28
+updated: '2026-12-20'
 summary: >-
   Since April 2024 any adult may carry 25 g. People who have lived in Germany for six months may keep
   50 g at home, grow three plants and join a non-profit growing association. There are no shops, but
@@ -183,17 +183,19 @@ context:
       prescription, dispensed by pharmacies.[@medcang] Statutory insurance covers extracts in
       standardised quality, and medicines containing dronabinol or nabilone, for a serious illness
       when a standard treatment is unavailable or unsuitable and there is a realistic chance of a
-      noticeable benefit.[@sgb31] [From 30 July 2026](/history/germany-flower-reimbursement-ended-2026/), the date the insurers' doctors' association
-      gives for the change, that cover no longer includes dried flower.[@kbv] A first insured
-      prescription starts with a six-month trial of an authorised cannabis finished medicine.[@sgb31]
-      A patient already on an extract or a compounded preparation before that date can continue
-      without the trial.[@kbv] Switching off flower needs a fresh insurer approval, unless the
-      doctor is in a group excused from approval.[@kbv] A private prescription is separate from
-      this insured cover.[@bmg] A [government bill](/history/germany-medical-restrictions-bill-2025/) to require an in-person consultation before prescribing,
-      aimed at telemedicine platforms, went through parliamentary hearings in January 2026. The
-      bill, which would also ban mail-order dispensing of flower, was not put to a final vote before
-      the summer recess and had not been passed as of September 2026.[@juravendis, boc]
+      noticeable benefit.[@sgb31] The [30 July 2026
+      change](/history/germany-flower-reimbursement-ended-2026/) ended cover for dried flower and
+      introduced a six-month trial of an approved cannabis medicine for new patients.[@kbv,sgb31]
+      Patients already receiving extracts or compounded preparations could continue without the
+      trial.[@kbv] Since [18 December](/history/germany-insurance-medicine-priority-2026/), a trial
+      is required only if a finished cannabis medicine is approved for the patient’s condition, and
+      the law sets no fixed duration.[@trial26] Switching from flower needs fresh insurer approval
+      unless the prescriber is exempt.[@kbv] Patients can also pay privately.[@bmg] The [bill to
+      restrict remote prescribing and mail-order
+      flower](/history/germany-medical-restrictions-bill-2025/) was still awaiting a vote in
+      September 2026.[@juravendis,boc]
     sources:
+      - trial26
       - medcang
       - sgb31
       - kbv
@@ -374,6 +376,10 @@ context:
         - hj26
 
 sources:
+  trial26:
+    title: "Germany — Social Code V, section 31(6), versions before and from 18 December 2026"
+    url: "https://www.buzer.de/gesetz/2497/al255718-0.htm"
+    locator: "Article 1 of the emergency care reform, BGBl. 2026 I No. 383"
   frazer:
     type: book
     title: "The Golden Bough: The Magic Art and the Evolution of Kings, Part I, Volume I (third edition)"
@@ -495,8 +501,8 @@ sources:
     title: Sozialgesetzbuch V § 31 — Arznei- und Verbandmittel
     url: https://www.gesetze-im-internet.de/sgb_5/__31.html
     locator: >-
-      Subsection 6. Insured cover for extracts, dronabinol and nabilone. Sentence 2 requires a
-      six-month trial of an authorised cannabis finished medicine first.
+      Subsection 6, insured cover for extracts, dronabinol and nabilone. See the 18 December
+      amendment for the revised condition in sentence 2.
   kbv:
     title: Kassenärztliche Bundesvereinigung — Cannabisarzneimittel (updated 20 August 2026)
     url: https://www.kbv.de/praxis/verordnungen/arzneimittel/cannabis

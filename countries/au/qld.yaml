@@ -1,38 +1,40 @@
 name: Queensland
 recreational: illegal
 medical: legal
-updated: 2026-10-24
+updated: 2026-12-20
 summary: >-
-  An eligible person must be offered diversion for not more than 50 g of cannabis, at most three
-  times. Possession remains an offence.
+  People caught with up to 50 g for personal use can qualify for one police diversion offer.
+  Possession remains an offence.
 scores:
   possession: 2
   cultivation: 1
-  enforcement: 4
+  enforcement: 3
   sharing: 1
   consumption: 1
   access: 3
 segments:
   possession: >-
-    Illegal. From 3 May 2024 an eligible person must be offered diversion for a minor drugs offence.
-    For cannabis that is not more than 50 g. The offer depends on personal use, no related
-    indictable offence, and no previous prison sentence for supply, trafficking or production.
-    There are three lifetime opportunities: a warning, then two assessment appointments. An offer
-    is used even if the person declines it. A cannabis diversion offered before 3 May 2024 counts
-    as the first assessment. Diversion does not decriminalise possession. A later offence can be
-    prosecuted.
+    Possession remains illegal. Since [14 December 2026](/history/queensland-single-cannabis-diversion-2026/),
+    police must offer a health appointment to eligible people caught with not more than 50 g for
+    personal use.[@1,2,3] People who already received an offer of a diversion appointment, were
+    found guilty of a specified drug offence or committed a related indictable offence are
+    ineligible.[@1,2]
   cultivation: Illegal.
   enforcement: >-
-    An eligible person must be offered diversion, at most three times. Otherwise the person can be
-    prosecuted. Diversion does not legalise possession.
+    Eligible people can receive one offer of cannabis diversion in their lifetime.[@1,2]
+    Completing the agreed appointment prevents prosecution for that possession offence.[@2]
   sharing: Supply is an offence.
-  consumption: Illegal. An eligible person may be diverted under the same scheme.
+  consumption: Illegal. The cannabis diversion described here covers personal possession.[@1,2]
   access: Cannabis for medical use is legal under federal law. A patient needs a prescription from an authorised doctor.
 sources:
   - title: Queensland Police Service — Police drug diversion program
     url: https://www.police.qld.gov.au/drugs-and-alcohol/police-drug-diversion-program
-  - title: Police Powers and Responsibilities Regulation 2026 (Queensland), section 10 and Schedule 1
-    url: https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2026-0031
+  - title: Queensland — Expanding Adult Crime, Adult Time and Taking a Strong Stance on Drugs and Anti-Social Behaviour Amendment Act 2026
+    url: https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-007
+    locator: Section 24, new Police Powers and Responsibilities Act sections 378A–378E
+  - title: Queensland — Proclamation No. 3 commencing the remaining provisions
+    url: https://www.legislation.qld.gov.au/view/html/asmade/sl-2026-0177
+    locator: Commencement 14 December 2026
 use:
   share: 13.0
   ages: "14+"

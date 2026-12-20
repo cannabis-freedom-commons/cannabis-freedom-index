@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 356
 recreational: death
 medical: limited
-updated: '2026-10-26'
+updated: '2026-12-20'
 summary: >-
   The NDPS Act bans flower and resin. Leaf-only bhang falls outside its cannabis definition, but
   state law differs: some states license shops, while Maharashtra restricts unauthorised possession
@@ -170,7 +170,11 @@ context:
     text: >-
       State-licensed hemp cultivation in a growing number of states; Ayurvedic manufacturers use
       cannabis leaf under licence.[@hg]
+      In November 2026 [Himachal Pradesh reported two
+      licences](/history/india-himachal-cannabis-licences-2026/) for the 2026–27 financial year, one
+      for a seed supplier in Kangra and one for a university in Solan to conduct research.[@hp26]
     sources:
+      - hp26
       - hg
   medical:
     text: >-
@@ -266,6 +270,9 @@ context:
       - mva_driving
 
 sources:
+  hp26:
+    title: "Moneycontrol — Himachal Pradesh issues two cannabis licences, 19 November 2026"
+    url: "https://www.moneycontrol.com/news/business/himachal-pradesh-allows-legal-cannabis-cultivation-two-licences-issued-for-fy27-14085123.html/amp"
   hemp26:
     title: "Indian Express — Himachal launches an industrial hemp policy (27 December 2025)"
     url: https://indianexpress.com/article/cities/chandigarh/wild-weed-to-himalayan-gold-cm-sukhu-launches-policy-to-cultivate-industrial-hemp-10442170/

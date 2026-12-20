@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 144
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   Illegal, but licensed Ayurvedic practitioners may dispense cannabis preparations. A separate
   export-only cultivation scheme began licensing foreign investors in 2025.
@@ -121,8 +121,11 @@ segments:
       brings one to two years and/or LKR 20,000–50,000, rising to ten to fifteen years and/or
       LKR 200,000–500,000 at 100 kg or more.[@ord2024] Import and export are absolutely prohibited
       by section 28, with no licence exception.[@ord2024]
+      [Unlawful manufacture](/history/sri-lanka-cannabis-manufacture-2026/) carries a separate
+      penalty of ten to twenty years, a fine of LKR 200,000–500,000, or both.[@act27]
     sources:
       - ord2024
+      - act27
     currency: LKR
     penalties:
       - label: Under 1 kg
@@ -157,6 +160,14 @@ segments:
         fine_min: 200000
         fine: 500000
         note: Section 54A quantity band; fine and/or prison
+      - label: Unlawful manufacture
+        treatment: criminal
+        term: Manufacture
+        prison_min: 10 years
+        prison: 20 years
+        fine_min: 200000
+        fine: 500000
+        note: Fine, prison or both under section 54A(1)(aa)
   consumption:
     text: >-
       Section 29 bans consuming or using hemp resin or preparations known as bhang, hashish or
@@ -313,14 +324,15 @@ context:
       - nddcb26
   death_penalty:
     text: >-
-      No cannabis offence carries death. Section 54A reserves death or life for manufacturing
-      heroin, cocaine, morphine or opium, and the 2026 high-seas provision repeats that limit;
-      cannabis trafficking tops out at fifteen years.[@ord2024,act2026] A 2026 presidential council
-      discussed the death penalty for drug offences generally but took no decision and did not
-      extend it to cannabis.[@derana_death26]
+      Cannabis offences carry no death penalty.[@ord2024,act2026,act27] The October 2026 amendment
+      added methamphetamine to the drugs whose manufacture can bring death or life imprisonment and
+      set a separate penalty for manufacturing other scheduled drugs, including cannabis.[@act27]
+      Cannabis trafficking carries up to fifteen years.[@ord2024] A presidential council discussed
+      capital punishment for drug offences in 2026.[@derana_death26]
     sources:
       - ord2024
       - act2026
+      - act27
       - derana_death26
   hemp:
     status: none
@@ -349,6 +361,10 @@ context:
       - ord2024
       - nddcb24
 sources:
+  act27:
+    title: "Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act No. 27 of 2026"
+    url: "https://documents.gov.lk/api/content-file-proxy?file=%2Fact-content%2FPl+15932%5BE%5D_1793879018.pdf"
+    locator: "Certified 30 October, sections 2 and 5, Group B items 26–27"
   nddcb25:
     title: "Sri Lanka NDDCB — Annual Statistical Bulletin 2025 (25 May 2026)"
     url: https://www.nddcb.gov.lk/Docs/research/Annual_Statistical_Report_2025_@25.05.2026.pdf

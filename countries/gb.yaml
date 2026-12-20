@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 826
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   A Class B drug; small amounts often end in a warning or community resolution. Medical cannabis is
   legal since 2018 but almost exclusively through private clinics.
@@ -137,7 +137,11 @@ context:
       include flower, oils and vape cartridges through clinics.[@pp]
       [British doctors took up Indian hemp as a medicine in 1843.](/history/uk-doctors-take-up-indian-hemp-1843/)
       [Specialists could prescribe cannabis from November 2018.](/history/uk-medical-cannabis-2018/)
+      In November 2026 [Boots opened a private online
+      service](/history/uk-boots-medical-cannabis-service-2026/) for people aged 25 or older with
+      certain chronic pain conditions, generalised anxiety or insomnia.[@boots26]
     sources:
+      - boots26
       - bmj
       - pp
   culture:
@@ -267,6 +271,9 @@ context:
     sources:
       - cbd2026
 sources:
+  boots26:
+    title: "Boots UK — Boots Online Doctor launches SureLeaf, 16 November 2026"
+    url: "https://www.boots-uk.com/newsroom/news-item/boots-online-doctor-launches-new-specialist-medical-cannabis-service-to-support-patients-living-with-long-term-health-conditions"
   ni_driving:
     title: Northern Ireland government — Drug driving
     url: https://www.nidirect.gov.uk/articles/drug-driving

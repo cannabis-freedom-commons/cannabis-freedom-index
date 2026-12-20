@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 566
 recreational: illegal
 medical: none
-updated: 2026-10-24
+updated: '2026-12-20'
 summary: >-
   Cannabis possession carries long mandatory prison terms. Cultivation carries life under the NDLEA
   Act; the older Indian Hemp Act prescribes at least 21 years after its amendments. An October 2026
@@ -168,7 +168,10 @@ context:
       2014, and has destroyed many farms since 2021, yet growing continues.[@nan25] In 2023 the agency
       set up an alternative development unit to move cannabis farmers to food crops and
       livestock.[@nan25]
+      Nigeria’s [2026–30 drug plan](/history/nigeria-crop-substitution-plan-2026/) made alternative
+      livelihoods a national priority after a pilot in three Ondo communities.[@plan26]
     sources:
+      - plan26
       - nan25
   clubs:
     status: none
@@ -249,6 +252,9 @@ context:
         - lii
         - aa
 sources:
+  plan26:
+    title: "Voice of Nigeria — Nigeria seeks urgent implementation of national drug control plan, 23 November 2026"
+    url: "https://von.gov.ng/nigeria-seeks-urgent-implementation-of-national-drug-control-plan/"
   frscact:
     title: Federal Road Safety Commission — Establishment Act 2007, section 22 (PDF)
     url: https://frsc.gov.ng/FRSCACT2007.pdf

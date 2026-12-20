@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 250
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   One of Europe's strictest laws alongside its highest use rates. Since 20 August 2026 ordinary
   illicit use can be ended by a fixed fine of €500, or €400 if paid within 15 days and €1,000 if the
@@ -154,17 +154,16 @@ context:
       - cx
   medical:
     text: >-
-      A national experiment began in 2021 for a few thousand patients with severe conditions.[@hl] It
-      formally ended on 31 December 2024 with no permanent regime in place.[@hl,sp] Existing patients remain
-      eligible for prescriptions and dispensing during a transitional extension lasting until three
-      months after the forthcoming health-technology assessment is published.[@sp] A decree setting out
-      how cannabis medicines will be assessed and reimbursed went to the Conseil d'État on 2 July
-      2026; first prescriptions under a permanent regime are expected in 2027 at the earliest.[@chn]
-      [France started a medical cannabis experiment in 2021.](/history/france-medical-experiment-2021/)
+      France began a national trial for patients with severe conditions in 2021.[@hl] No new patients
+      can join.[@sp,assembly26] In [November 2026](/history/france-patient-extension-update-2026/),
+      the health minister said about 400 people were still receiving publicly funded
+      treatment.[@assembly26] Existing patients can continue until three months after the health
+      authority publishes its assessment.[@sp] The minister told deputies that the decree governing
+      that assessment would go to the Council of State in January 2027.[@assembly26]
     sources:
       - hl
       - sp
-      - chn
+      - assembly26
   consequences:
     text: >-
       Since 20 August 2026, a paid criminal fixed fine for cannabis use generally appears on
@@ -276,6 +275,10 @@ context:
       - benoist75
       - cx
 sources:
+  assembly26:
+    title: "French National Assembly — Second sitting, 24 November 2026"
+    url: "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-24-novembre-2026"
+    locator: "Cannabis thérapeutique, reply by health minister Stéphanie Rist"
   cc2026:
     title: French Constitutional Council — decision 2026-915 DC (14 August 2026)
     url: https://www.conseil-constitutionnel.fr/decision/2026/2026915DC.htm

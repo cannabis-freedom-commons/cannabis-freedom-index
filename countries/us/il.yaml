@@ -1,7 +1,7 @@
 name: Illinois
 recreational: legal
 medical: legal
-updated: 2026-10-26
+updated: '2026-12-20'
 summary: >-
   Residents 21+ may hold 60 g of flower, visitors 30 g. Only medical patients may grow (five
   plants); for others a few plants is a $200 civil fine. Licensed shops since 2020.
@@ -76,7 +76,11 @@ segments:
     limits. Sales are reserved for licensed businesses and promotional giveaways are prohibited;
     medical patients may not give away their homegrown cannabis.[@1,2]
   consumption: Private only, with licensed consumption lounges in a few towns.[@4]
-  access: Licensed shops since 2020; potency-based excise taxes of 10–25% on top of sales tax keep prices among the country's highest.[@5]
+  access: >-
+    Licensed shops opened in 2020, with potency-based excise taxes of 10–25% on top of sales tax.[@5]
+    Since [12 November 2026](/history/illinois-hemp-act-takes-effect-2026/), only licensed
+    dispensaries may sell consumable or topical products with more than 0.4 mg total THC per
+    container.[@6]
 context:
   recreational:
     text: >-
@@ -96,6 +100,8 @@ sources:
     url: https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/faq/auc/faq-information-for-purchasers.pdf
   - title: LegalClarity — Why is weed so expensive in Illinois (citing Illinois Department of Revenue excise rates)
     url: https://legalclarity.org/why-is-weed-so-expensive-in-illinois/
+  - title: "Illinois Department of Revenue — FY 2027-04, Hemp Product Changes, Effective November 12, 2026"
+    url: https://tax.illinois.gov/research/publications/bulletins/fy-2027-04.html
 use:
   note: Includes vaping; a model-based estimate.
   share: 23.5

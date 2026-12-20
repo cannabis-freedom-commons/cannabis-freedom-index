@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 28
 recreational: legal
 medical: limited
-updated: 2026-10-13
+updated: '2026-12-20'
 summary: >-
   Adults may hold up to 15 g and a household may grow four plants; Rastafari sacramental use is
   recognised. Dispensaries serve patients only.
@@ -71,10 +71,23 @@ segments:
       - wiki
       - idpc2
   consumption:
-    text: Use at home is lawful. Smoking in public places is prohibited, as with tobacco.
+    text: >-
+      Adults may use cannabis at home.[@wiki,idpc1] Smoking in public can bring a fine of up to
+      EC$2,000.[@smoking24] In December 2026 police [warned that arrests would
+      follow](/history/antigua-public-smoking-enforcement-2026/) a period of educating people and
+      issuing warnings.[@warnings26]
     sources:
+      - warnings26
+      - smoking24
       - wiki
       - idpc1
+    currency: XCD
+    penalties:
+      - label: Smoking cannabis in a public place
+        term: Public smoking
+        treatment: criminal
+        fine: 2000
+        note: On summary conviction
   access:
     text: >-
       No general adult-use shops. The Cannabis Act 2018 created a Medicinal Cannabis Authority that
@@ -151,13 +164,16 @@ context:
   visitors:
     status: none
     text: >-
-      There is no legal recreational supply for anyone. British travel advice says it is
-      illegal to possess drugs and that there are severe penalties for all drug offences;
-      smoking in public places is also illegal and can lead to arrest.
+      There are no licensed recreational shops.[@idpc2,wiki] The ordinary possession exemption covers
+      up to 15 g of cannabis or resin.[@idpc1,wiki] Smoking in public carries a [fine of up to
+      EC$2,000](/history/antigua-public-smoking-fine-2024/), and police warned in December 2026 that
+      they would start making arrests.[@smoking24,warnings26]
     sources:
       - idpc2
       - wiki
-      - fcdo
+      - idpc1
+      - smoking24
+      - warnings26
   driving:
     status: impairment
     text: >-
@@ -169,7 +185,7 @@ context:
       Act 18/2018 requires a Gazette commencement notice. That notice and an approved
       drug-device order were not retrieved here, so neither the old nor replacement
       penalty table is presented as a verified current tariff. The 2018 prescribed
-      concentration definition concerns alcohol; it establishes no numerical THC
+      concentration definition concerns alcohol; it sets no numerical THC
       allowance. The 2025 amendment deals with transport administration, fees and
       the fee for applications to remove permanent disqualification, and also has
       a separate commencement clause. The statutory possibility of applying to remove
@@ -189,6 +205,13 @@ context:
     sources:
       - unodc_szr
 sources:
+  smoking24:
+    title: "Antigua and Barbuda — Misuse of Drugs (Amendment) Act 21 of 2024"
+    url: "https://laws.gov.ag/wp-content/uploads/2025/01/No.-21-of-2024-Misuse-of-Drugs-Amendment-Act-2024.pdf"
+    locator: "Gazette of 1 October, sections 3–5"
+  warnings26:
+    title: "Caribbean News Central — Antigua Police Warn of Arrests for Public Smoking as Authorities Prepare to Get Tough, 12 December 2026"
+    url: "https://caribbeannewscentral.com/articles/339"
   trafficcap460:
     title: "Antigua and Barbuda Ministry of Legal Affairs — Vehicles and Road Traffic Act, Cap. 460, older published text (PDF)"
     url: https://laws.gov.ag/wp-content/uploads/2018/08/cap-460.pdf
@@ -201,9 +224,6 @@ sources:
     title: "Antigua and Barbuda Ministry of Legal Affairs — Vehicles and Road Traffic (Amendment) Act 1/2025 (PDF)"
     url: https://laws.gov.ag/wp-content/uploads/2025/09/No.-1-of-2025-Vehicles-and-Road-Traffic-Amendment-Act-2025.pdf
     locator: "Sections 1 and 8; separate commencement clause and amendment of section 73(6) application fee"
-  fcdo:
-    title: "GOV.UK (FCDO) — Foreign travel advice: Antigua and Barbuda, safety and security"
-    url: https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/safety-and-security
   act3:
     title: Misuse of Drugs (Amendment) Act, 2018 (No. 3 of 2018)
     url: https://copolad.eu/wp-content/uploads/attachments/Misuse-of-Drugs-Amendment-Act-2018.pdf

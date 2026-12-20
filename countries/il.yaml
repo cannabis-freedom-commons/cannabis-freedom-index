@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 376
 recreational: decriminalised
 medical: legal
-updated: "2026-10-28"
+updated: '2026-12-20'
 summary: >-
   Possession and use for personal consumption are administrative offences carrying a fixed fine, not
   a criminal record, but police issued no such fines between 2022 and 2025. Above 15 g the law
@@ -143,10 +143,15 @@ context:
     status: medical
     text: >-
       Licensed medical cultivation, manufacturing, import and export are well developed, with no cap
-      on the number of growers.[@regs2024] There is no production for adult use. The medical sector
+      on the number of growers.[@regs2024] The medical sector
       is export-oriented and regulated by the Medical Cannabis Unit under the Dangerous Drugs
       Ordinance.[@regs2024]
+      In December 2026 Israel [imposed temporary
+      duties](/history/israel-canada-provisional-cannabis-duty-2026/) of up to 246.3% on Canadian
+      medical flower for six months after three local producers complained about import
+      prices.[@duty26]
     sources:
+      - duty26
       - regs2024
   medical:
     text: >-
@@ -257,6 +262,9 @@ context:
     sources:
       - mechoulam2020
 sources:
+  duty26:
+    title: "The Jerusalem Post — Interim duties on Canadian medical cannabis, 2 December 2026"
+    url: "https://www.jpost.com/business-and-innovation/all-news/article-916907"
   ddo:
     title: >-
       Israel — Dangerous Drugs Ordinance [New Version] 1973, sections 1, 6, 7, 13, 19A, 21, 25 and

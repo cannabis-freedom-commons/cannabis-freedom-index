@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 44
 recreational: illegal
 medical: none
-updated: 2026-10-14
+updated: '2026-12-20'
 summary: >-
   Cannabis remains criminal. The 2024 Act created a Cannabis Authority, but its possession,
   medical-use and licensing provisions have not been brought into force.
@@ -128,7 +128,11 @@ context:
       force.[@cannabis_act,not_in_force] In July 2026 the Cannabis Authority had still not
       opened licence applications, and no licensed cannabis products were
       available.[@appointed_day,trib26]
+      In December the health minister [announced a
+      target](/history/bahamas-cannabis-rollout-2027-announced-2026/) of early 2027 for the programme
+      to start.[@rollout26]
     sources:
+      - rollout26
       - cannabis_act
       - appointed_day
       - not_in_force
@@ -186,6 +190,9 @@ context:
     sources:
       - unodc_szr
 sources:
+  rollout26:
+    title: "ZNS Bahamas — Cannabis Rollout Set For 1st Quarter of 2027, 8 December 2026"
+    url: "https://znsbahamas.com/cannabis-rollout-set-for-1st-quarter-of-2027/"
   cannabis_act:
     title: Bahamas Laws Online — Cannabis Act, 2024 (No. 50 of 2024)
     url: https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2024/2024-0050/2024-0050.pdf

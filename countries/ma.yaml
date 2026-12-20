@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 504
 recreational: illegal
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-20'
 summary: >-
   Law 13-21 (2021) licenses cultivation for medical, cosmetic and industrial use in the Rif
   provinces. Recreational kif remains illegal but is widely tolerated; thousands of growers were
@@ -251,7 +251,10 @@ context:
       170.8 tonnes of resin and derivatives in 2025.[@interior25,dgsn25] Official estimates of
       trafficking revenue fell from about 540 million dollars in the early 2000s to almost 350
       million in 2020.[@afp24]
+      The ministry’s [2026 estimate](/history/morocco-illegal-cannabis-area-2026/) put illegal
+      growing at 15,496 hectares.[@interior26]
     sources:
+      - interior26
       - afp24
       - interior25
       - dgsn25
@@ -296,6 +299,9 @@ context:
     sources:
       - road_code24
 sources:
+  interior26:
+    title: "Hespress — Morocco cuts illegal cannabis cultivation by over 88% since 2003, 4 November 2026"
+    url: "https://en.hespress.com/148542-morocco-cuts-illegal-cannabis-cultivation-by-over-88-since-2003.html"
   road_code24:
     title: "Morocco General Secretariat of Government — Road Code 52-05, Arabic consolidation dated 10 July 2024"
     url: https://www.sgg.gov.ma/Portals/1/textesconsolides/52_05.pdf
