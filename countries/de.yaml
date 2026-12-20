@@ -194,7 +194,11 @@ context:
       restrict remote prescribing and mail-order
       flower](/history/germany-medical-restrictions-bill-2025/) was still awaiting a vote in
       September 2026.[@juravendis,boc]
+      In December 2026 a health commission [proposed examining a 15% THC
+      threshold](/history/germany-medical-flower-thc-recommendation-2026/) for ordinary
+      prescriptions for flower.[@fkgII]
     sources:
+      - fkgII
       - trial26
       - medcang
       - sgb31
@@ -376,6 +380,10 @@ context:
         - hj26
 
 sources:
+  fkgII:
+    title: "FinanzKommission Gesundheit — Second report, recommendation 12"
+    url: "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/F/FinanzKommission_Gesundheit/20261215_FKG_Bericht_II_Endfassung.pdf"
+    locator: "Section 5.3.12.2"
   trial26:
     title: "Germany — Social Code V, section 31(6), versions before and from 18 December 2026"
     url: "https://www.buzer.de/gesetz/2497/al255718-0.htm"

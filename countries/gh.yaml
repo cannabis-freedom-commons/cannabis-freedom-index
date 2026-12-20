@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 288
 recreational: illegal
 medical: none
-updated: "2026-10-27"
+updated: '2026-12-20'
 summary: >-
   The 2020 Narcotics Control Commission Act fines possession for personal use. Buying a narcotic
   drug or plant for personal use is a separate offence, and the Second Schedule allows a fine of
@@ -107,7 +107,11 @@ context:
       Licences are limited to cannabis with no more than 0.3% THC for industrial, medicinal and
       research use.[@act] On 31 July 2026 the Narcotics Control Commission issued the first two, to
       MG Adom Limited and Juliopta Limited.[@ncc2631] Recreational cultivation stays illegal.[@ncc2631]
+      On [18 December 2026](/history/ghana-second-cannabis-licences-2026/) the regulator awarded
+      licences to six operators, including the first authorised to work across the whole supply
+      chain.[@ncc261218]
     sources:
+      - ncc261218
       - act
       - ncc2631
   medical:
@@ -202,6 +206,9 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  ncc261218:
+    title: "Ghana Narcotics Control Commission — Second round of cannabis licences, 18 December 2026"
+    url: "https://ncc.gov.gh/news/nacoc-grants-second-batch-of-cannabis-licenses-to-6-companies/"
   nccregs:
     title: Ghana Narcotics Control Commission — Cannabis Regulations
     url: https://www.ncc.gov.gh/cannabis-regulations/

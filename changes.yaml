@@ -1,3 +1,343 @@
+- id: ghana-second-cannabis-licences-2026
+  date: "2026-12-18"
+  category: hemp
+  country: gh
+  tags: [hemp]
+  title: Ghana grants cannabis licences to six companies in its second round
+  description: >-
+    Ghana’s regulator issued licences to six companies for activities including imports, exports and
+    cultivation.[@1] Hemp Medicinal Farm received licences covering the entire supply chain, a first
+    under the programme.[@1] The regulator reminded operators that licences are non-transferable and
+    that the crop must stay at or below 0.3% THC.[@1]
+  checked: true
+  sources:
+    - title: Ghana Narcotics Control Commission — Second round of cannabis licences, 18 December 2026
+      url: https://ncc.gov.gh/news/nacoc-grants-second-batch-of-cannabis-licenses-to-6-companies/
+
+- id: new-jersey-cannabis-worker-law-2026
+  date: "2026-12-17"
+  category: other
+  country: us
+  tags: [retail]
+  subunit: nj
+  title: New Jersey approves portable licences for cannabis workers
+  description: >-
+    New Jersey approved a two-year licence that cannabis handlers can keep when they change
+    employers.[@1,2] The worker provisions are scheduled to start on 1 March 2027.[@1] The same law
+    set up a credit compliance system for licensed businesses and restored Senate confirmation for
+    subsequent appointments to the Cannabis Regulatory Commission.[@1,2]
+  checked: true
+  sources:
+    - title: New Jersey Legislature — S5076, second reprint
+      url: https://pub.njleg.gov/Bills/2026/S5500/5076_R2.HTM
+    - title: Governor of New Jersey — Bill signing announcement, 17 December 2026
+      url: https://www.nj.gov/governor/news/2026/20261217b.shtml
+
+- id: germany-medical-flower-thc-recommendation-2026
+  date: "2026-12-15"
+  category: debate
+  country: de
+  tags: [patients]
+  title: German health advisers propose reviewing a 15% THC limit for cannabis flower
+  description: >-
+    A panel advised giving the health ministry power to set a THC ceiling for flower on an ordinary
+    prescription and suggested examining 15% as a threshold.[@1] Under the proposal, flower above
+    the ceiling could still be prescribed under stricter narcotics rules.[@1] The health ministry
+    received the report on 15 December.[@2]
+  checked: true
+  sources:
+    - title: FinanzKommission Gesundheit — Second report, recommendation 12
+      url: https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/F/FinanzKommission_Gesundheit/20261215_FKG_Bericht_II_Endfassung.pdf
+      locator: Section 5.3.12.2
+    - title: German Federal Ministry of Health — Commission delivers second report, 15 December 2026
+      url: https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweiter-bericht-finanzkommission-gesundheit
+
+- id: massachusetts-hemp-market-report-2026
+  date: "2026-12-12"
+  category: debate
+  country: us
+  tags: [hemp]
+  subunit: ma
+  title: Massachusetts regulators propose dispensary rules for intoxicating hemp
+  description: >-
+    Cannabis commissioners told lawmakers they favoured using the existing marijuana licensing and
+    testing system for intoxicating hemp products.[@1] The report assessed four options and
+    suggested keeping oversight of hemp cultivation with the agriculture department.[@1]
+    Commissioners also supported a route for qualifying non-intoxicating products to reach stores
+    outside the licensed marijuana supply chain.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Massachusetts Cannabis Control Commission — Study and recommendations on the hemp-derived
+        cannabinoid market
+      url: https://masscannabiscontrol.com/wp-content/uploads/2026/12/Cannabis-Control-Commission-Study-and-Recommendations-Regarding-the-Effective-Regulation-of-the-Hemp-Derived-Cannabinoid-Market-in-Massachusetts.pdf
+      locator: Cover letter dated 12 December 2026, pp. 1–2
+
+- id: turkey-hemp-health-product-guidance-2026
+  date: "2026-12-11"
+  category: hemp
+  country: tr
+  tags: [hemp]
+  title: Türkiye issues licensing guidance for hemp health and support products
+  description: >-
+    Türkiye’s medicines regulator published an application form for licensing hemp-derived health
+    and support products.[@1] It also set out rules for assessing product quality and cannabinoid
+    content, using different limits for single doses, multiple doses and daily intake of support
+    products.[@2] Separate rules continue to cover medicines and personal-care products.[@2]
+  checked: true
+  sources:
+    - title: TİTCK — Licensing application form notice, 11 December 2026
+      url: https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunlerinin-ruhsatlandirilmasina-iliskin-basvuru-formunun-yayimlanmasina-dair-duyuru
+    - title: TİTCK — Guide on the use of hemp-derived health and support products
+      url: https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ06KENEVRDENELDEEDLENSALIKVEDESTEKRNLERKULLANIMKILAVUZU_d5db150d-20bf-4362-ba61-b811b5e2e72f.pdf
+      locator: Articles 1, 2 and 5
+
+- id: new-jersey-hemp-drinks-retail-2026
+  date: "2026-12-11"
+  category: tightening
+  country: us
+  tags: [hemp, retail]
+  subunit: nj
+  title: New Jersey ends liquor-store sales of intoxicating hemp drinks
+  description: >-
+    New Jersey’s temporary permission for liquor outlets to sell intoxicating hemp drinks ended on
+    the federal hemp compliance date.[@1,2] The state treats drinks above 0.4 mg of total THC per
+    container as cannabis and reserves sales for licensed cannabis retailers.[@1] Qualifying
+    non-intoxicating CBD drinks can still be sold under applicable rules.[@1]
+  unscored: "One state's hemp retail change leaves access to licensed adult-use dispensaries in place."
+  checked: true
+  sources:
+    - title: New Jersey Cannabis Regulatory Commission — Intoxicating Hemp-Derived Products FAQ
+      url: https://www.nj.gov/cannabis/resources/faqs/intoxicating-hemp/
+      locator: Effective dates and Who may sell intoxicating hemp beverages
+    - title: New Jersey — Public Law 2026, chapter 103
+      url: https://pub.njleg.state.nj.us/Bills/2026/AL26/103_.PDF
+      locator: Sections 2–3, federal compliance date
+
+- id: kentucky-hemp-intrastate-guidance-2026
+  date: "2026-12-11"
+  category: hemp
+  country: us
+  tags: [hemp]
+  subunit: ky
+  title: Kentucky tells hemp businesses how state permits apply after the federal change
+  description: >-
+    Kentucky told permit holders they could continue hemp business within the state if they complied
+    with state laws and permit conditions.[@1,2] The governor’s order directed agencies to explain
+    the difference between Kentucky’s licensing rules and federal restrictions on interstate sales
+    and shipments.[@1] The resulting guidance warned that federal violations involving interstate
+    sales could also jeopardise state permits.[@2]
+  checked: true
+  sources:
+    - title: Governor of Kentucky — Executive Order 2026-818, 11 December 2026
+      url: https://governor.ky.gov/attachments/2026_12_11_Executive_Order_2026_818%20Re-Hemp.pdf
+    - title: Kentucky Cabinet for Health and Family Services — Hemp permit holder guidance, 11 December 2026
+      url: https://governor.ky.gov/attachments/Hemp_Permit_Holder_Guidance_12.11.2026.pdf
+
+- id: massachusetts-social-consumption-guidance-2026
+  date: "2026-12-10"
+  category: other
+  country: us
+  tags: [retail]
+  subunit: ma
+  title: Massachusetts gives towns guidance on opening cannabis lounges
+  description: >-
+    The state regulator published guidance on how municipalities can opt in to licensed on-site
+    cannabis consumption.[@1,2] Towns can choose which licence classes and forms of consumption to
+    allow, including whether businesses can offer indoor smoking.[@1,3] The commission said no
+    consumption establishments had yet been licensed.[@3]
+  checked: true
+  sources:
+    - title: Massachusetts Cannabis Control Commission — Municipal Guidance on Social Consumption
+      url: https://masscannabiscontrol.com/wp-content/uploads/2026/12/Municipal-Guidance-on-Social-Consumption.pdf
+    - title: >-
+        Massachusetts Cannabis Control Commission — Guidance Documents, publication dated 10 December
+        2026
+      url: https://masscannabiscontrol.com/public-documents/guidance-documents/
+    - title: Massachusetts Cannabis Control Commission — Social Consumption
+      url: https://masscannabiscontrol.com/social-consumption/
+
+- id: mexico-cannabis-permit-restrictions-debate-2026
+  date: "2026-12-03"
+  category: debate
+  country: mx
+  tags: [court]
+  title: Mexico’s top court splits over remaining cannabis permit restrictions
+  description: >-
+    Mexico’s Supreme Court debated whether the regulator had complied with a judgment on a
+    personal-use cannabis permit.[@1] The regulator had removed a restriction on home-prepared food
+    in that permit, but the judges disagreed over the remaining restrictions on devices and
+    products.[@1] The proposed resolution failed to secure a majority and the court reassigned the
+    case.[@1]
+  checked: true
+  sources:
+    - title: SIJUD — Supreme Court plenary session, 3 December 2026
+      url: https://www.sijud.org/sesion/2026-12-03?focus=86%2F2026
+      locator: Item 45, Incidente de Inejecución 1/2025
+
+- id: czechia-hemp-sales-bill-reading-2026
+  date: "2026-12-01"
+  category: debate
+  country: cz
+  tags: [hemp, retail]
+  title: Czechia’s lower house debates restricting consumer sales of hemp products
+  description: >-
+    The bill would bar sales and gifts of products containing technical hemp to individuals,
+    including hemp flower. The explanatory notes say products such as cosmetics without controlled
+    substances would remain outside the ban.[@1] The lower house sent the bill to committee on 1
+    December, and the health and budget committees suspended consideration later that month.[@2]
+  checked: true
+  sources:
+    - title: Czech Chamber of Deputies — Government bill 321/0
+      url: https://www.psp.cz/sqw/text/orig2.sqw?idd=280699
+      locator: Proposed section 15(1)(f) and explanatory notes
+    - title: Czech Chamber of Deputies — Procedural history of bill 321
+      url: https://www.psp.cz/sqw/historie.sqw?o=10&t=321
+
+- id: namibia-drug-bill-consultation-2026
+  date: "2026-12-01"
+  category: debate
+  country: na
+  title: Namibian advocates ask to see a draft drug law before public comment
+  description: >-
+    Advocates said the public had been invited to comment on a draft drug bill but the proposed text
+    had yet to be circulated.[@1] Cannabis campaigner Jeremy Acton called for the draft to be
+    released so people could participate in the consultation.[@1]
+  checked: true
+  sources:
+    - title: Cannabiz Africa — Namibia’s draft drugs bill missing from public consultation, 1 December 2026
+      url: https://cannabiz-africa.com/namibias-draft-drugs-bill-is-nowhere-to-be-found-so-how-are-the-public-meant-to-comment/
+
+- id: nsw-adult-use-bill-defeated-2026
+  date: "2026-11-18"
+  category: debate
+  country: au
+  tags: [home-growing]
+  subunit: nsw
+  title: New South Wales upper house votes down personal cannabis legalisation
+  description: >-
+    The Legislative Council rejected the bill at second reading by 27 votes to eight.[@1] The bill
+    would have legalised adult possession, limited home growing and gifts of cannabis between
+    adults.[@2]
+  checked: true
+  sources:
+    - title: NSW Legislative Council — Minutes of proceedings, 18 November 2026
+      url: https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/179-Min-20261118-Proof.pdf?serverRelativeUrl=%2Fhp%2Fhousepaper%2F31601%2F179-Min-20261118-Proof.pdf#page=32
+      locator: Item 50
+    - title: Austral Meridian — NSW to vote on legalising cannabis, 18 November 2026
+      url: https://www.australmeridian.com/news/2026/11/18/nsw-to-vote-on-legalising-cannabis-628bd6/
+
+- id: portugal-infarmed-supplier-audits-2026
+  date: "2026-11-17"
+  category: medical
+  country: pt
+  tags: [trade]
+  title: Portugal sets audit rules for medical cannabis suppliers
+  description: >-
+    Portugal’s medicines agency said operators would have to conduct qualification audits themselves
+    from January 2027 and assess what suppliers did to correct any problems.[@1] The agency later
+    said the new requirements for dried flower apply to new suppliers and suppliers due for
+    requalification in 2027.[@2]
+  unscored: "The audit requirements apply to businesses and do not change patient eligibility."
+  checked: true
+  sources:
+    - title: INFARMED — Medical cannabis export certificate, guidance updated 17 November 2026
+      url: https://www.infarmed.pt/documents/15786/1559752/Certificado+de+exporta%C3%A7%C3%A3o+de+can%C3%A1bis+para+fins+medicinais/87df1994-98f8-8d15-45b2-22d810742ba3
+    - title: CannaReporter — INFARMED clarifies scope of new requirements, 17 December 2026
+      url: https://cannareporter.eu/2026/12/17/infarmed-esclarece-que-novas-exigencias-para-a-canabis-medicinal-nao-se-aplicam-a-fornecedores-ja-qualificados/
+
+- id: missouri-hemp-cannabinoid-retail-2026
+  date: "2026-11-12"
+  category: tightening
+  country: us
+  tags: [hemp, retail]
+  subunit: mo
+  title: Missouri moves specified hemp products into licensed cannabis shops
+  description: >-
+    Missouri reserved sales of specified hemp products for state-licensed cannabis businesses,
+    including smokable or vapable raw flower containing any THCA and products made with cannabinoids
+    manufactured outside the plant.[@1] For remaining covered products, the state tied its
+    restrictions to when federal law prohibits them.[@1] Those products may only be sold to people
+    aged 21 or older.[@1]
+  unscored: "One state's hemp retail restrictions leave access to licensed adult-use cannabis in place."
+  checked: true
+  sources:
+    - title: Missouri Revisor of Statutes — Intoxicating Cannabinoid Control Act
+      url: https://revisor.mo.gov/main/OneSection.aspx?section=195.900
+      locator: Section 195.900, subsections 3, 7 and 11
+
+- id: nsw-compounded-cannabis-approval-2026
+  date: "2026-11-05"
+  category: medical
+  country: au
+  tags: [patients]
+  subunit: nsw
+  title: New South Wales eases approvals for compounded cannabis prescriptions
+  description: >-
+    Prescribers generally stopped needing separate state approval for pharmacy-compounded Schedule 8
+    medicines, which can include cannabis preparations.[@1] Approval still applies in specified
+    circumstances, including for patients with substance dependence.[@1] The new state medicines law
+    took effect on 5 November.[@1]
+  unscored: "Changes to state approval rules leave the federal medical cannabis pathway in place."
+  checked: true
+  sources:
+    - title: NSW Health — What doctors need to know about the new medicines laws
+      url: https://www.health.nsw.gov.au/pharmaceutical/Pages/medicine-laws-doctors.aspx
+      locator: Changes to medicines requiring approval, pharmacy compounded Schedule 8 medicines
+
+- id: lesotho-cannabis-licence-fees-inquiry-2026
+  date: "2026-10"
+  category: debate
+  country: ls
+  tags: [taxes]
+  title: Lesotho MPs investigate missing cannabis licence revenue
+  description: >-
+    A parliamentary committee said no cannabis licence revenue had appeared in the health ministry’s
+    2024/25 reporting and around 75 companies had fallen behind on fees.[@1] It asked the ministry
+    to account for the payments and recommended routing fees and renewals through its own accounts
+    section.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Cannabiz Africa reproducing The Reporter — Lesotho parliamentary inquiry into cannabis licence
+        fees
+      url: https://cannabiz-africa.com/7756-2/
+      locator: Committee report and recommendations
+
+- id: mexico-permit-home-prepared-foods-2026
+  date: "2026-09-10"
+  category: easing
+  country: mx
+  tags: [court, food]
+  title: Mexico’s top court allows home-prepared cannabis food in a permit case
+  description: >-
+    The Supreme Court ordered the health regulator to let a permit holder prepare food containing
+    cannabis for personal use.[@1] It distinguished everyday cooking from making regulated products
+    such as medicines, supplements or prepackaged foods.[@1] The judges also upheld restrictions on
+    electronic administration systems under the 2025 constitutional amendment.[@1]
+  unscored: "The decision concerns the terms of a personal-use permit. It does not create commercial access or change possession limits."
+  checked: true
+  sources:
+    - title: Supreme Court of Mexico — Summary of Recurso de inconformidad 13/2025, decided 10 September 2026
+      url: https://www.scjn.gob.mx/sites/default/files/sinopsis_asuntos_destacados/documento/2026-10/TP-100926-LBG.pdf
+
+- id: new-jersey-first-cannabis-lounges-2025
+  date: "2025-08-05"
+  category: easing
+  country: us
+  tags: [retail]
+  subunit: nj
+  title: New Jersey’s first cannabis lounges open at licensed dispensaries
+  description: >-
+    Adults aged 21 or over could visit New Jersey’s first cannabis consumption lounges attached to
+    dispensaries.[@1] By 5 August the regulator reported two open after endorsing four applications
+    in July.[@1]
+  unscored: "Legal on-site use raises the state consumption score. One state's rollout does not move the national score."
+  checked: true
+  sources:
+    - title: New Jersey Cannabis Regulatory Commission — New Jersey now has cannabis lounges, 5 August 2025
+      url: https://nj.gov/cannabis/highpoints/approved/20250804.shtml
+
 - id: germany-insurance-medicine-priority-2026
   date: "2026-12-18"
   category: medical
@@ -954,13 +1294,15 @@
   title: Ukraine approves wider pharmacy collection for cannabis medicines
   description: >-
     Patients will be able to collect a cannabis medicine made up for them at another pharmacy run by
-    the same licence holder.[@1] The cabinet kept transport and storage safeguards in place and set
-    the change to start two months after official publication.[@1]
-  unscored: "The two-month delay puts commencement outside this review period."
+    the same licence holder.[@1] The cabinet kept transport and storage safeguards in place.[@1]
+    The decision was published on 14 November 2026 and takes effect on 14 January 2027.[@2]
+  unscored: "The wider dispensing rules take effect on 14 January 2027."
   checked: true
   sources:
     - title: Kyiv24 — Ukraine updates licensing rules for cannabis and OST medicines, November 2026
       url: https://kyiv24.com/en/cabinet-changes-rules-for-medical/
+    - title: Medplatforma — Five changes to controlled-substances licensing from 14 January 2027
+      url: https://medplatforma.com.ua/news/133052-14-sichnia-2027-roku-naberut-chynnosti-piat-zmin-u-litsenzuvanni-pidkontrolnykh-rechovyn
 
 - id: malta-low-thc-product-bill-2026
   date: "2026-11-10"
@@ -76388,13 +76730,14 @@
   country: lk
   title: Sri Lanka passes a bill making Cannabis sativa an explicit dangerous drug
   description: >-
-    Parliament passed two amendment bills on 22 October 2026. One speeds destruction of seized
+    Parliament passed two amendment bills on 22 October 2026.[@2] One speeds destruction of seized
     drugs after sampling and sets a two-month Government Analyst report; the other adds
     methamphetamine to the death-eligible manufacturing list, creates a ten-to-twenty-year offence
     for manufacturing other scheduled drugs including cannabis, raises the bail threshold to 100 g
-    and adds Cannabis sativa and galenical preparations to Group B. Certification and commencement
-    were not verified by 28 October.
-  unscored: "Passed but not certified; no penalty change in force."
+    and adds Cannabis sativa and galenical preparations to Group B.[@1,2] The bills were later certified
+    on 30 October.[@3,4]
+  unscored: "This entry records the parliamentary vote. The certified Acts have their own entry."
+  related: [sri-lanka-cannabis-manufacture-2026]
   checked: true
   sources:
     - title: "Sri Lanka — Bill O 11/2026 to amend the Poisons, Opium and Dangerous Drugs Ordinance (PDF)"
@@ -76403,6 +76746,10 @@
     - title: "Parliament of Sri Lanka — Business of the House, 22 October 2026"
       url: https://www.parliament.lk/en/home/business-of-the-house/view/5489
       locator: "Bills O 8/2026 and O 11/2026 passed with amendments."
+    - title: Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act No. 27 of 2026
+      url: https://documents.gov.lk/api/content-file-proxy?file=%2Fact-content%2FPl+15932%5BE%5D_1793879018.pdf
+    - title: Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act No. 26 of 2026
+      url: https://documents.gov.lk/api/content-file-proxy?file=%2Fact-content%2FAct26E_1794543964.pdf
 
 - id: sri-lanka-high-seas-drug-law-2026
   date: "2026-03-06"

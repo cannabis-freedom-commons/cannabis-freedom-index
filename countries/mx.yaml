@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 484
 recreational: partial
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   The Supreme Court struck down the ban on personal use in 2021, but Congress never passed a
   regulatory law. Adults can seek a permit to grow and consume; there is no legal market.
@@ -112,7 +112,11 @@ context:
       legal recreational sales or licensed dispensaries; unlicensed shops and clubs operate
       through tolerance, injunctions or purported gifts.[@cms,yuc]
       [The 2021 declaration ended the ban on personal use.](/history/mexico-supreme-court-2021/)
+      In a [September 2026 permit case](/history/mexico-permit-home-prepared-foods-2026/), the
+      Supreme Court allowed the applicant to prepare cannabis food at home for personal
+      use.[@courtfood26]
     sources:
+      - courtfood26
       - cofepris26
       - dgi
       - cms
@@ -265,6 +269,9 @@ context:
       - santa
       - salazar
 sources:
+  courtfood26:
+    title: "Supreme Court of Mexico — Summary of Recurso de inconformidad 13/2025, decided 10 September 2026"
+    url: "https://www.scjn.gob.mx/sites/default/files/sinopsis_asuntos_destacados/documento/2026-10/TP-100926-LBG.pdf"
   traffic2026:
     title: "Mexico Diario Oficial — federal-road traffic amendment published 13 August 2026"
     url: https://sidof.segob.gob.mx/notas/docFuente/5796297

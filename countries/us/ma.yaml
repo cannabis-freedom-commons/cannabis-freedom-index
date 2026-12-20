@@ -41,7 +41,10 @@ segments:
     or promoting the gift. The former 1 oz rule changed on 19 April 2026.[@4] Products require
     equivalence calculation; 2 oz is not a blanket concentrate-weight allowance. The numerical
     THC conversion in the Commission’s rules directly governs retail sales.[@5,6]
-  consumption: Private only; social consumption sites have been approved in principle.[@7]
+  consumption: >-
+    Private use is allowed.[@7,10] The [December guidance](/history/massachusetts-social-consumption-guidance-2026/)
+    explains how towns can authorise lounges under rules in force since January 2026.[@10]
+    The state had yet to license its first lounge.[@10]
   access: >-
     Licensed shops opened in November 2018.[@8] Voters [rejected Question
     8](/history/massachusetts-question-8-rejected-2026/) on 3 November 2026, keeping adult-use sales
@@ -79,6 +82,8 @@ sources:
     url: https://www.wamc.org/2018-11-20/recreational-pot-shops-now-open-for-business-in-massachusetts
   - title: "Massachusetts voters reject cannabis legalization rollback measure (Newsletter: November 4, 2026) - Marijuana Moment"
     url: https://www.marijuanamoment.net/massachusetts-voters-reject-cannabis-legalization-rollback-measure-newsletter-november-4-2026/
+  - title: "Massachusetts Cannabis Control Commission — Social Consumption"
+    url: https://masscannabiscontrol.com/social-consumption/
 use:
   note: Includes vaping; a model-based estimate.
   share: 29.7

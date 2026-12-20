@@ -1,7 +1,7 @@
 name: Missouri
 recreational: legal
 medical: legal
-updated: 2026-10-26
+updated: '2026-12-20'
 summary: >-
   3 oz is legal. Registered growers 21+ may keep six flowering plants, six larger non-flowering
   plants and six clones. Licensed shops since 2023.
@@ -42,6 +42,15 @@ context:
       Amendment 3 (November 2022) legalised adult use with 53% of the vote; possession became
       legal that December and the first licensed shops opened on 3 February 2023.[@4]
     sources: [4]
+  hemp:
+    status: standard
+    text: >-
+      The state hemp definition uses a 0.3% total THC threshold by dry weight.[@5]
+      The state’s [November 2026 law](/history/missouri-hemp-cannabinoid-retail-2026/) directs
+      specified products, including raw smokable or vapable flower with any THCA, into the licensed
+      cannabis market.[@5] Other covered products are subject to those restrictions when federal law
+      prohibits them.[@5]
+    sources: [5]
 sources:
   - title: Missouri Department of Health — Personal cultivation regulation, 19 CSR 100-1.040
     url: https://www.law.cornell.edu/regulations/missouri/19-CSR-100-1-040
@@ -51,6 +60,8 @@ sources:
     url: https://norml.org/laws/missouri-penalties-2/
   - title: Wikipedia — Cannabis in Missouri
     url: https://en.wikipedia.org/wiki/Cannabis_in_Missouri
+  - title: "Missouri Revisor of Statutes — Intoxicating Cannabinoid Control Act"
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=195.900
 use:
   note: Includes vaping; a model-based estimate.
   share: 26.6

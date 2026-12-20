@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 426
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   First African country to license medical cannabis cultivation (2017), mostly for export. Personal
   use remains illegal although matekoane is widely grown. The 2008 Act has no standalone possession
@@ -131,7 +131,11 @@ context:
       eight registered companies and one GMP-certified exporter to the EU; the sector is
       export-oriented and foreign-investor-heavy.[@thetsane24] The 2025 amendment raised fees to
       M400,000 for an operator and M100,000 for cultivation, manufacturing or testing.[@reg2025]
+      A parliamentary committee [reported in October
+      2026](/history/lesotho-cannabis-licence-fees-inquiry-2026/) that the ministry’s 2024/25
+      reporting had recorded no cannabis licence revenue.[@feesInquiry26]
     sources:
+      - feesInquiry26
       - reg2018
       - thetsane24
       - reg2025
@@ -229,6 +233,10 @@ context:
       - unodc_szr
       - srugo26
 sources:
+  feesInquiry26:
+    title: "Cannabiz Africa reproducing The Reporter — Lesotho parliamentary inquiry into cannabis licence fees"
+    url: "https://cannabiz-africa.com/7756-2/"
+    locator: "Committee report and recommendations"
   doa08:
     title: "Lesotho — Drugs of Abuse Act 5 of 2008"
     url: https://lesotholii.org/akn/ls/act/2008/5/eng@2008-05-27

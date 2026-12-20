@@ -1,7 +1,7 @@
 name: New South Wales
 recreational: illegal
 medical: legal
-updated: 2026-10-24
+updated: '2026-12-20'
 summary: >-
   Police may caution an eligible adult for up to 30 g of dried cannabis, at most twice. Possession
   remains an offence, with up to 20 penalty units or two years.
@@ -23,7 +23,11 @@ segments:
   enforcement: A caution is discretionary and limited to two. Otherwise the person is charged.
   sharing: Supply is an offence.
   consumption: Illegal; covered by the same cautioning scheme.
-  access: Cannabis for medical use is legal under federal law. A patient needs a prescription from an authorised doctor.
+  access: >-
+    Medical cannabis requires a prescription under federal rules. Since
+    [5 November 2026](/history/nsw-compounded-cannabis-approval-2026/), New South Wales generally
+    no longer requires separate state approval for pharmacy-compounded Schedule 8 medicines.
+    Exceptions include treating people with substance dependence.[@4]
 sources:
   - title: NSW Police — Cannabis Cautioning Scheme Guidelines for Police, version 5.0 (May 2025)
     url: https://www.police.nsw.gov.au/__data/assets/pdf_file/0011/858242/Cannabis_Cautioning_Scheme_-_Guidelines_for_Police.pdf
@@ -31,6 +35,8 @@ sources:
     url: https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1985-226
   - title: NSW Police — Drug programs and initiatives
     url: https://www.police.nsw.gov.au/crime/drugs_and_alcohol/drugs/drug_pages/drug_programs_and_initiatives
+  - title: "NSW Health — What doctors need to know about the new medicines laws"
+    url: https://www.health.nsw.gov.au/pharmaceutical/Pages/medicine-laws-doctors.aspx
 use:
   share: 11.0
   ages: "14+"

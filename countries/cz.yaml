@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 203
 recreational: legal
 medical: legal
-updated: '2026-10-27'
+updated: '2026-12-20'
 summary: >-
   Since 1 January 2026 adults aged 21+ may grow three plants and keep 100 g of cannabis at home or
   25 g elsewhere. Recreational sales remain illegal. Pharmacies dispense medical cannabis on
@@ -157,7 +157,11 @@ context:
       in shops to anyone, minors included, was [moved onto the list of banned addictive substances](/history/czechia-hhc-banned-2026/) by the government on 16 March
       2026, so holding it is now a crime.[@ct23,hhc26] In June 2026 the new government [announced plans](/history/czechia-tightening-plan-2026/)
       to cut the hemp limit to 0.3% and ban CBD products; none of this had been adopted.[@tight26]
+      A [separate bill in its first reading](/history/czechia-hemp-sales-bill-reading-2026/) in
+      December 2026 proposed banning sales and gifts of products containing technical hemp to
+      individuals.[@hempBill26]
     sources:
+      - hempBill26
       - z167
       - z40
       - fao
@@ -336,6 +340,10 @@ words:
   - { word: brko, lang: Czech, say: "[ˈbr̩.kɔ]", meaning: "a joint; 'feather', slang", atlas: joint, sources: [wikt_brko] }
   - { word: hulení, lang: Czech, meaning: "slang, from hulit 'to smoke'", sources: [wikt_marihuana] }
 sources:
+  hempBill26:
+    title: "Czech Chamber of Deputies — Government bill 321/0"
+    url: "https://www.psp.cz/sqw/text/orig2.sqw?idd=280699"
+    locator: "Proposed section 15(1)(f) and explanatory notes"
   wikt_trava:
     title: Wikislovník — tráva (Czech Wiktionary)
     url: https://cs.wiktionary.org/wiki/tr%C3%A1va

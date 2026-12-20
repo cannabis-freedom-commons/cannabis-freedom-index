@@ -199,10 +199,10 @@ context:
       digital tools for wider pharmacy compounding in [July
       2026](/history/ukraine-medical-digital-tools-2026/).[@digital26]
       A [November 2026 cabinet decision](/history/ukraine-medical-pharmacy-dispensing-2026/) will let
-      patients collect a preparation from another pharmacy held by the same licensee, starting two
-      months after official publication.[@pharmacy26]
+      patients collect a preparation from another pharmacy held by the same licensee, from 14 January 2027.[@pharmacy26,pharmacyDate26]
     sources:
       - pharmacy26
+      - pharmacyDate26
       - dispensing2026
       - digital26
   consequences:
@@ -333,6 +333,9 @@ context:
       - hemptransition
       - narcotics
 sources:
+  pharmacyDate26:
+    title: "Medplatforma — Five changes to controlled-substances licensing from 14 January 2027"
+    url: "https://medplatforma.com.ua/news/133052-14-sichnia-2027-roku-naberut-chynnosti-piat-zmin-u-litsenzuvanni-pidkontrolnykh-rechovyn"
   pharmacy26:
     title: "Kyiv24 — Ukraine updates licensing rules for cannabis and OST medicines, November 2026"
     url: "https://kyiv24.com/en/cabinet-changes-rules-for-medical/"

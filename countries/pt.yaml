@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 620
 recreational: decriminalised
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-20'
 summary: >-
   All drugs were decriminalised in 2001. Since 1 October 2023, 25 g of flower and 5 g of hashish are
   the ten-day reference amounts: proven personal possession stays an administrative matter for a
@@ -157,7 +157,11 @@ context:
       preparations and substances in the first half of 2026, compared with 79,883 kg in all of
       2025.[@inf26] Germany was the largest destination, with 37,442 kg.[@inf26] Licensing and
       inspections cover security, records, traceability and product quality.[@inf26]
+      INFARMED [updated its export guidance](/history/portugal-infarmed-supplier-audits-2026/) in
+      November 2026, requiring operators to conduct qualification audits themselves from January
+      2027.[@audits26]
     sources:
+      - audits26
       - inf26
   medical:
     text: >-
@@ -289,6 +293,9 @@ context:
       - goulao26
       - use
 sources:
+  audits26:
+    title: "INFARMED — Medical cannabis export certificate, guidance updated 17 November 2026"
+    url: "https://www.infarmed.pt/documents/15786/1559752/Certificado+de+exporta%C3%A7%C3%A3o+de+can%C3%A1bis+para+fins+medicinais/87df1994-98f8-8d15-45b2-22d810742ba3"
   hhc26:
     type: law
     title: Diário da República — Law 19-F/2026, HHC scheduling

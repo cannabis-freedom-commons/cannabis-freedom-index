@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 792
 recreational: illegal
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-20'
 summary: >-
   Possession carries two to five years, often converted to probation and treatment. Hemp is licensed
   in selected provinces; cannabinoid medicines have a tightly controlled individual import route.
@@ -147,8 +147,7 @@ context:
       oromucosal spray on red prescription, through the 25 January 2016 import
       route.[@imports2026,cumhuriyet2016,titck_guide] The 2025 law and 31 January 2026 rules create
       a domestic licensing and pharmacy-only track for cannabis-derived medical, health and
-      personal-care products, but no domestic medicine or routine pharmacy stock was verified;
-      availability has not been verified.[@products2026]
+      personal-care products. Routine pharmacy availability has not been verified.[@products2026]
     sources:
       - imports2026
       - cumhuriyet2016
@@ -184,7 +183,12 @@ context:
       1 January and 1 April each year; growing for medicines and health products goes through state
       grain-board contracts.[@og2026] The 2026 product rules set a 0.3% THC ceiling for support and
       personal-care products, not a general field limit.[@products2026]
+      The medicines regulator [published its December
+      guidance](/history/turkey-hemp-health-product-guidance-2026/) on licensing hemp-derived health
+      and support products, including the documents and cannabinoid limits it uses to review
+      applications.[@productguide26]
     sources:
+      - productguide26
       - og2026
       - products2026
   arrests:
@@ -237,6 +241,10 @@ context:
       - euda_szr
       - tubim2025
 sources:
+  productguide26:
+    title: "TİTCK — Guide on the use of hemp-derived health and support products"
+    url: "https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ06KENEVRDENELDEEDLENSALIKVEDESTEKRNLERKULLANIMKILAVUZU_d5db150d-20bf-4362-ba61-b811b5e2e72f.pdf"
+    locator: "Articles 1, 2 and 5"
   imports2026:
     title: TİTCK — Overseas Active Substance List, 28 September 2026
     url: https://www.titck.gov.tr/dinamikmodul/126

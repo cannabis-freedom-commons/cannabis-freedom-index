@@ -1,7 +1,7 @@
 name: Kentucky
 recreational: illegal
 medical: legal
-updated: 2026-10-20
+updated: '2026-12-20'
 summary: >-
   Up to 8 oz is a misdemeanour capped at 45 days in jail. A medical programme began in 2025; smoking
   flower is not allowed under it. By 12 October 2026, dispensaries operated in all eleven licensing
@@ -63,6 +63,16 @@ segments:
     Region location opened in Prestonsburg on 12 October, bringing coverage to all eleven
     licensing regions. Regional coverage does not establish a dispensary in every county.
     [Kentucky's dispensaries reached all eleven regions in 2026.](/history/us-kentucky-medical-all-regions-2026/)
+context:
+  hemp:
+    status: standard
+    text: >-
+      Kentucky defines hemp by a 0.3% delta-9 THC limit by dry weight.[@5]
+      Kentucky’s [11 December 2026 guidance](/history/kentucky-hemp-intrastate-guidance-2026/)
+      told state permit holders that they can continue activities within Kentucky subject to
+      applicable state rules and permit conditions.[@4] Federal rules still apply, and businesses
+      that break federal law in interstate trade can face federal action or lose their state permit.[@4]
+    sources: [4, 5]
 sources:
   - title: Kentucky Governor — Medical Cannabis Now Available Across All Kentucky Licensing Regions (16 October 2026)
     url: https://www.kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2882
@@ -70,6 +80,10 @@ sources:
     url: https://norml.org/laws/kentucky-penalties-2/
   - title: NORML — Jefferson County to no longer prosecute low-level marijuana violations (2019)
     url: https://norml.org/news/2019/09/05/kentucky-jefferson-county-to-no-longer-prosecute-low-level-marijuana-violations
+  - title: "Kentucky Cabinet for Health and Family Services — Hemp permit holder guidance, 11 December 2026"
+    url: https://governor.ky.gov/attachments/Hemp_Permit_Holder_Guidance_12.11.2026.pdf
+  - title: Kentucky Revised Statutes — Hemp definitions, KRS 260.850(5)
+    url: https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=54049
 use:
   note: Includes vaping; a model-based estimate.
   share: 17.2

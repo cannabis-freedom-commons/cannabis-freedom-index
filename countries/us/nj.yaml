@@ -1,7 +1,7 @@
 name: New Jersey
 recreational: legal
 medical: legal
-updated: '2026-10-27'
+updated: '2026-12-20'
 summary: >-
   Adults 21+ have full possession protection for up to 1 oz of licensed cannabis, subject to
   lawful-source conditions. Over 1–6 oz is decriminalised but excess can be seized. Shops
@@ -11,7 +11,7 @@ scores:
   cultivation: 1
   enforcement: 6
   sharing: 5
-  consumption: 3
+  consumption: 4
   access: 6
 segments:
   possession: >-
@@ -37,8 +37,14 @@ segments:
     oz, excess may be seized without a criminal possession charge. Home growing remains
     criminal.[@2,3]
   sharing: Giving less than 1 oz without payment is legal.[@2,3]
-  consumption: Private only; the CRC has since approved consumption-lounge rules for licensed retailers, subject to local approval.[@4]
-  access: Licensed shops since April 2022.[@5]
+  consumption: >-
+    Adults 21+ may consume cannabis in private and in designated areas at licensed dispensaries.
+    The state reported its [first two open lounges in August 2025](/history/new-jersey-first-cannabis-lounges-2025/).[@4,7]
+  access: >-
+    Licensed shops have sold adult-use cannabis since April 2022.[@5] Since
+    [11 December 2026](/history/new-jersey-hemp-drinks-retail-2026/), liquor outlets can no
+    longer sell intoxicating hemp drinks. Beverages above 0.4 mg total THC per container fall
+    under the cannabis retail rules.[@6]
 context:
   recreational:
     text: >-
@@ -59,6 +65,10 @@ sources:
     url: https://ganjapreneur.com/new-jersey-regulators-approve-cannabis-consumption-lounge-rules/
   - title: MJBizDaily — New Jersey to launch adult-use marijuana sales April 21 (April 2022)
     url: https://mjbizdaily.com/news/new-jersey-to-launch-adult-use-marijuana-sales-april-21-amid-supply-concerns/320737/
+  - title: "New Jersey Cannabis Regulatory Commission — Intoxicating Hemp-Derived Products FAQ"
+    url: https://www.nj.gov/cannabis/resources/faqs/intoxicating-hemp/
+  - title: "New Jersey Cannabis Regulatory Commission — New Jersey now has cannabis lounges, 5 August 2025"
+    url: https://nj.gov/cannabis/highpoints/approved/20250804.shtml
 use:
   note: Includes vaping; a model-based estimate.
   share: 20.7
