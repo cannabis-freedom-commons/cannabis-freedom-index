@@ -224,6 +224,14 @@ context:
       - abel
       - memoir
       - tni
+  arrests:
+    text: >-
+      Police came into formal contact with 1,157 people for drug use or possession offences in
+      Guatemala in 2024, and 367 people for trafficking.[@unodc_crimes26] The reported
+      use-and-possession count was 1,151 people. The figures cover all drugs, not cannabis
+      alone.[@unodc_crimes26]
+    sources:
+      - unodc_crimes26
 sources:
   law:
     type: law
@@ -301,3 +309,8 @@ sources:
     locator: >-
       Report published 12 October 2026: weekend operations, Momostenango 19,420 plants and Ixmucané,
       Las Cruces, 15,143; total 34,563
+  unodc_crimes26:
+    title: >-
+      UNODC — World Drug Report 2026, Annex 10.1: drug-related crimes (figures as reported by
+      governments)
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx

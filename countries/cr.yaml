@@ -245,6 +245,13 @@ context:
     sources:
       - leafly
       - mjbiz
+  arrests:
+    text: >-
+      Police came into formal contact with 4,455 people for drug use or possession offences in
+      Costa Rica in 2024, and 357 people for trafficking, with 414 more for other drug
+      offences.[@unodc_crimes26] The figures cover all drugs, not cannabis alone.[@unodc_crimes26]
+    sources:
+      - unodc_crimes26
 sources:
   vui26:
     title: "El Mundo CR — Trámites para producción de cáñamo y cannabis se gestionarán exclusivamente en la VUI, 12 November 2026"
@@ -310,6 +317,11 @@ sources:
     locator: >-
       Registration requirements, material notifications and 2026 implementation guidance; not an
       approval or stock list
+  unodc_crimes26:
+    title: >-
+      UNODC — World Drug Report 2026, Annex 10.1: drug-related crimes (figures as reported by
+      governments)
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx
 answers:
   buy:
     answer: 'no'

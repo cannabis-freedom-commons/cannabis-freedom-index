@@ -170,6 +170,13 @@ context:
       comparable across borders.[@unodc_szr]
     sources:
       - unodc_szr
+  arrests:
+    text: >-
+      Police came into formal contact with 834 people for drug use or possession offences in
+      Iceland in 2024, and 656 people for trafficking.[@unodc_crimes26] The figures cover all
+      drugs, not cannabis alone.[@unodc_crimes26]
+    sources:
+      - unodc_crimes26
 sources:
   hemp804:
     type: law
@@ -209,3 +216,8 @@ sources:
   unodc_szr:
     title: "UNODC Data Portal — Drug seizures, reported seizures in kilogram equivalents (World Drug Report data)"
     url: https://data.unodc.org/datareport/drug-seizure
+  unodc_crimes26:
+    title: >-
+      UNODC — World Drug Report 2026, Annex 10.1: drug-related crimes (figures as reported by
+      governments)
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx

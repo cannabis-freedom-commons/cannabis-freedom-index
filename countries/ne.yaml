@@ -172,6 +172,13 @@ context:
     sources:
       - unodc_szr
       - incb07
+  arrests:
+    text: >-
+      UNODC records 4,172 drug offences in Niger in 2024, all of them reported in the trafficking
+      category, with no separate use-and-possession split.[@unodc_crimes26] The figures cover all
+      drugs, not cannabis alone.[@unodc_crimes26]
+    sources:
+      - unodc_crimes26
 sources:
   law:
     title: UNODC SHERLOC — Niger, Ordonnance n° 99-42 relative à la lutte contre la drogue (PDF)
@@ -190,3 +197,8 @@ sources:
     publisher: United Nations
     year: 2008
     url: https://www.incb.org/documents/Publications/AnnualReports/AR2007/AR_07_Chapter_III_Africa.pdf
+  unodc_crimes26:
+    title: >-
+      UNODC — World Drug Report 2026, Annex 10.1: drug-related crimes (figures as reported by
+      governments)
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx

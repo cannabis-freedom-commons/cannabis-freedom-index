@@ -185,6 +185,13 @@ context:
         - wiki
         - reg
         - ahkong
+  arrests:
+    text: >-
+      Seychelles recorded 564 drug offences in 2024: 474 for use or possession, 54 for trafficking
+      and 36 other offences.[@unodc_crimes26] The figures cover all drugs, not cannabis
+      alone.[@unodc_crimes26]
+    sources:
+      - unodc_crimes26
 sources:
   roadtransportpublished:
     title: >-
@@ -237,3 +244,8 @@ sources:
     locator: >-
       Majority paragraphs 1–46, especially 13, 24–32, 40–46; signed/delivered 31 May despite
       catalogue date 30 May
+  unodc_crimes26:
+    title: >-
+      UNODC — World Drug Report 2026, Annex 10.1: drug-related crimes (figures as reported by
+      governments)
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx

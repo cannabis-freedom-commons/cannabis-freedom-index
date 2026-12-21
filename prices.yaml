@@ -1955,3 +1955,82 @@
   source:
     title: The Edition — Customs seizes 1kg cannabis smuggled in via post (5 March 2025)
     url: https://edition.mv/atm/39846
+
+- id: mx-street-2021
+  country: mx
+  date: "2021"
+  market: street
+  currency: USD
+  price: 4.46
+  usd: 4.46
+  note: >-
+    UNODC typical retail price for cannabis herb per gram, as submitted by Mexico. The same annex
+    lists two other 2021 typical values (US$6.58 and US$14.46 per gram) without saying how they
+    differ; US$4.46 is from the row that also reports a minimum and maximum.
+  source:
+    title: "UNODC — World Drug Report 2026, Annex 8.1: prices and purities of drugs"
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/8.1_Prices_and_purities_of_drugs.xlsx
+
+- id: uz-street-2021
+  country: uz
+  date: "2021"
+  market: street
+  currency: USD
+  price: 43
+  usd: 43.0
+  note: UNODC typical retail price for cannabis herb per gram, as submitted by Uzbekistan.
+  source:
+    title: "UNODC — World Drug Report 2026, Annex 8.1: prices and purities of drugs"
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/8.1_Prices_and_purities_of_drugs.xlsx
+
+- id: hk-street-2024
+  country: hk
+  date: "2024"
+  market: street
+  currency: USD
+  price: 25.51
+  usd: 25.51
+  note: >-
+    UNODC typical retail price for cannabis herb per gram for Hong Kong (minimum US$23.71,
+    maximum US$30.76), as submitted for China, Hong Kong SAR.
+  source:
+    title: "UNODC — World Drug Report 2026, Annex 8.1: prices and purities of drugs"
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/8.1_Prices_and_purities_of_drugs.xlsx
+
+- id: ge-street-2023
+  country: ge
+  date: "2023"
+  market: street
+  currency: USD
+  price: 85.78
+  usd: 85.78
+  note: >-
+    UNODC typical retail price for cannabis herb per gram (minimum US$80.06, maximum US$91.50), as
+    submitted by Georgia. The 2022 typical value in the same annex is US$40 per gram.
+  source:
+    title: "UNODC — World Drug Report 2026, Annex 8.1: prices and purities of drugs"
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/8.1_Prices_and_purities_of_drugs.xlsx
+
+- id: es-street-2024
+  country: es
+  date: "2024"
+  market: street
+  currency: EUR
+  price: 6.31
+  usd: 7.08
+  note: Mean retail price of herbal cannabis per gram, EUDA Statistical Bulletin 2026 (2024 data).
+  source:
+    title: "EUDA — Statistical Bulletin 2026, prices: cannabis herb (mean retail price)"
+    url: https://www.euda.europa.eu/data/stats2026/ppp_en
+
+- id: cz-street-2024
+  country: cz
+  date: "2024"
+  market: street
+  currency: EUR
+  price: 7
+  usd: 7.86
+  note: Mean retail price of herbal cannabis per gram, EUDA Statistical Bulletin 2026 (2024 data).
+  source:
+    title: "EUDA — Statistical Bulletin 2026, prices: cannabis herb (mean retail price)"
+    url: https://www.euda.europa.eu/data/stats2026/ppp_en

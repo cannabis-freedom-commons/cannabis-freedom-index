@@ -236,6 +236,14 @@ context:
       - pusher
       - pusherstreet
       - mmm
+  arrests:
+    text: >-
+      Police came into formal contact with 13,488 people for drug use or possession offences in
+      Denmark in 2024, and 176 people for trafficking.[@unodc_crimes26] The reported
+      use-and-possession count was 13,455 people. The figures cover all drugs, not cannabis
+      alone.[@unodc_crimes26]
+    sources:
+      - unodc_crimes26
 sources:
   de_cang:
     title: Bundesgesundheitsministerium — FAQ zum Cannabisgesetz (non-profit cultivation associations, since 2024)
@@ -303,3 +311,8 @@ sources:
   euda_szr:
     title: "EUDA — Statistical Bulletin 2026, seizures of drugs: cannabis (quantity and number of seizures)"
     url: https://www.euda.europa.eu/data/stats2026/szr_en
+  unodc_crimes26:
+    title: >-
+      UNODC — World Drug Report 2026, Annex 10.1: drug-related crimes (figures as reported by
+      governments)
+    url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx
