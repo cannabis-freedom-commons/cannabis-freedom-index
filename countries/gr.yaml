@@ -134,10 +134,14 @@ context:
       the first patient prescribed one.[@patient2024,launch2024]
       [Medical use became lawful in 2017.](/history/greece-medical-use-2017/)
       [Patients first obtained prescriptions in February 2024.](/history/greece-prescriptions-2024/)
+      In September 2026 the medicines organisation added symptomatic ulcerative colitis and
+      Crohn's disease and short-term severe secondary insomnia for adults, never as a first
+      treatment.[@equilo26] [Greece widened its indications in 2026.](/history/greece-medical-indications-expanded-2026/)
     sources:
       - patient2024
       - launch2024
       - mondaq
+      - equilo26
   consequences:
     text: >-
       Personal-use convictions are kept off the standard criminal record, provided no further
@@ -302,3 +306,9 @@ sources:
   euda_szr:
     title: "EUDA — Statistical Bulletin 2026, seizures of drugs: cannabis (quantity and number of seizures)"
     url: https://www.euda.europa.eu/data/stats2026/szr_en
+
+  equilo26:
+    title: >-
+      Emphysis — EQUILO: what Greece's new medicinal cannabis product is, and who can use it (11
+      December 2026)
+    url: http://emphysislab.com/en/2026/12/11/equilo-ti-einai-to-neo-2jhqbw8k7eedw

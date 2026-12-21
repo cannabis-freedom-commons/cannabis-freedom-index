@@ -159,9 +159,13 @@ context:
       by a doctor, and it has not come into force.[@act]
       In November 2026 the regulator [confirmed a
       review](/history/south-africa-section-21-review-2026/) of applications over suspected
-      non-medical use and said it would still consider genuine patient requests.[@review26]
+      non-medical use and said it would still consider genuine patient requests.[@review26] It
+      then clarified that applications are still assessed case by case for the named patient
+      only, with no retail, stockholding or online route, and no date for the revised
+      guideline.[@greenark26] [The clarification came in November 2026.](/history/south-africa-section-21-clarification-2026/)
     sources:
       - review26
+      - greenark26
       - gray25
       - sahpra_cbd
       - act
@@ -463,3 +467,9 @@ sources:
       (24 September 2026)
     url: >-
       https://cannabiz-africa.com/african-cultural-heritage-trust-project-to-reintroduce-landrace-genetics-to-the-communities-that-lost-them/
+
+  greenark26:
+    title: >-
+      Green Ark — SAHPRA says no blanket ban on Section 21 cannabis applications, and no route to
+      retail (15 December 2026)
+    url: https://www.greenark.io/articles/sahpra-says-no-blanket-ban-on-section-21-cannabis-applications-and-no-route-to-retail

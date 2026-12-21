@@ -200,13 +200,16 @@ context:
       2026](/history/vietnam-drug-sales-death-penalty-2026/).[@a251,court26] Courts must send
       outstanding death sentences for sale to the chief justice for conversion to life
       imprisonment.[@court26] The rest of the revised code is due to take effect on 1 March
-      2027.[@court26]
+      2027.[@court26] On [30 November 2026](/history/vietnam-death-sentence-commutations-2026/)
+      the Supreme People's Court announced that death sentences imposed on thousands of people
+      had been commuted to life imprisonment.[@dpic26]
     sources:
       - a251
       - law86
       - mps25
       - court26
       - code26
+      - dpic26
   production:
     status: none
     text: >-
@@ -415,6 +418,11 @@ sources:
   vn_wiki:
     title: Wikipedia — Cannabis in Vietnam
     url: https://en.wikipedia.org/wiki/Cannabis_in_Vietnam
+  dpic26:
+    title: >-
+      Death Penalty Information Center — Vietnam commutes thousands of death sentences (30
+      November 2026)
+    url: https://deathpenaltyinfo.org/vietnam-commutes-thousands-of-death-sentences-10-days-after-the-national-assembly-approves-revised-penal-code-eliminating-death-penalty-for-six-offenses
 answers:
   public:
     answer: 'no'

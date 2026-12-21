@@ -216,11 +216,15 @@ context:
       with the vehicle impounded and the licence revoked.[@rtmpa35] Refusing the drug test costs
       NT$270,000 and the licence, and a person confirmed by police to have used drugs can lose the
       licence without driving.[@rtmpa35] The Criminal Code separately sets a urine THC-COOH
-      threshold of 15 ng/mL and an impairment route, with fatal drug-driving carrying three to ten
-      years.[@crim185]
+      threshold of 15 ng/mL and an impairment route.[@crim185] In [October
+      2026](/history/taiwan-drug-driving-penalties-2026/) parliament raised the maximum for
+      drug-driving without a death from three to five years, and a repeat fatal offence within
+      ten years can now carry death, life imprisonment or at least ten years; the start date had
+      not been announced.[@twnews26]
     sources:
       - rtmpa35
       - crim185
+      - twnews26
   arrests:
     text: >-
       The High Prosecutors' Office reported 2,493 kg of cannabis and 13,917 plants seized in 2024,
@@ -371,6 +375,11 @@ sources:
     locator: >-
       Cannabis bud, wax, gummies and vape oil seized in passenger luggage and imports; use Article 4
       for the exact transport tariff
+  twnews26:
+    title: >-
+      Taiwan News — Taiwan passes death penalty option for repeat drug-driving deaths (31 October
+      2026)
+    url: https://taiwaninews.com/news/taiwan-drug-driving-penalties
 answers:
   caught:
     answer: 'no'

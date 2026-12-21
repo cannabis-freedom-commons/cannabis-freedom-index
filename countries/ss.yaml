@@ -62,9 +62,13 @@ segments:
       A reported Bor case in 2022 ended with prison terms for five young men and fines for five
       others.[@eye] The code permits fines alongside or instead of prison for personal possession
       and use, and lets a court order treatment where it finds drug abuse or addiction.[@law]
+      The Drug and Food Control Authority created in 2012 defines narcotic medicines by
+      reference to the 1961 Single Convention; the Act never names cannabis, and the offences
+      above remain in the Penal Code.[@dfca12]
     sources:
       - eye
       - law
+      - dfca12
   sharing:
     text: >-
       Selling, supplying, transporting and other dealing can bring up to fourteen years in prison, a
@@ -198,3 +202,11 @@ sources:
     title: South Sudan Ministry of Justice — Penal Code Act 2008
     url: https://mojca.gov.ss/wp-content/uploads/2023/03/Penal-Code-Act-9-of-2008.pdf
     locator: "Section 1: signature commencement on 22 August 2008; sections 382–387, printed pp. 189–194"
+
+  dfca12:
+    type: law
+    title: South Sudan — Drug and Food Control Authority Act 2012 (Act No. 37)
+    url: https://dfcasouthsudan.org/wp-content/uploads/2025/02/South-Sudan-FDCA-Act-2012.pdf
+    locator: >-
+      Section 5 definitions: Narcotic Medicine by reference to the 1961 Single Convention; the Act
+      never names cannabis

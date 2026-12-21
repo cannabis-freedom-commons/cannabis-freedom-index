@@ -260,11 +260,14 @@ context:
       higher than 0.3%.[@hempmapa] Harvesting flowers is outside that exception; low THC alone does
       not remove the medicines agency’s cultivation controls.[@aempsgrow] Spain also has an older
       fibre-hemp history: a [1940 decree](/history/spain-hemp-production-decree-1940/) regulated
-      production, movement and prices while directing support for growers.[@hemp40]
+      production, movement and prices while directing support for growers.[@hemp40] In April
+      2026 the [Supreme Court](/history/spain-supreme-court-cbd-flower-2026/) applied the
+      trafficking article to hemp flower batches with 0.3–0.7% THC, overturning an acquittal.[@sts26]
     sources:
       - hempmapa
       - aempsgrow
       - hemp40
+      - sts26
   culture:
     text: >-
       Spain’s [cannabis social clubs](/culture/traditions/cannabis-social-clubs/) built a
@@ -378,3 +381,9 @@ sources:
     title: BOE, 7 July 1940 — Decree of 28 June on organising and expanding hemp cultivation
     url: https://www.boe.es/gazeta/dias/1940/07/07/pdfs/BOE-1940-189.pdf
     locator: Printed pp. 4687–4688, articles 1–6
+  sts26:
+    title: >-
+      El Salto — Una nueva sentencia del Tribunal Supremo condena las flores de CBD como si fueran
+      droga (25 May 2026)
+    url: https://www.elsaltodiario.com/cannabis/tribunal-supremo-condena-flores-cbd-fueran-droga-no-lo-son
+    locator: Judgment 301/2026 of 23 April 2026, Penal Code article 368

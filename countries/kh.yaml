@@ -119,15 +119,15 @@ segments:
       substituting alternative penalties under the Criminal Code.[@law] In 2025 police recorded
       10,743 drug cases and 27,884 suspects, up from 10,630 and 27,071 in 2024; dried cannabis
       seizures rose from 142 kg to 525 kg while total drug seizures fell from 14.9 to 5.9
-      tonnes.[@akp26] In January–September 2026 they recorded 20,906 suspects and 389 kg of dried
-      cannabis.[@cambodianess26] Amnesty International documents mass arrests and detention during
+      tonnes.[@akp26] In January–October 2026 they recorded 25,360 suspects and 537 kg of dried
+      cannabis.[@xinhua10m26] Amnesty International documents mass arrests and detention during
       the campaign begun in 2017.[@ai2023] The figures cover all drugs and do not establish a
       cannabis-only sentencing rate.[@akp26]
     sources:
       - law
       - ai2023
       - akp26
-      - cambodianess26
+      - xinhua10m26
   sharing:
     text: >-
       Article 40 treats selling, buying for resale, exchanging and trading as trafficking; selling
@@ -324,15 +324,14 @@ context:
       - khmertimes26c
   arrests:
     text: >-
-      Police counted 27,884 drug suspects in 2025, up from 27,071 in 2024, and 20,906 in
-      January–September 2026; 889 of the January–July suspects were
-      foreigners.[@akp26,cambodianess26,xinhua26] Dried cannabis seizures rose from 142 kg in 2024
-      to 525 kg in 2025, then 389 kg in January–September 2026.[@akp26,xinhua26] The figures cover
+      Police counted 27,884 drug suspects in 2025, up from 27,071 in 2024, and 25,360 in
+      January–October 2026, of whom 1,248 were foreigners.[@akp26,xinhua10m26] Dried cannabis
+      seizures rose from 142 kg in 2024 to 525 kg in 2025, then 537 kg in
+      January–October 2026.[@akp26,xinhua10m26] The figures cover
       all drugs; no cannabis-only arrest count is published.[@akp26]
     sources:
       - akp26
-      - cambodianess26
-      - xinhua26
+      - xinhua10m26
   culture:
     text: >-
       Cannabis is called [ganja](/culture/language/ganja/) in Khmer usage, and the country has a
@@ -348,17 +347,17 @@ context:
   black_market:
     text: >-
       UNODC records 142 kg of herbal cannabis seized in 2024, against 45.2 kg in 2023.[@unodc_szr]
-      The Anti-Drug Department reported 525 kg in 2025 and 389 kg in January–September 2026; the
+      The Anti-Drug Department reported 525 kg in 2025 and 537 kg in January–October 2026; the
       2026 figures are cumulative — 9.4 kg by May, 12.7 kg by June, 105 kg by July, 282 kg by August
-      and 389 kg by September.[@akp26,xinhua26] A 65 kg condo seizure in June 2026 was larger than
+      and 537 kg by October.[@akp26,xinhua10m26] A 65 kg condo seizure in June 2026 was larger than
       the entire January–June official total, so the series is not a complete count of all cannabis
       seizures.[@khmertimes26b] Plants destroyed fell from 17,785 in 2024 to 12,212 in 2025.[@akp26]
       The figures are not directly comparable.[@unodc_szr,akp26]
     sources:
       - unodc_szr
       - akp26
-      - xinhua26
       - khmertimes26b
+      - xinhua10m26
 sources:
   ai2023:
     type: report
@@ -447,3 +446,8 @@ sources:
     url: >-
       https://www.khmertimeskh.com/502023797/court-charges-five-british-nationals-over-drug-smuggling-attempt-through-techo-international-airport
     locator: 97.236 kg cannabis and heroin across two airport stops.
+  xinhua10m26:
+    title: >-
+      Media Selangor (via Xinhua) — Cambodia sees rise in drug arrests, drop in seizures within
+      first 10 months (1 November 2026)
+    url: https://newswav.com/article/cambodia-sees-rise-in-drug-arrests-drop-in-seizures-within-first-10-months-A2611_bmU64T

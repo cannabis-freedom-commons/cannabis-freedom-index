@@ -159,11 +159,14 @@ context:
       the health minister said about 400 people were still receiving publicly funded
       treatment.[@assembly26] Existing patients can continue until three months after the health
       authority publishes its assessment.[@sp] The minister told deputies that the decree governing
-      that assessment would go to the Council of State in January 2027.[@assembly26]
+      that assessment would go to the Council of State in January 2027.[@assembly26] By
+      mid-December 2026, nearly 750 community and hospital pharmacies were authorised to supply
+      the trial, more than the roughly 400 patients still in transitional treatment.[@newsweed26]
     sources:
       - hl
       - sp
       - assembly26
+      - newsweed26
   consequences:
     text: >-
       Since 20 August 2026, a paid criminal fixed fine for cannabis use generally appears on
@@ -397,3 +400,7 @@ sources:
     locator: >-
       PDF p. 597, L3421-1 already contains five-year/€75,000 work-related aggravation; historical
       chronology only
+
+  newsweed26:
+    title: Newsweed — Cannabis médical, plus de pharmacies habilitées que de patients (17 December 2026)
+    url: https://www.newsweed.fr/cannabis-medical-plus-pharmacies-patients-traites/
