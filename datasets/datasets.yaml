@@ -1011,6 +1011,53 @@
     other: { column: other, format: percent }
   pages:
     - { label: the Charts page, path: charts/#sourcing }
+- id: uruguay_sourcing
+  file: oud-uruguay-cannabis-sourcing.csv
+  name: Where people in Uruguay get their cannabis
+  publisher: Observatorio Uruguayo de Drogas, Junta Nacional de Drogas
+  credit: OUD
+  title: Regulación del mercado de cannabis en Uruguay — Segunda evaluación de la ley 19.172 (2026), tables 12 and 13
+  url: https://www.gub.uy/junta-nacional-drogas/comunicacion/publicaciones/evaluacion-regulacion-del-mercado-cannabis-uruguay
+  data_url: https://www.gub.uy/junta-nacional-drogas/sites/junta-nacional-drogas/files/documentos/publicaciones/L1_Regulacion_abril2026.pdf
+  data_label: Evaluation (PDF), tables 12 and 13
+  when: surveyed in 2014, 2018 and 2024
+  about: >-
+    How adults in Uruguay who used cannabis in the past year most often obtained it.
+    The percentages count people. The survey counts cannabis shared from a regulated source
+    as legal access. It groups purchases made on another person's behalf separately.
+  origin: >-
+    Transcribed on 23 December 2026 from tables 12 (three survey years) and 13 (2024 breakdown)
+    of the evaluation. The four totals and the unknown share are separate from the components
+    of each total. Blank cells mean the table gives no figure. In 2014 the questionnaire could
+    not separate domestic sources from dealers in flower. The published zero for legal access
+    is retained. The 2018 table gives no figure for unknown sources.
+  profile:
+    headline: "{legal_total} usually got cannabis from a legal source"
+    details: "Past-year users aged 18+ · {year} · {shared_legal} of all these users received it through sharing from a legal source"
+    years: [2014, 2018]
+    each: "{legal_total} in {year}"
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    legal_total: { column: legal_total, format: percent, about: "All legal routes, including sharing" }
+    domestic_illegal_total: { column: domestic_illegal_total, format: percent, about: "Domestic supply outside the rules" }
+    dealer_flower_total: { column: dealer_flower_total, format: percent, about: "Flower from dealers, including through others" }
+    dealer_pressed_total: { column: dealer_pressed_total, format: percent, about: "Pressed cannabis from dealers, including through others" }
+    unknown: { column: unknown, format: percent, about: "Origin unknown or no data" }
+    registered_grow: { column: registered_grow, format: percent, about: "Legal — registered home growing" }
+    club: { column: club, format: percent, about: "Legal — club membership" }
+    pharmacy: { column: pharmacy, format: percent, about: "Legal — purchased at a pharmacy" }
+    shared_legal: { column: shared_legal, format: percent, about: "Legal — someone shared cannabis from a pharmacy, club or registered grow" }
+    unregistered_grow: { column: unregistered_grow, format: percent, about: "Domestic, outside the rules — unregistered home growing" }
+    shared_unregistered: { column: shared_unregistered, format: percent, about: "Domestic, outside the rules — shared from an unregistered grow" }
+    bought_grower_club: { column: bought_grower_club, format: percent, about: "Domestic, outside the rules — purchased from a home grower or club member" }
+    proxy_grower_club_pharmacy: { column: proxy_grower_club_pharmacy, format: percent, about: "Domestic, outside the rules — someone bought it for the user from a grower, club member or pharmacy" }
+    bought_flower: { column: bought_flower, format: percent, about: "Dealer flower — personal purchase" }
+    proxy_flower: { column: proxy_flower, format: percent, about: "Dealer flower — someone bought it for the user" }
+    shared_flower: { column: shared_flower, format: percent, about: "Dealer flower — someone shared it" }
+    bought_pressed: { column: bought_pressed, format: percent, about: "Pressed cannabis from dealers — personal purchase" }
+    proxy_pressed: { column: proxy_pressed, format: percent, about: "Pressed cannabis from dealers — someone bought it for the user" }
+    shared_pressed: { column: shared_pressed, format: percent, about: "Pressed cannabis from dealers — someone shared it" }
 - id: canada_revenue
   file: statcan-cannabis-revenue.csv
   original: statcan-10100165.csv
