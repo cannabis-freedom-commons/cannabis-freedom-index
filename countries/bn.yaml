@@ -115,7 +115,10 @@ segments:
       - mda
     currency: BND
     penalties:
-      - label: "Trafficking, plant material: less than 330 g"
+      - label: "Plant material: less than 330 g"
+        also:
+          - "Resin: less than 130 g"
+        group: Trafficking
         treatment: criminal
         term: Trafficking
         prison_min: 5 years
@@ -123,7 +126,10 @@ segments:
         caning:
           - 5
           - 15
-      - label: "Trafficking, plant material: 330–500 g"
+      - label: "Plant material: 330–500 g"
+        also:
+          - "Resin: 130–200 g"
+        group: Trafficking
         treatment: criminal
         term: Trafficking
         prison_min: 20 years
@@ -131,33 +137,18 @@ segments:
         caning:
           - 15
           - 15
-      - label: "Trafficking, plant material: more than 500 g"
+      - label: "Plant material: more than 500 g"
+        also:
+          - "Resin: more than 200 g"
+        group: Trafficking
         treatment: criminal
         term: Trafficking
         death: true
         note: Mandatory death sentence
-      - label: "Trafficking, resin: less than 130 g"
-        treatment: criminal
-        term: Trafficking
-        prison_min: 5 years
-        prison: 20 years
-        caning:
-          - 5
-          - 15
-      - label: "Trafficking, resin: 130–200 g"
-        treatment: criminal
-        term: Trafficking
-        prison_min: 20 years
-        prison: 30 years
-        caning:
-          - 15
-          - 15
-      - label: "Trafficking, resin: more than 200 g"
-        treatment: criminal
-        term: Trafficking
-        death: true
-        note: Mandatory death sentence
-      - label: "Import or export, plant material: less than 330 g"
+      - label: "Plant material: less than 330 g"
+        also:
+          - "Resin: less than 130 g"
+        group: Import or export
         treatment: criminal
         term: Import or export
         prison_min: 5 years
@@ -165,7 +156,10 @@ segments:
         caning:
           - 5
           - 15
-      - label: "Import or export, plant material: 330–500 g"
+      - label: "Plant material: 330–500 g"
+        also:
+          - "Resin: 130–200 g"
+        group: Import or export
         treatment: criminal
         term: Import or export
         prison_min: 20 years
@@ -173,33 +167,18 @@ segments:
         caning:
           - 15
           - 15
-      - label: "Import or export, plant material: more than 500 g"
+      - label: "Plant material: more than 500 g"
+        also:
+          - "Resin: more than 200 g"
+        group: Import or export
         treatment: criminal
         term: Import or export
         death: true
         note: Mandatory death sentence
-      - label: "Import or export, resin: less than 130 g"
-        treatment: criminal
-        term: Import or export
-        prison_min: 5 years
-        prison: 30 years
-        caning:
-          - 5
-          - 15
-      - label: "Import or export, resin: 130–200 g"
-        treatment: criminal
-        term: Import or export
-        prison_min: 20 years
-        prison: 30 years
-        caning:
-          - 15
-          - 15
-      - label: "Import or export, resin: more than 200 g"
-        treatment: criminal
-        term: Import or export
-        death: true
-        note: Mandatory death sentence
-      - label: "Possession for trafficking, plant material: less than 400 g"
+      - label: "Plant material: less than 400 g"
+        also:
+          - "Resin: less than 200 g"
+        group: Possession for trafficking
         treatment: criminal
         term: Possession for trafficking
         prison_min: 5 years
@@ -207,7 +186,10 @@ segments:
         caning:
           - 5
           - 15
-      - label: "Possession for trafficking, plant material: 400–600 g"
+      - label: "Plant material: 400–600 g"
+        also:
+          - "Resin: 200–300 g"
+        group: Possession for trafficking
         treatment: criminal
         term: Possession for trafficking
         prison_min: 20 years
@@ -215,28 +197,10 @@ segments:
         caning:
           - 15
           - 15
-      - label: "Possession for trafficking, plant material: more than 600 g"
-        treatment: criminal
-        term: Possession for trafficking
-        death: true
-        note: Mandatory death sentence
-      - label: "Possession for trafficking, resin: less than 200 g"
-        treatment: criminal
-        term: Possession for trafficking
-        prison_min: 5 years
-        prison: 20 years
-        caning:
-          - 5
-          - 15
-      - label: "Possession for trafficking, resin: 200–300 g"
-        treatment: criminal
-        term: Possession for trafficking
-        prison_min: 20 years
-        prison: 30 years
-        caning:
-          - 15
-          - 15
-      - label: "Possession for trafficking, resin: more than 300 g"
+      - label: "Plant material: more than 600 g"
+        also:
+          - "Resin: more than 300 g"
+        group: Possession for trafficking
         treatment: criminal
         term: Possession for trafficking
         death: true

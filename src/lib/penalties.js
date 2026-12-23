@@ -43,14 +43,20 @@ export function parseDuration(text) {
 // how an amount reads in the table: "30 g", "5 kg", "5 plants"; ounces and pounds also in grams, "1 oz (28 g)"
 const shown = (a) => (a.unit === "oz" || a.unit === "lb" ? `${a.value} ${a.unit} (${Math.round(a.grams)} g)` : `${a.value} ${a.unit}`);
 
+// A labelled step's full name wherever it stands alone (comparison, API, translations): its group,
+// then every amount it covers. "Trafficking: Plant material: less than 330 g; Resin: less than 130 g"
+export const stepName = (row) => (row.label ? `${row.group ? `${row.group}: ` : ""}${[row.label, ...(row.also ?? [])].join("; ")}` : null);
+
 // one row as the page shows it
 export function penaltyRow(row) {
   const upto = row.upto ? parseAmount(row.upto) : null, over = row.over ? parseAmount(row.over) : null;
   // `over: 0 plants` (or 0 g) is a step with no lower limit at all: "Any amount", "Any plant"
   const any = over && over.value === 0 && !upto ? (over.unit === "plants" ? "Any plant" : "Any amount") : null;
-  const amount = row.label ?? any ?? (over && upto ? `Over ${shown(over)}, up to ${shown(upto)}` : upto ? `Up to ${shown(upto)}` : over ? `Over ${shown(over)}` : "");
+  const amount = stepName(row) ?? any ?? (over && upto ? `Over ${shown(over)}, up to ${shown(upto)}` : upto ? `Up to ${shown(upto)}` : over ? `Over ${shown(over)}` : "");
   return {
-    label: row.label ?? null, // the step's own name, where it is not an amount
+    label: stepName(row), // the step's own name, where it is not an amount
+    group: row.group ?? null, // the heading it stands under in the table
+    lines: row.label ? [row.label, ...(row.also ?? [])] : null, // the amounts one punishment covers, a line each
     amount: row.repeat > 1 ? `${amount} (${row.repeat === 2 ? "second" : row.repeat === 3 ? "third" : `${row.repeat}th`} offence)` : amount,
     upto, over, repeat: row.repeat ?? 1,
     treatment: row.treatment, term: row.term ?? null,
@@ -84,6 +90,35 @@ export function punishmentText(r) {
   return ua.replace(/s$/, "") === ub.replace(/s$/, "") ? `${a}–${b} ${ub}` : `${r.prisonMin.text} – ${r.prison.text}`;
 }
 export const punishmentExtra = (r) => (r.caning ? `and ${r.caning[0] === r.caning[1] ? r.caning[0] : `${r.caning[0]}–${r.caning[1]}`} strokes of the cane` : null);
+
+// How the table is laid out so that nothing is said twice: what every step shares (treatment, the
+// law's term, parts of the note) is lifted out of the rows to the table, or to the group's heading.
+// A note's parts are separated by "; ".
+const noteParts = (r) => (r.note ? r.note.replace(/\.$/, "").split(/;\s+/) : []);
+const same = (a, b) => a.toLowerCase() === b.toLowerCase();
+const inAll = (lists) => (lists.length > 1 ? lists[0].filter((x) => lists.every((l) => l.some((y) => same(x, y)))) : []);
+const allEqual = (rows, key) => (rows.length > 1 && rows.every((r) => r[key] === rows[0][key]) ? rows[0][key] : null);
+export function penaltyLayout(rows) {
+  const treatment = allEqual(rows, "treatment"), term = treatment && allEqual(rows, "term");
+  const notes = inAll(rows.map(noteParts));
+  const groups = [];
+  for (const r of rows) {
+    if (!groups.length || groups.at(-1).name !== r.group) groups.push({ name: r.group, rows: [] });
+    groups.at(-1).rows.push(r);
+  }
+  return {
+    treatment, term, notes, fines: rows.some((r) => r.fine || r.fineMin),
+    groups: groups.map((g) => {
+      const left = (r) => noteParts(r).filter((x) => !notes.some((y) => same(x, y)));
+      const groupTerm = g.name && !term ? allEqual(g.rows, "term") : null;
+      const groupNotes = g.name ? inAll(g.rows.map(left)) : [];
+      return {
+        name: g.name, notes: groupNotes, term: groupTerm && !same(groupTerm, g.name) ? groupTerm : null,
+        rows: g.rows.map((r) => ({ r, term: term || groupTerm ? null : r.term, note: left(r).filter((x) => !groupNotes.some((y) => same(x, y))).join("; ").replace(/^./, (c) => c.toUpperCase()) || null })),
+      };
+    }),
+  };
+}
 
 // The figures that compare between countries, from the first-offence rows, in grams or plants:
 // the most a person may have without being prosecuted, where it becomes a crime, the longest

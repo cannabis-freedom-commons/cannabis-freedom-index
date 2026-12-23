@@ -31,7 +31,7 @@ const first = list.find((c) => c.slug === "de") ?? list[0];
       </label>
       <p><button type="button" class="btn btn-primary" id="embedCopy">Copy the code</button> <span id="embedDone" role="status"></span></p>
     </div>
-    <p>To follow one country instead, use the RSS link at the top of its profile. All the data is on the <a href={`${base}data/`}>download page</a>.</p>
+    <p class="embed-also">To follow one country instead, use the RSS link at the end of its profile. All the data is on the <a href={`${base}data/`}>download page</a>.</p>
   </main>
   <script>
     const pick = document.getElementById("embedPick"), img = document.getElementById("embedImg"), code = document.getElementById("embedCode"), done = document.getElementById("embedDone");
@@ -53,6 +53,7 @@ const first = list.find((c) => c.slug === "de") ?? list[0];
   </script>
 </Base>
 <style>
+  .embed-also a { text-decoration: underline; text-underline-offset: 3px; }
   .embed-tool { display: grid; gap: 16px; max-width: 640px; margin: 8px 0 28px; }
   .embed-tool .field { display: grid; gap: 6px; }
   .embed-tool select, .embed-tool textarea { width: 100%; max-width: 100%; }

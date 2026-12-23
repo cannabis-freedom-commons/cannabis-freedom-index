@@ -40,63 +40,73 @@ segments:
       - lexai
     currency: AED
     penalties:
-      - label: First personal-use offence
+      - label: First offence
+        group: Personal use
         treatment: criminal
         term: Personal use
         prison_min: 3 months
         fine_min: 10000
         fine: 100000
         note: Prison or fine; court may order treatment for up to a year instead
-      - label: Second personal-use offence within three years
+      - label: Second offence within three years
+        group: Personal use
         treatment: criminal
         term: Personal use
         prison_min: 6 months
         fine_min: 20000
         fine: 100000
         note: Prison or fine
-      - label: Third or later personal-use offence
+      - label: Third or later offence
+        group: Personal use
         treatment: criminal
         term: Personal use
         prison_min: 6 months
         fine_min: 50000
         fine: 200000
         note: Prison and fine; the English text misprints the maximum as 200 dirhams
-      - label: Non-resident at a port of entry, first offence
+      - label: First offence
+        group: Non-residents at a port of entry
         treatment: criminal
         term: Personal use
         fine_min: 5000
         fine: 20000
         note: Under 100 g of cannabis; substances seized and destroyed
-      - label: Non-resident at a port of entry, second offence
+      - label: Second offence
+        group: Non-residents at a port of entry
         treatment: criminal
         term: Personal use
         fine_min: 10000
         fine: 30000
         note: Plus deportation and a three-year entry ban
-      - label: Non-resident at a port of entry, third offence
+      - label: Third offence
+        group: Non-residents at a port of entry
         treatment: criminal
         term: Personal use
         fine_min: 50000
         fine: 100000
         note: Plus deportation and a permanent entry ban
-      - label: Possession outside personal use, under 20 g
+      - label: Under 20 g
+        group: Possession outside personal use
         treatment: criminal
         term: Possession
         fine_min: 100000
-        note: Imprisonment and a fine of at least AED 100,000
-      - label: Possession outside personal use, 20 g to 100 g
+        note: Prison and a fine; the length of the prison term is not given here
+      - label: 20 g to 100 g
+        group: Possession outside personal use
         treatment: criminal
         term: Possession
         prison_min: 10 years
         fine_min: 100000
-        note: Imprisonment and a fine of at least AED 100,000
-      - label: Possession outside personal use, over 100 g
+        note: Prison and a fine
+      - label: Over 100 g
+        group: Possession outside personal use
         treatment: criminal
         term: Possession
         fine_min: 500000
-        note: Life imprisonment and a fine of at least AED 500,000
+        note: Prison and a fine
         life: mandatory
-      - label: Possession with intent to traffic or promote
+      - label: With intent to traffic or promote, any amount
+        group: Possession outside personal use
         treatment: criminal
         term: Trafficking
         death: true
@@ -121,19 +131,19 @@ segments:
         term: Cultivation
         fine_min: 100000
         note: >-
-          Imprisonment and a fine of at least AED 100,000; personal-use intent is sentenced under
+          Prison and a fine; personal-use intent is sentenced under
           Article 42
       - label: Five to fifteen plants
         treatment: criminal
         term: Cultivation
         prison_min: 10 years
         fine_min: 100000
-        note: Imprisonment and a fine of at least AED 100,000
+        note: Prison and a fine
       - label: More than fifteen plants
         treatment: criminal
         term: Cultivation
         fine_min: 500000
-        note: Life imprisonment and a fine of at least AED 500,000
+        note: Prison and a fine
         life: mandatory
       - label: Cultivation with intent to traffic or promote
         treatment: criminal

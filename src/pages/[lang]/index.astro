@@ -1,9 +1,11 @@
 ---
-// /es/, /fr/, /pt/, /de/: the countries whose essentials are translated (docs/TRANSLATIONS.md)
+// /es/, /fr/, /pt/, /de/: the countries whose essentials are translated (docs/TRANSLATIONS.md),
+// from the freest band to the strictest
 import Base from "../../layouts/Base.astro";
+import LangSwitch from "../../components/LangSwitch.astro";
 import { LANGS, ui, colon, translate, placeName } from "../../lib/i18n.js";
 import { translatedPlaces, alternates } from "../../lib/translations.js";
-import { tierColor, tierOf } from "../../lib/tiers.js";
+import { TIERS, tierColor, tierOf } from "../../lib/tiers.js";
 import { REC_LABEL } from "../../lib/countries.js";
 
 export const getStaticPaths = () => Object.keys(LANGS).map((lang) => ({ params: { lang } }));
@@ -11,27 +13,54 @@ const { lang } = Astro.params;
 const base = import.meta.env.BASE_URL;
 const t = ui(lang);
 const list = translatedPlaces.map((c) => ({ c, name: placeName(lang, c.id, c.name) })).sort((a, b) => a.name.localeCompare(b.name, lang));
+const [translated, others] = t.coverage.replace("{n}", list.length).split(/(?<=\.) /); // the second sentence links to the rest
+const bands = TIERS.map((tier) => ({ tier, list: list.filter((x) => tierOf(x.c.raw) === tier) })).filter((b) => b.list.length);
 ---
 <Base title={t.siteTitle} description={t.intro} lang={lang} alternates={[["en", ""], ...alternates("").slice(1)]} image={["og/index.png", 1200, 630]}>
-  <main class="changes-page">
+  <main class="changes-page tr-index">
     <section class="hero hero-sm">
+      <LangSwitch lang={lang} />
       <h1>{t.siteTitle}</h1>
       <p class="lede">{t.intro}</p>
     </section>
-    <p>{t.coverage.replace("{n}", list.length)}</p>
-    <table class="pen tr-list">
-      <thead><tr><th scope="col">{t.country}</th><th scope="col">{t.score}</th><th scope="col">{t.recreational}</th></tr></thead>
-      <tbody>
-        {list.map(({ c, name }) => (
-          <tr>
-            <td data-label={t.country}><a href={`${base}${lang}/country/${c.slug}/`}>{c.flag} {name}</a></td>
-            <td data-label={t.score}><b style={`color:${tierColor(c.raw)}`}>{c.score}</b> {translate(lang, tierOf(c.raw).name).text}</td>
-            <td data-label={t.recreational}>{translate(lang, REC_LABEL[c.rec]).text}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-    <p class="pts">{t.ai}</p>
-    <p>{t.other}{colon(lang)} <a href={base} hreflang="en">{t.english}</a>{Object.entries(LANGS).filter(([l]) => l !== lang).map(([l, name]) => <Fragment> · <a href={`${base}${l}/`} hreflang={l} lang={l}>{name}</a></Fragment>)}</p>
+    {bands.map(({ tier, list }) => (
+      <section class="tr-band" style={`--c:${tierColor(tier.min)}`}>
+        <h2>{translate(lang, tier.name).text} <small>{list.length}</small></h2>
+        <ul>
+          {list.map(({ c, name }) => (
+            <li>
+              <a href={`${base}${lang}/country/${c.slug}/`}>
+                <span class="tr-flag" aria-hidden="true">{c.flag}</span>
+                <span class="tr-name">{name}<small>{t.recreational}{colon(lang)} {translate(lang, REC_LABEL[c.rec]).text}</small></span>
+                <b aria-label={`${c.score} ${t.of100}`}>{c.score}</b>
+                <span class="tr-bar" aria-hidden="true"><i style={`width:${c.raw}%`}></i></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <div class="tr-end">
+      <p>{translated} <a href={`${base}#rankings`} hreflang="en">{others}</a></p>
+      <p class="tr-fine">{t.ai}</p>
+    </div>
   </main>
 </Base>
+<style>
+  .tr-index h1 { max-width: 16ch; }
+  .tr-band { margin-top: clamp(40px, 5vw, 64px); }
+  .tr-band h2 { display: flex; justify-content: space-between; align-items: baseline; margin: 0; padding: 12px 0 10px; border-top: 3px solid var(--c); font-size: clamp(26px, 3vw, 36px); }
+  .tr-band h2 small { color: var(--muted); font: 400 12px var(--mono); }
+  .tr-band ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 0 clamp(24px, 3vw, 44px); margin: 0; padding: 0; list-style: none; }
+  .tr-band a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 12px; align-items: center; padding: 14px 0 0; color: inherit; }
+  .tr-flag { font-size: 24px; line-height: 1; }
+  .tr-name { font-size: 17px; font-weight: 500; line-height: 1.25; }
+  .tr-name small { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; font-weight: 400; }
+  .tr-band a b { font: 400 34px/1 var(--display); font-variant-numeric: tabular-nums; }
+  .tr-band a:hover .tr-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .tr-bar { grid-column: 1 / -1; height: 2px; background: var(--border); }
+  .tr-bar i { display: block; height: 100%; min-width: 2px; background: var(--c); }
+  .tr-end { margin: clamp(48px, 6vw, 80px) 0 0; padding-top: 16px; border-top: 1px solid var(--border); max-width: 70ch; }
+  .tr-end a { text-decoration: underline; text-underline-offset: 3px; }
+  .tr-fine { color: var(--muted); font-size: 13.5px; }
+</style>

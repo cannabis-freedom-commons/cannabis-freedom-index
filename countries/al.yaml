@@ -107,13 +107,15 @@ segments:
     sources:
       - code2026
     penalties:
-      - label: Giving or selling
+      - label: Ordinary supply
+        group: Giving or selling
         treatment: criminal
         term: Supply
         prison_min: 5 years
         prison: 10 years
         note: Article 283(1)
       - label: Aggravated supply
+        group: Giving or selling
         treatment: criminal
         term: Supply
         prison_min: 7 years
@@ -122,18 +124,21 @@ segments:
           Article 283(2): complicity, repetition, large quantities or specified serious-harm
           circumstances
       - label: Organising, directing or financing supply
+        group: Giving or selling
         treatment: criminal
         term: Supply
         prison_min: 10 years
         prison: 20 years
         note: Article 283(3)
-      - label: Unlawful import, export or transit
+      - label: Ordinary trafficking
+        group: Import, export or transit
         treatment: criminal
         term: Trafficking
         prison_min: 7 years
         prison: 15 years
         note: Article 283/a(1)
-      - label: Aggravated import, export or transit
+      - label: Aggravated trafficking
+        group: Import, export or transit
         treatment: criminal
         term: Trafficking
         prison_min: 10 years
@@ -142,23 +147,27 @@ segments:
           Article 283/a(2): complicity, repetition, large quantities or specified serious-harm
           circumstances
       - label: Organising, directing or financing trafficking
+        group: Import, export or transit
         treatment: criminal
         term: Trafficking
         prison_min: 15 years
         note: Article 283/a(3); statutory minimum, no specific maximum in this paragraph
       - label: Professional facilitation of intake or use
+        group: Helping others and criminal organisations
         treatment: criminal
         term: Facilitating use
         prison_min: 3 years
         prison: 7 years
         note: Article 283/b; persons entrusted with administering controlled drugs
       - label: Organising, directing or financing a drug criminal organisation
+        group: Helping others and criminal organisations
         treatment: criminal
         term: Criminal organisation
         prison_min: 10 years
         prison: 20 years
         note: Article 284/a(1)
       - label: State official facilitating such organisation activity
+        group: Helping others and criminal organisations
         treatment: criminal
         term: Facilitation
         prison_min: 5 years

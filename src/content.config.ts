@@ -35,6 +35,8 @@ const cited = z.object({ text: z.string().min(1), sources: z.array(z.string()), 
 const amount = z.string().refine((s) => parseAmount(s), { message: 'an amount such as "5 g", "1 oz" or "5 plants"' });
 const penalty = z.object({
   upto: amount.optional(), over: amount.optional(), label: z.string().min(1).optional(),
+  also: z.array(z.string().min(1)).min(1).optional(), // further amounts with the same punishment: "Resin: less than 130 g"
+  group: z.string().min(1).optional(), // a heading over consecutive steps: "Trafficking"
   repeat: z.number().int().min(2).optional(),
   treatment: z.enum(Object.keys(TREATMENT) as [string, ...string[]]),
   term: z.string().min(1).optional(),
@@ -46,7 +48,7 @@ const penalty = z.object({
   fine: z.number().positive().optional(),
   fine_min: z.number().positive().optional(), // a minimum fine; alone it reads "at least"
   note: z.string().min(1).optional(),
-}).strict().refine((r) => r.life !== "mandatory" || (!r.prison && !r.prison_min && !r.death), { message: "mandatory life cannot have an alternative prison or death sentence" }).refine((r) => r.upto || r.over || r.label, { message: "a penalty step needs upto, over or a label" });
+}).strict().refine((r) => r.life !== "mandatory" || (!r.prison && !r.prison_min && !r.death), { message: "mandatory life cannot have an alternative prison or death sentence" }).refine((r) => r.upto || r.over || r.label, { message: "a penalty step needs upto, over or a label" }).refine((r) => r.label || (!r.also && !r.group), { message: "also and group need a label" });
 // a segment: its cited text, and for possession and cultivation optionally the penalty steps
 const segment = cited.extend({ currency: z.string().regex(/^[A-Z]{3}$/).optional(), penalties: z.array(penalty).min(1).optional() })
   .refine((s) => !s.penalties?.some((r) => r.fine || r.fine_min) || s.currency, { message: "penalties with a fine need a currency" });

@@ -111,14 +111,16 @@ segments:
       - penal
     currency: LAK
     penalties:
-      - label: Trading under 5 kg dried cannabis
+      - label: Under 5 kg
+        group: Dried cannabis
         treatment: criminal
         term: Trading
         prison_min: 6 months
         prison: 3 years
         fine_min: 1000000
         fine: 5000000
-      - label: Trading 5 to 10 kg
+      - label: 5 to 10 kg
+        group: Dried cannabis
         treatment: criminal
         term: Trading
         prison_min: 3 years
@@ -126,53 +128,59 @@ segments:
         fine_min: 5000000
         fine: 20000000
       - label: Regular, organised, or over 10 kg
+        group: Dried cannabis
         treatment: criminal
         term: Trading
         prison_min: 5 years
         prison: 10 years
         fine_min: 20000000
         fine: 50000000
-      - label: Marijuana seeds over 10 g
+      - label: Over 10 g
+        group: Seeds
         treatment: criminal
         term: Seed trading
         prison_min: 1 year
         prison: 3 years
         fine_min: 3000000
         fine: 10000000
-      - label: THC, hashish or derivatives 0.3 g to 50 g
+      - label: 0.3 g to 50 g
+        group: THC, hashish or derivatives
         treatment: criminal
         term: Trading
         prison_min: 2 years
         prison: 4 years
         fine_min: 5000000
         fine: 9000000
-      - label: THC, hashish or derivatives 50 g to 100 g
+      - label: 50 g to 100 g
+        group: THC, hashish or derivatives
         treatment: criminal
         term: Trading
         prison_min: 5 years
         prison: 7 years
         fine_min: 10000000
         fine: 29000000
-      - label: THC, hashish or derivatives 100 g to 200 g
+      - label: 100 g to 200 g
+        group: THC, hashish or derivatives
         treatment: criminal
         term: Trading
         prison_min: 10 years
         prison: 14 years
         fine_min: 30000000
         fine: 59000000
-      - label: THC, hashish or derivatives 200 g to 500 g
+      - label: 200 g to 500 g
+        group: THC, hashish or derivatives
         treatment: criminal
         term: Trading
         prison_min: 15 years
         prison: 20 years
         fine_min: 60000000
         fine: 99000000
-      - label: THC, hashish or derivatives over 500 g
+      - label: Over 500 g
+        group: THC, hashish or derivatives
         treatment: criminal
         term: Trading
         fine_min: 100000000
         fine: 200000000
-        note: Fine of 100–200 million kip
         life: mandatory
   consumption:
     text: >-

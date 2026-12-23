@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { penaltyRow, penaltySummary } from "../src/lib/penalties.js";
+import { penaltyLayout, penaltyRow, penaltySummary } from "../src/lib/penalties.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
@@ -1008,26 +1008,57 @@ test('Iran ordinary weight bands do not unconditionally prescribe death (#277)',
 
 test('Brunei keeps plant material and resin thresholds separate by offence (#278)', () => {
   const rows = country('bn').segments.sharing.penalties;
+  const step = (group, amount) => rows.find((r) => r.group === group && [r.label, ...(r.also ?? [])].includes(amount));
   for (const offence of ['Trafficking', 'Import or export']) {
-    assert.ok(rows.some((r) => r.label === `${offence}, resin: more than 200 g` && r.death));
-    const medium = rows.find((r) => r.label === `${offence}, resin: 130–200 g`);
+    assert.ok(step(offence, 'Resin: more than 200 g').death);
+    const medium = step(offence, 'Resin: 130–200 g');
     assert.equal(medium.prison_min, '20 years');
     assert.equal(medium.prison, '30 years');
     assert.deepEqual(medium.caning, [15, 15]);
-    assert.ok(rows.some((r) => r.label === `${offence}, plant material: more than 500 g` && r.death));
+    assert.equal(step(offence, 'Plant material: 330–500 g'), medium);
+    assert.ok(step(offence, 'Plant material: more than 500 g').death);
   }
-  assert.ok(rows.some((r) => r.label === 'Possession for trafficking, resin: 200–300 g' && !r.death));
-  assert.ok(rows.every((r) => /plant material|resin/.test(r.label)));
+  assert.ok(!step('Possession for trafficking', 'Resin: 200–300 g').death);
+  assert.ok(step('Possession for trafficking', 'Resin: more than 300 g').death);
+  assert.ok(rows.every((r) => /^Plant material: /.test(r.label) && r.also.length === 1 && /^Resin: /.test(r.also[0])));
 });
 
 test('Singapore separates actual possession from three rebuttable trafficking triggers (#279)', () => {
   const c = country('sg');
   assert.match(c.segments.possession.text, /above 15 g.*10 g of resin or 30 g of mixture/);
-  assert.equal(c.segments.possession.penalties.length, 9);
+  const amounts = (rows) => rows.map((r) => [r.label, ...r.also]);
+  const steps = [
+    ['Plant material: less than 330 g', 'Resin: less than 130 g', 'Mixture: less than 660 g'],
+    ['Plant material: 330–500 g', 'Resin: 130–200 g', 'Mixture: 660–1,000 g'],
+    ['Plant material: more than 500 g', 'Resin: more than 200 g', 'Mixture: more than 1,000 g'],
+  ];
+  assert.deepEqual(amounts(c.segments.possession.penalties), steps);
+  assert.deepEqual(amounts(c.segments.sharing.penalties), steps);
   assert.ok(c.segments.possession.penalties.every((r) => r.term === 'Possession' && !r.death));
-  assert.ok(c.segments.possession.penalties.filter((r) => /resin/.test(r.label)).every((r) => /Above 10 g.*unless rebutted/.test(r.note)));
-  assert.ok(c.segments.possession.penalties.filter((r) => /mixture/.test(r.label)).every((r) => /Above 30 g.*unless rebutted/.test(r.note)));
-  assert.ok(c.segments.sharing.penalties.some((r) => /resin: more than 200 g/.test(r.label) && r.death));
+  assert.ok(c.segments.possession.penalties.every((r) => /Above 15 g of plant material, 10 g of resin or 30 g of mixture.*unless rebutted/.test(r.note)));
+  assert.deepEqual(c.segments.sharing.penalties.map((r) => !!r.death), [false, false, true]);
+});
+
+test('penalty tables say what every step shares once, and lose nothing', () => {
+  const rows = (id, seg) => country(id).segments[seg].penalties.map(penaltyRow);
+  const sg = penaltyLayout(rows('sg', 'possession'));
+  assert.equal(sg.treatment, 'criminal');
+  assert.equal(sg.term, 'Possession');
+  assert.match(sg.notes.join(), /trafficking is presumed unless rebutted/);
+  assert.deepEqual(sg.groups[0].rows.map((x) => x.note), ['Prison or a fine, or both', null, null]);
+  assert.equal(penaltyLayout(rows('sg', 'sharing')).fines, false);
+  assert.deepEqual(penaltyLayout(rows('bn', 'sharing')).groups.map((g) => [g.name, g.rows.length]), [['Trafficking', 3], ['Import or export', 3], ['Possession for trafficking', 3]]);
+  // in every country: each row once, in order, and every term and every part of a note still shown
+  const low = (s) => s.toLowerCase();
+  for (const f of fs.readdirSync(new URL('../countries/', import.meta.url)).filter((f) => f.endsWith('.yaml'))) for (const [seg, s] of Object.entries(country(f.slice(0, -5)).segments)) {
+    if (!s.penalties) continue;
+    const all = s.penalties.map(penaltyRow), l = penaltyLayout(all), at = `${f} ${seg}`;
+    assert.deepEqual(l.groups.flatMap((g) => g.rows.map((x) => x.r)), all, at);
+    for (const g of l.groups) for (const x of g.rows) {
+      const seen = low([l.term, ...l.notes, g.name, g.term, ...g.notes, x.term, x.note].filter(Boolean).join('; '));
+      for (const part of [x.r.term, ...(x.r.note ?? '').replace(/\.$/, '').split(/;\s+/)].filter(Boolean)) assert.ok(seen.includes(low(part)), `${at}: ${part}`);
+    }
+  }
 });
 
 test('Iraq weighing discrepancies remain criminal offences (#281)', () => {

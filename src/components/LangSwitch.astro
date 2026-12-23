@@ -1,0 +1,18 @@
+---
+// The same page in every language it exists in, on the translated pages. `path` is what follows the
+// language in the address ("" or "country/de/").
+import { LANGS, ui } from "../lib/i18n.js";
+const { lang, path = "" } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<nav class="langs" aria-label={ui(lang).other}>
+  <a href={`${base}${path}`} hreflang="en" lang="en">English</a>
+  {Object.entries(LANGS).map(([l, name]) => <a href={`${base}${l}/${path}`} hreflang={l} lang={l} aria-current={l === lang ? "page" : undefined}>{name}</a>)}
+</nav>
+<style>
+  .langs { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .langs a { padding: 6px 0 4px; border-bottom: 2px solid transparent; color: var(--muted); font: 400 11.5px var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+  @media (max-width: 560px) { .langs { gap: 4px 12px; } .langs a { font-size: 11px; letter-spacing: .02em; } }
+  .langs a:hover { color: var(--text); }
+  .langs a[aria-current] { color: var(--text); border-bottom-color: var(--text); }
+</style>

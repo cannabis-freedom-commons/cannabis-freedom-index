@@ -757,6 +757,16 @@ segments:
   S$5,000", "and 3–6 strokes of the cane". `penalties.summary` records whether a ladder reaches
   caning or death. The audit (below) fails on minimums or caning written only in a note.
 - **Life imprisonment:** `life: mandatory` for a required life sentence; `life: possible` for an alternative, combined with `prison_min`, `prison` or `death` where the law provides those alternatives. Never substitute a finite maximum for life. API rows preserve this field, and summaries include `life` and `smallPrisonLife`.
+- **One row per punishment.** Where products or offences only differ in the amount, write one step
+  and list the other amounts in `also`: `label: "Plant material: less than 330 g"`,
+  `also: ["Resin: less than 130 g", "Mixture: less than 660 g"]`. Three products with three bands
+  each are three rows, not nine.
+- **More than about five rows need headings.** Give consecutive steps the same `group:`
+  ("Trafficking", "Import or export", "Hashish oil") and leave that word out of their labels.
+- **Repeating is fine in the data, the page says it once.** What every step shares (treatment,
+  `term`, a part of the `note` between semicolons) moves above the table or beside the heading, and
+  a Fine column nobody uses disappears (`penaltyLayout`). So write a shared note identically in
+  each row, and separate its parts with "; ".
 - **Prison or a fine.** When the law gives alternatives ("at least three years or a fine of at
   least S$5,000"), fill both minimums and say in `note`: "Prison or a fine, or both" (or "Prison
   or a fine"). Without that note the table reads as prison and a fine together.
@@ -780,7 +790,7 @@ segments:
 - **Repeat offences with their own punishment** (Singapore's LT1 and LT2) get labelled steps of
   their own, as in Singapore's consumption table.
 - Models: the Netherlands, Czechia and Germany (amount ladders), Singapore (presumptions, caning,
-  the death penalty, a consumption table), Kenya and Tanzania once their notes are moved into
+  the death penalty, several products in one row, a consumption table), Brunei (headings), Kenya and Tanzania once their notes are moved into
   fields.
 - **Check before committing:** `npm run profiles:audit` (or `node scripts/profile-audit.cjs <id>`)
   lists mistakes the schema cannot catch: tables on the wrong segment, figures left in notes,

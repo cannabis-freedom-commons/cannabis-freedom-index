@@ -36,15 +36,20 @@ segments:
       - cnb_can
     currency: SGD
     penalties:
-      - label: "Cannabis plant material: less than 330 g"
+      - label: "Plant material: less than 330 g"
+        also:
+          - "Resin: less than 130 g"
+          - "Mixture: less than 660 g"
         treatment: criminal
         term: Possession
         prison: 10 years
         fine: 20000
         note: >-
-          Above 15 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties; prison or a fine, or both
-      - label: "Cannabis plant material: 330–500 g"
+          Above 15 g of plant material, 10 g of resin or 30 g of mixture, trafficking is presumed unless rebutted; prison or a fine, or both
+      - label: "Plant material: 330–500 g"
+        also:
+          - "Resin: 130–200 g"
+          - "Mixture: 660–1,000 g"
         treatment: criminal
         term: Possession
         prison_min: 10 years
@@ -53,9 +58,11 @@ segments:
           - 5
           - 10
         note: >-
-          Above 15 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties
-      - label: "Cannabis plant material: more than 500 g"
+          Above 15 g of plant material, 10 g of resin or 30 g of mixture, trafficking is presumed unless rebutted
+      - label: "Plant material: more than 500 g"
+        also:
+          - "Resin: more than 200 g"
+          - "Mixture: more than 1,000 g"
         treatment: criminal
         term: Possession
         prison_min: 20 years
@@ -64,68 +71,7 @@ segments:
           - 10
           - 15
         note: >-
-          Above 15 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties
-      - label: "Cannabis resin: less than 130 g"
-        treatment: criminal
-        term: Possession
-        prison: 10 years
-        fine: 20000
-        note: >-
-          Above 10 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties; prison or a fine, or both
-      - label: "Cannabis resin: 130–200 g"
-        treatment: criminal
-        term: Possession
-        prison_min: 10 years
-        prison: 20 years
-        caning:
-          - 5
-          - 10
-        note: >-
-          Above 10 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties
-      - label: "Cannabis resin: more than 200 g"
-        treatment: criminal
-        term: Possession
-        prison_min: 20 years
-        prison: 30 years
-        caning:
-          - 10
-          - 15
-        note: >-
-          Above 10 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties
-      - label: "Cannabis mixture: less than 660 g"
-        treatment: criminal
-        term: Possession
-        prison: 10 years
-        fine: 20000
-        note: >-
-          Above 30 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties; prison or a fine, or both
-      - label: "Cannabis mixture: 660–1000 g"
-        treatment: criminal
-        term: Possession
-        prison_min: 10 years
-        prison: 20 years
-        caning:
-          - 5
-          - 10
-        note: >-
-          Above 30 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties
-      - label: "Cannabis mixture: more than 1000 g"
-        treatment: criminal
-        term: Possession
-        prison_min: 20 years
-        prison: 30 years
-        caning:
-          - 10
-          - 15
-        note: >-
-          Above 30 g, possession for trafficking is presumed unless rebutted; these are
-          possession-only penalties
+          Above 15 g of plant material, 10 g of resin or 30 g of mixture, trafficking is presumed unless rebutted
   cultivation:
     text: >-
       Cultivating cannabis brings at least three years or a fine of at least S$5,000, and up to 20
@@ -170,7 +116,10 @@ segments:
       - cnb_can
       - mda_sch
     penalties:
-      - label: "Cannabis plant material: less than 330 g"
+      - label: "Plant material: less than 330 g"
+        also:
+          - "Resin: less than 130 g"
+          - "Mixture: less than 660 g"
         treatment: criminal
         term: Trafficking
         prison_min: 5 years
@@ -178,7 +127,10 @@ segments:
         caning:
           - 5
           - 15
-      - label: "Cannabis plant material: 330–500 g"
+      - label: "Plant material: 330–500 g"
+        also:
+          - "Resin: 130–200 g"
+          - "Mixture: 660–1,000 g"
         treatment: criminal
         term: Trafficking
         prison_min: 20 years
@@ -187,51 +139,10 @@ segments:
         caning:
           - 15
           - 15
-      - label: "Cannabis plant material: more than 500 g"
-        treatment: criminal
-        term: Trafficking
-        death: true
-        note: Section 33B provides limited sentencing exceptions
-      - label: "Cannabis resin: less than 130 g"
-        treatment: criminal
-        term: Trafficking
-        prison_min: 5 years
-        prison: 20 years
-        caning:
-          - 5
-          - 15
-      - label: "Cannabis resin: 130–200 g"
-        treatment: criminal
-        term: Trafficking
-        prison_min: 20 years
-        prison: 30 years
-        life: possible
-        caning:
-          - 15
-          - 15
-      - label: "Cannabis resin: more than 200 g"
-        treatment: criminal
-        term: Trafficking
-        death: true
-        note: Section 33B provides limited sentencing exceptions
-      - label: "Cannabis mixture: less than 660 g"
-        treatment: criminal
-        term: Trafficking
-        prison_min: 5 years
-        prison: 20 years
-        caning:
-          - 5
-          - 15
-      - label: "Cannabis mixture: 660–1000 g"
-        treatment: criminal
-        term: Trafficking
-        prison_min: 20 years
-        prison: 30 years
-        life: possible
-        caning:
-          - 15
-          - 15
-      - label: "Cannabis mixture: more than 1000 g"
+      - label: "Plant material: more than 500 g"
+        also:
+          - "Resin: more than 200 g"
+          - "Mixture: more than 1,000 g"
         treatment: criminal
         term: Trafficking
         death: true

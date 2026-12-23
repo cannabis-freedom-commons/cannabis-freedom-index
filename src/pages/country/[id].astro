@@ -26,12 +26,11 @@ const alternates = alternatesOf(c); // the essentials in other languages, where 
       <a class="back" href={`${base}#rankings`}>← All countries</a>
       <span class="page-bar-links">
         {alternates && Object.entries(LANGS).map(([l, n]) => <a href={`${base}${l}/country/${c.slug}/`} hreflang={l} lang={l} title={n}>{l.toUpperCase()}</a>)}
-        <a href={`${base}country/${c.slug}/rss.xml`}>Follow by RSS</a>
-        <a href={`${base}embed/?c=${c.slug}`}>Embed the score</a>
         <a class="btn" href={`${base}compare/?c=${c.slug}`}>Compare with other countries</a>
       </span>
     </div>
     <CountryArticle c={c} />
+    <p class="page-keep">Keep up with this profile: <a href={`${base}country/${c.slug}/rss.xml`}>follow it by RSS</a> or <a href={`${base}embed/?c=${c.slug}`}>put its score on your site</a>.</p>
     <nav class="pager" aria-label="Neighbouring countries by rank">
       {prev
         ? <a href={`${base}country/${prev.slug}/`}><small>#{prev.rank} · ranked higher</small><span>{prev.flag} {prev.name}</span></a>
@@ -51,4 +50,7 @@ const alternates = alternatesOf(c); // the essentials in other languages, where 
 </Base>
 <style>
   .page-bar-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; }
+  @media (max-width: 560px) { .page-bar-links { flex: 1 0 100%; flex-wrap: nowrap; gap: 14px; } .page-bar-links .btn { margin-left: auto; padding-inline: 12px; font-size: 13px; white-space: nowrap; } }
+  .page-keep { margin: clamp(40px, 5vw, 64px) 0 0; color: var(--text-2); }
+  .page-keep a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 </style>

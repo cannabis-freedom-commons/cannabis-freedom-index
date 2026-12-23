@@ -457,6 +457,8 @@ a.chip:hover { border-color: var(--muted); color: var(--text); }
 .cmp-x:hover { color: var(--text); background: var(--surface-2); }
 .cmp-score b { font-family: var(--display); font-size: 34px; line-height: 1; }
 .cmp-score span, .cmp-val span { color: var(--muted); margin-left: 4px; font-size: 13px; }
+.cmp-score { display: flex; flex-wrap: wrap; align-items: baseline; row-gap: 4px; }
+.cmp-score span { white-space: nowrap; }
 .cmp-score, .cmp-val { margin-bottom: 8px; font-variant-numeric: tabular-nums; }
 .cmp-val b { font-size: 18px; }
 .cmp .best b { color: var(--accent); }
@@ -731,21 +733,35 @@ a.chip:hover { border-color: var(--muted); color: var(--text); }
 .pen { width: 100%; margin: 14px 0 4px; border-collapse: collapse; table-layout: fixed; font-size: 14px; line-height: 1.45; }
 .pen td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .pen thead td { padding-bottom: 6px; color: var(--muted); font-size: 12px; }
-.pen td:nth-child(1) { width: 34%; }
-.pen td:nth-child(2) { width: 30%; }
-.pen td:nth-child(3), .pen td:nth-child(4) { width: 18%; font-variant-numeric: tabular-nums; }
+.pen-amount { width: 34%; }
+.pen-what { width: 30%; }
+.pen-punish, .pen-fine { width: 18%; font-variant-numeric: tabular-nums; }
+.pen-slim .pen-amount { width: 48%; }
+.pen-slim .pen-punish, .pen-slim .pen-fine { width: 26%; }
+/* what every row has in common, said once above the table */
+.pen caption { padding: 0 0 8px; text-align: left; color: var(--muted); font-size: 12.5px; }
+.pen caption .pen-t { color: var(--text); font-size: 14px; }
+.pen-line { display: block; }
+/* a heading over the steps of one offence */
+.pen .pen-group td { padding-top: 22px; font-weight: 600; }
+.pen thead + tbody .pen-group td { padding-top: 12px; }
+.pen-group .pen-note { font-weight: 400; }
 .pen-note { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; }
-.pen-death { color: var(--t0); font-weight: 600; }
+.pen-death { color: var(--t1); font-weight: 600; } /* the darkest red is too dim for text on black */
+:root[data-theme="light"] .pen-death { color: var(--t0); }
 /* what happens: a coloured dot and the word, the dot in the colour of the matching chips */
 .pen-t { display: inline-flex; align-items: center; gap: 6px; }
 .pen-t::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--dot, var(--muted)); flex: none; }
 @media (max-width: 560px) {
-  .pen, .pen tbody, .pen tr, .pen td { display: block; width: auto !important; }
+  .pen, .pen caption, .pen tbody, .pen tr, .pen td { display: block; width: auto !important; }
   .pen thead { display: none; }
   .pen tr { padding: 8px 0; border-bottom: 1px solid var(--border); }
   .pen td { padding: 2px 0; border: 0; }
   .pen td:nth-child(n+2)::before { content: attr(data-label) ": "; color: var(--muted); }
   .pen td:nth-child(1) { font-weight: 500; }
+  .pen .pen-none { display: none; }
+  .pen .pen-group { padding-top: 18px; }
+  .pen .pen-group td, .pen thead + tbody .pen-group td { padding-top: 0; font-weight: 600; }
 }
 /* the icon beside a context section's heading (CONTEXT_ICONS) */
 .ctx-icon { width: .8em; height: .8em; margin-right: 10px; vertical-align: -1px; color: var(--muted); }
@@ -1187,7 +1203,7 @@ tbody tr:hover .cname { text-decoration: underline; text-underline-offset: 4px; 
 .answers li, .answers a { border-radius: 0; }
 
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 32px; text-align: left; font-size: 11px; padding: 36px clamp(16px, 4vw, 40px) 48px; margin-top: clamp(64px, 8vw, 104px); border-top: 1px solid var(--text); }
-.footer-nav { flex: 1 0 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; margin-bottom: 8px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+.footer-nav { flex: 1 0 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px 24px; margin-bottom: 8px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
 .footer-nav h2 { margin: 0 0 10px; font: 400 11px var(--mono); letter-spacing: .06em; color: var(--muted); }
 .footer-nav ul { list-style: none; margin: 0; padding: 0; }
 .footer .footer-nav a { display: inline-block; padding: 5px 0; font: 400 14px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; text-transform: none; text-decoration: none; }
@@ -1200,6 +1216,9 @@ tbody tr:hover .cname { text-decoration: underline; text-underline-offset: 4px; 
   .footer { gap: 24px; }
   .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
   .footer .footer-nav a { padding: 8px 0; font-size: 15px; }
+  /* the languages close the list, on one line */
+  .footer-nav > div:last-child { grid-column: 1 / -1; }
+  .footer-nav > div:last-child ul { display: flex; flex-wrap: wrap; gap: 0 22px; }
 }
 .footer-build a { font-family: var(--mono); }
 

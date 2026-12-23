@@ -9,6 +9,7 @@ export const LANGS = { es: "Español", fr: "Français", pt: "Português", de: "D
 
 const UI = {
   es: {
+    always: "en todos los casos", rank: "#{r} de {n} en el mundo",
     siteTitle: "Leyes del cannabis por país", intro: "Qué está permitido, qué puede pasar y cuáles son las penas, país por país. Cuanto más alta es la puntuación (de 0 a 100), más libertad.",
     question: "¿Es legal el cannabis?", of100: "de 100", recreational: "Uso recreativo", medical: "Uso medicinal", answers: "Respuestas rápidas",
     possession: "Penas por posesión", cultivation: "Penas por cultivo", amount: "Cantidad", happens: "Qué ocurre", punishment: "Prisión u otra pena", fine: "Multa",
@@ -18,6 +19,7 @@ const UI = {
     coverage: "Hay {n} países traducidos. El resto está en inglés.",
   },
   fr: {
+    always: "dans tous les cas", rank: "#{r} sur {n} dans le monde",
     siteTitle: "Les lois sur le cannabis par pays", intro: "Ce qui est permis, ce que vous risquez et les peines prévues, pays par pays. Plus le score (de 0 à 100) est élevé, plus la liberté est grande.",
     question: "Le cannabis est-il légal ?", of100: "sur 100", recreational: "Usage récréatif", medical: "Usage médical", answers: "Réponses rapides",
     possession: "Peines pour détention", cultivation: "Peines pour culture", amount: "Quantité", happens: "Ce qui se passe", punishment: "Prison ou autre peine", fine: "Amende",
@@ -27,6 +29,7 @@ const UI = {
     coverage: "{n} pays sont traduits. Les autres sont en anglais.",
   },
   pt: {
+    always: "em todos os casos", rank: "#{r} em {n} no mundo",
     siteTitle: "As leis da canábis por país", intro: "O que é permitido, o que pode acontecer e quais são as penas, país a país. Quanto mais alta a pontuação (de 0 a 100), maior a liberdade.",
     question: "A canábis é legal?", of100: "em 100", recreational: "Uso recreativo", medical: "Uso medicinal", answers: "Respostas rápidas",
     possession: "Penas por posse", cultivation: "Penas por cultivo", amount: "Quantidade", happens: "O que acontece", punishment: "Prisão ou outra pena", fine: "Multa",
@@ -36,6 +39,7 @@ const UI = {
     coverage: "Há {n} países traduzidos. Os restantes estão em inglês.",
   },
   de: {
+    always: "in jedem Fall", rank: "#{r} von {n} weltweit",
     siteTitle: "Cannabis-Gesetze nach Ländern", intro: "Was erlaubt ist, was passieren kann und welche Strafen gelten, Land für Land. Je höher die Punktzahl (0 bis 100), desto mehr Freiheit.",
     question: "Ist Cannabis legal?", of100: "von 100", recreational: "Freizeitkonsum", medical: "Medizinische Nutzung", answers: "Kurz beantwortet",
     possession: "Strafen für Besitz", cultivation: "Strafen für Anbau", amount: "Menge", happens: "Was passiert", punishment: "Haft oder andere Strafe", fine: "Geldstrafe",

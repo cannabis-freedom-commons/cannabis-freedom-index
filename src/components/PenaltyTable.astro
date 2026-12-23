@@ -1,22 +1,38 @@
 ---
 // A segment's penalty steps as a plain table (src/lib/penalties.js), under its text on a country's or
-// a state's page. `penalties` is { rows, currency, summary }.
-import { TREATMENT, punishmentText, punishmentExtra, formatFine } from "../lib/penalties.js";
+// a state's page. `penalties` is { rows, currency, summary }. What all steps share stands once above
+// the table or a group's heading, and columns with nothing of their own are left out (penaltyLayout).
+import { TREATMENT, penaltyLayout, punishmentText, punishmentExtra, formatFine } from "../lib/penalties.js";
 const { penalties } = Astro.props;
+const { treatment, term, notes, fines, groups } = penaltyLayout(penalties.rows);
+const columns = 2 + !treatment + fines;
 // a fine in the profile's currency: "€5,500", "$300"
 const money = (n) => formatFine(n, penalties.currency);
-const fine = (r) => (r.fine && r.fineMin ? `${money(r.fineMin)} – ${money(r.fine)}` : r.fine ? `Up to ${money(r.fine)}` : r.fineMin ? `At least ${money(r.fineMin)}` : "—");
+const fine = (r) => (r.fine && r.fineMin ? `${money(r.fineMin)} – ${money(r.fine)}` : r.fine ? `Up to ${money(r.fine)}` : r.fineMin ? `At least ${money(r.fineMin)}` : null);
+const small = (...parts) => parts.filter(Boolean).join(" · ") || null;
 ---
-<table class="pen">
-  <thead><tr><td>Amount</td><td>What happens</td><td>Punishment</td><td>Fine</td></tr></thead>
-  <tbody>
-    {penalties.rows.map((r) => (
-      <tr>
-        <td data-label="Amount">{r.amount}{r.note && <span class="pen-note">{r.note}</span>}</td>
-        <td data-label="What happens"><span class={`pen-t s-${TREATMENT[r.treatment].tone}`} title={TREATMENT[r.treatment].help}>{TREATMENT[r.treatment].label}</span>{r.term && <span class="pen-note">{r.term}</span>}</td>
-        <td data-label="Punishment" class:list={{ "pen-death": r.death }}>{punishmentText(r) ?? "—"}{punishmentExtra(r) && <span class="pen-note">{punishmentExtra(r)}</span>}</td>
-        <td data-label="Fine">{fine(r)}</td>
-      </tr>
-    ))}
-  </tbody>
+<table class:list={["pen", { "pen-slim": treatment }]}>
+  {(treatment || notes.length > 0) && (
+    <caption>
+      {treatment && <span class={`pen-t s-${TREATMENT[treatment].tone}`} title={TREATMENT[treatment].help}>{TREATMENT[treatment].label} in every case</span>}
+      {small(term, ...notes) && <span class="pen-note">{small(term, ...notes)}</span>}
+    </caption>
+  )}
+  <thead><tr><td class="pen-amount">Amount or offence</td>{!treatment && <td class="pen-what">What happens</td>}<td class="pen-punish">Punishment</td>{fines && <td class="pen-fine">Fine</td>}</tr></thead>
+  {groups.map((g) => (
+    <tbody>
+      {g.name && <tr class="pen-group"><td colspan={columns}>{g.name}{small(g.term, ...g.notes) && <span class="pen-note">{small(g.term, ...g.notes)}</span>}</td></tr>}
+      {g.rows.map(({ r, term, note }) => {
+        const punishment = punishmentText(r), extra = punishmentExtra(r), below = small(treatment && term, note);
+        return (
+          <tr>
+            <td data-label="Amount">{r.lines && r.repeat === 1 ? r.lines.map((l) => <span class="pen-line">{l}</span>) : r.amount}{below && <span class="pen-note">{below}</span>}</td>
+            {!treatment && <td data-label="What happens"><span class={`pen-t s-${TREATMENT[r.treatment].tone}`} title={TREATMENT[r.treatment].help}>{TREATMENT[r.treatment].label}</span>{term && <span class="pen-note">{term}</span>}</td>}
+            <td data-label="Punishment" class:list={{ "pen-death": r.death, "pen-none": !punishment }}>{punishment ?? "—"}{extra && <span class="pen-note">{extra}</span>}</td>
+            {fines && <td data-label="Fine" class:list={{ "pen-none": !fine(r) }}>{fine(r) ?? "—"}</td>}
+          </tr>
+        );
+      })}
+    </tbody>
+  ))}
 </table>

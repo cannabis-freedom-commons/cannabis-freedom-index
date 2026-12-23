@@ -7,7 +7,8 @@ links to the full profile.
 - **What a profile says** is translated in `translations/<country id>.yaml`: a list of
   `{ en, es, fr, pt, de }` with the English text exactly as in the profile (line breaks do not matter).
   It covers the `summary`, the country's own `answers` (labels too) and the `label` of each penalty step
-  of possession and cultivation.
+  of possession and cultivation. A step with a `group` or further amounts (`also`) is one text,
+  `group: label; also`, with the same colon and semicolons in every language.
 - **The fixed words** (questions, general answers, statuses, amounts, prison terms) are in
   `src/lib/i18n.js`. When a general answer in `src/lib/answers.js` changes, change it there as well.
 - **A changed English text loses its translation.** The page then shows the English line, marked as

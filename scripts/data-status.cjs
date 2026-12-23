@@ -50,6 +50,7 @@ if (what === "checked") {
   }
 }
 if (what === "translations") {
+  const { stepName } = require("../src/lib/penalties.js");
   // English texts of a translated country with no matching translation: new, or changed since
   // (docs/TRANSLATIONS.md). The page shows these in English until they are translated again.
   const tidy = (s) => String(s).replace(/\s+/g, " ").trim();
@@ -57,7 +58,7 @@ if (what === "translations") {
   let missing = 0;
   for (const f of files) {
     const id = f.replace(".yaml", ""), d = country[id], has = new Set(y.load(fs.readFileSync(`${dir}/${f}`, "utf8")).map((r) => r.en));
-    const now = [d.summary, ...Object.values(d.answers ?? {}).flatMap((a) => [a.label, a.text]), ...["possession", "cultivation"].flatMap((s) => (d.segments[s].penalties ?? []).map((r) => r.label))].filter(Boolean).map(tidy);
+    const now = [d.summary, ...Object.values(d.answers ?? {}).flatMap((a) => [a.label, a.text]), ...["possession", "cultivation"].flatMap((s) => (d.segments[s].penalties ?? []).map(stepName))].filter(Boolean).map(tidy);
     for (const t of new Set(now)) if (!has.has(t)) { missing++; console.log(`${id}  ${t}`); }
   }
   console.log(`${files.length} countries translated; ${missing} texts need translating again`);

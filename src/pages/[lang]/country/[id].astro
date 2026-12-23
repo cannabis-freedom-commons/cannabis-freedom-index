@@ -3,12 +3,13 @@
 // for possession and growing (docs/TRANSLATIONS.md). A text with no current translation is shown in
 // English and marked as such, for readers and for screen readers.
 import Base from "../../../layouts/Base.astro";
-import { LANGS, ui, colon, translate, placeName, dateIn, amountText, termText, caneText, fineText } from "../../../lib/i18n.js";
+import LangSwitch from "../../../components/LangSwitch.astro";
+import PenaltyTableLang from "../../../components/PenaltyTableLang.astro";
+import { LANGS, ui, colon, translate, placeName, dateIn, amountText } from "../../../lib/i18n.js";
 import { translatedPlaces, translations, alternatesOf } from "../../../lib/translations.js";
 import { tierColor, tierOf } from "../../../lib/tiers.js";
-import { REC_LABEL, MED_LABEL } from "../../../lib/countries.js";
+import { countries, REC_LABEL, MED_LABEL } from "../../../lib/countries.js";
 import { answersFor } from "../../../lib/answers.js";
-import { TREATMENT } from "../../../lib/penalties.js";
 
 export const getStaticPaths = () => Object.keys(LANGS).flatMap((lang) => translatedPlaces.map((c) => ({ params: { lang, id: c.slug }, props: { c } })));
 const { lang } = Astro.params, { c } = Astro.props;
@@ -19,58 +20,73 @@ const mark = (x) => (x.en ? "en" : undefined);
 const summary = tr(c.note);
 const answers = answersFor(c).map((a) => ({ ...a, q: tr(a.q), label: tr(a.label), text: tr(a.text) }));
 const tables = [["possession", 0], ["cultivation", 1]].map(([key, i]) => ({ key, pen: c.details.segments[i].penalties })).filter((x) => x.pen);
-const rows = (pen) => pen.rows.map((r) => ({ r, amount: amountText(lang, r, own), happens: tr(TREATMENT[r.treatment].label) }));
-const stale = summary.en || answers.some((a) => a.text.en || a.label.en) || tables.some((x) => rows(x.pen).some((r) => r.amount.en));
+const stale = summary.en || answers.some((a) => a.text.en || a.label.en) || tables.some((x) => x.pen.rows.some((r) => amountText(lang, r, own).en));
+// the other translated countries, to go on to
+const others = translatedPlaces.filter((x) => x !== c).map((x) => ({ x, name: placeName(lang, x.id, x.name) })).sort((a, b) => a.name.localeCompare(b.name, lang));
 const title = `${name}${colon(lang)} ${t.question}`;
 ---
 <Base title={title} seoTitle={title} description={`${name}${colon(lang)} ${summary.text}`} type="article" lang={lang} alternates={alternatesOf(c)} image={[`og/country/${c.slug}.png`, 1200, 630]}>
-  <main class="country-page">
-    <div class="page-bar"><a class="back" href={`${base}${lang}/`}>← {t.all}</a></div>
-    <article class="tr-page">
-      <h1>{c.flag} {title}</h1>
-      <p class="tr-score"><b style={`color:${tierColor(c.raw)}`}>{c.score}</b> {t.of100} · {tr(tierOf(c.raw).name).text}</p>
-      <div class="d-chips">
-        <span class={`chip s-${c.rec}`}>{t.recreational}{colon(lang)} {tr(REC_LABEL[c.rec]).text}</span>
-        <span class={`chip s-${c.med}`}>{t.medical}{colon(lang)} {tr(MED_LABEL[c.med]).text}</span>
+  <main class="country-page tr-page">
+    <div class="page-bar">
+      <a class="back" href={`${base}${lang}/`}>← {t.all}</a>
+      <LangSwitch lang={lang} path={`country/${c.slug}/`} />
+    </div>
+    <article class="country">
+      <div class="c-top">
+        <div class="d-head">
+          <span class="d-flag">{c.flag}</span>
+          <div><h1>{name}</h1><p class="sub">{t.question}</p></div>
+        </div>
+        <div class="d-score" style={`--c:${tierColor(c.raw)}`}>
+          <p class="d-num" aria-label={`${c.score} ${t.of100}`}><b>{c.score}</b><span>/100</span></p>
+          <div class="d-meter" aria-hidden="true"><i style={`width:${c.raw}%`}></i></div>
+          <div>
+            <div class="tier">{tr(tierOf(c.raw).name).text}</div>
+            {c.rank && <p class="sub">{t.rank.replace("{r}", c.rank).replace("{n}", countries.length)}</p>}
+          </div>
+        </div>
+        <p class="d-note" lang={mark(summary)}>{summary.text}</p>
+        <div class="d-chips">
+          <span class={`chip s-${c.rec}`}>{t.recreational}{colon(lang)} {tr(REC_LABEL[c.rec]).text}</span>
+          <span class={`chip s-${c.med}`}>{t.medical}{colon(lang)} {tr(MED_LABEL[c.med]).text}</span>
+        </div>
+        <h2 class="d-h">{t.answers}</h2>
+        <ul class="answers">
+          {answers.map((a) => <li><div class={`answer a-${a.answer}`}><span class="q">{a.q.text}</span><b lang={mark(a.label)}>{a.label.text}</b><span class="t" lang={mark(a.text)}>{a.text.text}</span></div></li>)}
+        </ul>
+        {stale && <p class="d-hint">{t.stale}</p>}
       </div>
-      <p class="lede" lang={mark(summary)}>{summary.text}</p>
-      {stale && <p class="pts">{t.stale}</p>}
-      <h2>{t.answers}</h2>
-      <dl class="tr-answers">
-        {answers.map((a) => <div><dt>{a.q.text}</dt><dd><b lang={mark(a.label)}>{a.label.text}.</b> <span lang={mark(a.text)}>{a.text.text}</span></dd></div>)}
-      </dl>
-      {tables.map(({ key, pen }) => (
-        <section>
-          <h2>{t[key]}</h2>
-          <table class="pen">
-            <thead><tr><td>{t.amount}</td><td>{t.happens}</td><td>{t.punishment}</td><td>{t.fine}</td></tr></thead>
-            <tbody>
-              {rows(pen).map(({ r, amount, happens }) => (
-                <tr>
-                  <td data-label={t.amount}><span lang={mark(amount)}>{amount.text}</span>{amount.repeat && ` (${amount.repeat})`}</td>
-                  <td data-label={t.happens}><span class={`pen-t s-${TREATMENT[r.treatment].tone}`}>{happens.text}</span></td>
-                  <td data-label={t.punishment} class:list={{ "pen-death": r.death }}>{termText(lang, r) ?? "—"}{caneText(lang, r) && <span class="pen-note">{caneText(lang, r)}</span>}</td>
-                  <td data-label={t.fine}>{fineText(lang, r, pen.currency) ?? "—"}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </section>
-      ))}
-      {tables.length > 0 && <p class="pts">{t.notes}</p>}
-      <p><a class="btn btn-primary" href={`${base}country/${c.slug}/`} hreflang="en">{t.full}</a></p>
-      <p class="pts">{t.updated} <time datetime={c.details.reviewed}>{dateIn(lang, c.details.reviewed)}</time>. {t.ai}</p>
-      <p>{t.other}{colon(lang)} <a href={`${base}country/${c.slug}/`} hreflang="en">{t.english}</a>{Object.entries(LANGS).filter(([l]) => l !== lang).map(([l, n]) => <Fragment> · <a href={`${base}${l}/country/${c.slug}/`} hreflang={l} lang={l}>{n}</a></Fragment>)}</p>
+      {tables.length > 0 && (
+        <div class="tr-tables">
+          {tables.map(({ key, pen }) => <section><h2 class="d-h">{t[key]}</h2><PenaltyTableLang penalties={pen} lang={lang} own={own} /></section>)}
+        </div>
+      )}
+      <aside class="tr-more">
+        <div>
+          {tables.length > 0 && <p>{t.notes}</p>}
+          <p class="tr-fine">{t.updated} <time datetime={c.details.reviewed}>{dateIn(lang, c.details.reviewed)}</time>. {t.ai}</p>
+        </div>
+        <a class="btn btn-primary" href={`${base}country/${c.slug}/`} hreflang="en">{t.full} →</a>
+      </aside>
+      <h2 class="d-h">{t.all}</h2>
+      <ul class="tr-others">
+        {others.map(({ x, name }) => <li><a href={`${base}${lang}/country/${x.slug}/`}><span aria-hidden="true">{x.flag}</span> {name} <b style={`--c:${tierColor(x.raw)}`}>{x.score}</b></a></li>)}
+      </ul>
     </article>
   </main>
 </Base>
 <style>
-  .tr-page { max-width: 860px; }
-  .tr-page h2 { margin: 28px 0 10px; }
-  .tr-score { font-size: 18px; margin: 4px 0 12px; }
-  .tr-score b { font-size: 34px; }
-  .tr-page .lede { margin: 16px 0; }
-  .tr-answers { display: grid; gap: 12px; margin: 0; }
-  .tr-answers dt { color: var(--muted); font-size: 14px; }
-  .tr-answers dd { margin: 2px 0 0; }
+  .tr-page .answer:hover b { text-decoration: none; }
+  .tr-tables { display: grid; gap: 0 clamp(40px, 6vw, 96px); align-items: start; }
+  @media (min-width: 1000px) { .tr-tables:has(section + section) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .tr-more { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: clamp(40px, 5vw, 64px); padding: 20px 24px; border: 1px solid var(--border); border-radius: var(--r); background: var(--surface); }
+  .tr-more > div { flex: 1 1 360px; max-width: 72ch; }
+  .tr-more p { margin: 0; }
+  .tr-more p + p { margin-top: 6px; }
+  .tr-fine { color: var(--muted); font-size: 13.5px; }
+  .tr-others { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 0 32px; margin: 0; padding: 0; list-style: none; }
+  @media (max-width: 560px) { .tr-others { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; } }
+  .tr-others a { display: flex; gap: 10px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--border); color: inherit; }
+  .tr-others a:hover { border-bottom-color: var(--text); }
+  .tr-others b { margin-left: auto; padding-bottom: 1px; border-bottom: 2px solid var(--c); font: 500 13px var(--mono); }
 </style>

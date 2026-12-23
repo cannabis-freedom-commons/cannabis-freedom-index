@@ -63,39 +63,27 @@ segments:
       - act2018
       - regs2026
     penalties:
-      - label: Fewer than five plants
+      - label: Growing fewer than five plants
+        also:
+          - Harvesting up to 50 g
         treatment: criminal
-        term: Cultivation
+        term: Cultivation or harvesting
         prison_min: 1 year
         prison: 3 years
         note: Misdemeanour
-      - label: Five to fewer than ten plants
+      - label: Growing five to fewer than ten plants
+        also:
+          - Harvesting over 50 g to 100 g
         treatment: criminal
-        term: Cultivation
+        term: Cultivation or harvesting
         prison_min: 3 years
         prison: 5 years
         note: Fourth-degree felony
-      - label: Ten or more plants
+      - label: Growing ten or more plants
+        also:
+          - Harvesting over 100 g
         treatment: criminal
-        term: Cultivation
-        prison_min: 5 years
-        prison: 9 years
-        note: Third-degree felony
-      - label: Harvest up to 50 g
-        treatment: criminal
-        term: Harvesting
-        prison_min: 1 year
-        prison: 3 years
-        note: Misdemeanour
-      - label: Harvest over 50 g to 100 g
-        treatment: criminal
-        term: Harvesting
-        prison_min: 3 years
-        prison: 5 years
-        note: Fourth-degree felony
-      - label: Harvest over 100 g
-        treatment: criminal
-        term: Harvesting
+        term: Cultivation or harvesting
         prison_min: 5 years
         prison: 9 years
         note: Third-degree felony
