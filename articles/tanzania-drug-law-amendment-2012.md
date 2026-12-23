@@ -16,6 +16,6 @@ premises to be used, or held preparation equipment, faced life imprisonment.[@1]
 
 One tier survived for the smallest cases: the small-quantity personal-use tier in section
 17 remained, with a 200,000-shilling fine or seven years for cannabis.[@1] The life terms
-set in 2012 still anchor the mainland ladder — thirty years for trafficking up to 100 kg,
-life above it — with courts since testing the law's edges, as in the 2022 appeal that
+set in 2012 still anchor the mainland ladder — thirty years for trafficking up to 100 kg
+([from 50 g since October 2026](/history/tanzania-trafficking-tiers-2026/)), life above it — with courts since testing the law's edges, as in the 2022 appeal that
 threw out a thirty-year possession sentence over a broken chain of custody.

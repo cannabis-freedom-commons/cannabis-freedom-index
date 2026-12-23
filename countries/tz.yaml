@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 834
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: "2026-12-23"
 summary: >-
   Mainland Tanzania provides at least thirty years for unlawful cannabis cultivation. A separate
   small-personal-use tier allows a fine, prison or both; trafficking penalties can reach life
@@ -21,12 +21,15 @@ segments:
   possession:
     text: >-
       The Act provides a separate penalty tier for small quantities proved to be for personal
-      consumption, with the burden on the holder.[@act2023] For the residual drug group, it
-      allows a fine of at least 500,000 shillings, a three-year prison term, or both.[@act2023]
-      A 2022 appeal concerned a thirty-year cannabis-possession sentence, which was reversed
-      because the evidence's chain of custody was not established.[@agn2022]
+      consumption, with the burden on the holder.[@act2023] Regulations set a small quantity at no
+      more than [50 g of cannabis or 5 g of resin or
+      oil](/history/tanzania-small-quantity-regulations-2016/).[@reg2016] For the residual drug
+      group, the Act allows a fine of at least 500,000 shillings, a three-year prison term, or
+      both.[@act2023] A 2022 appeal concerned a thirty-year cannabis-possession sentence, which was
+      reversed because the evidence's chain of custody was not established.[@agn2022]
     sources:
       - act2023
+      - reg2016
       - agn2022
     currency: TZS
     penalties:
@@ -64,19 +67,34 @@ segments:
       - act2023
   sharing:
     text: >-
-      Trafficking is defined to include giving, supplying, storing, possessing and distributing
-      controlled drugs.[@act2023] The revised Act sets at least thirty years for trafficking not
-      more than 100 kg of cannabis, with larger amounts in the life-imprisonment tier.[@act2023]
-      These trafficking quantities are separate from the small-personal-use tier.[@act2023]
+      Trafficking covers giving, supplying, storing, possessing and distributing controlled drugs,
+      so it needs no sale.[@act2023] Since [2 October
+      2026](/history/tanzania-trafficking-tiers-2026/), at least thirty years in prison applies from
+      50 g of cannabis in solid form, or for resin or oil up to 5 g or 5 ml.[@act2026,registry2026]
+      More than 100 kg in solid form, or more than 200 ml in liquid form, brings life
+      imprisonment.[@act2023,act2026] The amended list gives no separate tier for larger amounts of
+      resin or oil.[@act2026] Small amounts proved to be for personal use have [their own lower
+      penalties](/history/tanzania-small-quantity-regulations-2016/).[@act2023,reg2016]
     sources:
       - act2023
+      - act2026
+      - registry2026
+      - reg2016
     currency: TZS
     penalties:
-      - label: Trafficking not more than 100 kg of cannabis
+      - label: Trafficking from 50 g up to 100 kg of solid cannabis
         treatment: criminal
         term: Trafficking
         prison_min: 30 years
-        note: At least thirty years; larger amounts fall in the life-imprisonment tier
+      - label: Trafficking resin or oil, up to 5 g solid or 5 ml liquid
+        treatment: criminal
+        term: Trafficking
+        prison_min: 30 years
+        note: The amended list gives no separate tier for larger amounts of resin or oil
+      - label: Trafficking more than 100 kg solid or 200 ml liquid cannabis
+        treatment: criminal
+        term: Trafficking
+        life: mandatory
   consumption:
     text: >-
       The Act's small-quantity and consumption rule allows a fine of at least 500,000 shillings,
@@ -153,11 +171,13 @@ context:
     clones: illegal
     clones_trade: banned
     text: >-
-      On Mainland Tanzania, the amendment effective 2 October 2026 brings seeds, mature stalk and
-      fibre into the cannabis definition. It also removes the drug-production-purpose limitation
-      from the offence of possessing or supplying prohibited-plant seeds. Unauthorised seed
-      possession and supply therefore fall under section 11, whose existing minimum sentence is
-      thirty years. Cultivation remains prohibited. Zanzibar has a separate legal framework.
+      On Mainland Tanzania, the amendment effective [2 October
+      2026](/history/tanzania-seed-possession-law-2026/) brings seeds, mature stalk and fibre into
+      the cannabis definition.[@act2026,registry2026] It also removes the drug-production-purpose
+      limitation from the offence of possessing or supplying prohibited-plant seeds.[@act2026]
+      Unauthorised seed possession and supply therefore fall under section 11, whose existing
+      minimum sentence is thirty years.[@act2023,act2026] Cultivation remains prohibited.[@act2023]
+      Zanzibar has a separate legal framework.[@act2023]
     sources:
       - act2026
       - act2023
@@ -173,11 +193,14 @@ context:
   visitors:
     status: none
     text: >-
-      Mainland law provides no recreational retail permission for visitors.[@act2023] Cannabis
-      possession and supply fall within the drug-control offences, and the separate personal-use
-      tier requires proof of personal consumption rather than sale or distribution.[@act2023]
+      Mainland law provides no recreational retail permission for visitors.[@act2023] Trafficking
+      includes possessing, storing or giving, and since October 2026 the thirty-year minimum covers
+      even small amounts of resin or oil.[@act2023,act2026] More than 200 ml of cannabis in liquid
+      form can bring life imprisonment.[@act2026] The separate personal-use tier requires the holder
+      to prove personal consumption rather than sale or distribution.[@act2023]
     sources:
       - act2023
+      - act2026
   black_market:
     text: >-
       Figures reported by the government to the UN drugs office record 2,303,200 kg of herbal
@@ -241,7 +264,7 @@ sources:
   act2026:
     title: Tanzania — Written Laws (Miscellaneous Amendments) Act 6 of 2026
     url: https://oagmis.oag.go.tz/portal/acts/341/download
-    locator: Part VIII, sections 41–52, especially 42–43; Gazette 2 October 2026; assent dated 19 September 2026; read with Cap. 95 section 11.
+    locator: Part VIII, sections 41–52, especially 42–43 (seeds) and 45–46 (trafficking amounts, amending Cap. 95 sections 15(3) and 16(2)); Gazette 2 October 2026; assent dated 19 September 2026; read with Cap. 95 section 11.
   traffic2023:
     title: >-
       Tanzania Office of the Attorney General / Solicitor General — Road Traffic Act, Chapter

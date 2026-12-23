@@ -718,6 +718,38 @@
       url: https://www.voltareport.com/news/regulation/eu-whole-hemp-plant-council-position-africa
       locator: Council document 14647/26, partial mandate of 19 October 2026
 
+- id: tanzania-trafficking-tiers-2026
+  date: "2026-10-02"
+  category: other
+  tags: [thresholds, trafficking, sentencing]
+  country: tz
+  title: Tanzania sets new weights and volumes for cannabis trafficking sentences
+  description: >-
+    Mainland Tanzania now punishes trafficking of 50 g or more of cannabis with at least thirty years
+    in prison, and of resin or oil up to 5 g or 5 ml with the same minimum.[@1] More than 200 ml in
+    liquid form brings life imprisonment, a penalty that already applied above 100 kg.[@1,2] Before
+    the change, the thirty-year tier covered any amount up to 100 kg and gave no figures for
+    liquids.[@2] The 50 g floor matches the most a person may hold and still argue
+    [personal use](/history/tanzania-small-quantity-regulations-2016/).[@3]
+  unscored: >-
+    Trafficking still brings at least thirty years or life, so the supply score stays at the floor.
+  checked: true
+  related:
+    - tanzania-trafficking-threshold-expanded-2021
+    - tanzania-small-quantity-regulations-2016
+    - tanzania-seed-possession-law-2026
+  sources:
+    - title: Tanzania — Written Laws (Miscellaneous Amendments) Act 6 of 2026
+      url: https://oagmis.oag.go.tz/portal/acts/341/download
+      locator: Part VIII, sections 45–46, pp. 29–30; in force 2 October 2026
+    - title: Drug Control and Enforcement Act, Cap. 95, revised edition 2023
+      url: https://elibrary.osg.go.tz/server/api/core/bitstreams/1438371a-253b-4360-8c28-a9abed3572d0/content
+      locator: Sections 15–16
+    - title: Drug Control and Enforcement (General) Regulations, 2016, G.N. 173
+      url: >-
+        https://www.parliament.go.tz/uploads/documents/sw-1738844545-1476204842-GN%20173-DRUGS%20CONTROL%20AND%20ENFORCEMENT%20%28GENERAL%29%20REGULATIONS%2C%202016.pdf
+      locator: Regulation 3
+
 - id: lesotho-cannabis-licence-fees-inquiry-2026
   date: "2026-10"
   category: debate
