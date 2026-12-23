@@ -1,0 +1,48 @@
+name: Weekly law watch
+
+# Every Monday: collect headlines about cannabis law (scripts/law-watch.mjs) and open one issue with
+# them, to be worked through by hand (docs/LAW-WATCH.md). It changes no data and no code.
+on:
+  schedule:
+    - cron: "40 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: How many days back to look
+        default: "7"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: law-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DAYS: ${{ inputs.days || '7' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      # the last four lists, open or closed, so that a story is reported once
+      - run: |
+          gh label create law-watch --color 1a7f37 --description "Headlines that may mean a law changed" 2>/dev/null || true
+          gh issue list --label law-watch --state all --limit 4 --json body --jq '.[].body' > seen.md
+      - run: node scripts/law-watch.mjs --days "$DAYS" --seen seen.md --out list.md
+      # a week with nothing new opens no issue
+      - run: |
+          if [ -s list.md ]; then
+            gh issue create --title "Law watch: week to $(date -u +%F)" --label law-watch --body-file list.md
+          else
+            echo "Nothing new this week."
+          fi
