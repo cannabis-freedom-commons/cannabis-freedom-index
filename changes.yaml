@@ -13044,6 +13044,36 @@
     - title: Associated Press of Pakistan — Senate passes Cannabis Control & Regulatory Authority Bill, 2024
       url: https://www.app.com.pk/national/senate-passes-cannabis-control-regulatory-authority-bill-2024/
 
+- id: nicaragua-plant-count-penalties-2024
+  date: "2024-09-06"
+  category: tightening
+  country: ni
+  title: Nicaragua sets prison terms for having even one cannabis plant
+  description: >-
+    Since 6 September 2024, having one to five plants with psychoactive substances brings six months
+    to three years in prison, the same as 5 to 20 g of marijuana.[@1] More than five plants brings
+    three to eight years.[@1] Until then the possession rule counted only grams.[@2] The change was
+    part of a wider reform of the Penal Code, proposed by President Daniel Ortega, that also lets
+    courts try people for acts against the state committed abroad.[@1,3] Rights groups and opponents
+    said the package would be used to pursue critics in exile.[@4]
+  unscored: >-
+    Adds a plant count to an existing possession crime with the same prison terms; growing was
+    already scored as a crime.
+  checked: true
+  sources:
+    - type: law
+      title: Nicaragua National Assembly — Law 1216 of 4 September 2024 reforming the Penal Code
+      url: http://legislacion.asamblea.gob.ni/Normaweb.nsf/9e314815a08d4a6206257265005d21f9/e435009f20b23d5106258b900078a9b4
+      locator: Articles 16 and 358 as amended; La Gaceta 166 of 6 September 2024, in force on publication
+    - type: law
+      title: Nicaragua National Assembly — Penal Code, Law 641, consolidated text (La Gaceta 32, 20 February 2024)
+      url: http://legislacion.asamblea.gob.ni/__062569d000710dd9.nsf/09cf45d6fc893868062572650059911e/c666a96aa982330c0625736100623636
+      locator: Article 358 before the reform
+    - title: EFE in El Espectador — Nicaragua podrá juzgar a quienes desde el exterior actúen contra el Gobierno (3 September 2024)
+      url: https://www.elespectador.com/mundo/america/nicaragua-podra-juzgar-a-quienes-desde-el-exterior-actuen-contra-el-gobierno-de-daniel-ortega-noticias-de-hoy/
+    - title: AFP in La Nación — Reformas legales en Nicaragua, ¿una estrategia para intensificar la represión? (5 October 2024)
+      url: https://www.nacion.com/el-mundo/reformas-legales-en-nicaragua-una-estrategia-para/ERXOOAMGUZALZA5X3QTEFQ3CZQ/story/
+
 - id: bahamas-cannabis-authority-commencement-2024
   date: "2024-09-02"
   category: other
