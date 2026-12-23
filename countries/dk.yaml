@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 208
 recreational: illegal
 medical: legal
-updated: "2026-12-23"
+updated: '2026-12-23'
 summary: >-
   Possession is punished with fines. The medical cannabis programme became permanent in 2026, and
   Denmark hosts licensed producers. Christiania's open market was shut down in 2024.
@@ -241,10 +241,9 @@ context:
       - mmm
   arrests:
     text: >-
-      Police came into formal contact with 13,488 people for drug use or possession offences in
-      Denmark in 2024, and 176 people for trafficking.[@unodc_crimes26] The reported
-      use-and-possession count was 13,455 people. The figures cover all drugs, not cannabis
-      alone.[@unodc_crimes26]
+      Police came into formal contact with 13,455 people for drug use or possession in Denmark in
+      2024, and 176 people for trafficking.[@unodc_crimes26] The figures cover all drugs, not
+      cannabis alone.[@unodc_crimes26]
     sources:
       - unodc_crimes26
 sources:

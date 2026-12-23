@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 562
 recreational: illegal
 medical: none
-updated: 2026-10-21
+updated: '2026-12-23'
 summary: >-
   Cannabis is a high-risk drug under the 1999 ordinance. Small personal possession and growing
   have shorter prison ranges, a fine, or both; a fine alone is expressly possible.
@@ -174,9 +174,10 @@ context:
       - incb07
   arrests:
     text: >-
-      UNODC records 4,172 drug offences in Niger in 2024, all of them reported in the trafficking
-      category, with no separate use-and-possession split.[@unodc_crimes26] The figures cover all
-      drugs, not cannabis alone.[@unodc_crimes26]
+      Niger reported 4,172 drug offences to the UN for 2024, all of them for use or
+      possession.[@unodc_crimes26] It also reported 7,788 people brought into contact with the
+      police over drugs, without saying for which offences.[@unodc_crimes26] The figures cover all
+      drugs.[@unodc_crimes26]
     sources:
       - unodc_crimes26
 sources:

@@ -1,7 +1,7 @@
 name: Nebraska
 recreational: decriminalised
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   A first offence with up to 1 oz is a $300 infraction. Voters approved medical cannabis in 2024;
   growers still need licensed manufacturers and dispensaries to reach patients.
@@ -78,11 +78,11 @@ context:
     text: >-
       Voters approved medical cannabis in November 2024.[@2] In October, [growers faced
       delays](/history/us-nebraska-medical-supply-chain-delay-2026/) because manufacturers and
-      dispensaries still lacked licences.[@2] The attorney general [cleared proposed
-      fees](/history/nebraska-medical-fees-review-2026/) on 14 December, sending the rules to the
-      governor for approval.[@4] The commission expected to reopen applications for manufacturers in
+      dispensaries still lacked licences.[@2] The governor signed [rules that add licence
+      fees](/history/nebraska-medical-fees-review-2026/) in December, a week after the attorney
+      general cleared them.[@4,5] The commission expected to reopen applications for manufacturers in
       early 2027.[@4]
-    sources: [2, 4]
+    sources: [2, 4, 5]
 sources:
   - title: Nebraska Medical Cannabis Commission — Rules and Regulations, anticipated implementation timeline
     url: https://mcc.nebraska.gov/rules-regulations
@@ -92,6 +92,8 @@ sources:
     url: https://norml.org/laws/nebraska-penalties-2/
   - title: "Nebraska AG signs off on amendments to medical cannabis regulations • Nebraska Examiner"
     url: https://nebraskaexaminer.com/2026/12/14/nebraska-ag-signs-off-on-amendments-to-medical-cannabis-regulations/
+  - title: WOWT — Gov. Pillen signs amended medical cannabis regulations in Nebraska, 21 December 2026
+    url: https://www.wowt.com/2026/12/21/gov-pillen-signs-amended-medical-cannabis-regulations-nebraska/
 use:
   note: Includes vaping; a model-based estimate.
   share: 16.9

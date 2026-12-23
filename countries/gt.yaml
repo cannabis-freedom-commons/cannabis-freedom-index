@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 320
 recreational: illegal
 medical: none
-updated: "2026-10-22"
+updated: '2026-12-23'
 summary: >-
   Acquiring or possessing cannabis for personal consumption carries four months to two years in
   prison plus a fine. A reasonable amount for immediate use and the circumstances determine personal
@@ -226,10 +226,9 @@ context:
       - tni
   arrests:
     text: >-
-      Police came into formal contact with 1,157 people for drug use or possession offences in
-      Guatemala in 2024, and 367 people for trafficking.[@unodc_crimes26] The reported
-      use-and-possession count was 1,151 people. The figures cover all drugs, not cannabis
-      alone.[@unodc_crimes26]
+      Police came into formal contact with 1,151 people for drug use or possession in Guatemala in
+      2024, and 356 people for trafficking.[@unodc_crimes26] The figures cover all drugs, not
+      cannabis alone.[@unodc_crimes26]
     sources:
       - unodc_crimes26
 sources:

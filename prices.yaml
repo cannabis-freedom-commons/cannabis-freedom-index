@@ -1978,7 +1978,11 @@
   currency: USD
   price: 43
   usd: 43.0
-  note: UNODC typical retail price for cannabis herb per gram, as submitted by Uzbekistan.
+  comparison: false
+  note: >-
+    UNODC typical retail price for cannabis herb per gram, as submitted by Uzbekistan. For 2022 and
+    2023 it submitted only ranges, US$3,000–7,000 per kilogram or US$3–7 per gram, so this value is
+    left out of country price comparisons.
   source:
     title: "UNODC — World Drug Report 2026, Annex 8.1: prices and purities of drugs"
     url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/8.1_Prices_and_purities_of_drugs.xlsx

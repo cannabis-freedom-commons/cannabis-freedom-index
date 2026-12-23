@@ -80,10 +80,10 @@
   subunit: ny
   title: New York blocks illicit cannabis entering its licensed supply chain
   description: >-
-    Governor Hochul signed a law prohibiting cannabis inversion — introducing illicit cannabis
-    into the licensed supply chain — and giving regulators added enforcement tools against
-    licensees who break the rules.[@1] Licensed growers and shops keep the whole supply chain to
-    themselves, while out-of-state and unlicensed product is kept out of legal stores.
+    New York banned “inversion”, the practice of slipping illicit cannabis into the licensed
+    supply chain.[@1] The bill's sponsors blamed illegal products from other states for putting
+    customers at risk and undercutting shops and growers that follow the rules.[@1] Regulators
+    gained new tools against licensees who take part.[@1]
   unscored: Licensed-market integrity rules; adult possession and home growing in New York are unchanged.
   checked: true
   sources:
@@ -145,12 +145,11 @@
   country: sa
   title: Saudi Arabia executes thirteen more Ethiopians in hashish cases
   description: >-
-    Saudi Arabia executed thirteen Ethiopian nationals in the Asir region in four batches
-    between October and December 2026 — three on 7 October, five on 5 November, two on 11
-    November and three on 12 December — after convicting them of smuggling hashish, and in one
-    case amphetamine tablets as well.[@1,2,3,4] The executions continued the pattern reported in
-    July, when ten Ethiopians were put to death in hashish cases.[@1] Each batch followed a
-    final court verdict and a royal order enforcing the discretionary death sentence.[@4]
+    Thirteen Ethiopians were put to death in the Asir region for smuggling hashish: three on 7
+    October, five on 5 November, two on 11 November and three on 12 December.[@1,2,3,4] The two
+    executed on 11 November had also been convicted over amphetamine tablets.[@3] [Ten other
+    Ethiopians](/history/saudi-arabia-ethiopian-hashish-executions-2026/) had been executed in
+    hashish cases in June and July.[@5]
   unscored: Executions under the existing discretionary death penalty for smuggling; the penalty scale is unchanged.
   checked: true
   related:
@@ -164,6 +163,8 @@
       url: https://news-ajel.com/en/saudi/two-offenders-executed-as-discretionary-punishment-for-smuggling-drugs-into-the-kingdom
     - title: Ksawats — Ta'zir death sentence carried out against three hashish smugglers in Asir, 12 December 2026
       url: https://en.ksawats.com/336736
+    - title: Human Rights Watch — Saudi Arabia, new executions of Ethiopian migrants, 28 July 2026
+      url: https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants
 
 - id: massachusetts-hemp-market-report-2026
   date: "2026-12-12"
@@ -272,31 +273,35 @@
   subunit: ky
   title: Kentucky tells hemp businesses how state permits apply after the federal change
   description: >-
-    Kentucky told permit holders they could continue hemp business within the state if they complied
-    with state laws and permit conditions.[@1,2] The governor’s order directed agencies to explain
-    the difference between Kentucky’s licensing rules and federal restrictions on interstate sales
-    and shipments.[@1] The resulting guidance warned that federal violations involving interstate
-    sales could also jeopardise state permits.[@2]
+    Hemp businesses in Kentucky may keep growing, making and selling their products as long as
+    nothing crosses state lines, Governor Andy Beshear ordered on the day [the federal THC
+    limit](/history/us-hemp-ban-takes-effect-2026/) took effect.[@1,3] State agencies warned the
+    same day that breaking federal law could cost a business its Kentucky permit, and that
+    banking services could suffer.[@2,3]
   checked: true
   sources:
     - title: Governor of Kentucky — Executive Order 2026-818, 11 December 2026
       url: https://governor.ky.gov/attachments/2026_12_11_Executive_Order_2026_818%20Re-Hemp.pdf
     - title: Kentucky Cabinet for Health and Family Services — Hemp permit holder guidance, 11 December 2026
       url: https://governor.ky.gov/attachments/Hemp_Permit_Holder_Guidance_12.11.2026.pdf
+    - title: Marijuana Moment — Kentucky governor signs executive order to keep hemp industry operating within state
+      url: https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/
 
 - id: smoke-scene-hemp-tro-denied-2026
   date: "2026-12-10"
   category: hemp
   tags: [court, hemp]
   country: us
-  title: United States judge refuses to block the new hemp cap
+  title: US judge refuses to block the new hemp limit
   description: >-
-    A federal judge in Texas refused a temporary restraining order against the new hemp
-    definition, so the limit of 0.4 mg of total THC per finished product took effect on 11
-    December 2026 as planned.[@1,2] The businesses behind the case asked again for
-    reconsideration on 17 December and their request for a longer injunction is still pending,
-    so the cap applies while the case continues.[@1]
-  unscored: The court kept the December hemp stages in force; the underlying federal cap is already in the timeline.
+    Hemp products with more than 0.4 mg of total THC per container lost their legal status on 11
+    December 2026 after a federal judge in Texas refused an emergency order the day
+    before.[@1,2] The businesses had sued only two days before [the limit took
+    effect](/history/us-hemp-ban-takes-effect-2026/), calling it unconstitutional.[@2] They
+    asked the judge on 17 December to reconsider, and a request for a longer injunction is still
+    pending.[@1]
+  unscored: >-
+    The court left the December hemp limit in force; the limit itself has its own entry.
   checked: true
   related:
     - us-hemp-ban-takes-effect-2026
@@ -336,13 +341,15 @@
   country: ir
   title: Iran hangs a man over selling 70 kg of hashish
   description: >-
-    Iran hanged Amin Bisivand, 63, at Dezful prison on 6 December 2026 after a death sentence
-    for selling and distributing 70 kilograms of hashish, an offence from an arrest about nine
-    years earlier.[@1] A man executed the same morning at Mashhad prison had been convicted over
-    crystal methamphetamine and is not part of this case.[@1] No state source announced the
-    execution.[@1]
+    Amin Bisivand, 63, was hanged at Dezful prison on 6 December 2026 for selling and
+    distributing 70 kilograms of hashish.[@1] He had been arrested about nine years earlier.[@1]
+    The authorities did not announce the execution; a prisoners' rights group reported it.[@1]
+    It came less than three weeks after [another hashish execution in Bandar
+    Abbas](/history/iran-bandar-abbas-hashish-execution-2026/).
   unscored: An execution under the existing death penalty for drug dealing; the penalty scale is unchanged.
   checked: true
+  related:
+    - iran-bandar-abbas-hashish-execution-2026
   sources:
     - title: Breathing in Confinement — Execution of Amin Bisivand and Mehdi Neyestani in Dezful and Mashhad prisons, 18 December 2026
       url: https://bciran.org/en/execution-of-amin-bisivand-and-mehdi-neyestani-in-dezful-and-mashhad-prisons/
@@ -413,9 +420,11 @@
   country: na
   title: Namibian advocates ask to see a draft drug law before public comment
   description: >-
-    Advocates said the public had been invited to comment on a draft drug bill but the proposed text
-    had yet to be circulated.[@1] Cannabis campaigner Jeremy Acton called for the draft to be
-    released so people could participate in the consultation.[@1]
+    Namibians had 60 days to comment on a new drug bill that nobody outside government could
+    find.[@1] Campaigners fear it will class cannabis with hard drugs and that the comment
+    period will lapse before the text appears.[@1] The bill follows a court defeat for activists
+    who had [challenged the cannabis
+    ban](/history/namibia-high-court-dismisses-challenge-2026/).[@1]
   checked: true
   sources:
     - title: Cannabiz Africa — Namibia’s draft drugs bill missing from public consultation, 1 December 2026
@@ -428,14 +437,15 @@
   country: vn
   title: Vietnam commutes thousands of death sentences to life imprisonment
   description: >-
-    Vietnam's Supreme People's Court announced that death sentences imposed on thousands of
-    people had been commuted to life imprisonment under the state's humanitarian policy.[@1]
-    Courts reviewed prisoners aged 75 or over, people on death row for more than fifteen years,
-    and people sentenced for offences that stop being capital crimes under the revised code
-    taking effect on 1 March 2027.[@1] Illegal drug production still carries death, so the
-    commutations soften sentences already imposed rather than ending capital punishment for
-    drugs.[@1]
-  unscored: Commutations soften sentences already imposed; the revised code's penalty scale, including death for production, is unchanged.
+    Thousands of people on death row in Vietnam had their sentences changed to life in prison,
+    most of them for drug crimes.[@1] The review covered people convicted over less than 3 kg of
+    narcotics, those who were not ringleaders, prisoners aged 75 or over and those held for more
+    than fifteen years.[@1] Ten days earlier parliament had approved a penal code that [ends the
+    death penalty for selling drugs](/history/vietnam-drug-sales-death-penalty-2026/) and keeps
+    it for producing them.[@1]
+  unscored: >-
+    The commutations change sentences already imposed. The new code's end to death sentences for
+    selling drugs has its own entry.
   checked: true
   related:
     - vietnam-drug-sales-death-penalty-2026
@@ -493,13 +503,15 @@
   country: ir
   title: Iran hangs a man over selling 75 kg of hashish
   description: >-
-    Iran executed Peyman Sedaghat, about 52, at Bandar Abbas prison on 19 November 2026 after
-    the Revolutionary Court sentenced him to death for selling and distributing 75 kilograms of
-    hashish following his arrest in 2021.[@1] The second prisoner executed that day had been
-    sentenced for murder and armed robbery, not drugs.[@1] Prison authorities had not officially
-    announced either execution when it was reported.[@1]
+    Peyman Sedaghat, a father of two aged about 52, was executed at Bandar Abbas prison on 19
+    November 2026 for selling and distributing 75 kilograms of hashish.[@1] He was arrested in
+    2021 and sentenced by a Revolutionary Court.[@1] The authorities had not announced the
+    execution when the rights group HRANA reported it; HRANA counted at least 2,003 executions
+    for all offences in the year to 8 October.[@1]
   unscored: An execution under the existing death penalty for drug dealing; the penalty scale is unchanged.
   checked: true
+  related:
+    - iran-dezful-bisivand-hashish-execution-2026
   sources:
     - title: Hrana — Two prisoners executed in Bandar Abbas prison, 20 November 2026
       url: https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/
@@ -530,12 +542,11 @@
   country: eg
   title: Egypt court sentences three gang members to death over hashish dealing
   description: >-
-    A Giza criminal court sentenced two contractors and a maritime worker to death by hanging
-    for forming a gang that brought hashish and hydro cannabis between Dokki in Giza and
-    Hurghada on the Red Sea.[@1] Searches found 1,154 hashish slabs in one car and 1,054 large
-    pieces in another, plus fifty sacks of hydro cannabis, a shotgun and live rounds used to
-    protect the trade.[@1] The verdict followed the opinion of the Grand Mufti, as Egyptian
-    death sentences must.[@1]
+    Two contractors and a maritime worker were sentenced to hang for running a gang that moved
+    hashish and “hydro” cannabis between Dokki in Giza and Hurghada on the Red Sea.[@1] Police
+    found 1,154 slabs of hashish and a shotgun in one car, and 1,054 large pieces and fifty
+    sacks of hydro in another.[@1] The Giza court ruled unanimously after receiving the Grand
+    Mufti's opinion.[@1]
   unscored: Death sentences under the existing narcotics law; no penalty change.
   checked: true
   related:
@@ -590,11 +601,10 @@
   country: vu
   title: Vanuatu creates a coordinator post for hemp and medical cannabis
   description: >-
-    Vanuatu's parliament passed an amendment to its industrial hemp and medical cannabis law at
-    the close of its 2026 session, adding the post of Coordinator to administer the sector.[@1]
-    Members questioned how the appointee would be chosen and whether a local expert with
-    cultivation knowledge could be found, since the country has yet to farm the plant
-    commercially.[@1] Assent and the start date still had to follow.[@1]
+    Vanuatu's parliament added a coordinator to run its hemp and medical cannabis sector, one of
+    only four bills passed before it closed for the year.[@1] Members asked how the person would
+    be chosen and whether a local candidate would know enough about growing, since the country
+    has yet to farm the plant.[@1]
   unscored: An administrative post under the existing hemp and medical cannabis law; cultivation rules unchanged.
   checked: true
   sources:
@@ -648,10 +658,11 @@
   country: eg
   title: Egypt court sentences three people to death over hashish dealing
   description: >-
-    A criminal court in Sohag sentenced three people to death by hanging for possessing hashish
-    with intent to traffic, in a case from Maragha in Sohag governorate.[@1] The sentences were
-    passed on 4 November 2026, with confiscation of the seized items and court costs imposed as
-    well.[@1] Egypt's death-penalty record for cannabis had no comparable entry since 1994.[@1]
+    Three men aged 25 to 41 were sentenced to hang for possessing hashish with intent to sell it
+    in Maragha, in Upper Egypt's Sohag governorate.[@1] Prosecutors had charged them in November
+    2025; the court also ordered the seized items confiscated.[@1] Two weeks later a court in
+    Giza passed [three more death sentences](/history/egypt-dokki-hashish-death-sentences-2026/)
+    in another hashish case.
   unscored: Death sentences under the existing narcotics law; no penalty change.
   checked: true
   related:
@@ -789,10 +800,12 @@
   tags: [taxes]
   title: Lesotho MPs investigate missing cannabis licence revenue
   description: >-
-    A parliamentary committee said no cannabis licence revenue had appeared in the health ministry’s
-    2024/25 reporting and around 75 companies had fallen behind on fees.[@1] It asked the ministry
-    to account for the payments and recommended routing fees and renewals through its own accounts
-    section.[@1]
+    Lesotho's health ministry recorded no income from cannabis licences in 2024/25, and about 75
+    companies had not paid their fees, a parliamentary committee found.[@1] Bank statements
+    showed 14.37 million maloti paid into one account between 2018 and 2021, and further
+    accounts came to light that the ministry had denied having.[@1] When the committee asked for
+    records, the director of pharmacy said they were lost when a laptop crashed.[@1] The
+    committee wants all fees paid through the ministry's accounts section.[@1]
   checked: true
   sources:
     - title: >-
@@ -824,13 +837,14 @@
   category: medical
   tags: [patients]
   country: au
-  title: Australia warns prescribers over telehealth cannabis medicines
+  title: Australia warns prescribers over high-volume cannabis clinics
   description: >-
-    Australia's health practitioner regulator and the national boards published guidance
-    reminding prescribers of their duties when prescribing off-label, unapproved or compounded
-    medicines, expressly including medicinal cannabis.[@1] The guidance warns against high-
-    volume and single-treatment telehealth models, where commercial pressure has led some
-    practitioners to depart from professional standards.[@1]
+    Doctors who prescribe medicinal cannabis carelessly risk losing the right to practise,
+    Australia's health practitioner regulator warned.[@1] It had been investigating high-volume
+    and single-treatment businesses selling cannabis, peptides and weight-loss drugs, and said
+    commercial influence had led some practitioners to abandon professional standards.[@1] New
+    guidance reminds them of their duties when a medicine is unapproved, compounded or used
+    off-label.[@1]
   unscored: Prescribing guidance; who may be prescribed cannabis did not change.
   checked: true
   sources:
@@ -861,12 +875,11 @@
   country: in
   title: India's Himachal Pradesh cuts cannabis licence fees
   description: >-
-    Himachal Pradesh cut its cannabis cultivation licence fee from ₹3 lakh to ₹1 lakh per bigha
-    and the annual processing and manufacturing fee from ₹2 crore to ₹1 crore under second
-    amendment rules notified in August 2026.[@1] Commercial cultivation needs at least five
-    contiguous bighas and a buy-back agreement with an authorised manufacturer before a licence
-    is granted.[@1] The state issued its first two licences, for seed supply and university
-    research, that November.[@1]
+    Growing cannabis under licence became cheaper in Himachal Pradesh: the fee fell from 300,000
+    to 100,000 rupees per bigha, and the yearly fee for processors from 20 million to 10 million
+    rupees.[@1] Growers need at least five adjoining bighas and a contract with an authorised
+    buyer before they can get a licence.[@1] The state had issued [two
+    licences](/history/india-himachal-cannabis-licences-2026/) by November.[@2]
   unscored: Licence fees for growers and processors in one state; personal possession unchanged.
   checked: true
   related:
@@ -874,6 +887,8 @@
   sources:
     - title: The News Himachal — Himachal eases cannabis rules, reduces cultivation and processing licence fees, August 2026
       url: https://thenewshimachal.com/2026/08/himachal-eases-cannabis-rules-reduces-cultivation-and-processing-licence-fees/
+    - title: Moneycontrol — Himachal Pradesh issues two cannabis licences, 19 November 2026
+      url: https://www.moneycontrol.com/news/business/himachal-pradesh-allows-legal-cannabis-cultivation-two-licences-issued-for-fy27-14085123.html/amp
 
 - id: kenya-moi-petition-dismissed-2026
   date: "2026-08-07"
@@ -902,12 +917,11 @@
   country: es
   title: Spain's top court treats low-THC CBD flower as a drug for trafficking law
   description: >-
-    Spain's Supreme Court overturned an acquittal and applied the drug-trafficking article to
-    hemp flower batches with 0.3–0.7% THC and 6–13% CBD, which a Barcelona court had treated as
-    non-psychoactive and outside trafficking law.[@1] The court pointed to a minimum
-    psychoactive dose of 10 mg, so even trace THC in a large batch can count.[@1] Selling CBD
-    flower now carries the trafficking risk the court described, whatever a shop calls the
-    product.
+    Selling low-THC hemp flower for consumption can be punished as drug trafficking in Spain,
+    the Supreme Court ruled.[@1] It overturned the acquittal of a seller whose batches had
+    0.3–0.7% THC and 6–13% CBD; a Barcelona court had treated them as non-psychoactive.[@1] The
+    judges relied on a minimum psychoactive dose of 10 mg of THC.[@1] The lawyer who wrote the
+    cited commentary objects that any large batch contains that much.[@1]
   unscored: Personal possession rules unchanged; the ruling applies the existing trafficking article to low-THC flower batches.
   checked: true
   sources:
@@ -927,7 +941,9 @@
     cultivation for medicinal and pharmaceutical purposes.[@1] The ruling validates the February
     2026 rules that structure the whole production chain, from seed to transport, and let
     companies use domestic inputs instead of importing everything.[@1]
-  unscored: The court recognised compliance with its 2024 order; the medicinal rules themselves are already in the timeline.
+  unscored: >-
+    The court accepted that its 2024 order had been met; the cultivation rules themselves have
+    their own entry.
   checked: true
   related:
     - brazil-cultivation-rules-2026
@@ -992,9 +1008,12 @@
   tags: [court]
   title: US judge recommends keeping non-medical cannabis in Schedule I
   description: >-
-    The DEA’s administrative law judge recommended against moving the rest of the country’s
-    marijuana to Schedule III.[@1] The judge’s recommendation concerns only marijuana still in
-    Schedule I after the earlier change for medical products.[@1]
+    Cannabis outside state medical programmes should stay in Schedule I, the strictest US drug
+    category, a Drug Enforcement Administration judge advised.[@1,2] Judge Derek Julius found
+    that the government had not proved its case for Schedule III and that the evidence showed a
+    high potential for abuse.[@2] The recommendation came a year to the day after President
+    Trump ordered officials to speed up rescheduling.[@2] The agency's head, Terrance Cole, can
+    accept or reject it.[@2]
   checked: true
   sources:
     - title: >-
@@ -1002,6 +1021,8 @@
         December 2026
       url: https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_RD.pdf
       locator: Docket 1362, introduction and recommendation
+    - title: Marijuana Moment — DEA judge rejects Trump administration proposal to reschedule non-medical marijuana, 18 December 2026
+      url: https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/
 
 - id: irs-notice-280e-medical-2026
   date: "2026-12-18"
@@ -1026,11 +1047,13 @@
   category: debate
   country: us
   tags: [patients]
-  title: US Medicare agency withdraws wording on medical cannabis incentives
+  title: US health agency announces, then removes, a Medicare cannabis incentive
   description: >-
-    The agency published plans to include qualifying state-licensed medical marijuana in a voluntary
-    incentive from June 2027, then removed that wording.[@1] Participating organisations would have
-    paid for the products themselves under the proposed expansion.[@1]
+    Medicare's agency said on 18 December that care organisations could give patients
+    state-licensed medical marijuana from June 2027, then took the wording off its website.[@1]
+    The scheme already lets them provide up to $500 of hemp products a year at their own
+    cost.[@1] A person familiar with the programme blamed an administrative problem and said the
+    text would return.[@1]
   checked: true
   sources:
     - title: >-
@@ -1147,10 +1170,11 @@
   subunit: nc
   title: North Carolina advisers propose state-run cannabis shops
   description: >-
-    The governor’s advisory council recommended limiting sales to people aged 21 or older through
-    state-controlled shops modelled on liquor stores.[@1] It proposed regulating products by THC
-    content regardless of whether they came from hemp or marijuana, with restrictions on advertising
-    to young people.[@1]
+    People aged 21 or over would buy cannabis from state-run shops, on the model of North
+    Carolina's liquor stores, under a plan from the governor's advisory council.[@1] Hemp and
+    marijuana would face the same rules based on THC content, and some past convictions would be
+    expunged.[@1] Governor Josh Stein set up the council in 2025 after years of deadlock in the
+    legislature, which would have to approve any change.[@1]
   checked: true
   sources:
     - title: Axios Raleigh — N.C. task force wants state-run cannabis market, 15 December 2026
@@ -1227,16 +1251,21 @@
   country: us
   tags: [patients]
   subunit: ne
-  title: Nebraska sends proposed medical cannabis fees to the governor
+  title: Nebraska adds licence fees to its medical cannabis rules
   description: >-
-    Nebraska’s attorney general cleared a proposal for a $5,000 application fee and annual licence
-    fees of $10,000 to $28,500.[@1] Regulators had held back on licensing manufacturers and
-    dispensaries while the rules were under review.[@1] The proposal still needed the governor’s
-    approval.[@1]
+    Medical cannabis businesses in Nebraska face a $5,000 application fee and $10,000 to $28,500
+    a year for a licence.[@1,2] The attorney general cleared the rules on 14 December and
+    Governor Jim Pillen announced his signature a week later.[@1,3] The campaign group
+    Nebraskans for Medical Marijuana called the changes a “calculated dismantling” of what
+    voters approved.[@3]
   checked: true
   sources:
     - title: Nebraska AG signs off on amendments to medical cannabis regulations • Nebraska Examiner
       url: https://nebraskaexaminer.com/2026/12/14/nebraska-ag-signs-off-on-amendments-to-medical-cannabis-regulations/
+    - title: Marijuana Moment — Nebraska attorney general OKs medical marijuana rules changes, including new business fees
+      url: https://www.marijuanamoment.net/nebraska-attorney-general-oks-medical-marijuana-rules-changes-including-new-business-fees/
+    - title: WOWT — Gov. Pillen signs amended medical cannabis regulations in Nebraska, 21 December 2026
+      url: https://www.wowt.com/2026/12/21/gov-pillen-signs-amended-medical-cannabis-regulations-nebraska/
 
 - id: queensland-single-cannabis-diversion-2026
   date: "2026-12-14"
@@ -1637,11 +1666,15 @@
   country: cl
   title: Chile misses its deadline to list drugs subject to tougher penalties
   description: >-
-    The deadline passed without the government naming any drug whose sale in small quantities would
-    automatically bring the higher trafficking penalties.[@1] The security ministry confirmed in
-    December that it was still drafting the list, leaving the classification of individual cases to
-    judges.[@1]
+    Selling a small amount of certain drugs in Chile is meant to bring five to fifteen years in
+    prison instead of 541 days to five years, but the government missed its 23 November deadline
+    to say which drugs.[@1] The security ministry said in December that the list was still a
+    draft, so judges decide case by case.[@1] The [law behind
+    it](/history/chile-drug-law-reform-2026/) does not name cannabis, though an existing decree
+    groups it with the most harmful drugs.
   checked: true
+  related:
+    - chile-drug-law-reform-2026
   sources:
     - title: >-
         BioBioChile — Ministry confirms implementing regulations for Law 21.817 still in draft, 14
@@ -1707,9 +1740,10 @@
   tags: [seeds]
   title: India’s Himachal Pradesh reports two cannabis licences
   description: >-
-    A seed supplier in Kangra and a horticultural university in Solan received the state’s two
-    licences for the 2026–27 financial year.[@1] The university will grow cannabis for research
-    under rules the state revised during the summer.[@1]
+    Himachal Pradesh issued two cannabis licences for the 2026–27 financial year, one to an
+    authorised seed supplier and one for research.[@1] The state hopes the crop will raise its
+    revenue and farmers' incomes.[@1] It had [cut licence
+    fees](/history/himachal-cannabis-fee-cuts-2026/) in August.
   unscored: "Two licences for seed supply and research in one state leave personal growing and access unchanged."
   checked: true
   sources:
@@ -1737,13 +1771,17 @@
   category: medical
   country: za
   tags: [patients]
-  title: South Africa reviews requests for unregistered cannabis medicines
+  title: South Africa halts special approvals for cannabis medicines
   description: >-
-    Doctors seeking cannabis medicines for individual patients faced closer scrutiny as the
-    regulator reviewed its special approval process.[@1] A senior official said the agency had found
-    people using the route for non-medical purposes and would still consider genuine medical
-    requests.[@1]
-  unscored: "Individual authorisation was already required. The review gives no new eligibility rule."
+    South Africa's medicines regulator stopped approving unregistered cannabis medicines for
+    individual patients in July 2026, Cannabiz Africa reports.[@1] In November an official
+    explained why: people had used the route to get cannabis for non-medical purposes, and shops
+    in malls and informal markets claimed to sell under it.[@1] The official said genuine
+    patients would still be accommodated during the review.[@1] The regulator [repeated that
+    assurance](/history/south-africa-section-21-clarification-2026/) days later.
+  unscored: >-
+    Approval for a named patient was already required, and the regulator says genuine requests
+    are still considered.
   checked: true
   sources:
     - title: Cannabiz Africa — SAHPRA explains its review of Section 21, 18 November 2026
@@ -1959,12 +1997,13 @@
   date: "2026-11-05"
   category: debate
   country: mx
-  title: Mexico’s Senate considers reopening talks on cannabis sales
+  title: "A cannabis entrepreneur working in Mexico's Senate calls for new legalisation talks"
   description: >-
-    Senate official Fernando Cárcamo Díaz Rivera proposed bringing lawmakers, health specialists,
-    businesses and civil groups together to discuss rules for growing, selling and using
-    cannabis.[@1] Congress had left the question of a legal market unresolved since the Supreme
-    Court’s 2021 decision on personal use.[@1]
+    Fernando Cárcamo Díaz Rivera, founder of the cannabis shop chain Paradise, used his new post
+    as legislative coordinator in the Senate vice-president's office to propose fresh talks on
+    regulating the market.[@1] He wants lawmakers, health specialists, businesses and civil
+    groups at the table.[@1] Congress has passed no market law since the Supreme Court struck
+    down the absolute ban on personal use in 2021.[@1]
   checked: true
   sources:
     - title: >-
@@ -2210,12 +2249,12 @@
   country: gq
   title: Equatorial Guinea's new penal code drops the death penalty for ordinary crimes
   description: >-
-    Equatorial Guinea's new Penal Code, approved by Law 4/2022 in August 2022 and in force from
-    10 December 2022, removed the death penalty from the code that replaced the 1963 Spanish
-    code.[@1,2] The constitution still provides for capital punishment, so its application
-    remains legally possible.[@1] The profile's cannabis penalties still rest on the earlier
-    framework and need reconciling with the new code's drug articles.[@1]
-  unscored: Death removed from the penal code for ordinary crimes; cannabis penalties under the new code still need reconciling.
+    The death penalty disappeared from Equatorial Guinea's Penal Code when a new code took
+    effect on 10 December 2022.[@1,2] The constitution still provides for capital punishment, so
+    the UN warns that it could be applied.[@1]
+  unscored: >-
+    The change covers general criminal law; no source read shows a different cannabis penalty
+    under the new code.
   checked: true
   sources:
     - title: United Nations — Report of the Secretary-General on the Subregional Centre for Human Rights and Democracy in Central Africa, A/78/298 (2023)
@@ -2250,13 +2289,17 @@
   country: td
   title: Chad bans cannabis growing and use under its drugs law
   description: >-
-    Chad's principal drugs instrument is Law No. 022/PR/2017 of 20 October 2017, which
-    criminalises cultivating, possessing, using, selling, transporting, importing and exporting
-    cannabis outside any authorised framework, with no medical or decriminalised exception.[@1]
-    The separate Penal Code of the same year sits alongside it, and the 2017 drug law is the
-    text a reader needs for the cannabis offences themselves.[@1]
-  unscored: The 2017 drug law codified the prohibition already reflected in the profile; no score step attached.
+    Growing, possessing, using, selling or transporting cannabis is a crime in Chad under the
+    drug law of 20 October 2017, with no exception for patients.[@1] The law came into being
+    months after a [new Penal Code](/history/chad-convicted-drug-users-confinement-2017/) let
+    courts confine convicted people with drug dependence. The 2026 guide that describes it says
+    even small personal amounts typically bring a prison sentence, without giving the
+    length.[@1]
+  unscored: >-
+    Cannabis was already prohibited; the guide gives no penalty range to score.
   checked: true
+  related:
+    - chad-convicted-drug-users-confinement-2017
   sources:
     - title: CBDAfrica — Cannabis, THC, CBD & hemp regulations in Chad (guide, 2026)
       url: https://www.cbdafrica.com/regulations/chad/
@@ -2269,16 +2312,23 @@
   country: er
   title: Eritrea joins the 1971 psychotropics convention
   description: >-
-    Eritrea acceded to the 1971 Convention on Psychotropic Substances on 2002-01-30, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Eritrea joined all three UN drug conventions on one day, 30 January 2002.[@1,3,4] The 1971
+    treaty controls psychoactive substances such as THC.[@2] The [Single
+    Convention](/history/eritrea-single-convention-2002/), which lists the cannabis plant and
+    its resin, was among the other two.[@3]
   checked: true
   related:
     - eritrea-single-convention-2002
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-15&chapter=6&clang=_en
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: guinea-bissau-psychotropics-convention-1995
   date: "1995-10-27"
@@ -2287,16 +2337,24 @@
   country: gw
   title: Guinea-Bissau joins the 1971 psychotropics convention
   description: >-
-    Guinea-Bissau acceded to the 1971 Convention on Psychotropic Substances on 1995-10-27,
-    completing the third of the three UN drug conventions alongside its existing narcotics
-    commitments.[@1] The accession sits in the timeline beside the country's Single Convention
-    entry, following the pattern already used for other states.[@1]
+    Guinea-Bissau accepted international control of THC and other psychoactive substances on 27
+    October 1995.[@1,2] It joined the [Single
+    Convention](/history/guinea-bissau-single-convention-1995/) and the 1988 convention against
+    trafficking the same day, two years after passing its own [drug
+    law](/history/guinea-bissau-drug-law-1993/).[@3,4]
   checked: true
   related:
     - guinea-bissau-single-convention-1995
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-15&chapter=6&clang=_en
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: chad-psychotropics-convention-1995
   date: "1995-06-09"
@@ -2305,16 +2363,23 @@
   country: td
   title: Chad joins the 1971 psychotropics convention
   description: >-
-    Chad acceded to the 1971 Convention on Psychotropic Substances on 1995-06-09, completing the
-    third of the three UN drug conventions alongside its existing narcotics commitments.[@1] The
-    accession sits in the timeline beside the country's Single Convention entry, following the
-    pattern already used for other states.[@1]
+    Chad joined the 1971 convention, whose controlled substances include THC, on 9 June
+    1995.[@1,2] It joined the [1988 convention against
+    trafficking](/history/chad-1988-convention-1995/) the same day, 32 years after ratifying the
+    [Single Convention](/history/chad-single-convention-1963/).[@3,4]
   checked: true
   related:
     - chad-single-convention-1963
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-15&chapter=6&clang=_en
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: sudan-psychotropics-convention-1993
   date: "1993-07-26"
@@ -2323,16 +2388,22 @@
   country: sd
   title: Sudan joins the 1971 psychotropics convention
   description: >-
-    Sudan acceded to the 1971 Convention on Psychotropic Substances on 1993-07-26, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Sudan acceded on 26 July 1993 to the UN convention that controls THC and other psychoactive
+    substances.[@1,2] Ratification of the [1988 convention against
+    trafficking](/history/sudan-1988-convention-1993/) followed in November.[@3] The next year
+    Sudan replaced its 1924 hashish and opium law with a [new narcotics
+    act](/history/sudan-narcotics-act-1994/).
   checked: true
   related:
     - sudan-single-convention-1974
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: burundi-psychotropics-convention-1993
   date: "1993-02-18"
@@ -2341,16 +2412,23 @@
   country: bi
   title: Burundi joins the 1971 psychotropics convention
   description: >-
-    Burundi acceded to the 1971 Convention on Psychotropic Substances on 1993-02-18, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Burundi had joined none of the UN drug conventions until 18 February 1993, when it acceded
+    to all three: the [Single Convention](/history/burundi-single-convention-1993/), the 1971
+    convention and the 1988 convention against trafficking.[@1,3,4] The 1971 treaty controls
+    THC.[@2]
   checked: true
   related:
     - burundi-single-convention-1993
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention as amended by the 1972 Protocol: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: niger-psychotropics-convention-1992
   date: "1992-11-10"
@@ -2359,16 +2437,20 @@
   country: ne
   title: Niger joins the 1971 psychotropics convention
   description: >-
-    Niger acceded to the 1971 Convention on Psychotropic Substances on 1992-11-10, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Niger joined the 1971 convention and the [1988 convention against
+    trafficking](/history/niger-1988-convention-1992/) together on 10 November 1992.[@1,3] The
+    first of them controls THC.[@2]
   checked: true
   related:
     - niger-single-convention-1963
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: guyana-fatal-narcotic-supply-minors-1988
   date: "1988"
@@ -2992,16 +3074,23 @@
   country: so
   title: Somalia joins the 1971 psychotropics convention
   description: >-
-    Somalia acceded to the 1971 Convention on Psychotropic Substances on 1986-09-02, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Somalia joined the 1971 convention, which controls THC, on 2 September 1986, nearly two
+    years before the [Single Convention](/history/somalia-single-convention-1988/) that covers
+    the cannabis plant.[@1,2,3] It is absent from the UN's list of parties to the third drug
+    treaty, the 1988 convention against trafficking.[@4]
   checked: true
   related:
     - somalia-single-convention-1988
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-15&chapter=6&clang=_en
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: monaco-drug-treatment-orders-1985
   date: "1985-06-20"
@@ -3054,16 +3143,23 @@
   country: et
   title: Ethiopia joins the 1971 psychotropics convention
   description: >-
-    Ethiopia acceded to the 1971 Convention on Psychotropic Substances on 1980-06-23, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Ethiopia joined the 1971 convention, which controls THC, on 23 June 1980.[@1,2] The step
+    came fifteen years after the [Single Convention](/history/ethiopia-single-convention-1965/)
+    and fourteen before the [1988 convention against
+    trafficking](/history/ethiopia-1988-convention-1994/).[@3,4]
   checked: true
   related:
     - ethiopia-single-convention-1965
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-15&chapter=6&clang=_en
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: togo-psychotropics-convention-1976
   date: "1976-05-18"
@@ -3072,16 +3168,21 @@
   country: tg
   title: Togo ratifies the 1971 psychotropics convention
   description: >-
-    Togo signed the 1971 Convention on Psychotropic Substances on 21 February 1971 and ratified
-    it on 18 May 1976, completing the third of the three UN drug conventions alongside its
-    existing narcotics commitments.[@1] The ratification sits in the timeline beside the
-    country's Single Convention entry, following the pattern already used for other states.[@1]
+    Togo signed the 1971 convention on the day it was opened, 21 February 1971, and ratified it
+    on 18 May 1976, three months before the treaty took effect worldwide.[@1] Its controlled
+    substances include THC.[@2] The [1988 convention against
+    trafficking](/history/togo-1988-convention-1990/) followed in 1990.[@3]
   checked: true
   related:
     - togo-single-convention-1963
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Convention against Illicit Traffic in Narcotic Drugs, 1988: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
 
 - id: san-marino-code-cannabis-offences-1974
   date: "1974-02-25"
@@ -3105,16 +3206,22 @@
   country: bj
   title: Benin joins the 1971 psychotropics convention
   description: >-
-    Benin acceded to the 1971 Convention on Psychotropic Substances on 1973-11-06, completing
-    the third of the three UN drug conventions alongside its existing narcotics commitments.[@1]
-    The accession sits in the timeline beside the country's Single Convention entry, following
-    the pattern already used for other states.[@1]
+    Benin joined early: it acceded on 6 November 1973, almost three years before enough
+    countries had signed up for the convention to take effect.[@1] The same day it accepted the
+    [protocol strengthening the Single
+    Convention](/history/benin-single-convention-protocol-1973/).[@3] The 1971 treaty controls
+    THC.[@2]
   checked: true
   related:
     - benin-single-convention-1962
   sources:
     - title: "United Nations Treaty Collection — Convention on Psychotropic Substances, 1971: status of participants"
       url: https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-16.en.pdf
+    - title: United Nations — Schedules of the Convention on Psychotropic Substances of 1971, as at 3 December 2024
+      url: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf
+      locator: "Schedules I and II: tetrahydrocannabinol isomers and delta-9-THC"
+    - title: "United Nations Treaty Collection — Single Convention as amended by the 1972 Protocol: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en
 
 - id: bermuda-narcotics-squad-1961
   date: '1961'
@@ -33061,12 +33168,10 @@
   country: az
   title: The Soviet Union bans unauthorised Indian hemp growing, Azerbaijan included
   description: >-
-    On 27 October 1934 the Soviet Union’s central executive committee and council of people’s
-    commissars banned sowing opium poppy and Indian hemp except where the crop was grown for medical
-    or scientific needs. Growers needed an annual permit, unauthorised crops were to be destroyed
-    and their owners prosecuted, and the union republics were told to add the offence to their
-    criminal codes. The decree took effect in 1935 and applied in Azerbaijan, then a Soviet
-    republic; it named Indian hemp, the drug variety, not ordinary fibre hemp.
+    Sowing Indian hemp or opium poppy became a crime across the Soviet Union, Azerbaijan
+    included, unless the harvest went only to medicine and science.[@1] Crops sown without a
+    permit were to be confiscated, and the republics were told to add the offence to their
+    criminal codes.[@1] The decree of 27 October 1934 took effect in 1935.[@1]
   before:
     possession: 10
     cultivation: 10
@@ -34357,15 +34462,23 @@
   country: at
   title: Austria brings the Geneva Opium Convention into its law
   description: >-
-    Austria published the 1925 Geneva convention, the first treaty to put Indian hemp under control,
-    as Federal Law Gazette No. 244/1928. The 1946 Narcotics Act names it as one of the treaties that
-    define which substances Austrian law restricts. The domestic rules made in 1928 were not read,
-    so the size of this first step is uncertain.
+    Austria joined the 1925 Geneva convention, the first treaty to put Indian hemp under
+    international control, on 25 November 1927 and published it in its law gazette in
+    1928.[@1,2] The treaty limited hemp extracts and tinctures to medical and scientific use and
+    put controls on exports of the plant and its resin.[@3] The [1946 Narcotics
+    Act](/history/austria-narcotics-act-1946/) named it among the treaties that define which
+    substances Austria restricts.[@1] The domestic rules made in 1928 were not read, so the size
+    of this first step is uncertain.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
     - title: Bundesgesetzblatt 1946, Nr. 207 — Suchtgiftgesetz, § 1 (RIS)
       url: https://www.ris.bka.gv.at/Dokumente/BgblPdf/1946_207_0/1946_207_0.pdf
+    - title: "United Nations Treaty Collection — International Opium Convention, Geneva, 19 February 1925: status"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-6-a&chapter=6&clang=_en
+    - title: International Opium Convention, Geneva, 19 February 1925 — certified text
+      url: https://treaties.un.org/doc/Treaties/1925/02/19250219%2006-36%20AM/Ch_VI_6_6a_6bp.pdf
+      locator: Articles 4, 5 and 11
 
 - id: south-africa-pharmacy-act-1928
   date: "1928"
@@ -74360,12 +74473,13 @@
   tags:
     - colonial
   country: id
-  title: Aceh bans cannabis cultivation and sale under a 100-guilder fine
+  title: "Aceh bans cannabis with fines and up to three months' detention"
   description: >-
-    Ahead of the nationwide 1927 narcotics decree, Aceh province made cultivating,
-    possessing, storing, transporting and selling cannabis punishable with a fine of 100
-    guilders.[@1] The measure shows cannabis control arriving province-first in the region
-    where consumption was most widespread.[@1]
+    Growing, owning, storing, transporting or selling cannabis in Aceh could bring a fine of up
+    to 100 guilders or up to three months' detention under an ordinance issued by the Dutch
+    governor.[@2] It came after an official inquiry found that cannabis was often smoked with
+    tobacco in East Aceh.[@2] The ban arrived three years before the [colony-wide decree of
+    1927](/history/indonesia-colonial-ban-1927/).[@1]
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   related:
@@ -74378,6 +74492,9 @@
       year: 2016
       url: https://www.tni.org/files/publication-downloads/dpb_44_13012016_map_web.pdf
       locator: First prohibitions section; Aceh 1924 provincial legislation, cultivation/possession/storage/transport/sale under 100-guilder fine
+    - title: De Sumatra Post — Een gandja-verordening in Atjeh, 26 November 1924 (Dutch, Delpher)
+      url: https://resolver.kb.nl/resolve?urn=ddd:011023481:mpeg21:a0100
+      locator: Articles 1–3 of the ordinance, as quoted by the newspaper
 
 - id: reunion-zamal-malagasy-roots-1729
   date: "1729"

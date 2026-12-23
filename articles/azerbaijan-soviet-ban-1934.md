@@ -1,25 +1,35 @@
 ---
-written: 2026-12-21
-model: muse-ember-1.1
+model: opus-5.6
+written: 2026-12-23
 sources:
   - title: ЦИК и СНК СССР — Постановление № 422 «О запрещении посевов опийного мака и индийской конопли», 27 October 1934 (Historical Materials archive)
     url: https://istmat.org/node/42491
+  - title: "СНК СССР и ЦК ВКП(б) — decree on hemp production, 11 March 1934 (Historical Materials archive)"
+    url: https://www.istmat.org/node/39909
+  - title: "Azerbaijan SSR — Criminal Code of 8 December 1960 (e-Qanun), Article 227"
+    url: https://e-qanun.az/framework/60497
 ---
 
-# Azerbaijan bans Indian hemp sowing under Soviet decree 422
+Cannabis prohibition reached Azerbaijan from Moscow. On 27 October 1934 the Soviet leadership banned the sowing of opium poppy and Indian hemp throughout the union. Azerbaijan was a Soviet republic, so the decree applied there too.[@1]
 
-## A single decree for the whole union
+## What was banned
 
-On 27 October 1934 the Central Executive Committee and the Council of People's Commissars of the Soviet Union issued Decree 422, "On prohibiting the sowing of opium poppy and Indian hemp". Azerbaijan was one of the Soviet republics, so the ban applied across its territory as union law.[@1]
+Both crops could be sown only if the whole harvest went to the medical and scientific needs of the Soviet Union. Growing them without a permit became a criminal offence, and the crop had to be confiscated.[@1]
 
-The decree forbade sowing both crops anywhere in the Soviet Union, except where the harvest went exclusively to medical and scientific needs. Cultivation for anything else lost its legal basis in one stroke.[@1]
+The decree spent most of its words on opium. Each year by 15 August the agriculture commissariat was to fix how much land could be sown with poppy, district by district, and the republics' land offices were to hand out poppy permits within that limit. It set no such quota for Indian hemp and did not explain how a hemp permit would be obtained.[@1]
 
-## Permits, quotas and confiscation
+It said nothing about possessing, buying or using cannabis. Its target was the field.[@1]
 
-The exception ran through permits. Each year, no later than 15 August, the People's Commissariat of Agriculture set the area to be sown for medical and scientific purposes, in agreement with the health commissariats of the republics. Land organs of the republics issued the sowing permits and kept records of the crops.[@1]
+## Two kinds of hemp
 
-Sowing poppy or Indian hemp without permission became a criminal offence, with confiscation of the crops. The republics had to add matching provisions to their own criminal codes, and the decree took effect from 1935. It also repealed the narrower 1927 decree on accounting for opium poppy sowing.[@1]
+The state was not turning against hemp in general. In March of the same year it had [rewarded farms for growing fibre hemp](/history/soviet-hemp-production-incentives-1934/), easing their delivery quotas and offering them more grain and oil.[@2] The October decree concerned only "Indian hemp".[@1]
 
-## Why this is the first-ban entry
+## How it became local law
 
-Indian hemp — cannabis grown for its drug-bearing tops, as distinct from fibre hemp — had no lawful route left outside medicine and science. For Azerbaijan's timeline this decree is the dated start of that prohibition: before it, a reader would find no union-wide ban naming the plant, and after 1935 every unauthorised field in the republic was a criminal matter under republican codes amended to match.[@1]
+The decree set no prison term. It told the union republics to add the offence to their own criminal codes and took effect from 1935. It also repealed a 1927 measure on recording opium poppy crops.[@1]
+
+Azerbaijan's later criminal code shows how the offence developed. Article 227 of the [code adopted in 1960](/history/azerbaijan-ssr-criminal-code-1961/) punished planting or growing Indian hemp with up to five years in prison. Repeat offenders faced three to eight years.[@3]
+
+## What came after
+
+Possession without intent to sell became a crime of its own much later, [in 1975](/history/azerbaijan-soviet-possession-crime-1974/), with up to three years in prison.[@3] The rule of 1934 is the first step in Azerbaijan's history of cannabis bans: it began with growers, and users followed four decades later.
