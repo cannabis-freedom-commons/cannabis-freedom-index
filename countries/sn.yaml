@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 686
 recreational: illegal
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-23'
 summary: >-
   Personal possession carries two months to one year in prison; trafficking ten to twenty years
   since 2007.
@@ -79,7 +79,7 @@ segments:
     sources:
       - cdd97
       - mo
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Supply of high-risk drugs (article 97)
         treatment: criminal

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 768
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-23'
 summary: >-
   Cannabis remains illegal. The 2015 code sets one to three years for small personal-use amounts, a
   fine, or both; judges can substitute treatment for a person with drug dependence.
@@ -25,7 +25,7 @@ segments:
       dependence.[@code15]
     sources:
       - code15
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Small amount for personal use (article 267)
         treatment: criminal
@@ -46,7 +46,7 @@ segments:
     sources:
       - l98008
       - code15
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Small amount grown for personal use (article 267)
         treatment: criminal
@@ -86,7 +86,7 @@ segments:
       years.[@code15]
     sources:
       - code15
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Giving or offering for another person's own use (article 256)
         treatment: criminal
@@ -112,7 +112,7 @@ segments:
       under its separate one-to-three-year, fine, or combined penalty.[@code15]
     sources:
       - code15
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Small amount for personal use (article 267)
         treatment: criminal

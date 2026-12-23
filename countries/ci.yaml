@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 384
 recreational: illegal
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-23'
 summary: >-
   Possession for personal use carries one to three months with treatment as the default
   response; supply and cultivation carry five to ten years. A licensing regime for
@@ -25,7 +25,7 @@ segments:
     sources:
       - l407
       - issup
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Holding a drug for one's own use
         treatment: criminal
@@ -41,7 +41,7 @@ segments:
       500,000 to 50 million francs under Article 3 of Law 2022-407.[@l407]
     sources:
       - l407
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Growing table 1 and 2 drugs without authorisation
         treatment: criminal
@@ -72,7 +72,7 @@ segments:
       use carries one to three years and a fine of 200,000 to 5 million francs.[@l407]
     sources:
       - l407
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Supply and delivery (article 4)
         treatment: criminal
@@ -98,7 +98,7 @@ segments:
       is a separate offence with one to five years.[@l407]
     sources:
       - l407
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Holding a drug for one's own use
         treatment: criminal

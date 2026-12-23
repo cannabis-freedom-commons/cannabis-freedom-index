@@ -1080,6 +1080,14 @@ test('Suriname uses enacted 2023 hemp law and its actual commencement (#292)', (
   assert.equal(events().find((e) => e.id === 'suriname-industrial-hemp-2023').date, '2023-09-15');
 });
 
+test('West African CFA countries use XOF, Central African ones XAF', () => {
+  const codes = (id) => Object.values(country(id).segments).map((s) => s.currency).filter(Boolean);
+  for (const id of ['bf', 'bj', 'ci', 'ml', 'ne', 'sn', 'tg']) {
+    assert.ok(codes(id).every((c) => c === 'XOF'), id);
+  }
+  for (const id of ['cf', 'cg', 'cm', 'ga', 'td']) assert.ok(codes(id).every((c) => c === 'XAF'), id);
+});
+
 test('Libyan Article 39 punishes people found on the premises, not those running them (#282)', () => {
   const ly = country('ly');
   const row = ly.segments.sharing.penalties.find((r) => r.term === 'Premises');
