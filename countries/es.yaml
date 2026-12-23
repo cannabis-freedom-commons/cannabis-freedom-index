@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 724
 recreational: partial
 medical: limited
-updated: '2026-10-27'
+updated: "2026-12-23"
 summary: >-
   Private use and cultivation out of public view are not crimes; possession or use in public brings
   fines from €601. Hundreds of cannabis social clubs operate in a legal grey zone.
@@ -154,14 +154,17 @@ context:
       cannabis solution when authorised medicines have failed, and hospital pharmacies make it up
       and hand it out.[@boe903] The national formulary lists muscle stiffness from multiple
       sclerosis, severe epilepsy, nausea and vomiting from chemotherapy and chronic pain, as an oral
-      solution; other indications follow the special-access medicine rules.[@aemps043] In July 2026
-      one company registered the first two extracts, and on 17 October it said about 50 hospitals
-      would start receiving them, with availability possible by the end of the month.[@elmundo17]
+      solution; other indications follow the special-access medicine rules.[@aemps043] Curaleaf registered the
+      first two extracts in July 2026 and [said on 17 October](/history/spain-hospital-cannabis-supply-2026/)
+      that about 50 hospitals would start receiving them.[@elmundo17] By December the official register
+      listed [seven preparations](/history/spain-register-seven-preparations-2026/): three from
+      Medalchemy, Curaleaf’s manufacturer, and four from Tilray.[@aempsreg]
       Ordinary pharmacies cannot dispense them.[@boe903]
     sources:
       - boe903
       - aemps043
       - elmundo17
+      - aempsreg
   consequences:
     text: >-
       Fines are not a criminal record.[@local] Roadside saliva tests detect any THC, with a €1,000
@@ -280,6 +283,10 @@ context:
       - tdpf18
       - tni
 sources:
+  aempsreg:
+    title: AEMPS — Register of standardised cannabis preparations
+    url: https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/preparados-estandarizados-de-cannabis/registro-de-preparados-estandarizados-de-cannabis/
+    locator: Seven preparations listed on 23 December 2026
   ep24:
     title: >-
       Europa Press via Alicante Plaza — La reforma de la 'ley mordaza' reducirá la recaudación de

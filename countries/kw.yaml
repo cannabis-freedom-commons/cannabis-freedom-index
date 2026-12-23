@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 414
 recreational: death
 medical: none
-updated: "2026-10-29"
+updated: "2026-12-23"
 summary: >-
   Personal consumption or possession can bring up to five years, or ten in listed places. Unpaid
   sharing carries five to ten years. Trafficking, import, production or cultivation for trade can
@@ -175,10 +175,15 @@ context:
     text: >-
       The enacted 2025 law provides death or life imprisonment for specified importing, smuggling,
       production and cultivation for trafficking, and for specified possession for trade, sale,
-      promotion and exchange. Fines vary by offence and can rise to KD2 million or the seized
-      substances’ value if higher. Listed aggravating factors can make death mandatory.[@law25]
+      promotion and exchange.[@law25] Fines vary by offence and can rise to KD2 million or the
+      seized substances’ value if higher.[@law25] Listed aggravating factors can make death
+      mandatory.[@law25] In November 2026 a criminal court [sentenced two Lebanese men to
+      death](/history/kuwait-lebanese-cannabis-death-sentences-2026/) for using and dealing in
+      hashish and other drugs, after officers found 2 kg of marijuana, 400 g of hashish, a synthetic
+      drug and pregabalin capsules.[@alrai26]
     sources:
       - law25
+      - alrai26
   production:
     status: medical
     text: >-
@@ -300,6 +305,9 @@ context:
       - kt26farm
       - kt25hash
 sources:
+  alrai26:
+    title: Al Rai — Criminal court sentences two Lebanese and an Indian to death over drugs (1 November 2026, Arabic)
+    url: https://www.alraimedia.com/ampArticle/1784646
   law25:
     type: law
     title: Kuwait — Decree-Law No. 159 of 2025 on combating drugs (enacted November 2025)

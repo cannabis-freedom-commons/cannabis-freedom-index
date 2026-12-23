@@ -15,7 +15,7 @@ the plant be grown there.
 ## The law as it stands
 
 Personal possession is a criminal minor offence in Andorra, punishable with arrest
-and a €500–1,200 fine under article 499 of the current Criminal Code. There is no legal route for patients.
+and a €500–1,200 fine under the Criminal Code. There is no legal route for patients.
 
 How strictly the law is read was shown in
 [July 2025](/history/andorra-cbd-ruling-2025/). The Constitutional Court dismissed

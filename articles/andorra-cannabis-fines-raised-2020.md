@@ -27,14 +27,14 @@ The replacement wording adopted in 2020 retained the same personal-use acts but 
 
 The amendment also rewrote article 500, covering consumption in public premises or in a group.[@1] It set arrest together with a €600–1,500 fine and expressly included supplying another person for joint consumption.[@1] A group meant two or more people, so the provision was not limited to a large gathering or an organised business.[@1]
 
-The current code keeps that distinction between personal use and public or shared consumption.[@3] Someone reading only the personal-possession fine would therefore miss the separate provision that can apply when two people use cannabis together.[@3]
+The 2005 code kept that distinction between personal use and public or shared consumption.[@3] Someone reading only the personal-possession fine would therefore miss the separate provision that can apply when two people use cannabis together.[@3]
 
 ## Arrest did not mean a single fixed prison term
 
-The code provides several forms of arrest, including detention during time off, at home or for part of each day.[@3] The sentence determines which form applies, so describing the offence solely as a monetary ticket omits a separate criminal penalty.[@3]
+The 2005 code provided several forms of arrest, including detention during time off, at home or for part of each day.[@3] The sentence determined which form applied, so describing the offence solely as a monetary ticket omitted a separate criminal penalty.[@3]
 
 The law was adopted on 29 October 2020, while its final provision generally delayed commencement until one month after publication.[@1] Adoption and the date when the new punishment could operate were therefore different steps.[@1]
 
 ## The later code retained the penalties
 
-The [replacement code passed in July 2026](/history/andorra-new-criminal-code-2026/) retained €500–1,200 for personal cannabis offences and €600–1,500 for public or group consumption.[@4] Its general commencement was delayed four months after publication.[@4] The [Andorra profile](/country/ad/) consequently distinguishes the code still operating in October from that deferred replacement.[@3,4]
+The [replacement code passed in July 2026](/history/andorra-new-criminal-code-2026/) retained €500–1,200 for personal cannabis offences and €600–1,500 for public or group consumption.[@4] It [took effect on 13 December 2026](/history/andorra-criminal-code-in-force-2026/), so the [Andorra profile](/country/ad/) now follows the new code.[@4]

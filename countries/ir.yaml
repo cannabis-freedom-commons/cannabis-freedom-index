@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 364
 recreational: death
 medical: none
-updated: "2026-10-28"
+updated: "2026-12-23"
 summary: >-
   Possession is punished with fines and lashes, and trafficking more than 5 kg of cannabis can carry
   death; 795 people were executed for drug offences in 2025. A 2017 amendment narrowed the capital
@@ -284,12 +284,15 @@ context:
       average of 26 a year in 2018–2020.[@ecpm] Only three of the 795 were announced by the
       authorities.[@ecpm] In October 2025 a parliamentary commission spokesperson proposed removing
       death from eight drug offences, but no text or timetable was published.[@ecpm]
-            The threshold is contested: article 4 says more than 5 kg, the note to article 4 says more than 20 kg applies “under any circumstances”, and article 45 uses 50 kg. A 2019 judicial meeting in Golestan treated quantity alone as sufficient; no binding national ruling resolves the conflict.[@anl,reform2017,meeting19]
+      Hashish cases still end in executions: a man was [hanged in Bandar Abbas](/history/iran-bandar-abbas-hashish-execution-2026/)
+      in November 2026 for selling 75 kg.[@hrana26]
+      The threshold is contested: article 4 says more than 5 kg, the note to article 4 says more than 20 kg applies “under any circumstances”, and article 45 uses 50 kg. A 2019 judicial meeting in Golestan treated quantity alone as sufficient; no binding national ruling resolves the conflict.[@anl,reform2017,meeting19]
     sources:
       - anl
       - reform2017
       - meeting19
       - ecpm
+      - hrana26
   recreational:
     text: >-
       Adults have no legal way to buy cannabis.[@anl] Possession up to 50 g is punished with a fine
@@ -443,6 +446,9 @@ context:
       - cgh
       - ghiabi2018
 sources:
+  hrana26:
+    title: HRANA — Two prisoners executed in Bandar Abbas prison (20 November 2026)
+    url: https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/
   reform2017:
     type: law
     title: Iran — final Article 45 amendment, approved October 2017 (Boroumand Center translation)

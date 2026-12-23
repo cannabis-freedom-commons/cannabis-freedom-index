@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 682
 recreational: death
 medical: none
-updated: "2026-10-29"
+updated: "2026-12-23"
 summary: >-
   Prison for possession and use; long terms or death for trafficking. Discretionary flogging ended
   in 2020, but drug executions resumed in 2022 and continued in hashish cases through 2026.
@@ -77,12 +77,13 @@ segments:
       Personal users face prison.[@law] Article 37 permits death sentences for importing, exporting,
       manufacturing or receiving drugs for distribution, although a court may reduce the sentence to
       at least 15 years in prison.[@law] Discretionary flogging was abolished in 2020, but
-      executions resumed in 2022 and people were executed for hashish smuggling as recently as July
-      2026.[@amnesty,hrw]
+      executions for drug offences resumed in 2022.[@amnesty] The latest found for hashish smuggling
+      took place [on 12 December
+      2026](/history/saudi-arabia-ethiopian-hashish-executions-oct-dec-2026/).[@ksawats26]
     sources:
       - law
       - amnesty
-      - hrw
+      - ksawats26
   sharing:
     text: >-
       Giving cannabis to another person for promotion, even without payment, is treated as
@@ -137,12 +138,18 @@ context:
     text: >-
       Article 37 permits death sentences for importing, exporting, manufacturing or receiving drugs
       for distribution, although a court may reduce the sentence to at least 15 years in
-      prison.[@law] Executions resumed in 2022, and people were executed for hashish smuggling as
-      recently as July 2026.[@amnesty,hrw]
+      prison.[@law] Executions for drug offences resumed in 2022, and [ten Ethiopians were executed
+      in hashish cases](/history/saudi-arabia-ethiopian-hashish-executions-2026/) in June and July
+      2026.[@amnesty,hrw] They [continued to the end of the
+      year](/history/saudi-arabia-ethiopian-hashish-executions-oct-dec-2026/): three more Ethiopians
+      were put to death for smuggling hashish on 7 October and another three on 12
+      December.[@ajel26,ksawats26]
     sources:
       - law
       - amnesty
       - hrw
+      - ajel26
+      - ksawats26
   production:
     status: none
     text: >-
@@ -248,6 +255,12 @@ context:
     sources:
       - law
 sources:
+  ajel26:
+    title: Ajel News — Three Ethiopians executed in Asir for smuggling hashish (7 October 2026)
+    url: https://english.ajel.sa/saudi-arabia/dcs20ydm4
+  ksawats26:
+    title: Ksawats — Death sentence carried out against three hashish smugglers in Asir (12 December 2026)
+    url: https://en.ksawats.com/336736
   moh19:
     title: >-
       نظام مكافحة المخدرات والمؤثرات العقلية ولائحته التنفيذية — Ministry of Health compilation,

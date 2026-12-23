@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 818
 recreational: death
 medical: none
-updated: '2026-10-29'
+updated: "2026-12-23"
 summary: >-
   Hashish and bango are widely used, but the law is harsh: prison for possession, and large-scale
   trafficking can carry the death penalty.
@@ -102,10 +102,15 @@ context:
   death_penalty:
     text: >-
       Cultivation is punished with life imprisonment, or death where an intent to traffic is
-      established. Importing for supply carries life imprisonment or the death penalty.[@law,es]
+      established.[@law] Importing for supply carries life imprisonment or the death penalty.[@law]
+      Courts still pass death sentences for hashish: in November 2026 a [Sohag court sentenced three
+      people](/history/egypt-sohag-hashish-death-sentences-2026/) and a [Giza court three
+      more](/history/egypt-dokki-hashish-death-sentences-2026/), the latter over a gang supplying
+      hashish and hydroponic cannabis between Dokki and Hurghada.[@sohag26,dokki26]
     sources:
       - law
-      - es
+      - sohag26
+      - dokki26
   recreational:
     text: >-
       There is no legal recreational supply. Hashish in every form is covered by the 1960
@@ -227,6 +232,13 @@ context:
     sources:
       - khalifa75
 sources:
+  sohag26:
+    title: Youm7 — Death by hanging for three defendants in hashish trafficking in Sohag (4 November 2026, Arabic)
+    url: >-
+      https://www.youm7.com/story/2026/11/4/%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D9%85-%D8%B4%D9%86%D9%82%D8%A7-%D9%843-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%B4%D9%8A%D8%B4-%D8%A8%D8%B3%D9%88%D9%87%D8%A7%D8%AC/7606366
+  dokki26:
+    title: Youm7 — Death by hanging for three defendants in the major Dokki drugs case (17 November 2026, Arabic)
+    url: https://www.youm7.com/7622001
   parl24:
     title: "Parlmany — report on the penalties of the narcotics law as amended by Law 122 of 1989, 4 September 2024"
     url: https://www.parlmany.com/News/7/556264/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%AA%D8%B9%D8%A7%D8%B7%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D8%AA%D8%AC%D8%A7%D8%B1-%D9%81%D9%8A%D9%87%D8%A7-%D8%A8%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B5%D8%A7%D8%B1%D9%85%D8%A9-%D8%AA%D8%B5%D9%84-%D9%84%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85

@@ -16,12 +16,13 @@ words:
     meaning: The Law Reform Commission's word for the drug in police statistics — 73 ganja-possession and 15 ganja-supply offences recorded in 2023
     sources:
       - lrc
-updated: "2026-10-28"
+updated: "2026-12-23"
 summary: >-
   Cannabis possession, use, growing and supply remain criminal offences. A doctor may prescribe
   extracts and tinctures through the medical route introduced in 2016. Voters backed decriminalising
-  small amounts in April 2025; after a public consultation, the premier expected reform
-  recommendations and supporting legislation in November or December 2026.
+  small amounts in April 2025; after a public
+  consultation, reform recommendations were expected in November or December 2026, but none had been
+  found by 23 December.
 scores:
   possession: 1
   cultivation: 1
@@ -133,8 +134,8 @@ context:
       2025.[@answer](/history/cayman-decriminalisation-referendum-2025/) After a public
       consultation on 30 grams, four plants and clearing old
       convictions,(/history/cayman-cannabis-reform-consultation-2026/) the premier expected reform
-      recommendations and legislation in November or
-      December 2026.[@lrc,timetable]
+      recommendations and legislation in November or December 2026.[@lrc,timetable] No published report
+      or bill was found by 23 December 2026.[@timetable]
     sources:
       - answer
       - lrc
@@ -178,7 +179,7 @@ context:
       household and clearing old minor
       convictions.[@lrc](/history/cayman-cannabis-reform-consultation-2026/) In October the premier
       expected the final report and supporting legislation in November or
-      December.[@timetable]
+      December; neither had been found by 23 December 2026.[@timetable]
     sources:
       - answer
       - lrc

@@ -109,6 +109,35 @@
     - title: German Federal Ministry of Health — Commission delivers second report, 15 December 2026
       url: https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweiter-bericht-finanzkommission-gesundheit
 
+- id: andorra-criminal-code-in-force-2026
+  date: "2026-12-13"
+  category: tightening
+  country: ad
+  title: Andorra makes driving after a positive drug test a crime
+  description: >-
+    Andorra's new Criminal Code took effect on 13 December 2026, and drivers can now be convicted when
+    a blood or saliva test shows they have used drugs.[@1,2] The 2005 code required driving under the
+    influence and let courts order arrest instead of prison; the new offence carries up to a year in
+    prison, a €300–3,000 fine and up to three years without a licence.[@1,3] Using, growing or
+    possessing cannabis for oneself still brings arrest and a fine of €500–1,200, as it did before
+    [the new code was passed in July](/history/andorra-new-criminal-code-2026/).[@1,3]
+  unscored: >-
+    Driving rules are not scored, and the penalties for personal use, growing and supply are unchanged.
+  checked: true
+  related:
+    - andorra-new-criminal-code-2026
+    - andorra-cannabis-fines-raised-2020
+  sources:
+    - title: "Andorra Legal Portal — Law 18/2026 of 15 July, Criminal Code"
+      url: https://www.portaljuridicandorra.ad/L2026018
+      locator: Articles 300, 315–317, 545 and 547; final provision 5
+    - title: Andorra Legal Portal — status record of Law 18/2026
+      url: https://www.portaljuridicandorra.ad/L2026018_F
+      locator: Published 13 August 2026; general entry into force 13 December 2026
+    - title: Andorra Legal Portal — former Criminal Code, Law 9/2005, consolidation 27
+      url: https://portaljuridicandorra.ad/L2005009_27
+      locator: Articles 268, 282–284, 499 and 500
+
 - id: saudi-arabia-ethiopian-hashish-executions-oct-dec-2026
   date: "2026-12-12"
   category: death
@@ -327,7 +356,7 @@
   description: >-
     The medicines agency register of standardised cannabis preparations for hospital pharmacies
     showed seven preparations on 3 December 2026, up from six in October: three from Medalchemy
-    (Curaleaf) and four from Tilray Portugal.[@1] Hospital pharmacies prepare an oral solution
+    (Curaleaf) and four from Tilray Portugal.[@1,2] Hospital pharmacies prepare an oral solution
     for one patient from those registered extracts, the route that opened in October 2025.[@1]
   unscored: A register count, not a new supply rule; hospital preparation was already allowed.
   checked: true
@@ -337,6 +366,9 @@
     - title: Weedpedia — Cannabis Packaging Requirements in Spain, checked 3 December 2026
       url: https://weedpedia.org/article/cannabis-packaging-requirements-in-spain
       locator: "AEMPS register as checked 3 December 2026: seven preparations"
+    - title: AEMPS — Register of standardised cannabis preparations
+      url: https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/preparados-estandarizados-de-cannabis/registro-de-preparados-estandarizados-de-cannabis/
+      locator: Seven preparations listed on 23 December 2026
 
 - id: mexico-cannabis-permit-restrictions-debate-2026
   date: "2026-12-03"
