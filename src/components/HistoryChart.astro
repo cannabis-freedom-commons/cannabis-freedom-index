@@ -81,5 +81,5 @@ const bars = [...historyPeriods].reverse().map((p) => {
     <span class="hy-end hy-start" style={`left:${x(HISTORY_FROM)}%;top:${y(start)}%`} aria-hidden="true">{start.toFixed(0)}</span>
     <span class="hy-end hy-last" style={`left:${x(yearOf(lastUpdated))}%;top:${y(now)}%`} aria-hidden="true">{now.toFixed(1)}</span>
   </div>
-  <p class="hy-key"><span class="k-line"></span> World average score, every country counted the same <span class="k-scored"></span> Entries that moved a score <span class="k-context"></span> Context only</p>
+  <p class="hy-key"><span><i class="k-line"></i>World average score, every country counted the same</span> <span><i class="k-scored"></i>Entries that moved a score</span> <span><i class="k-context"></i>Context only</span></p>
 </section>

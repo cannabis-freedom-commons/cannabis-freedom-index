@@ -28,6 +28,35 @@ const ogPath = Astro.url.pathname.slice(base.length).replace(/\/$/, "") || "inde
 const ogImage = new URL(image ? `${base}${image[0]}` : `${base}og/${ogPath}.png`, Astro.site ?? "https://cannabisfreedom.fyi").href;
 const [ogW, ogH] = image ? image.slice(1) : [1200, 630];
 const schemas = jsonld ? [jsonld].flat() : [];
+
+// The menu. An entry is marked as current on its own page ("page") and on the pages under it
+// ("true"); `under` names further addresses that belong to it. `more` shows only in the menu of
+// narrow screens; on wide ones those pages are in the footer.
+const here = Astro.url.pathname.slice(base.length).replace(/index\.html$/, "");
+const MENU = [
+  { to: "#map", label: "Map", under: ["map/"] },
+  { to: "#rankings", label: "Rankings" },
+  { to: "can-i/", label: "Can I?" },
+  { to: "history/", label: "History", under: ["articles/", "score-changes/"] },
+  { to: "charts/", label: "Charts" },
+  { to: "context/", label: "Context" },
+  { to: "culture/", label: "Culture", under: ["exhibitions/", "reefer-madness/"] },
+  ...(surveyDiscoverable ? [{ to: "survey/", label: "Survey" }] : []),
+  { to: "compare/", label: "Compare", more: true },
+  { to: "region/", label: "Regions", more: true },
+  { to: "datasets/", label: "Datasets", more: true },
+  { to: "glossary/", label: "Glossary", more: true },
+  { to: "about/", label: "About", more: true },
+];
+const currentOf = ({ to, under = [] }) => here === to ? "page" : [to, ...under].some((x) => !x.startsWith("#") && here.startsWith(x)) ? "true" : undefined;
+
+// The footer lists every main page, so that none can be reached only by search or a link in a text.
+const FOOTER = [
+  ["The index", [["#map", "World map"], ["#rankings", "Rankings"], ["can-i/", "Can I?"], ["compare/", "Compare countries"], ["region/", "Regions"], ["#methodology", "How the scores are made"]]],
+  ["The story", [["history/", "History"], ["score-changes/", "Score changes"], ["articles/", "Articles"], ["culture/", "Cultural atlas"], ["exhibitions/", "Exhibitions"], ["did-you-know/", "Did you know?"]]],
+  ["The evidence", [["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"]]],
+  ["The project", [["about/", "About"], ["changelog/", "Changelog"], ["rss.xml", "RSS feed"], ["llms.txt", "For AI: llms.txt"], ["data/#licence", "Licence"]]],
+];
 ---
 <!doctype html>
 <html lang="en">
@@ -75,6 +104,7 @@ const schemas = jsonld ? [jsonld].flat() : [];
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to the content</a>
   <header class="topbar">
     <a class="brand" href={base}>
       <span class="brand-mark" aria-hidden="true">
@@ -90,14 +120,9 @@ const schemas = jsonld ? [jsonld].flat() : [];
       <kbd class="search-key" id="searchKey">⌘K</kbd>
     </button>
     <nav class="nav" id="siteNav" aria-label="Main">
-      <a href={`${base}#map`}>Map</a>
-      <a href={`${base}#rankings`}>Rankings</a>
-      <a href={`${base}history/`}>History</a>
-      <a href={`${base}charts/`}>Charts</a>
-      <a href={`${base}culture/`}>Culture</a>
-      {surveyDiscoverable && <a href={`${base}survey/`}>Survey</a>}
+      {MENU.map((m) => <a href={`${base}${m.to}`} class={m.more ? "nav-more" : undefined} aria-current={currentOf(m)}>{m.label}</a>)}
     </nav>
-    <a class="icon-btn" href={repo} target="_blank" rel="noopener noreferrer" aria-label="Source code on GitHub" title="Source code on GitHub">
+    <a class="icon-btn repo-btn" href={repo} target="_blank" rel="noopener noreferrer" aria-label="Source code on GitHub" title="Source code on GitHub">
       <Icon name="iconoir:github" class="ico" aria-hidden="true" />
     </a>
     <button class="icon-btn" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
@@ -109,28 +134,41 @@ const schemas = jsonld ? [jsonld].flat() : [];
     </button>
   </header>
 
-  <slot />
+  <div id="content" tabindex="-1"><slot /></div>
+
+  {/* Many pages are dozens of screens long: shown once a few of them have gone by (script below). */}
+  <button class="to-top" id="toTop" type="button" hidden><span aria-hidden="true">↑</span><span class="to-top-t">Back to top</span></button>
 
   {/* Search: ⌘K or Ctrl+K anywhere, or the magnifier in the top bar. The index is /search.json. */}
   <dialog class="search" id="siteSearch" aria-label="Search" data-index={`${base}search.json`} data-base={base}>
     <form method="dialog" class="search-box">
       <Icon name="iconoir:search" class="ico" aria-hidden="true" />
-      <input id="searchInput" type="search" placeholder="Search countries, laws and events" autocomplete="off" spellcheck="false" aria-controls="searchResults" />
-      <kbd>esc</kbd>
+      <input id="searchInput" type="search" placeholder="Search countries, laws and events" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-label="Search countries, laws and events" aria-controls="searchResults" />
+      <button type="button" class="search-close" id="searchClose" aria-label="Close search"><kbd>esc</kbd><span>Close</span></button>
     </form>
-    <ol class="search-results" id="searchResults" role="listbox"></ol>
+    <ol class="search-results" id="searchResults" role="listbox" aria-label="Search results"></ol>
     <p class="search-none" id="searchNone" hidden></p>
     {/* The icons the results use (lib/search-icons.js) come from /search-icons.json, fetched with
         the index on first use rather than carried by every page. */}
     <template id="searchIcons" data-kinds={JSON.stringify(RESULT_KIND_ICONS)} data-src={`${base}search-icons.json`}></template>
-    <p class="search-hint" id="searchHint"><span id="searchCount" aria-live="polite"></span> <span><kbd>↑</kbd><kbd>↓</kbd> to move, <kbd>↵</kbd> to open.</span></p>
+    <p class="search-hint" id="searchHint"><span id="searchCount" aria-live="polite"></span> <span class="search-keys"><kbd>↑</kbd><kbd>↓</kbd> to move, <kbd>↵</kbd> to open.</span></p>
   </dialog>
 
   <footer class="footer">
+    <nav class="footer-nav" aria-label="All pages">
+      {FOOTER.map(([title, links]) => (
+        <div>
+          <h2>{title}</h2>
+          <ul>
+            {links.map(([to, label]) => <li><a href={`${base}${to}`}>{label}</a></li>)}
+            {title === "The project" && <li><a href={repo} target="_blank" rel="noopener noreferrer">Source code</a></li>}
+          </ul>
+        </div>
+      ))}
+    </nav>
     <div class="footer-main">
-    <p>Cannabis Freedom Index · Informational only, not legal advice · Map data © Natural Earth</p>
-    <p class="footer-links"><a href={`${base}about/`}>About</a> · <a href={`${base}sources/`}>Sources</a> · <a href={`${base}glossary/`}>Glossary</a> · <a href={`${base}changelog/`}>Changelog</a> · <a href={`${base}rss.xml`}>RSS</a> · <a href={`${base}data/`}>Download the data</a> · <a href={`${base}llms.txt`} title="A plain-text guide to this site for language models">For AI: llms.txt</a> · <a href={`${base}data/#licence`}>Licence: data CC BY 4.0, code MIT</a></p>
-    <p>Open source — the scores, explanations and code are on <a href={repo} target="_blank" rel="noopener noreferrer">GitHub</a>. Spotted a mistake or a law that changed? <a href={`${repo}/issues`} target="_blank" rel="noopener noreferrer">Open an issue</a> or send a pull request.</p>
+      <p>Informational only, not legal advice. Data CC BY 4.0, code MIT. Map data © Natural Earth.</p>
+      <p>Spotted a mistake or a law that changed? <a href={`${repo}/issues`} target="_blank" rel="noopener noreferrer">Open an issue</a> on GitHub.</p>
     </div>
     <p class="footer-build">{build.short && <>Build <a href={`${repo}/commit/${build.sha}`} target="_blank" rel="noopener noreferrer" title="The commit this site was built from">{build.short}</a> · </>}<time datetime={build.date}>{build.label}</time></p>
   </footer>
@@ -163,6 +201,8 @@ const schemas = jsonld ? [jsonld].flat() : [];
       var dialog = document.getElementById("siteSearch"), input = document.getElementById("searchInput");
       var list = document.getElementById("searchResults"), hint = document.getElementById("searchHint"), none = document.getElementById("searchNone"), count = document.getElementById("searchCount");
       var rows = null, fuse = null, loading = null, shown = [], active = 0;
+      // offered before anything is typed
+      var START = ["#map", "#rankings", "can-i/", "compare/", "history/", "charts/", "context/", "culture/"];
       var KIND = { c: "Country", p: "Page", u: "Culture", a: "Article", h: "History" }, ORDER = { c: 0, p: 1, u: 1, a: 2, h: 3 };
       var icons = document.getElementById("searchIcons"), KIND_ICON = JSON.parse(icons.dataset.kinds), ICON = {};
       function fold(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
@@ -179,7 +219,12 @@ const schemas = jsonld ? [jsonld].flat() : [];
       }
       function render() {
         var words = fold(input.value).split(/\s+/).filter(Boolean);
-        if (!fuse || !words.length) { shown = []; list.innerHTML = ""; count.textContent = ""; if (fuse) none.hidden = true; return; }
+        input.removeAttribute("aria-activedescendant");
+        if (!fuse) { shown = []; draw(); count.textContent = words.length ? "Searching…" : ""; return; }
+        if (!words.length) {
+          shown = START.map(function (u) { return rows.find(function (r) { return r.t === "p" && r.u === u; }); }).filter(Boolean); active = 0;
+          none.hidden = true; count.textContent = "Good places to start"; draw(); return;
+        }
         // In Fuse's extended search, words separated by spaces must all match (each one fuzzily).
         var q = words.join(" ");
         function rank(x) { var r = x.item; return x.score + ORDER[r.t] * 0.05 + (r.k === q ? -1 : r.k.indexOf(q) === 0 ? -0.5 : 0); }
@@ -188,7 +233,11 @@ const schemas = jsonld ? [jsonld].flat() : [];
         // the line under the box appears only when a search comes back empty; the key hints stay put
         none.hidden = shown.length > 0;
         count.textContent = !found.length ? "" : found.length > shown.length ? "First " + shown.length + " of " + found.length + " results" : found.length + (found.length === 1 ? " result" : " results");
-        if (!shown.length) none.textContent = "Nothing found for “" + input.value + "”.";
+        if (!shown.length) none.textContent = "Nothing found for “" + input.value + "”. Try a country, a year or a single word.";
+        draw();
+      }
+      function draw() {
+        input.setAttribute("aria-expanded", shown.length ? "true" : "false");
         list.innerHTML = shown.map(function (r, i) {
           return '<li role="option" id="sr' + i + '"' + (i === 0 ? ' aria-selected="true"' : "") + '><a href="' + esc(dialog.dataset.base + r.u) + '" tabindex="-1">' +
             (r.img ? '<img class="sr-img" src="' + esc(r.img) + '" alt="" width="48" height="48" loading="lazy">' : r.ic ? '<span class="sr-flag sr-icon">' + ICON[r.ic] + (r.f ? '<span class="sr-badge" aria-hidden="true">' + esc(r.f) + '</span>' : "") + '</span>' : '<span class="sr-flag" aria-hidden="true">' + esc(r.f || "") + '</span>') + '<span class="sr-name">' + esc(r.n) + '</span>' +
@@ -206,6 +255,9 @@ const schemas = jsonld ? [jsonld].flat() : [];
       if (!/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) { document.getElementById("searchKey").textContent = "Ctrl K"; document.getElementById("searchOpen").title = "Search (Ctrl K)"; }
       function open() { if (dialog.open) return; dialog.showModal(); input.value = ""; render(); input.focus(); load(); }
       document.getElementById("searchOpen").addEventListener("click", open);
+      document.getElementById("searchClose").addEventListener("click", function () { dialog.close(); });
+      // buttons in a page that open the search, e.g. on the page for a wrong address
+      document.querySelectorAll("[data-open-search]").forEach(function (b) { b.addEventListener("click", open); });
       document.addEventListener("keydown", function (e) {
         if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase() === "k") { e.preventDefault(); dialog.open ? dialog.close() : open(); }
       });
@@ -229,6 +281,18 @@ const schemas = jsonld ? [jsonld].flat() : [];
       document.getElementById("siteNav").addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape" && bar.classList.contains("nav-open")) { set(false); btn.focus(); } });
       document.addEventListener("click", function (e) { if (bar.classList.contains("nav-open") && !bar.contains(e.target)) set(false); });
+    })();
+
+    // Back to the top: offered after about two and a half screens
+    (function () {
+      var btn = document.getElementById("toTop"), queued = false;
+      function check() { queued = false; btn.hidden = scrollY < innerHeight * 2.5; }
+      addEventListener("scroll", function () { if (!queued) { queued = true; requestAnimationFrame(check); } }, { passive: true });
+      btn.addEventListener("click", function () {
+        scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        document.getElementById("content").focus({ preventScroll: true });
+      });
+      check();
     })();
 
     document.getElementById("themeToggle").addEventListener("click", function () {

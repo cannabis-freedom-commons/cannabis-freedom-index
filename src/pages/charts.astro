@@ -933,7 +933,7 @@ const kick = (id) => { const i = sections.findIndex(([x]) => x === id); return `
       <p class="ch-dek">Each rectangle is a country, sized by how many people in the survey age band used cannabis in the past year and coloured by its band. Prohibition does not keep the users away; it decides what happens to them.</p>
       <div class="ch-frame ch-treemap" data-no-preview>
         {tiles.map((t) => (
-          <a class="ch-tile" href={`${base}country/${t.c.slug}/#datasets`} data-tile={t.c.slug} style={`left:${(t.x / TM_W) * 100}%;top:${(t.y / TM_H) * 100}%;width:${(t.w / TM_W) * 100}%;height:${(t.h / TM_H) * 100}%;--c:${tierColor(t.c.raw)}`}
+          <a class:list={["ch-tile", { dark: tierColor(t.c.raw) === "var(--t0)" }]} href={`${base}country/${t.c.slug}/#datasets`} data-tile={t.c.slug} style={`left:${(t.x / TM_W) * 100}%;top:${(t.y / TM_H) * 100}%;width:${(t.w / TM_W) * 100}%;height:${(t.h / TM_H) * 100}%;--c:${tierColor(t.c.raw)}`}
             aria-label={`${t.c.name}: ${num(t.v)} people who use cannabis`}>
             {t.w * t.h > 22 && <span><b>{t.c.name}</b>{t.w * t.h > 50 && <em>{(t.v / 1e6).toFixed(1)} M</em>}</span>}
           </a>

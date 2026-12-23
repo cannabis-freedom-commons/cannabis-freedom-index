@@ -34,7 +34,7 @@ const years = (p) => p.d.fileInfo.years && (p.d.fileInfo.years[0] === p.d.fileIn
                   ? <span class="ctxp-topic-n">Worldwide{years(p) && ` · ${years(p)}`}</span>
                   : <>
                       <span class="ctxp-cover" role="img" aria-label={`${p.rows.length} of ${places.length} places`}><i style={`width:${(p.rows.length / places.length) * 100}%;background:var(--u3)`}></i></span>
-                      <span class="ctxp-topic-n">{num(p.rows.length)} places{years(p) && ` · ${years(p)}`}</span>
+                      <span class="ctxp-topic-n">{num(p.rows.length)} {p.rows.length === 1 ? "place" : "places"}{years(p) && ` · ${years(p)}`}</span>
                     </>}
               </a>
             </li>

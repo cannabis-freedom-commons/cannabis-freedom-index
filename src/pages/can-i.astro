@@ -7,6 +7,8 @@ import { SEGMENTS } from "../lib/countries.js";
 import { SEGMENT_IDS } from "../lib/segment-ids.js";
 
 const base = import.meta.env.BASE_URL;
+// the questions in a word or two, over each answer on a phone, where the table becomes a card per country
+const SHORT = { carry: "Carry", grow: "Grow", buy: "Buy", public: "In public", caught: "If caught" };
 const rows = [...places]
   .sort((a, b) => a.name.localeCompare(b.name))
   .map((c) => ({
@@ -51,7 +53,7 @@ const rows = [...places]
               <tr data-name={c.name.toLowerCase()} data-region={c.region}>
                 <th scope="row"><a href={`${base}country/${c.slug}/`}><span class="flag">{c.flag}</span> {c.name}</a></th>
                 {answers.map((x) => (
-                  <td class={`a-${x.answer}`}>
+                  <td class={`a-${x.answer}`} data-q={SHORT[x.id]}>
                     <a href={`${base}country/${c.slug}/#seg-${x.seg}`} data-tip={x.why} data-tip-head={`${c.name} · ${x.name} ${x.score}/10`}>
                       <b>{x.label}</b>
                       <small>{x.text}</small>
@@ -65,7 +67,8 @@ const rows = [...places]
       </div>
     </div>
     <div class="cani-tip" id="caniTip" role="tooltip" hidden><b></b><p></p><small>Select to open the details</small></div>
-    <p class="table-updated" id="caniCount">{rows.length} countries and territories</p>
+    <p class="empty" id="caniEmpty" hidden>No country matches. Try fewer letters or another region.</p>
+    <p class="table-updated" id="caniCount" aria-live="polite">{rows.length} countries and territories</p>
   </main>
 
   <script>
@@ -81,6 +84,7 @@ const rows = [...places]
         tr.hidden = !ok;
         if (ok) shown++;
       }
+      document.getElementById("caniEmpty").hidden = shown > 0;
       count.textContent = `${shown} of ${rows.length} countries and territories`;
     };
     // Hovering or focusing an answer shows the explanation from the country's score breakdown.
