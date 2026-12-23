@@ -1,4 +1,4 @@
-// Where the data stands: node scripts/data-status.cjs [unchecked|estimates|thin|weak|planting|clubs|driving|visitors|black_market|arrests|chain [id]]
+// Where the data stands: node scripts/data-status.cjs [unchecked|estimates|thin|weak|planting|clubs|driving|visitors|black_market|arrests|checked [id]|translations|chain [id]]
 // Run from the project root. Needs js-yaml (already in node_modules).
 const fs = require("fs"), y = require("js-yaml");
 const changes = y.load(fs.readFileSync("changes.yaml", "utf8"));
@@ -35,6 +35,32 @@ if (what === "planting") {
   console.log(`seeds and clones: ${has.length} of ${ids.length} profiles`);
   for (const id of has) console.log(`  ${id} ${country[id].name}: seeds ${country[id].context.planting.seeds} / sale ${country[id].context.planting.seeds_trade}, clones ${country[id].context.planting.clones} / sale ${country[id].context.planting.clones_trade}`);
   console.log("to do:", ids.filter((id) => !country[id].context.planting).sort((a, b) => total(b) - total(a)).map((id) => `${id}:${country[id].name}`).join(", "));
+}
+if (what === "checked") {
+  // Sections with their own `checked` date, oldest first; with an id, every section of that profile.
+  const day = (d) => (d instanceof Date ? d.toISOString() : String(d)).slice(0, 10);
+  const sections = (id) => [...Object.entries(country[id].segments), ...Object.entries(country[id].context)].filter(([, b]) => !Array.isArray(b));
+  const one = process.argv[3];
+  if (one) for (const [k, b] of sections(one)) console.log(`${b.checked ? day(b.checked) : "not recorded"}  ${k}`);
+  else {
+    const all = ids.flatMap((id) => sections(id).map(([k, b]) => [b.checked && day(b.checked), id, k]));
+    const done = all.filter(([d]) => d).sort();
+    console.log(`${done.length} of ${all.length} sections have a recorded check`);
+    for (const [d, id, k] of done.slice(0, 60)) console.log(`${d}  ${id}  ${k}`);
+  }
+}
+if (what === "translations") {
+  // English texts of a translated country with no matching translation: new, or changed since
+  // (docs/TRANSLATIONS.md). The page shows these in English until they are translated again.
+  const tidy = (s) => String(s).replace(/\s+/g, " ").trim();
+  const dir = "translations", files = fs.readdirSync(dir).filter((f) => f.endsWith(".yaml"));
+  let missing = 0;
+  for (const f of files) {
+    const id = f.replace(".yaml", ""), d = country[id], has = new Set(y.load(fs.readFileSync(`${dir}/${f}`, "utf8")).map((r) => r.en));
+    const now = [d.summary, ...Object.values(d.answers ?? {}).flatMap((a) => [a.label, a.text]), ...["possession", "cultivation"].flatMap((s) => (d.segments[s].penalties ?? []).map((r) => r.label))].filter(Boolean).map(tidy);
+    for (const t of new Set(now)) if (!has.has(t)) { missing++; console.log(`${id}  ${t}`); }
+  }
+  console.log(`${files.length} countries translated; ${missing} texts need translating again`);
 }
 if (what === "thin") {
   const n = {};

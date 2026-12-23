@@ -607,6 +607,28 @@ genetic studies), not seed-shop strain names. Never give exact growing locations
 names. "Not documented" never means "does not exist", so leave the section out rather than
 writing "none".
 
+### When a section was last checked
+
+`updated` is one date for the whole profile, so it cannot say whether the driving section was looked at
+along with the rest. Each segment and context section can carry its own date:
+
+```yaml
+  driving:
+    status: impairment
+    checked: '2026-12-23'
+    text: >-
+      …
+```
+
+- Set it to today **only after comparing every claim in that section with the source it cites**,
+  opened and read, and confirming that the rule is still in force. Rewording, fixing a link or
+  adding a sentence is an edit, not a check; it changes `updated` and leaves `checked` alone.
+- When new facts are added, `checked` stays only if the rest was read again too.
+- No date means nobody has recorded a check. Leave it out instead of guessing, and never fill dates
+  in bulk.
+- The page shows it under the section. `node scripts/data-status.cjs checked` lists what has been
+  checked, oldest first, and `checked <id>` one profile's sections.
+
 ### Checking a profile
 
 `npm run profiles:audit` checks every profile (or `node scripts/profile-audit.cjs ke de` some of

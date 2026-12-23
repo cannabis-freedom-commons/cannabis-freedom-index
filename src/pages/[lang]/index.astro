@@ -1,0 +1,37 @@
+---
+// /es/, /fr/, /pt/, /de/: the countries whose essentials are translated (docs/TRANSLATIONS.md)
+import Base from "../../layouts/Base.astro";
+import { LANGS, ui, colon, translate, placeName } from "../../lib/i18n.js";
+import { translatedPlaces, alternates } from "../../lib/translations.js";
+import { tierColor, tierOf } from "../../lib/tiers.js";
+import { REC_LABEL } from "../../lib/countries.js";
+
+export const getStaticPaths = () => Object.keys(LANGS).map((lang) => ({ params: { lang } }));
+const { lang } = Astro.params;
+const base = import.meta.env.BASE_URL;
+const t = ui(lang);
+const list = translatedPlaces.map((c) => ({ c, name: placeName(lang, c.id, c.name) })).sort((a, b) => a.name.localeCompare(b.name, lang));
+---
+<Base title={t.siteTitle} description={t.intro} lang={lang} alternates={[["en", ""], ...alternates("").slice(1)]} image={["og/index.png", 1200, 630]}>
+  <main class="changes-page">
+    <section class="hero hero-sm">
+      <h1>{t.siteTitle}</h1>
+      <p class="lede">{t.intro}</p>
+    </section>
+    <p>{t.coverage.replace("{n}", list.length)}</p>
+    <table class="pen tr-list">
+      <thead><tr><th scope="col">{t.country}</th><th scope="col">{t.score}</th><th scope="col">{t.recreational}</th></tr></thead>
+      <tbody>
+        {list.map(({ c, name }) => (
+          <tr>
+            <td data-label={t.country}><a href={`${base}${lang}/country/${c.slug}/`}>{c.flag} {name}</a></td>
+            <td data-label={t.score}><b style={`color:${tierColor(c.raw)}`}>{c.score}</b> {translate(lang, tierOf(c.raw).name).text}</td>
+            <td data-label={t.recreational}>{translate(lang, REC_LABEL[c.rec]).text}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="pts">{t.ai}</p>
+    <p>{t.other}{colon(lang)} <a href={base} hreflang="en">{t.english}</a>{Object.entries(LANGS).filter(([l]) => l !== lang).map(([l, name]) => <Fragment> · <a href={`${base}${l}/`} hreflang={l} lang={l}>{name}</a></Fragment>)}</p>
+  </main>
+</Base>

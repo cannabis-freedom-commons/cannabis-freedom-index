@@ -26,7 +26,10 @@ const source = z.object({
   locator: z.string().min(1).optional(),
 }).strict();
 const webSource = source.refine((s) => Boolean(s.url), { message: "price sources need a URL" });
-const cited = z.object({ text: z.string().min(1), sources: z.array(z.string()) }).strict();
+// `checked`: the day someone last compared this section, claim by claim, with the sources it cites
+// (docs/DATA-MAINTENANCE.md). Not the day it was edited; left out where nobody has.
+const checked = z.coerce.date().max(new Date(Date.now() + 864e5), { message: "checked is in the future" }).optional();
+const cited = z.object({ text: z.string().min(1), sources: z.array(z.string()), checked }).strict();
 // a penalty step of a segment (src/lib/penalties.js): an amount ("30 g", "1 oz", "5 plants") or a
 // `label` for a step that is not about an amount, what the law does, and its maximum prison and fine
 const amount = z.string().refine((s) => parseAmount(s), { message: 'an amount such as "5 g", "1 oz" or "5 plants"' });
@@ -53,13 +56,13 @@ const spotlight = z.object({ title: z.string().min(1), text: z.string().min(1), 
 // (PLANTING_STATUS) and one for selling or handing them on (PLANTING_TRADE)
 const plantingStatus = z.enum(Object.keys(PLANTING_STATUS) as [string, ...string[]]);
 const plantingTrade = z.enum(Object.keys(PLANTING_TRADE) as [string, ...string[]]);
-const planting = z.object({ seeds: plantingStatus, seeds_trade: plantingTrade, clones: plantingStatus, clones_trade: plantingTrade, text: z.string().min(1), sources: z.array(z.string()) }).strict();
+const planting = z.object({ seeds: plantingStatus, seeds_trade: plantingTrade, clones: plantingStatus, clones_trade: plantingTrade, text: z.string().min(1), sources: z.array(z.string()), checked }).strict();
 // clubs, driving, visitors: the cited text plus one status from that section's vocabulary (STATUS_SECTIONS)
 // a filled hemp, industry or research section must also carry its status chip; only the whole
 // section may be left out
 const statusSections = Object.fromEntries(Object.entries(STATUS_SECTIONS).map(([key, section]) => {
   const status = z.enum(Object.keys(section.statuses) as [string, ...string[]]);
-  const block = z.object({ status, text: z.string().min(1), sources: z.array(z.string()) }).strict();
+  const block = z.object({ status, text: z.string().min(1), sources: z.array(z.string()), checked }).strict();
   return [key, (CONTEXT_IDS as string[]).includes(key) ? block : block.optional()];
 }));
 const status = {

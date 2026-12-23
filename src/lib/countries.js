@@ -118,7 +118,7 @@ const everyPlace = (await getCollection("countries"))
     const s = scoreList(data.scores);
     const raw = scoreOf(s);
     // `t` is plain text; `cite` keeps the inline marks ([@key]) and the keys, for the profile's own page
-    const cited = (block) => ({ t: stripCites(block.text), src: block.sources.map((key) => pair(data.sources[key])), cite: { text: block.text, keys: block.sources, of: (key) => data.sources[key] && pair(data.sources[key]) } });
+    const cited = (block) => ({ t: stripCites(block.text), checked: block.checked ? isoDate(block.checked) : null, src: block.sources.map((key) => pair(data.sources[key])), cite: { text: block.text, keys: block.sources, of: (key) => data.sources[key] && pair(data.sources[key]) } });
     return {
       id, slug, raw, s,
       score: Math.round(raw),

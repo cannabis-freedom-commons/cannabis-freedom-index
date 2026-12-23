@@ -20,6 +20,8 @@ import { datasetPages } from "../lib/dataset-pages.js";
 import { regions } from "../lib/regions.js";
 import { commits, pageCount, pageOf } from "../lib/gitlog.js";
 import { lastChanged } from "../lib/lastmod.js";
+import { LANGS } from "../lib/i18n.js";
+import { translatedPlaces } from "../lib/translations.js";
 
 export function GET({ site }) {
   const root = (site?.href ?? SITE + "/").replace(/\/$/, "") + import.meta.env.BASE_URL;
@@ -46,8 +48,11 @@ export function GET({ site }) {
     // profiles
     ...places.map((c) => [`country/${c.slug}/`, c.details.reviewed]),
     ...countries.flatMap((c) => (subunitsOf(c.id)?.units ?? []).map((sub) => [`country/${c.slug}/${sub.id}/`, sub.reviewed])),
+    // the essentials in other languages
+    ...Object.keys(LANGS).flatMap((l) => [[`${l}/`, latest], ...translatedPlaces.map((c) => [`${l}/country/${c.slug}/`, c.details.reviewed])]),
     // pages whose text is their own file
     ["about/", page("about.astro")],
+    ["embed/", page("embed.astro")],
     ...(surveyDiscoverable ? [
       ["survey/", page("survey/index.astro")],
       ["survey/take/", page("survey/take.astro")],

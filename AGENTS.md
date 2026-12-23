@@ -9,6 +9,8 @@ cannabis law (`changes.yaml`, `articles/`) and a cultural atlas (`culture/`), bu
   `node scripts/country-gaps.cjs --rank 25` (optionally `--region Africa`).
 - **To solve GitHub issues** (bug reports about the data), follow `docs/SOLVE-ISSUES.md`. Start with
   `gh issue list --label bug --state open`.
+- **To work through the weekly law watch** (issues labelled `law-watch`), follow `docs/LAW-WATCH.md`.
+- **The Spanish, French, Portuguese and German pages** come from `translations/`, see `docs/TRANSLATIONS.md`.
 - Data rules: `docs/DATA-MAINTENANCE.md`. How texts read: `docs/WRITING.md`. Atlas entries:
   `docs/CULTURE.md`.
 - Others work here at the same time: check `git status` first, don't touch files with someone

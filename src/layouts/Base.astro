@@ -14,8 +14,12 @@ import { build } from "../lib/build-info.js";
 // `seoTitle` replaces the whole <title> (search-result wording); `jsonld` is one schema.org
 // object or a list of them; `type` is the Open Graph type of the page.
 // `noindex` keeps a page out of search engines (hidden utility pages)
+// `lang` is the language of the content; `alternates` the same page in every language, itself
+// included: [[lang, path after the base], …], English first (src/lib/translations.js)
+// `feed` is the page's own RSS feed: [path after the base, its title]
 // `image` replaces the drawn preview with another image of the site: [path after the base, width, height]
-const { title, seoTitle, description, jsonld, type = "website", noindex = false, image } = Astro.props;
+const { title, seoTitle, description, jsonld, type = "website", noindex = false, image, feed, lang = "en", alternates } = Astro.props;
+const inEnglish = lang === "en" ? undefined : "en"; // the menu and footer stay in English on a translated page
 const base = import.meta.env.BASE_URL;
 const repo = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index";
 const siteName = "Cannabis Freedom Index";
@@ -54,25 +58,27 @@ const currentOf = ({ to, under = [] }) => here === to ? "page" : [to, ...under].
 const FOOTER = [
   ["The index", [["#map", "World map"], ["#rankings", "Rankings"], ["can-i/", "Can I?"], ["compare/", "Compare countries"], ["region/", "Regions"], ["#methodology", "How the scores are made"]]],
   ["The story", [["history/", "History"], ["score-changes/", "Score changes"], ["articles/", "Articles"], ["culture/", "Cultural atlas"], ["exhibitions/", "Exhibitions"], ["did-you-know/", "Did you know?"]]],
-  ["The evidence", [["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"]]],
+  ["The evidence", [["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"], ["embed/", "Embed a score"]]],
   ["The project", [["about/", "About"], ["changelog/", "Changelog"], ["rss.xml", "RSS feed"], ["llms.txt", "For AI: llms.txt"], ["data/#licence", "Licence"]]],
+  ["Other languages", [["es/", "Español"], ["fr/", "Français"], ["pt/", "Português"], ["de/", "Deutsch"]]],
 ];
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
   <link rel="canonical" href={canonical}>
+  {alternates && [...alternates, ["x-default", alternates[0][1]]].map(([l, path]) => <link rel="alternate" hreflang={l} href={new URL(`${base}${path}`, Astro.site ?? "https://cannabisfreedom.fyi").href}>)}
   <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow, max-snippet:-1"}>
   <meta property="og:site_name" content={siteName}>
   <meta property="og:type" content={type}>
   <meta property="og:title" content={seoTitle ?? title ?? fullTitle}>
   <meta property="og:description" content={description}>
   <meta property="og:url" content={canonical}>
-  <meta property="og:locale" content="en">
+  <meta property="og:locale" content={lang}>
   <meta property="og:image" content={ogImage}>
   <meta property="og:image:width" content={ogW}>
   <meta property="og:image:height" content={ogH}>
@@ -87,6 +93,7 @@ const FOOTER = [
   <link rel="icon" type="image/png" sizes="32x32" href={`${base}favicon-32.png`}>
   <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`}>
   <link rel="alternate" type="application/rss+xml" title="Cannabis Freedom Index: score changes" href={`${base}rss.xml`}>
+  {feed && <link rel="alternate" type="application/rss+xml" title={feed[1]} href={`${base}${feed[0]}`}>}
   {[fontText, fontDisplay, fontDisplayItalic].map((href) => <link rel="preload" as="font" type="font/woff2" href={href} crossorigin>)}
   <script is:inline>
     // Set the theme before first paint to avoid a flash.
@@ -104,8 +111,8 @@ const FOOTER = [
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to the content</a>
-  <header class="topbar">
+  <a class="skip-link" href="#content" lang={inEnglish}>Skip to the content</a>
+  <header class="topbar" lang={inEnglish}>
     <a class="brand" href={base}>
       <span class="brand-mark" aria-hidden="true">
         <Leaf size={24} />
@@ -154,7 +161,7 @@ const FOOTER = [
     <p class="search-hint" id="searchHint"><span id="searchCount" aria-live="polite"></span> <span class="search-keys"><kbd>↑</kbd><kbd>↓</kbd> to move, <kbd>↵</kbd> to open.</span></p>
   </dialog>
 
-  <footer class="footer">
+  <footer class="footer" lang={inEnglish}>
     <nav class="footer-nav" aria-label="All pages">
       {FOOTER.map(([title, links]) => (
         <div>

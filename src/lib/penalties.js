@@ -50,6 +50,7 @@ export function penaltyRow(row) {
   const any = over && over.value === 0 && !upto ? (over.unit === "plants" ? "Any plant" : "Any amount") : null;
   const amount = row.label ?? any ?? (over && upto ? `Over ${shown(over)}, up to ${shown(upto)}` : upto ? `Up to ${shown(upto)}` : over ? `Over ${shown(over)}` : "");
   return {
+    label: row.label ?? null, // the step's own name, where it is not an amount
     amount: row.repeat > 1 ? `${amount} (${row.repeat === 2 ? "second" : row.repeat === 3 ? "third" : `${row.repeat}th`} offence)` : amount,
     upto, over, repeat: row.repeat ?? 1,
     treatment: row.treatment, term: row.term ?? null,

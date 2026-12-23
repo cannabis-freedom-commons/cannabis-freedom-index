@@ -4,6 +4,8 @@ import Base from "../../layouts/Base.astro";
 import CountryArticle from "../../components/CountryArticle.astro";
 import { countries, places } from "../../lib/countries.js";
 import { countrySeo } from "../../lib/seo.js";
+import { LANGS } from "../../lib/i18n.js";
+import { alternatesOf } from "../../lib/translations.js";
 
 export function getStaticPaths() {
   return places.map((c) => ({ params: { id: c.slug }, props: { c } }));
@@ -15,13 +17,19 @@ const base = import.meta.env.BASE_URL;
 const prev = c.rank ? countries[c.rank - 2] : null;
 const next = c.rank ? countries[c.rank] : null;
 const seo = countrySeo(c, Astro.site);
+const alternates = alternatesOf(c); // the essentials in other languages, where translated
 ---
-<Base title={c.name} seoTitle={seo.seoTitle} description={seo.description} jsonld={seo.jsonld} type="article">
+<Base title={c.name} seoTitle={seo.seoTitle} description={seo.description} jsonld={seo.jsonld} type="article" alternates={alternates ?? undefined} feed={[`country/${c.slug}/rss.xml`, `Cannabis law in ${c.name}`]}>
   <a slot="here" class="topbar-here" href="#top" style={`--c:${tierColor(c.raw)}`}><span aria-hidden="true">{c.flag}</span><span class="here-name">{c.name}</span><b>{c.score}</b></a>
   <main class="country-page">
     <div class="page-bar">
       <a class="back" href={`${base}#rankings`}>← All countries</a>
-      <a class="btn" href={`${base}compare/?c=${c.slug}`}>Compare with other countries</a>
+      <span class="page-bar-links">
+        {alternates && Object.entries(LANGS).map(([l, n]) => <a href={`${base}${l}/country/${c.slug}/`} hreflang={l} lang={l} title={n}>{l.toUpperCase()}</a>)}
+        <a href={`${base}country/${c.slug}/rss.xml`}>Follow by RSS</a>
+        <a href={`${base}embed/?c=${c.slug}`}>Embed the score</a>
+        <a class="btn" href={`${base}compare/?c=${c.slug}`}>Compare with other countries</a>
+      </span>
     </div>
     <CountryArticle c={c} />
     <nav class="pager" aria-label="Neighbouring countries by rank">
@@ -41,3 +49,6 @@ const seo = countrySeo(c, Astro.site);
     });
   </script>
 </Base>
+<style>
+  .page-bar-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; }
+</style>

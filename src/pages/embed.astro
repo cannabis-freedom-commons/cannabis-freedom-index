@@ -1,0 +1,62 @@
+---
+// Embed a score: choose a country, copy a few lines of HTML. The card is a plain picture
+// (/badge/<id>.svg) inside a link, so it needs no script and sets nothing on the other site.
+import Base from "../layouts/Base.astro";
+import { places } from "../lib/countries.js";
+import { BADGE_HEIGHT, badgeAlt, badgeWidth } from "../lib/badge.js";
+
+const base = import.meta.env.BASE_URL;
+const root = (Astro.site?.href ?? "https://cannabisfreedom.fyi/").replace(/\/$/, "") + base;
+const list = [...places].sort((a, b) => a.name.localeCompare(b.name));
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+const code = (c) => `<a href="${root}country/${c.slug}/"><img src="${root}badge/${c.slug}.svg" alt="${esc(badgeAlt(c))}" width="${badgeWidth(c.name)}" height="${BADGE_HEIGHT}"></a>`;
+const first = list.find((c) => c.slug === "de") ?? list[0];
+---
+<Base title="Embed a score" description="Show a country's cannabis freedom score on your own site: a small card that keeps itself up to date, with no script and no tracking.">
+  <main class="changes-page embed-page">
+    <section class="hero hero-sm">
+      <p class="eyebrow">Embed</p>
+      <h1>Put a country's score on your site</h1>
+      <p class="lede">Choose a country and copy the code. The card is a picture that links to the profile. It shows the current score whenever it loads, and it runs no script and sets no cookies. Free to use under CC BY 4.0; the link is the credit.</p>
+    </section>
+    <div class="embed-tool">
+      <label class="field"><span>Country or territory</span>
+        <select id="embedPick">
+          {list.map((c) => <option value={c.slug} selected={c === first} data-code={code(c)} data-width={badgeWidth(c.name)} data-alt={badgeAlt(c)}>{c.name}</option>)}
+        </select>
+      </label>
+      <p class="embed-card"><img id="embedImg" src={`${base}badge/${first.slug}.svg`} alt={badgeAlt(first)} width={badgeWidth(first.name)} height={BADGE_HEIGHT} /></p>
+      <label class="field"><span>HTML to paste</span>
+        <textarea id="embedCode" readonly rows="5" spellcheck="false">{code(first)}</textarea>
+      </label>
+      <p><button type="button" class="btn btn-primary" id="embedCopy">Copy the code</button> <span id="embedDone" role="status"></span></p>
+    </div>
+    <p>To follow one country instead, use the RSS link at the top of its profile. All the data is on the <a href={`${base}data/`}>download page</a>.</p>
+  </main>
+  <script>
+    const pick = document.getElementById("embedPick"), img = document.getElementById("embedImg"), code = document.getElementById("embedCode"), done = document.getElementById("embedDone");
+    const folder = img.getAttribute("src").replace(/[^/]*$/, "");
+    const show = () => {
+      const o = pick.selectedOptions[0];
+      img.src = `${folder}${o.value}.svg`; img.width = +o.dataset.width; img.alt = o.dataset.alt;
+      code.value = o.dataset.code; done.textContent = "";
+    };
+    // a profile links here with its own country: /embed/?c=fr
+    const wanted = new URLSearchParams(location.search).get("c");
+    if (wanted && [...pick.options].some((o) => o.value === wanted)) pick.value = wanted;
+    show(); // also after "back", when the browser restores an earlier choice
+    pick.addEventListener("change", show);
+    document.getElementById("embedCopy").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(code.value); done.textContent = "Copied"; }
+      catch { code.focus(); code.select(); done.textContent = "Press Ctrl+C or ⌘C to copy"; }
+    });
+  </script>
+</Base>
+<style>
+  .embed-tool { display: grid; gap: 16px; max-width: 640px; margin: 8px 0 28px; }
+  .embed-tool .field { display: grid; gap: 6px; }
+  .embed-tool select, .embed-tool textarea { width: 100%; max-width: 100%; }
+  .embed-tool textarea { font: 400 13px/1.5 var(--mono); padding: 10px 12px; color: var(--text); background: var(--surface, transparent); border: 1px solid var(--border); border-radius: 8px; resize: vertical; }
+  .embed-card { margin: 0; overflow-x: auto; }
+  .embed-card img { display: block; max-width: none; }
+</style>

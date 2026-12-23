@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "test": "node --test scripts/history-links.test.cjs scripts/answers.test.mjs scripts/profile-claims.test.mjs scripts/use-freedom-ratio.test.mjs scripts/history-scope.test.cjs scripts/context-coverage.test.mjs scripts/chart-semantics.test.cjs scripts/survey.test.mjs scripts/books-status.test.cjs",
+    "test": "node --test scripts/history-links.test.cjs scripts/answers.test.mjs scripts/profile-claims.test.mjs scripts/use-freedom-ratio.test.mjs scripts/history-scope.test.cjs scripts/context-coverage.test.mjs scripts/chart-semantics.test.cjs scripts/survey.test.mjs scripts/books-status.test.cjs scripts/law-watch.test.mjs scripts/follow.test.mjs scripts/translations.test.mjs",
     "prebuild": "npm test",
     "build": "astro build",
     "prebuild:quick": "npm test",
@@ -22,6 +22,7 @@
     "answers:test": "node --test scripts/answers.test.mjs scripts/profile-claims.test.mjs scripts/use-freedom-ratio.test.mjs",
     "survey:test": "node --test scripts/survey.test.mjs",
     "articles:backlog": "node scripts/article-backlog.cjs",
+    "law:watch": "node scripts/law-watch.mjs",
     "scores:triage": "node scripts/score-triage.cjs",
     "video": "node scripts/render-video.mjs http://localhost:4322/video/ renders/cannabis-freedom-1800-2026.mp4"
   },

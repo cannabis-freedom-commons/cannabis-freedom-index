@@ -19,6 +19,7 @@ import { PLANTING_STATUS, STATUS_SECTIONS, PLANTING_TRADE } from "../lib/segment
 import { TREATMENT, punishmentText, punishmentExtra } from "../lib/penalties.js";
 import { Icon } from "astro-icon/components";
 import PenaltyTable from "./PenaltyTable.astro";
+import SectionFoot from "./SectionFoot.astro";
 import { answersFor } from "../lib/answers.js";
 import { Image } from "astro:assets";
 import { cultureOf, cultureSection } from "../lib/culture.js";
@@ -37,6 +38,7 @@ const group = subunitsOf(c.id);
 const v = sub ?? c; // whichever entity's scores are on display
 const d = sub ? null : c.details;
 const countryUrl = `${base}country/${c.slug}/`;
+const here = { place: sub ? `${sub.name}, ${c.name}` : c.name, path: `country/${c.slug}/${sub ? `${sub.id}/` : ""}` }; // for the report links
 const unitUrl = (x) => `${countryUrl}${x.id}/`;
 // Date the entry was last reviewed, stored as YYYY-MM-DD and shown in full.
 const updated = sub ? sub.reviewed : d?.reviewed;
@@ -363,6 +365,7 @@ const uncited = srcList.filter((x) => !citedSet.has(refKey(x)));
                   {penalties && <PenaltyTable penalties={penalties} />}
                 </div>
               )}
+              <SectionFoot {...here} section={s.name} anchor={`seg-${s.id}`} checked={!sub && d?.segments[i]?.checked} />
             </div>
           );
         })}
@@ -407,6 +410,7 @@ const uncited = srcList.filter((x) => !citedSet.has(refKey(x)));
                     </div>
                   ))
                 : <p class="ctx"><Cited parts={ctxParts[x.key]} /></p>}
+              <SectionFoot {...here} section={x.name} anchor={`seg-ctx-${x.key}`} checked={x.checked} />
             </div>
           ))}
           {g === 0 && travel && (

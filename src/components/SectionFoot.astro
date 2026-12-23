@@ -1,0 +1,10 @@
+---
+// The line under each part of a profile: when that part was last compared with its sources, where
+// that is recorded (`checked` in the profile), and a link that opens a report about exactly this
+// part (.github/ISSUE_TEMPLATE/mistake.yml).
+import { formatDate } from "../lib/countries.js";
+const { place, path, section, anchor, checked } = Astro.props;
+const page = new URL(`${import.meta.env.BASE_URL}${path}#${anchor}`, Astro.site ?? "https://cannabisfreedom.fyi").href;
+const report = `https://github.com/cannabis-freedom-commons/cannabis-freedom-index/issues/new?${new URLSearchParams({ template: "mistake.yml", title: `[${place}] ${section}: `, page })}`;
+---
+<p class="pts sec-foot">{checked && <>Checked against its sources <time datetime={checked}>{formatDate(checked)}</time> · </>}<a href={report} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Report a mistake in ${section}, ${place}`}>Report a mistake</a></p>
