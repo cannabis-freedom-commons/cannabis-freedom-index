@@ -424,6 +424,9 @@ sources:
       November 2026)
     url: https://deathpenaltyinfo.org/vietnam-commutes-thousands-of-death-sentences-10-days-after-the-national-assembly-approves-revised-penal-code-eliminating-death-penalty-for-six-offenses
 answers:
+  grow:
+    answer: 'no'
+    text: "Under 500 plants brings a fine the first time, and the plants are destroyed; more brings prison"
   public:
     answer: 'no'
     text: >-

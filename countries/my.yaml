@@ -14,6 +14,17 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to five years in prison or a RM20,000 fine; caning is added from 20 g, and 200 g is presumed trafficking"
+  grow:
+    answer: 'no'
+    text: "Even one plant carries life imprisonment and caning"
+  caught:
+    answer: 'no'
+    label: Prison
+    text: "Up to five years in prison for a small amount, and longer with caning from 20 g; trafficking can bring the death penalty"
 segments:
   possession:
     text: >-

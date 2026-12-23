@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 360
 recreational: death
 medical: none
-updated: '2026-10-27'
+updated: '2026-12-23'
 summary: >-
   Class I narcotic. Since 2 January 2026, possessing plant material is up to twelve years and
   possessing dried cannabis over 5 g can bring life or twenty years. Aggravated sale or production
@@ -15,6 +15,17 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to twelve years in prison; more than 5 g of dried cannabis can bring life"
+  grow:
+    answer: 'no'
+    text: "A crime with up to twelve years in prison; six or more plants can bring life"
+  caught:
+    answer: 'no'
+    label: Prison
+    text: "Tourists are regularly jailed for years over a few grams; trafficking can bring the death penalty"
 segments:
   possession:
     text: >-
@@ -41,7 +52,9 @@ segments:
       - label: Over 1 kg or at least six plants
         treatment: criminal
         term: Article 111
-        note: Life imprisonment or up to twenty years and/or a higher fine
+        prison: 20 years
+        life: possible
+        note: The fine can be up to a third higher than the basic maximum
       - label: Dried cannabis or resin, Article 609
         treatment: criminal
         term: Article 609
@@ -74,7 +87,8 @@ segments:
         treatment: criminal
         term: Article 111
         prison: 20 years
-        note: Life imprisonment or up to twenty years and/or a higher fine
+        life: possible
+        note: The fine can be up to a third higher than the basic maximum
   enforcement:
     text: >-
       Among the harshest in the world.[@sun] Tourists in Bali are regularly jailed for years over a few
@@ -102,14 +116,16 @@ segments:
         treatment: criminal
         term: Article 114
         prison: 20 years
+        life: possible
         fine: 2000000000
-        note: Life imprisonment or up to twenty years and/or a category VI fine
+        note: Prison or a category VI fine, or both
       - label: Over 1 kg, at least six plants, or over 5 g non-plant
         treatment: criminal
         term: Article 114
         death: true
+        life: possible
         prison: 20 years
-        note: Death, life or up to twenty years and/or a higher fine
+        note: The fine can be up to a third higher than the basic maximum
       - label: Giving to another to use, Article 116(1)
         treatment: criminal
         term: Article 116(1)

@@ -3,10 +3,10 @@ region: North America
 iso_numeric: 558
 recreational: illegal
 medical: none
-updated: 2026-10-13
+updated: '2026-12-23'
 summary: >-
-  Under 5 g is a minor offence punished with day-fines and community service; 5 to 20 g brings up to
-  three years in prison and more than that up to eight.
+  Under 5 g is a minor offence punished with day-fines and community service. Between 5 and 20 g, or
+  one to five plants, brings up to three years in prison; more than that brings up to eight.
 scores:
   possession: 2
   cultivation: 1
@@ -16,16 +16,19 @@ scores:
   access: 0
 segments:
   possession:
+    checked: '2026-12-23'
     text: >-
-      Law 735 of 2010 criminalises cannabis, but the Penal Code treats possession of less than 5 g
-      of marijuana as a minor offence: 70 to 100 day-fines and 30 to 60 days of community service at
-      two hours a day, with no prison.[@clr,cp641] Under Article 358, more than 5 g and less than 20 g brings
-      six months to three years in prison, and more than 20 g three to eight years.[@cp641]
+      Having less than 5 g of marijuana is a minor offence: 70 to 100 day-fines and 30 to 60 days of
+      community service at two hours a day, with no prison.[@cons24] More than 5 g and less than 20 g
+      brings six months to three years in prison and 50 to 100 day-fines.[@l1216] More than 20 g brings
+      three to eight years and 100 to 300 day-fines.[@l1216] Since September 2024 the same article
+      also counts plants: one to five are punished like 5 to 20 g, and more than five like more than
+      20 g.[@l1216]
       [Organised-crime law passed in 2010.](/history/nicaragua-organised-crime-law-2010/)
       [The 1999 law rewrote narcotics penalties.](/history/nicaragua-ley-285-1999/)
     sources:
-      - clr
-      - cp641
+      - cons24
+      - l1216
     penalties:
       - upto: 5 g
         treatment: criminal
@@ -37,35 +40,53 @@ segments:
         term: Possession over 5 g
         prison_min: 6 months
         prison: 3 years
+        note: Plus 50–100 day-fines
       - over: 20 g
         treatment: criminal
         term: Possession over 20 g
         prison_min: 3 years
         prison: 8 years
+        note: Plus 100–300 day-fines
   cultivation:
+    checked: '2026-12-23'
     text: >-
-      Growing drug plants for exploitation or trade carries five to ten years in prison and a fine
-      under Article 349 of the Penal Code.[@cp641]
+      Even one plant can bring prison. Since 6 September 2024 having one to five plants carries six
+      months to three years, and more than five carries three to eight years, both with
+      day-fines.[@l1216] Growing for exploitation or trade is a separate, heavier crime with five to
+      ten years and 100 to 1,000 day-fines.[@cons24]
       [The 1999 law set 5 to 15 years for cultivation.](/history/nicaragua-ley-285-1999/)
       [Marihuana was criminalised in 1964.](/history/nicaragua-marihuana-law-1964/)
     sources:
-      - cp641
+      - l1216
+      - cons24
     penalties:
+      - upto: 5 plants
+        treatment: criminal
+        term: Possession of plants (Article 358)
+        prison_min: 6 months
+        prison: 3 years
+        note: Plus 50–100 day-fines
+      - over: 5 plants
+        treatment: criminal
+        term: Possession of plants (Article 358)
+        prison_min: 3 years
+        prison: 8 years
+        note: Plus 100–300 day-fines
       - label: Growing for exploitation or trade (Article 349)
         treatment: criminal
         term: Unlawful cultivation
         prison_min: 5 years
         prison: 10 years
-        note: Plus a fine of unstated amount
+        note: Plus 100–1,000 day-fines
   enforcement:
     text: >-
       A fine and community service under 5 g, described by one analysis as de facto
-      decriminalisation, then prison in two steps: up to three years below 20 g and up to eight
-      above it.[@clr,cp641]
+      decriminalisation.[@clr] Then prison in two steps: up to three years below 20 g or for one to
+      five plants, and up to eight above that.[@l1216]
       [Organised-crime law passed in 2010.](/history/nicaragua-organised-crime-law-2010/)
     sources:
       - clr
-      - cp641
+      - l1216
   sharing:
     text: >-
       Selling or distributing drugs carries five to fifteen years under Article 359 of the Penal
@@ -154,11 +175,13 @@ context:
       Article 349 of the Penal Code punishes anyone who, "for the purpose of exploitation or
       trade", illicitly sows, grows or harvests plants or seeds from which controlled
       substances can be obtained, with five to ten years in prison.[@cp641] Financing the growing or
-      sale of such seeds or plants carries ten to twenty-five years under Article 348.[@cp641] The
-      code does not make growing for one's own use a separate offence.[@cp641]
+      sale of such seeds or plants carries ten to twenty-five years under Article 348.[@cp641] There
+      is no separate offence of growing for oneself, but having one to five plants has carried six
+      months to three years in prison since September 2024.[@l1216]
       [The 1964 law punished bringing in and distributing marihuana.](/history/nicaragua-marihuana-law-1964/)
     sources:
       - cp641
+      - l1216
   visitors:
     status: none
     text: >-
@@ -195,6 +218,18 @@ context:
     sources:
       - cp641
 sources:
+  l1216:
+    type: law
+    title: Nicaragua National Assembly — Law 1216 of 4 September 2024 reforming the Penal Code
+    url: http://legislacion.asamblea.gob.ni/Normaweb.nsf/9e314815a08d4a6206257265005d21f9/e435009f20b23d5106258b900078a9b4
+    year: 2024
+    locator: Article 358 as amended; La Gaceta 166 of 6 September 2024, in force on publication
+  cons24:
+    type: law
+    title: Nicaragua National Assembly — Penal Code, Law 641, consolidated text (La Gaceta 32, 20 February 2024)
+    url: http://legislacion.asamblea.gob.ni/__062569d000710dd9.nsf/09cf45d6fc893868062572650059911e/c666a96aa982330c0625736100623636
+    year: 2024
+    locator: Articles 349, 358 (before Law 1216) and 561
   cp641:
     title: Código Penal, Ley N.º 641, Articles 348 and 349 (WIPO Lex)
     url: https://www.wipo.int/wipolex/en/text/478153

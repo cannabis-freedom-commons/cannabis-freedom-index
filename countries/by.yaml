@@ -15,6 +15,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime at any amount, with up to five years in prison or restriction of liberty"
+  caught:
+    answer: 'no'
+    label: Custody or prison
+    text: "Short custody, restriction of liberty, or two to five years in prison"
 segments:
   possession:
     text: >-

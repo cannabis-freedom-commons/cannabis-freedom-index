@@ -14,6 +14,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Any amount is a crime, with six months to two years in prison"
+  caught:
+    answer: 'no'
+    label: Prison
+    text: "Six months to two years in prison for personal use; trafficking can bring the death penalty"
 segments:
   possession:
     text: >-

@@ -8,11 +8,18 @@ summary: >-
   Possession carries two to five years, often converted to probation and treatment. Hemp is licensed
   in selected provinces; cannabinoid medicines have a tightly controlled individual import route.
 answers:
+  carry:
+    answer: 'no'
+    text: "A crime with two to five years in prison; a first case is normally put on probation instead"
   buy:
     answer: limited
     text: >-
       A special import route lists cannabinoid medicines on red prescription; routine domestic
       pharmacy stock has not been verified
+  caught:
+    answer: 'no'
+    label: Probation, then prison
+    text: "A first case normally means at least a year of supervised probation; breaking it or reoffending brings the prison term"
 scores:
   possession: 1
   cultivation: 1

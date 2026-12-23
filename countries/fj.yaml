@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 242
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Cannabis possession remains criminalised, with court guidelines favouring non-custodial sentences for
   up to 100 g. A separate hemp exemption was approved in 2022. A drug-law rewrite signed in October 2026
@@ -50,10 +50,9 @@ segments:
       - label: Unauthorised possession under the 2004 Act
         treatment: criminal
         term: Possession
+        life: possible
         fine: 1000000
-        note: >-
-          Statutory maximum: life imprisonment, a fine, or both; court guidelines favour non-custodial
-          outcomes for up to 100 g
+        note: A fine, life imprisonment, or both; court guidelines favour non-custodial outcomes for up to 100 g
   cultivation:
     text: >-
       Unauthorised cannabis cultivation is an offence.[@act2004] The 2023 Seru guidelines combine
@@ -79,8 +78,9 @@ segments:
       - label: Unauthorised cultivation under the 2004 Act (statutory maximum)
         treatment: criminal
         term: Cultivation
+        life: possible
         fine: 1000000
-        note: Maximum FJ$1 million fine, life imprisonment, or both
+        note: A fine, life imprisonment, or both
   enforcement:
     text: >-
       The Sulua guidelines favour outcomes outside prison for possession of up to 100 g, with custody
@@ -104,8 +104,9 @@ segments:
       - label: Supply under the 2004 Act (statutory maximum)
         treatment: criminal
         term: Supply
+        life: possible
         fine: 1000000
-        note: Maximum FJ$1 million fine, life imprisonment, or both; weight-based guidelines applied across the listed drug offences
+        note: A fine, life imprisonment, or both; weight-based guidelines applied across the listed drug offences
   consumption:
     text: >-
       The 2004 law expressly prohibits unauthorised use or administration of an illicit drug, including

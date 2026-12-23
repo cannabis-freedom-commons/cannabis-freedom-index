@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 643
 recreational: illegal
 medical: none
-updated: '2026-10-27'
+updated: '2026-12-23'
 summary: >-
   The administrative tier is product-specific: up to 6 g of marijuana plant material, 2 g of hashish
   or 0.4 g of cannabis oil. Above the relevant threshold, criminal penalties apply. Drug propaganda
@@ -155,8 +155,9 @@ segments:
         term: Article 228.1(5)
         prison_min: 15 years
         prison: 20 years
+        life: possible
         fine: 1000000
-        note: Life imprisonment is an alternative; additional fine optional
+        note: The additional fine is optional
   consumption:
     text: >-
       Using a narcotic without a doctor's prescription, or refusing a medical examination when

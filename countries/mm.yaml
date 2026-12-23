@@ -15,6 +15,17 @@ scores:
   sharing: 0
   consumption: 2
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: even a small amount risks five to ten years in prison"
+  grow:
+    answer: 'no'
+    text: "Any amount carries five to ten years in prison"
+  caught:
+    answer: 'no'
+    label: Long prison terms
+    text: "Five to ten years in prison for possession; sale can bring the death penalty"
 segments:
   possession:
     text: >-

@@ -14,6 +14,17 @@ scores:
   sharing: 0
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to two years in prison, even for a small amount"
+  grow:
+    answer: 'no'
+    text: "A crime; up to five plants counts as a small amount, with up to two years in prison"
+  caught:
+    answer: limited
+    label: Treatment or prison
+    text: "Up to two years in prison, unless you complete six months of treatment or prevention and help identify the seller"
 segments:
   possession:
     text: >-

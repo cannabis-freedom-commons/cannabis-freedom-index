@@ -14,6 +14,20 @@ scores:
   sharing: 1
   consumption: 2
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "Up to 40 g is presumed to be for yourself and is no longer a crime, but it is prohibited and seized"
+  grow:
+    answer: limited
+    text: "Up to six female plants are presumed to be for yourself and not a crime, but they are seized"
+  buy:
+    answer: limited
+    text: "Registered products on prescription from pharmacies, or imports the health regulator has authorised"
+  caught:
+    answer: limited
+    label: Warning or course
+    text: "A warning or an educational course for personal use; police can still treat you as a dealer if other evidence points to it"
 segments:
   possession:
     text: >-

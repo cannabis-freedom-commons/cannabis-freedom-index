@@ -15,6 +15,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime at any amount: anyone not assessed as drug-dependent is presumed to be dealing, which carries fifteen years"
+  caught:
+    answer: 'no'
+    label: Long prison terms
+    text: "Three years in prison for use and fifteen for dealing; bringing in more than 350 g can bring the death penalty"
 segments:
   possession:
     text: >-

@@ -16,6 +16,14 @@ scores:
   access: 0
 words:
   - { word: Indian hemp, lang: English (Bahamas), meaning: "cannabis; the legal name covering every part of the Cannabis genus plant, its resin and preparations", sources: [dda] }
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime; the $250 fixed penalty planned for under 30 g is not yet in force"
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: "You can be prosecuted, and prison is legally possible; the lighter fixed penalty is not yet in force"
 segments:
   possession:
     text: >-

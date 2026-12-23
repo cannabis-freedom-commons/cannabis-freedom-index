@@ -20,6 +20,13 @@ answers:
   carry:
     answer: limited
     text: Up to 10 g is not punishable and cannot be confiscated
+  public:
+    answer: 'no'
+    text: "Using cannabis with 1% THC or more can bring a CHF 100 fine"
+  caught:
+    answer: limited
+    label: Small fine
+    text: "A CHF 100 fine for using it; having up to 10 g on you is not punishable"
 segments:
   possession:
     penalties:

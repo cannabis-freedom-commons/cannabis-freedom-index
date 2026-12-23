@@ -15,6 +15,17 @@ scores:
   sharing: 1
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: a fine or up to three years in prison for a small amount, though the punishment can be waived"
+  grow:
+    answer: 'no'
+    text: "A crime with two to eight years in prison"
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: "A small amount can end in a fine, a waived punishment or a deferred case; prison is possible"
 segments:
   possession:
     text: >-

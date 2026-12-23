@@ -16,6 +16,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Any amount is a crime, even traces in the body: at least three months in prison or a fine of AED 10,000–100,000 for a first offence"
+  caught:
+    answer: 'no'
+    label: Prison or a heavy fine
+    text: "At least three months in prison or a fine of AED 10,000–100,000 for a first offence; repeat offences bring more"
 segments:
   possession:
     text: >-

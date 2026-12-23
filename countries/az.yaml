@@ -15,6 +15,17 @@ scores:
   sharing: 1
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A small amount brings a fine of 300–400 manat or up to two months’ arrest; more is a crime"
+  grow:
+    answer: limited
+    text: "A small crop brings a fine of 200–300 manat or up to two months’ arrest; more is a crime"
+  caught:
+    answer: limited
+    label: Fine or arrest
+    text: "A fine of 300–400 manat or up to two months’ arrest for a small amount"
 segments:
   possession:
     text: >-

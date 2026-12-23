@@ -17,6 +17,13 @@ scores:
   access: 0
 words:
   - { word: Bangi, lang: Swahili, meaning: "cannabis; the Swahili word, linked to bhang and Indian Ocean exchange", sources: [wiki] }
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime; up to 50 g counts as a small amount only if you prove it is for yourself"
+  grow:
+    answer: 'no'
+    text: "A crime with at least thirty years in prison on the mainland"
 segments:
   possession:
     text: >-

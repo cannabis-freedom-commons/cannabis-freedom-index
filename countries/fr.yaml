@@ -15,6 +15,20 @@ scores:
   sharing: 1
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime, usually settled with a €500 fixed fine that goes on your criminal record"
+  grow:
+    answer: 'no'
+    text: "A crime treated as drug production; even a few plants can bring a trafficking conviction"
+  buy:
+    answer: limited
+    text: "Only patients enrolled before 27 March 2024 get medical cannabis; CBD flower under 0.3% THC is sold legally"
+  caught:
+    answer: limited
+    label: Fixed fine
+    text: "Usually a €500 fixed fine and an entry on your criminal record; up to one year in prison remains possible"
 segments:
   possession:
     text: >-

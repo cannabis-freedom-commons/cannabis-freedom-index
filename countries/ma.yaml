@@ -152,9 +152,19 @@ segments:
       - map
       - anrac_med26
 answers:
+  carry:
+    answer: 'no'
+    text: "A crime: possession can carry five to ten years in prison, though users are often not jailed"
+  grow:
+    answer: 'no'
+    text: "A crime with five to ten years in prison, except for licensed farmers in set areas"
   buy:
     answer: limited
     text: Registered cannabis medicines on prescription; no flower or recreational supply
+  caught:
+    answer: 'no'
+    label: Fine or prison
+    text: "Use alone carries two months to one year in prison or a fine; possession can be charged far more heavily"
 context:
   recreational:
     text: >-

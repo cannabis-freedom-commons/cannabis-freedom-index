@@ -14,6 +14,23 @@ scores:
   sharing: 1
   consumption: 3
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "Still a crime on paper, but cases over a small private amount are dismissed; registered patients may carry 40 g"
+  grow:
+    answer: limited
+    text: "Only with medical registration, up to nine flowering plants; otherwise it is a crime"
+  buy:
+    answer: limited
+    text: "Patients only: authorised associations or growers, and a few products in pharmacies"
+  public:
+    answer: 'no'
+    text: "Private use is protected, but use in public can lead to arrest"
+  caught:
+    answer: limited
+    label: Often dismissed
+    text: "Small private possession is usually dismissed, but arrests still happen and it depends on the judge"
 segments:
   possession:
     text: >-

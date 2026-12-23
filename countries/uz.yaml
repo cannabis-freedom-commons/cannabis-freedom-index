@@ -17,6 +17,14 @@ scores:
   sharing: 0
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A small amount brings a fine or up to fifteen days’ detention; more is a crime"
+  caught:
+    answer: 'no'
+    label: Fine or detention
+    text: "A fine or up to fifteen days’ detention for a small amount; up to three years in prison above it"
 segments:
   possession:
     text: >-

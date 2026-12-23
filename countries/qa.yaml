@@ -14,6 +14,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Any amount is a crime: six months to three years in prison and a fine of QR10,000–20,000"
+  caught:
+    answer: 'no'
+    label: Prison
+    text: "Six months to three years in prison and a fine; travellers have been arrested at the airport with very small amounts"
 segments:
   possession:
     text: >-

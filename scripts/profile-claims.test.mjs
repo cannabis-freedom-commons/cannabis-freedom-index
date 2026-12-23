@@ -416,7 +416,7 @@ test('REPROCANN requires qualified, digitally registered prescribers (#197)', ()
 
 // Issue #198
 test('Greek dried hemp restrictions cover consumers and preserve product scope (#198)', () => {
-  const gr = country('gr').context.products.text;
+  const gr = country('gr').context.hemp.text;
   assert.match(gr, /purchase and use by consumers of dried hemp flower/);
   assert.match(gr, /industrial-processing exception/);
   assert.match(gr, /Prescribed pharmaceutical cannabis is regulated separately/);

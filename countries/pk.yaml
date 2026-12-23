@@ -15,6 +15,13 @@ scores:
   sharing: 1
   consumption: 2
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: up to 499 g of hashish carries ten months to five years in prison"
+  grow:
+    answer: 'no'
+    text: "A crime with one to seven years in prison and a fine"
 segments:
   possession:
     text: >-

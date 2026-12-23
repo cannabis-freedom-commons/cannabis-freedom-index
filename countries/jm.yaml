@@ -21,9 +21,22 @@ scores:
   access: 4
 # The channel the access score cannot name (src/lib/answers.js).
 answers:
+  carry:
+    answer: limited
+    text: "Up to 2 oz (56 g) brings only a J$500 ticket, with no arrest or criminal record; more is a crime"
+  grow:
+    answer: 'yes'
+    text: "Up to five plants per household"
   buy:
     answer: limited
     text: From licensed sellers, with a doctor's recommendation; visitors can apply for a permit
+  public:
+    answer: 'no'
+    text: "Banned in public places like tobacco, with a J$500 ticket; allowed at a private home and in licensed premises"
+  caught:
+    answer: limited
+    label: Small ticket
+    text: "A J$500 ticket for up to 2 oz; above that you can be prosecuted"
 words:
   - word: Ganja
     lang: Jamaican English

@@ -15,6 +15,17 @@ scores:
   sharing: 1
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Even up to 2 g is a crime, with up to one year in prison"
+  grow:
+    answer: 'no'
+    text: "Up to two plants can bring six months in prison, and three to five plants two years"
+  caught:
+    answer: limited
+    label: Probation or prison
+    text: "Up to one year in prison even for 2 g; courts can order treatment and probation instead"
 segments:
   possession:
     text: >-

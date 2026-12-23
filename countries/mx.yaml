@@ -362,3 +362,10 @@ answers:
     text: >-
       Domestic immediate personal possession has a 5 g non-prosecution rule; unauthorised border
       import/export can mean 10–25 years
+  grow:
+    answer: limited
+    text: "Only with a personal permit from the health regulator; without one it is a crime"
+  caught:
+    answer: limited
+    label: Often released
+    text: "Often released with under 5 g, but extortion and arbitrary detention are widely reported"

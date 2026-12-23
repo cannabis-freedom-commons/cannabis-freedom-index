@@ -16,6 +16,20 @@ scores:
   sharing: 1
   consumption: 3
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Up to 5 g of dried cannabis brings a 500-lari fine; more than 5 g can bring prison"
+  grow:
+    answer: 'no'
+    text: "A crime, with no tolerated number of plants"
+  public:
+    answer: 'no'
+    text: "Private use is not punished, but use in public places is"
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: "A 500-lari fine for up to 5 g; more than that, or a second time, can bring prison"
 segments:
   possession:
     text: >-

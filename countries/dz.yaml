@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 12
 recreational: death
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-23'
 summary: >-
   Personal use or possession carries two months to two years and a fine; personal growing two to
   five years. Supply and production carry ten years to life, and the 2025 law allows death for
@@ -43,6 +43,7 @@ segments:
         fine: 50000000
         note: Article 17; twenty to thirty years for officials or health professionals, life for an organised gang
   cultivation:
+    checked: '2026-12-23'
     text: >-
       Growing cannabis for personal consumption carries two to five years and a DZD200,000–500,000
       fine, an exception added in 2023.[@law23] Any other unlawful cultivation carries life
@@ -62,7 +63,8 @@ segments:
       - label: Other unlawful cultivation
         treatment: criminal
         term: Cultivation
-        note: Life imprisonment where the cultivation was knowing
+        life: mandatory
+        note: Where the grower knew what the plant was
   enforcement:
     text: >-
       The law provides treatment-linked non-prosecution and lets courts withhold the ordinary use

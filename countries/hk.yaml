@@ -21,6 +21,20 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to seven years in prison; for very small amounts courts often choose a fine, probation or community service"
+  grow:
+    answer: 'no'
+    text: "Any plant carries up to fifteen years in prison"
+  public:
+    answer: 'no'
+    text: "Use is a crime with up to seven years in prison, and CBD is banned too"
+  caught:
+    answer: limited
+    label: Fine, probation or prison
+    text: "For a very small amount, first offenders may get a fine, probation or community service; prison is possible"
 segments:
   possession:
     text: >-

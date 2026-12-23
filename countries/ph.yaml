@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 608
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Possession carries prison at any amount. Life imprisonment can apply from 300 g of marijuana or 5 g of resin, and applies from 500 g or 10 g respectively.
   Unauthorised importation carries life regardless of quantity; possession at gatherings or with at
@@ -41,19 +41,24 @@ segments:
         term: Possession
         prison_min: 12 years
         prison: 20 years
+        fine_min: 300000
         fine: 400000
-        note: Twelve years and one day to twenty years and ₱300,000–400,000
+        note: The minimum is twelve years and one day
       - label: 300 g to under 500 g, or 5 g to under 10 g resin
         treatment: criminal
         term: Possession
         prison_min: 20 years
+        life: possible
+        fine_min: 400000
         fine: 500000
-        note: Twenty years and one day to life and ₱400,000–500,000
+        note: The minimum is twenty years and one day
       - label: 500 g or more, or 10 g or more resin
         treatment: criminal
         term: Possession
+        life: mandatory
+        fine_min: 500000
         fine: 10000000
-        note: Life imprisonment and ₱500,000–10 million; maximum at gatherings regardless of amount
+        note: Section 13 applies the maximum penalties at gatherings, regardless of amount
   cultivation:
     text: >-
       Cultivating any marijuana plant carries life imprisonment and a fine of
@@ -64,8 +69,10 @@ segments:
       - label: Cultivating any plant
         treatment: criminal
         term: Cultivation
+        life: mandatory
+        fine_min: 500000
         fine: 10000000
-        note: Life imprisonment and ₱500,000–10 million; land or greenhouse confiscated
+        note: The land or greenhouse can be confiscated
   enforcement:
     text: >-
       Ordinary small possession carries more than twelve years, while Section 13 requires maximum
@@ -90,8 +97,10 @@ segments:
       - label: Sale, delivery or gift
         treatment: criminal
         term: Sale
+        life: mandatory
+        fine_min: 500000
         fine: 10000000
-        note: Life imprisonment and ₱500,000–10 million, no lower tier
+        note: No lower tier for small amounts
   consumption:
     text: >-
       Use is a separate offence. After a confirmatory positive test, a first offence means at least

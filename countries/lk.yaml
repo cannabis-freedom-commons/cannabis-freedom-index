@@ -14,6 +14,14 @@ scores:
   sharing: 0
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: under 1 kg can bring a fine, one to two years in prison, or both"
+  caught:
+    answer: 'no'
+    label: Fine or prison
+    text: "A fine, one to two years in prison, or both for under 1 kg; police made 75,602 cannabis arrests in 2024"
 segments:
   possession:
     text: >-

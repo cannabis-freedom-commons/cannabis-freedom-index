@@ -14,6 +14,14 @@ scores:
   sharing: 1
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime; up to 15 g for yourself normally brings a fine that goes on your criminal record"
+  caught:
+    answer: limited
+    label: Fine
+    text: "Normally a fine on your criminal record for up to 15 g; people with a drug dependency are not punished for small amounts"
 segments:
   possession:
     text: >-

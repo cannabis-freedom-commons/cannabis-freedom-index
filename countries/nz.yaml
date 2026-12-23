@@ -14,6 +14,17 @@ scores:
   sharing: 1
   consumption: 1
   access: 2
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime, but police must consider a health response before prosecuting, and many cases end in a warning"
+  buy:
+    answer: limited
+    text: "On prescription from pharmacies"
+  caught:
+    answer: limited
+    label: Warning or charge
+    text: "Often a warning or health referral, but thousands are still charged; up to three months in prison or a NZ$500 fine"
 segments:
   possession:
     text: >-

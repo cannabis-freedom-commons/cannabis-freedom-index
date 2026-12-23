@@ -323,8 +323,15 @@ sources:
       governments)
     url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/10.1_drug_related_crimes.xlsx
 answers:
+  carry:
+    answer: limited
+    text: "No criminal penalty for a small amount for yourself, but the law sets no limit and it is confiscated"
   buy:
     answer: 'no'
     text: >-
       No adult-use source; medical permissions exist, but operating THC patient supply has not been
       verified
+  caught:
+    answer: limited
+    label: Confiscation
+    text: "The cannabis is confiscated; dealing carries eight to fifteen years in prison"

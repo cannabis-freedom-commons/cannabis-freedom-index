@@ -14,6 +14,17 @@ scores:
   sharing: 0
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: one to six years in prison, or a fine of up to €511 in a minor case"
+  grow:
+    answer: 'no'
+    text: "A crime with two to five years in prison, or up to one year in a minor case"
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: "Most small cases end in a fine of up to €511, but prison sentences do occur"
 segments:
   possession:
     text: >-

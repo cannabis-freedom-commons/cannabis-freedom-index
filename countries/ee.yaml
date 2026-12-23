@@ -15,6 +15,17 @@ scores:
   sharing: 1
   consumption: 2
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "A small amount is a misdemeanour with a fine of up to €2,400 or detention; the law sets no gram limit"
+  grow:
+    answer: 'no'
+    text: "A crime, with a fine or up to five years in prison"
+  caught:
+    answer: limited
+    label: Fine or detention
+    text: "A fine of up to €2,400 or up to thirty days’ detention for a small amount"
 segments:
   possession:
     text: >-

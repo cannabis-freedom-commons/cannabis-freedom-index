@@ -12,6 +12,17 @@ scores:
   sharing: 1
   consumption: 0
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "Any amount is a crime; small personal amounts bring income-based fines or up to six months in prison"
+  public:
+    answer: 'no'
+    text: "Use itself is a crime, and police can order a urine or blood test"
+  caught:
+    answer: limited
+    label: Fine
+    text: "Almost all use and possession cases end in an income-based fine; prison is possible"
 segments:
   possession:
     text: >-

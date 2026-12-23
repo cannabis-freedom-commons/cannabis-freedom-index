@@ -16,6 +16,20 @@ scores:
   sharing: 1
   consumption: 3
   access: 3
+answers:
+  carry:
+    answer: limited
+    text: "Up to 15 g for yourself is an administrative offence with a 500-shekel fine and no criminal record"
+  grow:
+    answer: 'no'
+    text: "Even one plant at home is a crime without a licence"
+  public:
+    answer: 'no'
+    text: "An administrative offence with a 1,000-shekel fine; at home the fine is 500 shekels"
+  caught:
+    answer: limited
+    label: Fine
+    text: "A fine of 500 or 1,000 shekels on paper, though police issued none in 2022–2025; above 15 g it can be a crime"
 segments:
   possession:
     text: >-

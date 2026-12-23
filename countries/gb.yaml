@@ -14,6 +14,20 @@ scores:
   sharing: 1
   consumption: 1
   access: 2
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime, though police in England and Wales often start with a warning and then a £90 penalty"
+  grow:
+    answer: 'no'
+    text: "Any number of plants is a crime; a few for yourself typically bring a fine or community order"
+  buy:
+    answer: limited
+    text: "On prescription from a specialist doctor, almost always through a private clinic"
+  caught:
+    answer: limited
+    label: Warning or fine
+    text: "In England and Wales usually a warning first, then a £90 penalty, then arrest; prison is uncommon"
 segments:
   possession:
     text: >-

@@ -15,6 +15,20 @@ scores:
   sharing: 1
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: limited
+    text: "Up to 2.5 g brings a fine of 400,000–800,000 drams; more is a crime"
+  grow:
+    answer: limited
+    text: "Up to nine plants brings a fine; ten or more is a crime"
+  public:
+    answer: 'no'
+    text: "Use without a prescription is an offence, with a fine of 200,000–400,000 drams"
+  caught:
+    answer: limited
+    label: Large fine
+    text: "A fine of 400,000–800,000 drams for up to 2.5 g; above that, prison is possible"
 segments:
   possession:
     text: >-

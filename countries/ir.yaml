@@ -16,6 +16,17 @@ scores:
   sharing: 0
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: up to 50 g brings a fine and up to 50 lashes"
+  public:
+    answer: 'no'
+    text: "Use itself is a crime, with 20 to 74 lashes and a fine"
+  caught:
+    answer: 'no'
+    label: Fine and lashes
+    text: "A fine and up to 50 lashes for up to 50 g; prison starts at larger amounts"
 segments:
   possession:
     text: >-

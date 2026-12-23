@@ -14,6 +14,14 @@ scores:
   sharing: 1
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime; a small amount, up to about 10 g, can be settled with a fine"
+  caught:
+    answer: limited
+    label: Fine
+    text: "A summary fine for a small amount; the law allows up to six months in prison"
 segments:
   possession:
     text: >-

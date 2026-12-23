@@ -14,6 +14,14 @@ scores:
   sharing: 1
   consumption: 2
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Under 5 g for your own use leads to treatment; 5–10 g of dried cannabis carries six months to two years in prison"
+  caught:
+    answer: limited
+    label: Treatment or prison
+    text: "Treatment for under 5 g; six months to two years in prison for 5–10 g of dried cannabis"
 segments:
   possession:
     text: >-

@@ -16,6 +16,14 @@ scores:
   sharing: 0
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: one to six months in prison or a fine for the plant, and one to three years in prison for hashish"
+  caught:
+    answer: 'no'
+    label: Fine or prison
+    text: "Prison or a fine; a court may order treatment instead, and a first offence leaves no criminal precedent"
 segments:
   possession:
     text: >-

@@ -15,6 +15,23 @@ scores:
   sharing: 1
   consumption: 3
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "Not punished for your own near-term use in private; carrying it in public is a minor offence"
+  grow:
+    answer: limited
+    text: "Only if you can show it is just for yourself; no number of plants is set and homes are still raided"
+  buy:
+    answer: limited
+    text: "Cannabis-based medicines on prescription from pharmacies"
+  public:
+    answer: 'no'
+    text: "A minor offence: a fine, community service, treatment or a suspended licence"
+  caught:
+    answer: limited
+    label: Fine, or a dealing charge
+    text: "In public, a fine, community service or treatment; with no set amount, some people are charged with dealing"
 segments:
   possession:
     text: >-

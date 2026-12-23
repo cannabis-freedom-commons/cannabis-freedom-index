@@ -14,6 +14,14 @@ scores:
   sharing: 1
   consumption: 1
   access: 2
+answers:
+  carry:
+    answer: 'no'
+    text: "An offence at any amount; the standard fine for up to 9.9 g of hash is DKK 2,000 the first time"
+  caught:
+    answer: limited
+    label: Fine
+    text: "A fine that rises each time: DKK 2,000, then 3,000, then 4,000 for up to 9.9 g of hash"
 segments:
   possession:
     text: >-

@@ -15,6 +15,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to five years in prison and a fine of up to KD5,000"
+  caught:
+    answer: 'no'
+    label: Prison or rehabilitation
+    text: "Up to five years in prison; prosecutors may order rehabilitation instead"
 segments:
   possession:
     text: >-

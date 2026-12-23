@@ -15,6 +15,14 @@ scores:
   sharing: 1
   consumption: 1
   access: 0
+answers:
+  carry:
+    answer: limited
+    text: "Holding it for yourself brings a fine of €100–2,000"
+  caught:
+    answer: limited
+    label: Fine
+    text: "A fine of €100–2,000 for personal possession"
 segments:
   possession:
     text: >-

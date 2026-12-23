@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 300
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Personal use is a misdemeanour that is rarely jailed. Medical cannabis was legalised in 2017 and
   production licences are issued.
@@ -14,6 +14,17 @@ scores:
   sharing: 1
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A minor crime with up to five months in prison; no amount is set, and the judge decides what is personal"
+  grow:
+    answer: 'no'
+    text: "A few plants for yourself is the same minor crime; more counts as trafficking"
+  caught:
+    answer: limited
+    label: Suspended sentence
+    text: "Up to five months in prison on paper, usually suspended or replaced by treatment"
 segments:
   possession:
     text: >-
@@ -112,21 +123,6 @@ context:
     sources:
       - mondaq
       - boc
-  products:
-    text: >-
-      Prescription pharmaceutical cannabis products. Hemp foods, cosmetics and supplements within
-      set THC limits are legal, and the hemp limit rose from 0.2% to 0.3% THC in May 2026.[@l5302] The same
-      law prohibits retail sale, distribution, purchase and use by consumers of dried hemp flower,
-      even at 0.3% THC or less; an industrial-processing exception remains.[@l5302,eof26] Prescribed pharmaceutical
-      cannabis is regulated separately.[@mondaq] A July 2026 law banned smokable or vapable plant products
-      with added cannabinoids.[@l5322]
-      [Dried hemp flower sales to consumers were prohibited in May 2026.](/history/greece-hemp-flower-ban-2026/)
-      [Smokable products with added cannabinoids were banned in July 2026.](/history/greece-sprayed-products-ban-2026/)
-    sources:
-      - l5302
-      - l5322
-      - eof26
-      - mondaq
   medical:
     text: >-
       Medical cannabis was enabled in 2017 and production regulated in 2018.[@mondaq] Patients first
@@ -191,12 +187,17 @@ context:
     text: >-
       Hemp foods, cosmetics and supplements within set THC limits are legal, and the hemp
       limit rose from 0.2% to 0.3% THC in May 2026.[@l5302] Retail sale, distribution,
-      purchase and use of dried hemp flower by consumers stays prohibited even at 0.3% or
-      less, with an industrial-processing exception.[@l5302] Hemp varieties under the limit
+      purchase and use by consumers of dried hemp flower stays prohibited even at 0.3% or
+      less, with an industrial-processing exception.[@l5302] Prescribed pharmaceutical cannabis is regulated separately.[@mondaq] Hemp varieties under the limit
       follow separate certified-seed rules.[@n4139]
       [Dried hemp flower sales to consumers were prohibited in May 2026.](/history/greece-hemp-flower-ban-2026/)
+      A July 2026 law also
+      [banned smokable or vapable plant products](/history/greece-sprayed-products-ban-2026/) with added
+      cannabinoids.[@l5322]
     sources:
+      - l5322
       - l5302
+      - mondaq
       - n4139
   visitors:
     status: none

@@ -16,6 +16,13 @@ scores:
   sharing: 3
   consumption: 3
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "Adults may have any amount in private; the law that would allow carrying it in public is not yet in force"
+  grow:
+    answer: 'yes'
+    text: "Adults may grow for themselves in a private place, with no plant limit"
 segments:
   possession:
     text: >-

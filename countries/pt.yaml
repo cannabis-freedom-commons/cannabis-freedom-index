@@ -16,6 +16,20 @@ scores:
   sharing: 1
   consumption: 3
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "Not a crime for yourself, usually up to 25 g of flower or 5 g of resin; it is confiscated and you go before a commission"
+  grow:
+    answer: 'no'
+    text: "A crime even for yourself, with up to three months in prison or a fine; a court may waive the punishment"
+  public:
+    answer: limited
+    text: "Use is an administrative offence, in private too"
+  caught:
+    answer: limited
+    label: Commission hearing
+    text: "You are sent to a commission, which suspends a first case for a non-dependent user; later ones can bring a fine"
 segments:
   possession:
     text: >-

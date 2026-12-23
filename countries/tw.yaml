@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 158
 recreational: illegal
 medical: limited
-updated: '2026-10-27'
+updated: '2026-12-23'
 summary: "Category 2 narcotic: up to three years for use; growing for personal use carries one to seven years since 2022, other cultivation at least five."
 scores:
   possession: 0
@@ -100,8 +100,8 @@ segments:
         treatment: criminal
         term: Trafficking
         prison_min: 10 years
+        life: possible
         fine: 15000000
-        note: Life imprisonment is the maximum
       - label: Possession with intent to sell (article 5)
         treatment: criminal
         term: Possession for sale
@@ -117,7 +117,8 @@ segments:
         treatment: criminal
         term: Official trafficking
         death: true
-        note: Death or life imprisonment; the only capital cannabis route
+        life: possible
+        note: The only capital cannabis route
   consumption:
     text: >-
       Use of a Category 2 narcotic carries up to three years.[@moj] First-time users are normally

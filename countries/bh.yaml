@@ -12,6 +12,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: ten days to three years in prison and a fine of up to BHD3,000"
+  caught:
+    answer: 'no'
+    label: Prison
+    text: "Ten days to three years in prison for personal use; trafficking carries death or life imprisonment"
 segments:
   possession:
     text: >-

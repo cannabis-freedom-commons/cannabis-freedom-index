@@ -15,6 +15,14 @@ scores:
   sharing: 1
   consumption: 2
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime, but cases of personal use that meet the conditions are put on hold and can be dropped"
+  caught:
+    answer: limited
+    label: Case put on hold
+    text: "Police report you; if the case qualifies it is put on hold for one to two years, with health measures where needed"
 segments:
   possession:
     text: >-

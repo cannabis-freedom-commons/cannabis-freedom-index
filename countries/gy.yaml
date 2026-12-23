@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 328
 recreational: death
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Since 2022 possession of up to 30 g no longer carries prison, but counselling or community
   service. Section 6 provides death if unlawfully supplied narcotics cause the death of someone
@@ -116,9 +116,13 @@ context:
       - hemp22
       - hemp26
   medical:
-    text: No medical cannabis programme.
+    text: >-
+      No medical cannabis programme was found. In January 2026 the Customs Anti-Narcotics Unit said
+      cannabis vapes and extracts are illegal in Guyana whatever "medical use" their foreign labels
+      claim.[@canu26] Cannabis, its resin, extracts and any product containing THC are controlled
+      under the drug act.[@canu26]
     sources:
-      - pi
+      - canu26
   consequences:
     text: The small-quantity orders are still recorded as an offence.
     sources:
@@ -147,9 +151,9 @@ context:
     text: >-
       There is no legal recreational supply. Personal possession of up to 30 g remains an offence
       but cannot bring imprisonment: up to 15 g leads to mandatory counselling, and more than 15 g
-      through 30 g to community service. The Attorney General says police should not detain people
-      for these small amounts. Larger possession, supply and importation remain serious offences;
-      the small-possession exception does not authorise bringing cannabis across the border.[@reform2022,ag2024]
+      through 30 g to community service.[@reform2022] The Attorney General says police should not
+      detain people for these small amounts.[@ag2024] Larger possession, supply and importation remain serious offences;
+      the small-possession exception does not authorise bringing cannabis across the border.[@reform2022]
     sources:
       - reform2022
       - ag2024
@@ -246,6 +250,9 @@ sources:
   act:
     title: Wikipedia — Cannabis in Guyana
     url: https://en.wikipedia.org/wiki/Cannabis_in_Guyana
+  canu26:
+    title: Jamaica Observer — Guyana's anti-drugs agency warns of threats to minors as cannabis vape cartridges seized (16 January 2026)
+    url: https://www.jamaicaobserver.com/2026/01/16/guyanas-anti-drugs-agency-warns-threats-minors-cannabis-vape-cartridges-seized/
   pi:
     title: Prison Insider — Guyana tables bill to remove prison time for small amounts of cannabis
     url: >-

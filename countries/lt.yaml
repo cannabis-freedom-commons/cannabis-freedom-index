@@ -14,6 +14,17 @@ scores:
   sharing: 1
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "Up to 5 g is a criminal misdemeanour: a fine, community service or ten to forty-five days in custody"
+  public:
+    answer: 'no'
+    text: "Use without a prescription is an offence, with a fine of €30–150"
+  caught:
+    answer: limited
+    label: Fine or custody
+    text: "A fine, community service or ten to forty-five days in custody for up to 5 g; larger amounts can bring prison"
 segments:
   possession:
     text: >-

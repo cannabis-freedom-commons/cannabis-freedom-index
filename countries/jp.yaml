@@ -15,6 +15,17 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "Any amount is a crime, with up to seven years in prison"
+  public:
+    answer: 'no'
+    text: "Use itself has been a crime since December 2024, with up to seven years in prison"
+  caught:
+    answer: 'no'
+    label: Arrest, often a suspended sentence
+    text: "Arrest and weeks in detention are routine; first offenders with a small amount often get a suspended sentence"
 segments:
   possession:
     text: >-

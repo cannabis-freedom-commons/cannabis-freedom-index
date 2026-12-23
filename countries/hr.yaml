@@ -15,6 +15,17 @@ scores:
   sharing: 1
   consumption: 2
   access: 1
+answers:
+  carry:
+    answer: limited
+    text: "A misdemeanour: a fine of about €660–2,650 or up to 90 days’ detention, with no set amount"
+  grow:
+    answer: 'no'
+    text: "Even a few plants for yourself are a crime, with six months to five years in prison"
+  caught:
+    answer: limited
+    label: Fine or detention
+    text: "A fine of about €660–2,650 or up to 90 days’ detention for personal possession"
 segments:
   possession:
     text: >-

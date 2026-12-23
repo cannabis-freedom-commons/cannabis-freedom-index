@@ -15,9 +15,22 @@ scores:
   consumption: 3
   access: 3
 answers:
+  carry:
+    answer: limited
+    text: "Not a crime for yourself in private; carrying it in public risks a fine of €601–30,000"
+  grow:
+    answer: limited
+    text: "For yourself, out of public view; plants that can be seen risk a fine of €601–30,000"
   buy:
     answer: limited
     text: No shops; private cannabis social clubs supply their members in a tolerated grey zone
+  public:
+    answer: 'no'
+    text: "Use in public, including bars and transport, risks a fine of €601–30,000"
+  caught:
+    answer: limited
+    label: Heavy fine
+    text: "In public, a fine of €601–30,000 and the cannabis can be taken; dealing usually brings one to three years in prison"
 segments:
   possession:
     text: >-

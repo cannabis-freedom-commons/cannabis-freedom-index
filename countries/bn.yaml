@@ -37,6 +37,14 @@ scores:
   sharing: 0
   consumption: 0
   access: 0
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to ten years in prison; more than 15 g is presumed trafficking"
+  caught:
+    answer: 'no'
+    label: Prison
+    text: "Up to ten years in prison and a B$20,000 fine; trafficking more than 500 g can bring the death penalty"
 segments:
   possession:
     text: >-

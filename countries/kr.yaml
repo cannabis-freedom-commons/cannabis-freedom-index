@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 410
 recreational: illegal
 medical: limited
-updated: '2026-10-27'
+updated: '2026-12-23'
 summary: >-
   Up to five years for use, enforced even for use abroad by citizens. Sale carries at least a year,
   import or export life or at least five years, and profit-making or habitual import can bring
@@ -15,6 +15,20 @@ scores:
   sharing: 0
   consumption: 0
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to five years in prison or a fine of up to 50 million won"
+  buy:
+    answer: limited
+    text: "Only by applying to import a foreign-approved medicine, with a doctor’s opinion"
+  public:
+    answer: 'no'
+    text: "Use itself is a crime with up to five years in prison; citizens can be prosecuted for using it abroad"
+  caught:
+    answer: 'no'
+    label: Prison, often suspended
+    text: "Up to five years in prison; first offenders often receive a suspended sentence"
 segments:
   possession:
     text: >-
@@ -74,13 +88,14 @@ segments:
         treatment: criminal
         term: Import or export
         prison_min: 5 years
-        note: Life imprisonment or at least five years
+        life: possible
       - label: Profit-making or habitual import or export
         treatment: criminal
         term: Aggravated import
         death: true
+        life: possible
         prison_min: 10 years
-        note: Death or life imprisonment also available
+        note: Death, life or at least ten years
       - label: Giving cannabis to a minor
         treatment: criminal
         term: Supply to a minor

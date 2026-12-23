@@ -16,6 +16,20 @@ scores:
   sharing: 1
   consumption: 1
   access: 3
+answers:
+  carry:
+    answer: 'no'
+    text: "Any amount is a crime; prosecutors may drop a case over a small amount for yourself"
+  grow:
+    answer: 'no'
+    text: "A crime with up to three years in prison, more for a large crop"
+  buy:
+    answer: limited
+    text: "On prescription from pharmacies, normally after seeing a doctor in person"
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: "A small personal case can be dropped; a minor one can bring a fine or up to one year in prison"
 segments:
   possession:
     text: >-

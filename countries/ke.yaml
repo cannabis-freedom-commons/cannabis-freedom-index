@@ -17,6 +17,17 @@ scores:
   access: 0
 words:
   - { word: Bangi, lang: Swahili, meaning: "cannabis; the Swahili word, also written bhang in Kenyan English", sources: [act] }
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime: up to five years in prison or a fine of up to 100,000 shillings if the court accepts it was only for you"
+  public:
+    answer: 'no'
+    text: "Use itself is a crime, with a fine of at least 250,000 shillings, at least five years in prison, or both"
+  caught:
+    answer: 'no'
+    label: Prison or a fine
+    text: "Arrests are frequent; unless the court accepts it was only for you, even 1 g is punished as trafficking"
 segments:
   possession:
     text: >-

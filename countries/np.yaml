@@ -309,9 +309,16 @@ context:
       - ok_thai25
       - nt26
 answers:
+  carry:
+    answer: 'no'
+    text: "A crime: up to 50 g can bring up to three months in prison or a fine of up to 3,000 rupees"
   buy:
     answer: no
     text: No patient or adult-use purchase route verified
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: "Up to three months in prison or a fine of up to 3,000 rupees for up to 50 g; enforcement is uneven"
 sources:
   courtRules:
     title: "The Kathmandu Post — Supreme Court orders government to regulate cannabis cultivation, 1 November 2026"

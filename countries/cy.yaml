@@ -15,6 +15,17 @@ scores:
   sharing: 0
   consumption: 0
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "A crime with up to eight years in prison; 30 g or more is presumed to be for supply"
+  grow:
+    answer: 'no'
+    text: "A crime; three or more plants are presumed to be for supply"
+  caught:
+    answer: 'no'
+    label: Fine or prison
+    text: "Prison of up to eight years, a fine, or both; for first offenders under 25 the prison limit is two years"
 segments:
   possession:
     text: >-

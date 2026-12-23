@@ -12,6 +12,14 @@ scores:
   sharing: 1
   consumption: 1
   access: 1
+answers:
+  carry:
+    answer: 'no'
+    text: "Prohibited at any amount; up to a gram normally brings a fine of around 35,000 krónur the first time"
+  caught:
+    answer: limited
+    label: Fine
+    text: "A fine for a small amount; minor possession has stayed off the criminal record since 2019"
 segments:
   possession:
     text: >-
