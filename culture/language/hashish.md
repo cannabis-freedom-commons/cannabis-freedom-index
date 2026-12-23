@@ -7,7 +7,7 @@ spelling:
   - { text: "حشيش", lang: Arabic, say: "ḥashīsh" }
 countries: [eg, lb, ma, af, gr, ir, pk, in, np, fr]
 featured: 2
-related: [traditions/hashish-in-egypt, traditions/club-des-hashischins, language/charas, language/zatla, language/gol]
+related: [traditions/hashish-in-egypt, traditions/club-des-hashischins, language/charas, language/zatla, language/gol, people/qutb-ad-din-haydar, people/fitz-hugh-ludlow]
 history: [egypt-first-ban-1868, iran-penal-law-1926, afghanistan-hashish-fertiliser-edicts-1969, egypt-french-ban-1800, france-sacy-assassins-lecture-1809, france-club-des-hashischins-1844, france-moreau-du-hachisch-1845, france-paradis-artificiels-1860, greece-hashish-ban-1890, lebanon-hashish-ban-1926, nepal-shops-closed-1973, afghanistan-ban-1973, uk-hashish-poets-1896]
 history_cards: [france-sacy-assassins-lecture-1809]
 image:
@@ -91,7 +91,7 @@ In France it became a subject of science and of letters.
 
 Britain had no such circle of note. In [1896](/history/uk-hashish-poets-1896/) a temperance journal mentioned "a club founded in London for hashish smoking", probably the poets of the Rhymers' Club, Yeats and Dowson among them, but use stayed confined to a few writers and occultists.
 
-By the end of the century preparations of it were in pharmacies across Europe and North America, used against pain, migraine, asthma and sleeplessness.
+By the end of the century preparations of it were in pharmacies across Europe and North America, used against pain, migraine, [asthma](/culture/traditions/cannabis-asthma-cigarettes/) and sleeplessness.
 
 ## The countries of hashish
 

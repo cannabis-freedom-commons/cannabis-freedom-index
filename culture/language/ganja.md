@@ -75,7 +75,7 @@ The 1894 commission also recorded exceptions to this vocabulary. In the passage 
 
 ## A government crop
 
-The British in India did not ban ganja; they licensed it. From 1798 it was [taxed](/history/india-bhang-tax-1798/), and in Bengal the whole supply was brought under official control. Growing was centred on the district of Naogaon, now in Bangladesh, where the crop was [organised from 1906](/history/bangladesh-naogaon-cultivation-1906/) and the 7,000 growers were formed in 1917 into the [Ganja Cultivators' Cooperative Society](/history/bangladesh-ganja-society-1917/). They delivered the harvest to guarded government warehouses, and the society's profits paid for schools, dispensaries, mosques and a bridge.
+The British in India did not ban ganja; they licensed it. From 1798 it was [taxed](/history/india-bhang-tax-1798/), and in Bengal the whole supply was brought under official control. Growing was centred on [the district of Naogaon](/culture/traditions/the-naogaon-ganja-society/), now in Bangladesh, where the crop was [organised from 1906](/history/bangladesh-naogaon-cultivation-1906/) and the 7,000 growers were formed in 1917 into the [Ganja Cultivators' Cooperative Society](/history/bangladesh-ganja-society-1917/). They delivered the harvest to guarded government warehouses, and the society's profits paid for schools, dispensaries, mosques and a bridge.
 
 The system outlived the empire. Bangladesh [stopped cultivation only in 1987](/history/bangladesh-cultivation-ban-1987/). The [Ganja Society](https://en.wikipedia.org/wiki/Ganja_Society) still exists and still owns its warehouses.
 

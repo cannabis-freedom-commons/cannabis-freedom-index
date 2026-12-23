@@ -36,7 +36,7 @@ The custom is known from one detailed account: the evidence of a Bengali excise 
 
 ## What the commission was told
 
-The witness was Abhilas Chandra Mukerjee, a Brahmin deputy magistrate serving as Second Inspector of Excise for Bengal. He had earlier run the excise at Rajshahi and supervised the government ganja tract at Naogaon. Asked about social customs, he answered that bhang drinking was part of "festive occasions" such as Bijoya Dasami, after the images had been thrown into the water.
+The witness was Abhilas Chandra Mukerjee, a Brahmin deputy magistrate serving as Second Inspector of Excise for Bengal. He had earlier run the excise at Rajshahi and supervised [the government ganja tract at Naogaon](/culture/traditions/the-naogaon-ganja-society/). Asked about social customs, he answered that bhang drinking was part of "festive occasions" such as Bijoya Dasami, after the images had been thrown into the water.
 
 The leaves, he said, were ground with black pepper and spices and mixed with milk, sugar and water or coconut water. The mistress of the house gave a cup to every member of the household and to every person who came to pay respects. He compared it to "drinking health" in European society. In central and northern Bengal, after the Bijoya embraces, it was the duty of the host to offer each visitor bhang and sweetmeats.
 

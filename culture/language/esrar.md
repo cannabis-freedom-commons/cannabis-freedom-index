@@ -9,7 +9,7 @@ also: [esrarkeş, esrar tekkesi, esrarhane, beng, haşiş, asrār, sır, gubar]
 countries: [tr]
 history: [turkey-esrar-tekkes-closed-1857, turkey-esrar-sale-ban-1863, turkey-police-regulation-1913, turkey-narcotics-law-1933]
 history_cards: [turkey-esrar-sale-ban-1863]
-related: [language/hashish, traditions/rebetiko-and-the-tekes, traditions/hashish-in-egypt]
+related: [language/hashish, traditions/rebetiko-and-the-tekes, traditions/hashish-in-egypt, people/qutb-ad-din-haydar]
 image:
   src: ../../src/assets/culture/esrar-bektashi-dervish-1868.jpg
   fit: contain
@@ -50,7 +50,7 @@ Before tobacco arrived, cannabis was eaten in pastes and pills or its smoke inha
 
 ## The dervishes' green leaves
 
-Kaygusuz Abdal was a poet of the Abdals of Rum, one of the antinomian dervish groups of late medieval Anatolia studied by the historian Ahmet Karamustafa. These dervishes shaved their heads and beards, wandered half naked, rejected the prescribed prayers and fasts, and openly used intoxicants. Karamustafa found the use of cannabis leaves "clearly documented" among the main groups he studied, the Qalandars, the Haydaris and the Abdals of Rum among them. Medieval writers credited the founder of the Haydaris, Qutb al-Din Haydar, with discovering the drug's effect in Khorasan. Kaygusuz, Karamustafa writes, consumed hashish freely.
+Kaygusuz Abdal was a poet of the Abdals of Rum, one of the antinomian dervish groups of late medieval Anatolia studied by the historian Ahmet Karamustafa. These dervishes shaved their heads and beards, wandered half naked, rejected the prescribed prayers and fasts, and openly used intoxicants. Karamustafa found the use of cannabis leaves "clearly documented" among the main groups he studied, the Qalandars, the Haydaris and the Abdals of Rum among them. Medieval writers credited the founder of the Haydaris, [Qutb al-Din Haydar](/culture/people/qutb-ad-din-haydar/), with discovering the drug's effect in Khorasan. Kaygusuz, Karamustafa writes, consumed hashish freely.
 
 The Ottoman author Vahidi, writing about the Abdals of his day, described them carrying two leather pouches, one for flint and one for hashish, and explained their habit in their own terms. Adam, expelled from Paradise, had lived naked but for a leaf and fed on "green leaves"; so did they. Hashish, in this account, was a way to escape the unreal world of time and space.
 

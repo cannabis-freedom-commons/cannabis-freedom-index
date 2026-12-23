@@ -37,7 +37,7 @@ sources:
 
 The word appears in print in 1846, in the *Farmacopea Mexicana*, spelled *mariguana*. The usual Mexican spelling became *marihuana*; the form with *j* seems to be an English innovation that later passed back into Spanish and French.[@1,3]
 
-By the end of the nineteenth century smoking it was common in Mexico, as a pleasure and as a folk remedy for pain, particularly among soldiers and the lower classes. It is in the revolutionary verses of [*La Cucaracha*](https://en.wikipedia.org/wiki/La_Cucaracha).[@1,2,5]
+By the end of the nineteenth century smoking it was common in Mexico, as a pleasure and as a folk remedy for pain, particularly among soldiers and the lower classes. It is in the revolutionary verses of [*La Cucaracha*](/culture/traditions/la-cucaracha/).[@1,2,5]
 
 ## Where does it come from?
 

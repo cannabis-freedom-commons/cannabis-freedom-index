@@ -5,7 +5,7 @@ also: [Lebanese hashish, Beqaa, Baalbek-Hermel, Yammouneh]
 countries: [lb]
 history: [lebanon-hashish-ban-1926, lebanon-cultivation-law-1946, lebanon-green-plan-1990, lebanon-eradication-1992, lebanon-off-majors-list-1997, lebanon-cultivation-returns-2002, lebanon-eradication-abandoned-2007, lebanon-syrian-war-boom-2011, lebanon-clans-resist-eradication-2012, lebanon-legalisation-announced-2018, lebanon-medical-cultivation-2020, lebanon-cannabis-authority-2025]
 history_cards: [lebanon-green-plan-1990, lebanon-eradication-1992, lebanon-off-majors-list-1997, lebanon-cultivation-returns-2002, lebanon-eradication-abandoned-2007, lebanon-syrian-war-boom-2011, lebanon-clans-resist-eradication-2012]
-related: [language/hashish, traditions/kif-and-the-sebsi]
+related: [language/hashish, traditions/kif-and-the-sebsi, traditions/hashish-cafes-of-mandate-palestine]
 image:
   src: ../../src/assets/culture/bekaa-harvest-2021.jpg
   alt: Three people walking through a large field of cannabis plants below bare hills

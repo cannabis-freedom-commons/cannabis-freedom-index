@@ -5,7 +5,7 @@ also: [santa rosa, sacred rose, San Antonio, Xünfö Dëni, Señora-flor, Lady-F
 countries: [mx]
 history: [mexico-ban-1920]
 history_cards: []
-related: [language/mota, traditions/santa-maria-in-santo-daime, traditions/rastafari-sacrament]
+related: [language/mota, language/pipiltzintzintlis, traditions/santa-maria-in-santo-daime, traditions/rastafari-sacrament]
 image:
   src: ../../src/assets/culture/santa-rosa-basket-pantepec.jpg
   alt: Traditional Otomí ceremonial basket decorated with flowers and greenery, surrounded by candles, drinks, and sacred offerings.
