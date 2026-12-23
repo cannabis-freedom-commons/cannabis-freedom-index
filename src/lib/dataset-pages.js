@@ -20,7 +20,7 @@ function colouring(d, rows) {
       stepOf: (r) => { if (!Number.isFinite(r.mapValue)) return null; let s = 0; while (s < 4 && r.mapValue >= d.map.steps[s + 1][0]) s++; return s; },
     };
   }
-  if (numeric.length >= 10) {
+  if (numeric.length >= 10 && d.id !== "consumer_prices") {
     const sorted = numeric.map((r) => r.value).sort((a, b) => a - b);
     const cuts = [1, 2, 3, 4].map((q) => sorted[Math.floor((q / 5) * sorted.length)]);
     const stepOf = (r) => (Number.isFinite(r.value) ? cuts.filter((c) => r.value >= c).length : null);
@@ -57,7 +57,7 @@ export const datasetPages = Object.values(DATASETS).map((d) => {
     .map(([label, n]) => ({ label, n })).sort((a, b) => b.n - a.n) : [];
   // the highest and the lowest, where countries can be compared (survey ages differ for cannabis use),
   // by the figure the map shows (a rate per person, a recent year) where there is a map view
-  const comparable = !words && field?.format !== "rank" && d.id !== "cannabis_use";
+  const comparable = !words && field?.format !== "rank" && !["cannabis_use", "consumer_prices"].includes(d.id);
   const measure = (r) => (d.map ? r.mapValue : r.value);
   const shown = (r) => (d.map ? d.map.format(r.mapValue) : r.head[0]);
   const ranked = comparable ? rows.filter((r) => measure(r) != null && !r.c.territory).sort((a, b) => measure(b) - measure(a)).map((r) => ({ ...r, shown: shown(r) })) : [];

@@ -64,6 +64,7 @@ export const GROUPS = ["Use", "Law", "Society", "Plant and market"];
 const GROUP_OF = {
   cannabis_use: "Use", youth_use: "Use", germany_use_by_age: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use",
   canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society",
+  population_by_age: "Society", consumer_prices: "Society",
   book_words: "Society", gallup_us: "Society", wikipedia_views: "Society", cannabis_parties: "Society",
 };
 export const groupOf = (d) => GROUP_OF[d.id] ?? d.map?.group ?? "Plant and market";
@@ -72,6 +73,7 @@ export const groupOf = (d) => GROUP_OF[d.id] ?? d.map?.group ?? "Plant and marke
 // latest year of a series): the share of them with a lower figure. Null for text and ranks.
 export const standing = (c, d) => {
   if (d.id === "cannabis_use") return null; // differing survey ages cannot support a country percentile
+  if (d.id === "consumer_prices") return null; // local price indices measure change within a country
   const name = headField(d), f = d.fields[name];
   if (!name || (f && (f.type === "text" || f.format === "rank"))) return null;
   const latest = (place) => {

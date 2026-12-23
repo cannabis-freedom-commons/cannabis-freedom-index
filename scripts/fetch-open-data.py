@@ -8,6 +8,8 @@
   python3 scripts/fetch-open-data.py corruption  # Corruption Perceptions Index (Transparency International, via OWID)
   python3 scripts/fetch-open-data.py religion    # the most common religion (Pew, via OWID)
   python3 scripts/fetch-open-data.py gdp         # GDP per person at purchasing power parity (World Bank)
+  python3 scripts/fetch-open-data.py ages        # annual population counts, all ages and by age group (World Bank)
+  python3 scripts/fetch-open-data.py prices      # annual consumer price index, 2010 = 100 (IMF via World Bank)
   python3 scripts/fetch-open-data.py wikipedia   # monthly page views of the cannabis article, by language
   python3 scripts/fetch-open-data.py development # internet, towns, schooling, age and health (World Bank)
   python3 scripts/fetch-open-data.py books       # how often books name cannabis, by language (Google Books Ngram)
@@ -153,8 +155,12 @@ def openalex():
 def iso3_ids():
     """three-letter code → country file name, from the World Bank's list of economies"""
     ids, alpha2 = our_ids(), {}
-    for c in get("https://api.worldbank.org/v2/country?format=json&per_page=400")[1]:
-        if c["iso2Code"] in ids:
+    meta, economies = get("https://api.worldbank.org/v2/country?format=json&per_page=400")
+    if len(economies) != int(meta["total"]):
+        raise ValueError("Incomplete World Bank country list")
+    for c in economies:
+        # Regional and income aggregates also have two-letter codes.
+        if c["region"]["id"] != "NA" and c["iso2Code"] in ids:
             alpha2[c["id"]] = ids[c["iso2Code"]]
     return alpha2
 
@@ -212,6 +218,47 @@ def religion():
     ids = iso3_ids()
     rows = sorted([ids[r["code"]], int(r["year"]), r["most_popular_religion"]] for r in owid_csv("most-common-religion") if r["code"] in ids and r["most_popular_religion"])
     write("datasets/owid-most-common-religion.csv", ["country", "year", "religion"], rows)
+
+
+def world_indicators(filename, indicators, convert):
+    """Keep every observed country-year. Blank cells mean the indicator is missing."""
+    ids = iso3_ids()
+    cells, releases = {}, set()
+    for field, code in indicators.items():
+        url = f"https://api.worldbank.org/v2/country/all/indicator/{code}?format=json&per_page=20000"
+        meta, records = get(url)
+        if str(meta["sourceid"]) != "2" or len(records) != int(meta["total"]):
+            raise ValueError(f"Incomplete World Development Indicators response for {code}")
+        releases.add(meta["lastupdated"])
+        count = 0
+        for r in records:
+            iso3, value = r["countryiso3code"], r["value"]
+            if iso3 not in ids or value is None:
+                continue
+            row = cells.setdefault((ids[iso3], int(r["date"])), {"iso3": iso3})
+            if r["indicator"]["id"] != code or row["iso3"] != iso3 or field in row or value < 0:
+                raise ValueError(f"Check {iso3} {r['date']} {code}")
+            row[field] = convert(value)
+            count += 1
+        if not count:
+            raise ValueError(f"No data for {code}")
+        print(code, count, "values", meta["lastupdated"])
+    if len(releases) != 1:
+        raise ValueError("World Bank indicators come from different releases")
+    fields = ["iso3", *indicators]
+    write("datasets/" + filename, ["country", "year", *fields],
+          [[*key, *(row.get(f, "") for f in fields)] for key, row in sorted(cells.items())])
+
+
+def ages():
+    world_indicators("wb-population-by-age.csv", {
+        "population": "SP.POP.TOTL", "age_0_14": "SP.POP.0014.TO",
+        "age_15_64": "SP.POP.1564.TO", "age_65_plus": "SP.POP.65UP.TO",
+    }, round)
+
+
+def prices():
+    world_indicators("wb-consumer-prices.csv", {"cpi": "FP.CPI.TOTL"}, lambda x: x)
 
 
 def gdp():
@@ -448,7 +495,7 @@ def wikipedia():
 
 TASKS = {"gbif": gbif, "openalex": openalex, "alcohol": alcohol, "governance": governance, "minwage": minwage,
          "corruption": corruption, "religion": religion, "gdp": gdp, "wikipedia": wikipedia, "development": development,
-         "books": books, "trials": trials, "parties": parties, "news": news}
+         "books": books, "trials": trials, "parties": parties, "news": news, "ages": ages, "prices": prices}
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in TASKS:
         sys.exit(f"usage: python3 scripts/fetch-open-data.py {'|'.join(TASKS)}")

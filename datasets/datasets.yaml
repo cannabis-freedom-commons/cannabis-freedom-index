@@ -1438,6 +1438,70 @@
     religion: { column: religion, type: text, format: text, about: "The largest religious group: Charts page and profile" }
   pages:
     - { label: the Charts page, path: charts/#religion }
+- id: population_by_age
+  file: wb-population-by-age.csv
+  name: Population by age
+  publisher: World Bank
+  title: World Bank — World Development Indicators, population by age and total population
+  url: https://data.worldbank.org/indicator/SP.POP.1564.TO
+  data_url: https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO?format=json&per_page=20000
+  data_label: World Bank API, ages 15 to 64
+  when: 1960 to 2025
+  about: >-
+    How many people lived in a place each year, in three age groups and across all ages.
+    For a survey of cannabis use among people aged 15 to 64, use the number in that age group
+    in the survey year to estimate how many people the percentage represented then.
+  origin: >-
+    Downloaded on 23 December 2026 with scripts/fetch-open-data.py ages from the
+    16 December update of World Development Indicators (CC BY 4.0). The age series draw
+    on UN World Population Prospects and World Bank estimates. Joined SP.POP.TOTL,
+    SP.POP.0014.TO, SP.POP.1564.TO and SP.POP.65UP.TO by economy and year for places
+    with a profile, excluding aggregates. Counts are in whole people. The published total
+    can differ slightly from the sum of the age groups.
+  profile:
+    headline: "{age_15_64} people aged 15–64"
+    details: "{age_0_14} under 15 · {age_65_plus} aged 65 or over · {year}"
+    each: "{age_15_64} aged 15–64 in {year}"
+    years: [2000, 2010, 2020]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    age_15_64: { column: age_15_64, about: "Residents aged 15 to 64 inclusive" }
+    age_0_14: { column: age_0_14, about: "Residents under 15" }
+    age_65_plus: { column: age_65_plus, about: "Residents aged 65 or over" }
+    population: { column: population, about: "All residents, from the separate total population series" }
+    iso3: { column: iso3, type: text, about: "World Bank three-letter economy code" }
+
+- id: consumer_prices
+  file: wb-consumer-prices.csv
+  name: Consumer prices
+  publisher: International Monetary Fund via the World Bank
+  credit: IMF
+  title: World Bank — World Development Indicators, consumer price index (2010 = 100), FP.CPI.TOTL
+  url: https://data.worldbank.org/indicator/FP.CPI.TOTL
+  data_url: https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL?format=json&per_page=20000
+  data_label: World Bank API
+  when: 1960 to 2025, depending on the country
+  about: >-
+    How the cost of a basket of household goods and services changed in each country.
+    Dividing a local price per gram by the index and multiplying by 100 gives its value
+    at 2010 prices. Each country has its own basket and starting prices.
+  origin: >-
+    Downloaded on 23 December 2026 with scripts/fetch-open-data.py prices from the
+    16 December update of World Development Indicators, sourced from IMF International
+    Financial Statistics (CC BY 4.0). Kept each reported observation for places with a
+    profile, excluding aggregates. The CSV retains the precision returned by the API.
+  profile:
+    headline: "{cpi} consumer price index"
+    details: "2010 = 100 · {year}"
+    each: "{cpi} in {year}"
+    years: [2000, 2010, 2020]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    cpi: { column: cpi, format: decimal, about: "Annual consumer price index, with 2010 set to 100 in each country" }
+    iso3: { column: iso3, type: text, about: "World Bank three-letter economy code" }
+
 - id: gdp
   file: wb-gdp-per-person.csv
   name: Income per person
