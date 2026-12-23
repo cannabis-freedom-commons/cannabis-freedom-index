@@ -61,7 +61,11 @@ export const CHART_OF = {
 };
 export const GROUPS = ["Use", "Law", "Society", "Plant and market"];
 // datasets without a map view of their own sit with the views they belong to
-const GROUP_OF = { cannabis_use: "Use", youth_use: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use", canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society", book_words: "Society", gallup_us: "Society", wikipedia_views: "Society", cannabis_parties: "Society" };
+const GROUP_OF = {
+  cannabis_use: "Use", youth_use: "Use", germany_use_by_age: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use",
+  canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society",
+  book_words: "Society", gallup_us: "Society", wikipedia_views: "Society", cannabis_parties: "Society",
+};
 export const groupOf = (d) => GROUP_OF[d.id] ?? d.map?.group ?? "Plant and market";
 
 // Where the country stands among every place the dataset covers, by its headline figure (the

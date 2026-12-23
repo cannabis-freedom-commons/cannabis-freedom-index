@@ -146,6 +146,54 @@
       UNODC World Drug Report 2026, table 1.4: past-year use among 15- and 16-year-olds, latest
       survey reported. Survey years differ between countries.
 
+- id: germany_use_by_age
+  file: esa-germany-cannabis-use.csv
+  name: Cannabis use by age in Germany
+  publisher: IFT Institut für Therapieforschung, Munich
+  credit: ESA
+  title: Hollweck, Olk, Hoch and Olderbak (2026) — Epidemiologischer Suchtsurvey 2024, trends in cannabis and illicit drug use, table 1
+  url: https://zenodo.org/records/18959277
+  data_url: https://zenodo.org/records/18959277/files/ESA2024%20Kurzbericht_Trend%20Drugs.pdf?download=1
+  data_label: Trend tables (PDF), table 1, page 6
+  when: five survey waves from 2012 to 2024
+  about: >-
+    The percentage of people aged 18–64 in Germany who reported using cannabis in the past
+    12 months, in the past 30 days or ever. The national survey gives each figure for four
+    age groups as well as for the whole age range. The 2024 interviews asked about a year
+    that included months before and after the April reform.
+  origin: >-
+    Table 1 of the ESA trend report, version 1 (doi:10.5281/zenodo.18959277), transcribed
+    on 23 December 2026. © 2026 Institut für Therapieforschung München, CC BY 4.0.
+    Rows and columns transposed, headings translated and decimal commas converted to points.
+    Percentages are weighted. The three sample sizes are unweighted counts for ages 18–64.
+    See the original table for significance markers. Trend estimates use harmonised measures
+    and can differ from separate reports for individual waves.
+  profile:
+    headline: "{past_year} of 18–64-year-olds reported past-year use"
+    details: "{year} ESA survey · {past_month} in the past 30 days · {lifetime} ever"
+    years: [2012, 2015, 2018, 2021]
+    each: "{past_year} in {year}"
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    past_year: { column: past_year, format: percent, about: "Past 12 months, ages 18–64" }
+    past_year_18_24: { column: past_year_18_24, format: percent, about: "Past 12 months, ages 18–24" }
+    past_year_25_39: { column: past_year_25_39, format: percent, about: "Past 12 months, ages 25–39" }
+    past_year_40_59: { column: past_year_40_59, format: percent, about: "Past 12 months, ages 40–59" }
+    past_year_60_64: { column: past_year_60_64, format: percent, about: "Past 12 months, ages 60–64" }
+    past_year_n: { column: past_year_n, about: "Respondents to the past-year question" }
+    past_month: { column: past_month, format: percent, about: "Past 30 days, ages 18–64" }
+    past_month_18_24: { column: past_month_18_24, format: percent, about: "Past 30 days, ages 18–24" }
+    past_month_25_39: { column: past_month_25_39, format: percent, about: "Past 30 days, ages 25–39" }
+    past_month_40_59: { column: past_month_40_59, format: percent, about: "Past 30 days, ages 40–59" }
+    past_month_60_64: { column: past_month_60_64, format: percent, about: "Past 30 days, ages 60–64" }
+    past_month_n: { column: past_month_n, about: "Respondents to the past-month question" }
+    lifetime: { column: lifetime, format: percent, about: "Ever used, ages 18–64" }
+    lifetime_18_24: { column: lifetime_18_24, format: percent, about: "Ever used, ages 18–24" }
+    lifetime_25_39: { column: lifetime_25_39, format: percent, about: "Ever used, ages 25–39" }
+    lifetime_40_59: { column: lifetime_40_59, format: percent, about: "Ever used, ages 40–59" }
+    lifetime_60_64: { column: lifetime_60_64, format: percent, about: "Ever used, ages 60–64" }
+    lifetime_n: { column: lifetime_n, about: "Respondents to the lifetime question" }
 - id: pew_marijuana
   file:
     - { file: pew-marijuana-morality-2026.csv, edition: 2025 }
