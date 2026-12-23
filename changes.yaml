@@ -382,18 +382,22 @@
   category: debate
   country: mx
   tags: [court]
-  title: Mexico’s top court splits over remaining cannabis permit restrictions
+  title: "Mexico's top court refuses to excuse the regulator over a delayed cannabis permit"
   description: >-
-    Mexico’s Supreme Court debated whether the regulator had complied with a judgment on a
-    personal-use cannabis permit.[@1] The regulator had removed a restriction on home-prepared food
-    in that permit, but the judges disagreed over the remaining restrictions on devices and
-    products.[@1] The proposed resolution failed to secure a majority and the court reassigned the
-    case.[@1]
+    Mexico's health regulator took almost eleven months, more than ten court orders and two
+    fines to correct one person's permit to use cannabis.[@2] The Supreme Court was asked to
+    cancel the fines and close the case, and five judges refused.[@2] They also objected that
+    the new permit still bans using cannabis in “medical devices”, a category wide enough to
+    cover gloves and face masks.[@2] The case passes to another judge for a new proposal.[@1,2]
+    In September the court had [allowed home-prepared cannabis
+    food](/history/mexico-permit-home-prepared-foods-2026/) in a similar case.
   checked: true
   sources:
     - title: SIJUD — Supreme Court plenary session, 3 December 2026
       url: https://www.sijud.org/sesion/2026-12-03?focus=86%2F2026
       locator: Item 45, Incidente de Inejecución 1/2025
+    - title: El Diario de Chihuahua / Agencia Reforma — Batea la Corte perdón de Batres a la Cofepris, 3 December 2026
+      url: https://www.eldiariodechihuahua.mx/nacional/2026/dec/03/batea-la-corte-perdon-de-batres-a-la-cofepris-863193.html
 
 - id: czechia-hemp-sales-bill-reading-2026
   date: "2026-12-01"
@@ -524,9 +528,11 @@
   subunit: nsw
   title: New South Wales upper house votes down personal cannabis legalisation
   description: >-
-    The Legislative Council rejected the bill at second reading by 27 votes to eight.[@1] The bill
-    would have legalised adult possession, limited home growing and gifts of cannabis between
-    adults.[@2]
+    Adults in New South Wales would have been allowed to possess cannabis, grow a few plants and
+    give some to other adults under a bill the upper house rejected by 27 votes to
+    eight.[@1,2,3] It would not have allowed sales.[@3] Its sponsor, Jeremy Buckingham of the
+    Legalise Cannabis Party, promised to return with a new bill or a referendum proposal in the
+    next parliament.[@3]
   checked: true
   sources:
     - title: NSW Legislative Council — Minutes of proceedings, 18 November 2026
@@ -534,6 +540,8 @@
       locator: Item 50
     - title: Austral Meridian — NSW to vote on legalising cannabis, 18 November 2026
       url: https://www.australmeridian.com/news/2026/11/18/nsw-to-vote-on-legalising-cannabis-628bd6/
+    - title: Drug War Chronicle — Daily digest, 24 November 2026
+      url: https://stopthedrugwar.org/chronicle/daily-drug-war-digest-november-24-2026
 
 - id: egypt-dokki-hashish-death-sentences-2026
   date: "2026-11-17"
@@ -582,17 +590,20 @@
   subunit: mo
   title: Missouri moves specified hemp products into licensed cannabis shops
   description: >-
-    Missouri reserved sales of specified hemp products for state-licensed cannabis businesses,
-    including smokable or vapable raw flower containing any THCA and products made with cannabinoids
-    manufactured outside the plant.[@1] For remaining covered products, the state tied its
-    restrictions to when federal law prohibits them.[@1] Those products may only be sold to people
-    aged 21 or older.[@1]
+    Hemp flower for smoking or vaping, THC gummies and other edibles with added hemp THC left
+    Missouri's ordinary shops and may only be sold by licensed cannabis businesses.[@1,2] The
+    same goes for products made with cannabinoids manufactured outside the plant.[@1,2] Drinks
+    with natural hemp THC could stay on sale to people aged 21 or over until [the federal
+    limit](/history/us-hemp-ban-takes-effect-2026/) arrived on 11 December.[@2] Each unit sold
+    in breach of the law can bring a $5,000 fine and a felony charge.[@2]
   unscored: "One state's hemp retail restrictions leave access to licensed adult-use cannabis in place."
   checked: true
   sources:
     - title: Missouri Revisor of Statutes — Intoxicating Cannabinoid Control Act
       url: https://revisor.mo.gov/main/OneSection.aspx?section=195.900
       locator: Section 195.900, subsections 3, 7 and 11
+    - title: MyCannabis.com — Missouri hemp THC law takes effect with temporary beverage exception
+      url: https://www.mycannabis.com/missouri-hemp-thc-law-takes-effect-with-temporary-beverage-exception/
 
 - id: vanuatu-cannabis-coordinator-2026
   date: "2026-11-10"
@@ -991,8 +1002,10 @@
   country: bs
   title: The Bahamas picks a tracking system for its medical cannabis programme
   description: >-
-    The Bahamas Cannabis Authority selected Metrc to track medical cannabis through the supply
-    chain.[@1] The company said it expected the regulated programme to start in 2027.[@1]
+    The Bahamas Cannabis Authority chose the US company Metrc to track medical cannabis through
+    the supply chain.[@1] The programme is expected to open in 2027 and to admit qualified
+    visitors as well as residents.[@2] The health minister had [announced the new
+    date](/history/bahamas-cannabis-rollout-2027-announced-2026/) ten days earlier.
   unscored: "The tracking contract precedes the opening of patient supply."
   checked: true
   sources:
@@ -1000,6 +1013,8 @@
         Metrc — Metrc Announces Contract with Commonwealth of The Bahamas to Support Regulated Medical
         Cannabis Program, 18 December 2026
       url: https://www.metrc.com/news/metrc-announces-contract-with-commonwealth-of-the-bahamas-to-support-regulated-medical-cannabis-program/
+    - title: The Nassau Guardian — Metrc software selected to support medical cannabis program
+      url: https://www.thenassauguardian.com/business/metrc-software-selected-to-support-medical-cannabis-program/article_246dbbf6-d726-4163-9a1e-bebf35e2b5cd.html
 
 - id: dea-judge-schedule-i-recommendation-2026
   date: "2026-12-18"
