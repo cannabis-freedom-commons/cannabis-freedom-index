@@ -29,7 +29,7 @@ image:
 
 ## An English loan in Dutch spelling
 
-The [Dutch dictionary entry](https://en.wiktionary.org/wiki/wiet) derives the word from English *weed* in its cannabis sense. The spelling and pronunciation fit Dutch usage. The sources read for this entry do not establish a first speaker or a secure first-use date, so the borrowing should not be assigned a precise origin story.
+The [Dutch dictionary entry](https://en.wiktionary.org/wiki/wiet) derives the word from English [*weed*](/culture/language/weed/) in its cannabis sense. The spelling and pronunciation fit Dutch usage. The sources read for this entry do not establish a first speaker or a secure first-use date, so the borrowing should not be assigned a precise origin story.
 
 Related compounds include *nederwiet*, *mediwiet*, *wiethandel*, *wietpas* and *wietsigaret*. They show how the borrowed word became productive in Dutch, appearing in vocabulary about origin, medicine, trade, access and smoking rather than remaining an isolated foreign expression.
 

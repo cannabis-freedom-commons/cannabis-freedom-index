@@ -48,7 +48,7 @@ sources:
 | 麻木 | mámù | Numb |
 | 麻醉 | mázuì | Anaesthetic, narcotic |
 | 麻蕡, 麻花, 麻勃 | máfén, máhuā, mábó | Names for hemp inflorescences and fruiting parts; historical identifications vary |
-| 大麻 | taima (Japanese) | Hemp; borrowed from the Chinese |
+| 大麻 | [taima](/culture/language/taima/) (Japanese) | Hemp; borrowed from the Chinese |
 
 In Hui-Lin Li’s 1975 account, *má* broadened to name other fibre plants. The compound *dàmá*, “great hemp”, distinguished cannabis within that wider vocabulary. It was not simply a way to avoid the meaning numb.
 

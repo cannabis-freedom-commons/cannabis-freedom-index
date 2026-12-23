@@ -38,7 +38,7 @@ Critics thought little of his playing. Nat Hentoff wrote that he was so consiste
 
 ## The viper
 
-Armstrong was one of his biggest customers. A letter of 1932, written from England, tells Mezzrow where and how to send him marijuana. Armstrong had already been [arrested for smoking it](/history/us-louis-armstrong-arrest-1930/) in California. Both belonged to the world of the [tea pads](/culture/traditions/the-tea-pads-of-harlem/) and of musicians who called themselves vipers.[@1]
+[Armstrong](/culture/people/louis-armstrong/) was one of his biggest customers. A letter of 1932, written from England, tells Mezzrow where and how to send him marijuana. Armstrong had already been [arrested for smoking it](/history/us-louis-armstrong-arrest-1930/) in California. Both belonged to the world of the [tea pads](/culture/traditions/the-tea-pads-of-harlem/) and of musicians who called themselves vipers.[@1]
 
 | Slang of the vipers | Meaning |
 |---|---|

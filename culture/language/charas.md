@@ -35,7 +35,7 @@ sources:
     locator: Printed p.267, reproducing Bengal Board letter No.22 of 29 May 1798; recommendation to tax, not an enactment
 ---
 
-Charas is cannabis resin gathered by hand from the living plant. It is the hashish of the Himalaya, made in the mountain valleys of northern India, Nepal and Pakistan, and it is the form in which the plant is smoked by Hindu ascetics. Indian law names it: charas is the first thing listed in the national definition of cannabis.
+Charas is cannabis resin [rubbed by hand](/culture/traditions/himalayan-charas-making/) from the living plant. It is the hashish of the Himalaya, made in the mountain valleys of northern India, Nepal and Pakistan, and it is the form in which the plant is smoked by Hindu ascetics. Indian law names it: charas is the first thing listed in the national definition of cannabis.
 
 ## Rubbed, not sieved
 

@@ -51,7 +51,7 @@ The words come from the jazz world between the wars, before cannabis was a feder
 | Word | Meaning |
 |---|---|
 | Reefer | A cannabis cigarette; also cannabis in general |
-| Muggles | Cannabis. Louis Armstrong recorded a tune called "Muggles" in 1928 |
+| Muggles | Cannabis. [Louis Armstrong](/culture/people/louis-armstrong/) recorded a tune called "Muggles" in 1928 |
 | Tea | Cannabis; a "tea pad" was a room where it was smoked |
 | Viper | A smoker of it, as in the Stuff Smith song "If You're a Viper" |
 | Mezz | Cannabis, after Mezz Mezzrow |

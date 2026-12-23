@@ -30,6 +30,8 @@ sources:
     year: 1980
     isbn: 978-1-4899-2189-5
     locator: pp. 219–220, The Jazz Era
+  - title: "O'Shaughnessy's, Autumn 2010 — “Tight Gage: More a Medicine Than a Dope”, with excerpts from Terry Teachout's Pops"
+    url: https://beyondthc.com/wp-content/uploads/2013/10/Louis-Armstrong-2010.pdf
 ---
 
 In the slang of the jazz age cannabis was *tea*, and a *tea pad* was a room or an apartment where people gathered to smoke it. Most were in Harlem. They were rented rooms, not shops, and they were known to everyone who needed to know: the investigators who surveyed them for the city thought that the landlord, the agent or the janitor usually knew what the room was for.[@1]
@@ -58,7 +60,7 @@ The common names for the cigarettes were muggles, reefers, Indian hemp, weed, te
 
 The pads were one part of a wider scene. The investigators saw people smoking in Harlem's theatres and in its dance halls, in the lavatories and on the floor, patrons and musicians alike. Smokers of cannabis called themselves vipers, and the musicians among them wrote it into their songs; the words of that world are collected under [reefer](/culture/language/reefer/).[@1]
 
-Its best-known figure was Louis Armstrong. He first smoked in Chicago in 1927, called the plant "gage", and later wrote that it was "a thousand times better than whiskey". In March 1931 he was arrested in California for smoking and spent a little over a week in jail. His supplier, the clarinettist Mezz Mezzrow, was at least as famous in Harlem for selling cannabis as for playing.[@3,4]
+Its best-known figure was [Louis Armstrong](/culture/people/louis-armstrong/). He first smoked in Chicago in 1927, called the plant "gage", and later wrote that it was "a thousand times better than whiskey". He was arrested in California for smoking in November 1930 and served nine days in jail the following March.[@6] His supplier, the clarinettist [Mezz Mezzrow](/culture/people/mezz-mezzrow/), was at least as famous in Harlem for selling cannabis as for playing.[@3,4]
 
 ## What the investigators found
 
