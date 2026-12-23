@@ -1,0 +1,83 @@
+---
+// Support: where to send a donation, and what it does and does not do. The addresses are in
+// src/lib/donations.js; the QR codes are drawn by the build, so the page loads nothing from outside.
+import { encode } from "uqr";
+import Base from "../layouts/Base.astro";
+import { DONATIONS } from "../lib/donations.js";
+
+const base = import.meta.env.BASE_URL;
+const repo = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index";
+// the code as one SVG path, with the four empty modules around it that scanners need
+const qr = (text) => {
+  const { data, size } = encode(text, { ecc: "M", border: 4 });
+  const path = data.flatMap((row, y) => row.map((on, x) => (on ? `M${x} ${y}h1v1h-1z` : ""))).join("");
+  return { path, size };
+};
+const ways = DONATIONS.map((d) => ({ ...d, qr: qr(d.address) }));
+---
+<Base title="Support the index" description="The Cannabis Freedom Index is free and open, with no ads. Donations in Ethereum help pay for the research and for keeping it correct.">
+  <main class="changes-page culture about support-page">
+    <section class="hero hero-sm">
+      <p class="eyebrow">Support</p>
+      <h1>Help keep it free and correct</h1>
+      <p class="lede">The index is free to read and free to reuse. It has no ads and nothing for sale. If it is useful to you, a donation helps keep the work going.</p>
+    </section>
+
+    {ways.map((d) => (
+      <section class="section donate" aria-labelledby={`donate-${d.id}`}>
+        <svg class="donate-qr" viewBox={`0 0 ${d.qr.size} ${d.qr.size}`} role="img" aria-label={`QR code of the ${d.name} address`} shape-rendering="crispEdges">
+          <rect width="100%" height="100%" fill="#fff" /><path d={d.qr.path} fill="#000" />
+        </svg>
+        <div class="donate-text">
+          <h2 id={`donate-${d.id}`}>{d.name}</h2>
+          <p><code class="donate-address" id={`address-${d.id}`}>{d.address}</code></p>
+          <p class="donate-actions">
+            <button type="button" class="btn btn-primary" data-copy={`address-${d.id}`}>Copy the address</button>
+            <a class="btn" href={d.explorer} target="_blank" rel="noopener noreferrer">View on Etherscan</a>
+            <span role="status"></span>
+          </p>
+          <p class="donate-note"><strong>Send on {d.network} only.</strong> ETH and tokens such as USDC both arrive. Money sent on another network, such as Base or Arbitrum, may be lost.</p>
+        </div>
+      </section>
+    ))}
+
+    <section class="section">
+      <dl class="culture-themes">
+        <div><dt>What it pays for</dt><dd>The running costs: the domain, the AI models used for research and drafting, and access to books and legal sources.</dd></div>
+        <div><dt>What it does not buy</dt><dd>A say in the content. No donation changes a score or a text. Both follow the sources and the <a href={`${base}#methodology`}>published method</a>.</dd></div>
+        <div><dt>What others can see</dt><dd>Ethereum is public. Anyone can see each donation, the address it came from and where the money goes next.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div>
+        <h2>Prefer another way?</h2>
+      </div></div>
+      <div class="about-prose">
+        <p>If you would like to donate by a different method, get in touch by <a href={`${repo}/issues/new`} target="_blank" rel="noopener noreferrer">opening an issue on GitHub</a>. Issues are public, so leave out anything private.</p>
+        <p>Money is not the only way to help. A correction with a link to the law is worth just as much: see <a href={`${base}about/#help`}>how to help</a>.</p>
+      </div>
+    </section>
+  </main>
+  <script>
+    for (const button of document.querySelectorAll("[data-copy]")) {
+      const address = document.getElementById(button.dataset.copy), done = button.parentElement.querySelector("[role=status]");
+      button.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(address.textContent); done.textContent = "Copied"; }
+        catch { getSelection().selectAllChildren(address); done.textContent = "Press Ctrl+C or ⌘C to copy"; }
+      });
+    }
+  </script>
+</Base>
+<style>
+  .donate { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px clamp(24px, 4vw, 48px); align-items: start; }
+  .donate-qr { display: block; width: 220px; height: 220px; border: 1px solid var(--border); }
+  .donate-text { display: grid; gap: 16px; }
+  .donate-text p { margin: 0; }
+  .donate-text h2 { margin: 0; }
+  .donate-address { font: 400 clamp(12px, 3.4vw, 19px)/1.5 var(--mono); overflow-wrap: anywhere; user-select: all; }
+  .donate-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .donate-note { max-width: 60ch; color: var(--text-2); }
+  .donate-note strong { color: var(--text); }
+  @media (max-width: 860px) { .donate { grid-template-columns: 1fr; } }
+</style>

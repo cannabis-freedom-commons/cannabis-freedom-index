@@ -120,7 +120,7 @@ const commitments = [
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="help">
       <div class="section-head"><div>
         <h2>How to help</h2>
       </div></div>
@@ -128,6 +128,7 @@ const commitments = [
         <div><dt>Correct it</dt><dd>Found a mistake, or a law that changed? <a href={`${repo}/issues`} target="_blank" rel="noopener noreferrer">Open an issue</a> or send a pull request. A link to the law itself is the most useful thing you can bring.</dd></div>
         {surveyDiscoverable && <div><dt>Tell it what you know</dt><dd>{survey.open ? <><a href={`${base}survey/take/`}>Take the survey</a>, and report on the places and prices you know. No account is needed.</> : <>The <a href={`${base}survey/`}>State of Cannabis</a> survey opens soon: answers from people who live under these laws.</>}</dd></div>}
         <div><dt>Use it</dt><dd><a href={`${base}data/`}>Download the data</a>, cite it, build on it. It is open so that it can be checked, and so that it outlasts this website. The project lives on <a href={repo} target="_blank" rel="noopener noreferrer">GitHub</a>.</dd></div>
+        <div><dt>Fund it</dt><dd>The index is free, with no ads. <a href={`${base}support/`}>A donation</a> helps pay for the research. It buys no say in a score.</dd></div>
       </dl>
     </section>
   </main>

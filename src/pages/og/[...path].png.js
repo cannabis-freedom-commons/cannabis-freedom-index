@@ -67,6 +67,7 @@ const cards = {
   glossary: page("Glossary", "The words of cannabis law explained in plain language, and the words for cannabis from around the world."),
   "did-you-know": page("Did you know?", "Strange rules, forgotten laws and what the scores show.", [[String(getFacts().length), "CURIOUS CASES"]]),
   articles: page("Articles", "Moments from the history of cannabis law told in full.", [[num(articles.size), "ARTICLES"]]),
+  support: page("Help keep it free and correct", "Free to read, free to reuse, no ads. Donations help pay for the research.", indexFacts, `SUPPORT · ${BRAND}`),
   embed: page("Put a country's score on your site", "A small card that keeps itself up to date, with no script and no tracking.", indexFacts, `EMBED · ${BRAND}`),
   charts: page("Cannabis (un)freedom in charts", "How prohibition spread after 1860, the waves of law, the regions, use and the law, drawn from the index's scores and history.", indexFacts, `CHARTS · ${BRAND}`),
   exhibitions: page("Exhibitions", "Self-contained experiences, each about one strange episode in humanity's relationship with cannabis.", [], `EXHIBITIONS · ${BRAND}`),

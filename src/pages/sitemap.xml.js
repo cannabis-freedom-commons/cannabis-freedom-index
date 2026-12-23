@@ -52,6 +52,7 @@ export function GET({ site }) {
     ...Object.keys(LANGS).flatMap((l) => [[`${l}/`, latest], ...translatedPlaces.map((c) => [`${l}/country/${c.slug}/`, c.details.reviewed])]),
     // pages whose text is their own file
     ["about/", page("about.astro")],
+    ["support/", page("support.astro")],
     ["embed/", page("embed.astro")],
     ...(surveyDiscoverable ? [
       ["survey/", page("survey/index.astro")],

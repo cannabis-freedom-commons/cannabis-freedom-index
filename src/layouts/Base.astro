@@ -51,6 +51,7 @@ const MENU = [
   { to: "datasets/", label: "Datasets", more: true },
   { to: "glossary/", label: "Glossary", more: true },
   { to: "about/", label: "About", more: true },
+  { to: "support/", label: "Support", more: true },
 ];
 const currentOf = ({ to, under = [] }) => here === to ? "page" : [to, ...under].some((x) => !x.startsWith("#") && here.startsWith(x)) ? "true" : undefined;
 
@@ -59,7 +60,7 @@ const FOOTER = [
   ["The index", [["#map", "World map"], ["#rankings", "Rankings"], ["can-i/", "Can I?"], ["compare/", "Compare countries"], ["region/", "Regions"], ["#methodology", "How the scores are made"]]],
   ["The story", [["history/", "History"], ["score-changes/", "Score changes"], ["articles/", "Articles"], ["culture/", "Cultural atlas"], ["exhibitions/", "Exhibitions"], ["did-you-know/", "Did you know?"]]],
   ["The evidence", [["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"], ["embed/", "Embed a score"]]],
-  ["The project", [["about/", "About"], ["changelog/", "Changelog"], ["rss.xml", "RSS feed"], ["llms.txt", "For AI: llms.txt"], ["data/#licence", "Licence"]]],
+  ["The project", [["about/", "About"], ["support/", "Support the index"], ["changelog/", "Changelog"], ["rss.xml", "RSS feed"], ["llms.txt", "For AI: llms.txt"], ["data/#licence", "Licence"]]],
   ["Other languages", [["es/", "Español"], ["fr/", "Français"], ["pt/", "Português"], ["de/", "Deutsch"]]],
 ];
 ---
