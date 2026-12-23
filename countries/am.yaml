@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 51
 recreational: decriminalised
 medical: none
-updated: "2026-10-28"
+updated: "2026-12-23"
 summary: >-
   Small possession and use are administrative offences with heavy fines, raised sharply in May 2026;
   sale and larger-scale growing are criminal. Industrial hemp is licensed at 0.3% THC, while
@@ -176,15 +176,18 @@ context:
       more than 0.3% THC; products are export-only.[@hempact] Only legal entities may hold a
       production licence, for up to ten years, with minimum facilities and a two-year start
       requirement.[@hempact] In January 2026 two companies held licences, one operating; no domestic
-      hemp product was verified.[@sputnik26] Cannabis outside that category remains on List No. 1,
-      but Article 11 permits licensed scientific use of prohibited substances under Article
-      31.1.[@list1129,hempact] Article 14 separately requires a substance-specific production
-      licence and state quotas; no cannabis-specific medical manufacturing licence was
-      established.[@hempact]
+      hemp product was verified.[@sputnik26] All other cannabis is on List No. 1.[@list1129]
+      Article 4 bans the circulation of List No. 1 drugs, which by the Act's definition includes
+      producing them.[@hempact] As an exception, Article 11 permits licensed scientific use, along with
+      teaching, forensic and police use.[@hempact] Making narcotic medicines needs a
+      substance-specific production licence and falls under state quotas, but neither the Act nor the
+      licensing rules lift the List No. 1 ban, so no medical production route for psychoactive cannabis
+      is open.[@hempact,dec281]
     sources:
       - hempact
       - sputnik26
       - list1129
+      - dec281
   medical:
     text: >-
       No medical cannabis programme, registered cannabis medicine or patient supply was
@@ -313,14 +316,21 @@ sources:
     title: Armenia — Narcotic Drugs and Psychotropic Substances Act, official consolidation
     url: https://arlis.am/hy/acts/218654
     locator: >-
-      Article 3 industrial-hemp definition; Articles 4, 11, 14 and 31.1, schedules, scientific use
-      and production licences; Articles 45.3–45.7 hemp licensing.
+      Article 3 definitions of industrial hemp and circulation; Articles 4, 11, 14, 31.1, 31.2 and 33,
+      schedules, permitted uses and production licences; Articles 45.3–45.7 hemp licensing.
   list1129:
     title: >-
       Armenia — Government Decision No. 1129-N of 21 August 2003, list of controlled narcotic drugs
       and psychotropic substances (consolidated text)
     url: https://arlis.am/hy/acts/222957
     locator: List No. 1 prohibited substances; List No. 2 restricted substances, including industrial hemp.
+  dec281:
+    type: law
+    title: >-
+      Armenia — Government Decision No. 281-N of 18 March 2011 on licences to produce narcotic drugs,
+      psychotropic substances and precursors (original text, PDF)
+    url: https://www.e-gov.am/u_files/file/decrees/kar/2011/03/11_0281.pdf
+    locator: Annex 1, points 1–15, read as adopted in 2011; no list or cannabis rule.
   strategy2025:
     title: Armenia — Government Decision No. 736-L of 5 June 2025 on the 2025–2027 drug strategy
     url: https://arlis.am/hy/acts/207984

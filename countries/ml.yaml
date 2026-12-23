@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 466
 recreational: illegal
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-23'
 summary: >-
   Cannabis is illegal. The 2001 law gives small personal supplies, including cultivation,
   a lighter penalty with a fine-only option. Ordinary high-risk drug cultivation carries
@@ -27,7 +27,7 @@ segments:
       and first-time offenders.[@law] The law gives no numeric quantity threshold.[@law]
     sources:
       - law
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Cannabis oil, small amount for personal use
         treatment: criminal
@@ -62,7 +62,7 @@ segments:
       quantities.[@law]
     sources:
       - law
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Cannabis oil, small amount grown for personal use
         treatment: criminal
@@ -106,7 +106,7 @@ segments:
       years and a fine of 5 to 50 million francs (Article 95).[@law]
     sources:
       - law
-    currency: XAF
+    currency: XOF
     penalties:
       - label: Giving or offering for another person's own use (article 98)
         treatment: criminal
@@ -191,11 +191,17 @@ context:
       been authorised in 2017 for a supervised low-THC crop intended for medical
       exports.[@hemp2019](/history/mali-hemp-authorisation-2017/)
       The reviewed sources identify no replacement cannabis-production permission; Article 9 of the
-      2001 law prohibits cannabis cultivation.[@law,hemp2020]
+      2001 law prohibits cannabis cultivation.[@law,hemp2020] Article 87 lets ministers authorise a
+      person to produce or hold strictly limited amounts of any scheduled plant for medical or
+      scientific research, but no such authorisation for cannabis was found.[@law]
+      Whether medicines could be made from imported cannabis depends on its place in the national
+      schedules: a 1988 decree lists cannabis as a narcotic, but it was issued under the law that the
+      2001 act repealed, and no newer schedule was found.[@list1988,law]
     sources:
       - hemp2020
       - hemp2019
       - law
+      - list1988
   consequences:
     text: >-
       For the offences listed in Articles 94–102, Article 112 allows courts to ban a
@@ -245,7 +251,14 @@ sources:
   law:
     title: Mali — Law 01-078 of 18 July 2001, original official gazette
     url: https://sgg-mali.ml/JO/2002/mali-jo-2002-29.pdf
-    locator: Articles 9, 94–95, 98, 137–138 read in full; Articles 96, 112 per the October triage read
+    locator: >-
+      Articles 3, 7, 9–13, 87, 94–95, 98, 137–138 and 144 read in full; Articles 96, 112 per the October
+      triage read
+  list1988:
+    type: law
+    title: Mali — Decree 199/PG-RM of 12 July 1988 listing narcotic drugs (Pharmacie du Point G, LegisPharm)
+    url: https://legispharm.org/?C=66&N=ar&R=17&Z=decret
+    locator: Article 1 lists cannabis and cannabis resin; Article 2 places the listed drugs in Table B.
   hemp2019:
     title: Maliweb / Le Fondement — Reported industrial-hemp licence conditions, 11 November 2019
     url: https://www.maliweb.net/societe/culture-du-cannabis-industriel-au-mali-les-raisons-a-retenir-2847302.html
