@@ -1079,3 +1079,10 @@ test('Suriname uses enacted 2023 hemp law and its actual commencement (#292)', (
   assert.doesNotMatch(c.summary, /legalised in 2022/);
   assert.equal(events().find((e) => e.id === 'suriname-industrial-hemp-2023').date, '2023-09-15');
 });
+
+test('Libyan Article 39 punishes people found on the premises, not those running them (#282)', () => {
+  const ly = country('ly');
+  const row = ly.segments.sharing.penalties.find((r) => r.term === 'Premises');
+  assert.match(row.label, /found where drugs are being used/);
+  assert.match(ly.context.clubs.text, /Running or preparing a place for paid drug use is punished under Article 35/);
+});
