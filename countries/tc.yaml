@@ -153,11 +153,13 @@ context:
       cannabis.[@laws]
       Before the islands had their own drug law, [Jamaica's ganja law of
       1948](/history/turks-and-caicos-jamaican-ganja-law-1948/) made prison mandatory for
-      possession. An [amendment of 1980](/history/turks-and-caicos-supply-intent-offence-1980/)
-      added the offence of holding drugs to supply them.
+      possession.[@jamaica1948] An [amendment of 1980](/history/turks-and-caicos-supply-intent-offence-1980/)
+      added the offence of holding drugs to supply them.[@amend1980]
     sources:
       - laws
       - amend24
+      - jamaica1948
+      - amend1980
   visitors:
     status: none
     text: >-
@@ -239,3 +241,12 @@ sources:
   mm25:
     title: "Magnetic Media — Weed bust: over a quarter-million in cannabis seized at Providenciales transit shed (July 2025)"
     url: https://magneticmediatv.com/2025/07/weed-bust-over-a-quarter%e2%80%91million-in-cannabis-seized-at-providenciales-transit-shed-trend-of-high%e2%80%91value-hauls-continues/?amp=1
+  jamaica1948:
+    type: law
+    title: "United Nations — Jamaica: Dangerous Drugs Law, Cap. 90, E/NL.1973/56"
+    url: https://digitallibrary.un.org/record/1297019/files/e-nl-1973-56-e.pdf
+    locator: Sections 6–7, section 27 and Second Schedule (application to the Dependencies)
+  amend1980:
+    type: law
+    title: "United Nations — Turks and Caicos Islands: Control of Drugs (Amendment) Ordinance, 1980, E/NL.1981/34–35"
+    url: https://digitallibrary.un.org/record/86286

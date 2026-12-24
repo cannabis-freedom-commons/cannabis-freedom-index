@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 348
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Zero-tolerance policy, toughened further in 2025; diversion is available only for first-time
   small-quantity offenders.
@@ -139,8 +139,8 @@ context:
     status: medical
     text: >-
       Ordinary farming is limited to listed low-THC hemp varieties grown from certified seed.[@d162]
-      Section 13 separately permits licensed organisations to breed, conduct cultivation and variety
-      experiments, grow high-THC cannabis for science, produce seed and preserve genetic material.
+      Section 13 separately permits licensed organisations to grow high-THC cannabis for research, breed
+      it, run cultivation and variety trials, produce seed and preserve genetic material.
       These activities require the public-health authority’s activity licence and, where specified, a
       separate experimental permit.[@d162]
     sources:

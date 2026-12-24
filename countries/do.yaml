@@ -9,7 +9,7 @@ words:
     meaning: The law's word for the plant — growing marihuana without authorisation is treated as trafficking
     sources:
       - fc
-updated: '2026-10-27'
+updated: '2026-12-24'
 summary: >-
   Personal possession of up to 20 g of marijuana can mean six months to two years in prison. An
   intent to distribute or sell can mean three to ten years at any amount, including below 20 g.
@@ -144,10 +144,9 @@ context:
     status: none
     text: >-
       No licensed production operates. Law 50-88 defines production to include sowing, planting
-      and growing controlled-substance plants, and growing marihuana without authorisation is
-      treated as trafficking.[@l5088,fc] [Law 168 of 1975](/history/dominican-republic-law-168-1975/) came first; Law 50-88 repealed
-      it.
-      [Law 50-88 graded growing as trafficking.](/history/dominican-republic-law-50-88-1988/)
+      and growing controlled-substance plants, and [treats growing marihuana without authorisation as
+      trafficking](/history/dominican-republic-law-50-88-1988/).[@l5088,fc] It replaced [Law 168 of
+      1975](/history/dominican-republic-law-168-1975/), which its preamble called ineffective.[@fc]
     sources:
       - l5088
       - fc

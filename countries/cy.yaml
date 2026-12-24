@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 196
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis possession and home growing remain crimes. Young first offenders have a two-year prison
   cap for personal-use offences; medical oil has a restricted approval-and-prescription route,
@@ -68,6 +68,7 @@ segments:
         treatment: criminal
         term: Cultivation
         note: Up to life imprisonment, a fine, or both
+        life: possible
       - label: Three or more plants
         treatment: criminal
         term: Presumed supply

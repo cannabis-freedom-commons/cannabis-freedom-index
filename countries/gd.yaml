@@ -222,10 +222,12 @@ context:
       - ng3
   consequences:
     text: >-
-      Specified minor cannabis convictions qualify for amnesty and automatic expungement. Ordinary
-      public-use convictions under section 13B do not form part of the criminal record; the separate
-      school-area offence can bring up to seven years summarily or twenty years on indictment.
-      Those are statutory maxima, not mandatory sentences.[@act]
+      Old convictions for up to 56 g of cannabis, 15 g of resin, four plants or a pipe can be wiped
+      from the record.[@act] People apply to a board, which can also clear a record without an
+      application.[@act] A new conviction for smoking in public does not go on the criminal
+      record.[@act] Smoking at or near a school is a separate offence that can bring up to seven years
+      from a magistrate or twenty years on indictment; those are maximums, not required
+      sentences.[@act]
     sources:
       - act
   planting:
@@ -246,11 +248,12 @@ context:
     status: none
     text: >-
       Adults aged 21 or over may possess up to 56 g, but sale remains illegal and visitors have no
-      legal shop. Household growers register before planting.[@act,moa] Ordinary public-use cases
-      may receive an optional EC$300 notice or an EC$5,000 court fine. Smoking on school premises,
-      or in public/open areas within 100 yards during school hours, is a separate offence carrying
-      up to seven years summarily or twenty years on indictment, with substantial fines possible.
-      Private dwellings not used as schools or licensed childcare facilities are excepted.[@act]
+      legal shop.[@act] Household growers register before planting.[@moa] Ordinary public-use cases
+      may receive an optional EC$300 notice or an EC$5,000 court fine.[@act] Smoking on school
+      premises, or in public or open areas within 100 yards during school hours, is a separate offence
+      carrying up to seven years summarily or twenty years on indictment, with substantial fines
+      possible.[@act] Private dwellings not used as schools or licensed childcare facilities are
+      excepted.[@act]
     sources:
       - act
       - moa
@@ -266,17 +269,18 @@ context:
       - ng24
   culture:
     text: >-
-      [Ganja](/culture/language/ganja/) came with the first [Indian indentured workers](/history/grenada-indian-ganja-introduction-1857/) on 1 May
-      1857, who called it ganja and prepared bhang to relax after plantation
-      work.[@bigdrum,wiki] A century and a
-      half later the plant's law turned: adults may possess it and households may grow it under
-      [the 2026
-      Act](/history/grenada-decriminalisation-2026/).
-      Growing, selling and possessing it became [crimes in
-      1937](/history/grenada-dangerous-drugs-ordinance-1937/).
+      [Ganja](/culture/language/ganja/) came with the first [Indian indentured
+      workers](/history/grenada-indian-ganja-introduction-1857/) on 1 May 1857, who called it ganja
+      and prepared bhang to relax after plantation work.[@bigdrum,wiki] Growing, selling and
+      possessing it became [crimes in
+      1937](/history/grenada-dangerous-drugs-ordinance-1937/).[@ord1937] Since [the 2026
+      Act](/history/grenada-decriminalisation-2026/), adults aged 21 and over may possess it and
+      households may grow it.[@act]
     sources:
       - bigdrum
       - wiki
+      - ord1937
+      - act
   clubs:
     status: none
     text: >-
@@ -402,3 +406,8 @@ sources:
     title: Parliament of Grenada — House of Representatives sitting, 20 January 2026 (PDF)
     url: https://grenadaparliament.gd/wp-content/uploads/2026/03/HOR-SITTING-JANUARY-20-2026.pdf
     locator: Government statement that the bill permits registered household cultivation of four plants
+  ord1937:
+    type: law
+    title: "United Nations — Grenada: Dangerous Drugs Ordinance, Cap. 87 (No. 30 of 1936), E/NL.1973/33–35"
+    url: https://digitallibrary.un.org/record/1296760/files/e-nl-1973-33-35-e.pdf
+    locator: Date line 1 March 1937; provisions on Indian hemp

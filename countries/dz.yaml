@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 12
 recreational: death
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Personal use or possession carries two months to two years and a fine; personal growing two to
   five years. Supply and production carry ten years to life, and the 2025 law allows death for
@@ -118,6 +118,7 @@ segments:
         treatment: criminal
         term: Import or export
         note: Life imprisonment
+        life: mandatory
       - label: Aggravated supply, production or import
         treatment: criminal
         term: Aggravated offence

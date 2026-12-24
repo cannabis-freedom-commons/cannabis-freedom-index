@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 434
 recreational: death
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Cannabis is banned in every form. Personal use or possession carries three to fifteen years;
   import, production or cultivation with intent to traffic carries death or life, and death is
@@ -72,6 +72,7 @@ segments:
         fine_min: 10000
         fine: 50000
         note: Death or life imprisonment; death mandatory with Article 35(2) aggravating facts
+        life: possible
   enforcement:
     text: >-
       Enforcement is split between eastern and western agencies and no national series is
@@ -114,6 +115,7 @@ segments:
         fine_min: 10000
         fine: 50000
         note: Death or life; death mandatory with Article 35(2) aggravating facts
+        life: possible
       - label: Knowingly being found where drugs are being used
         treatment: criminal
         term: Premises

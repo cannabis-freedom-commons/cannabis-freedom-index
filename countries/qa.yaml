@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 634
 recreational: death
 medical: none
-updated: 2026-10-23
+updated: '2026-12-24'
 summary: >-
   Possession for personal use carries six months to three years and a fine. Non-residents are
   deported.
@@ -81,6 +81,7 @@ segments:
         fine_min: 300000
         fine: 500000
         note: Death or life imprisonment; death on a repeat within five years
+        life: possible
   enforcement:
     text: >-
       Zero tolerance, with bags and passengers scanned at the airport; travellers have been

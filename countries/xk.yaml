@@ -2,7 +2,7 @@ name: Kosovo
 region: Europe
 recreational: illegal
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-24'
 summary: >-
   Possession is criminal. A first offence with less than three grams can bring a fine or up to
   one year in prison.
@@ -139,7 +139,7 @@ context:
   production:
     status: none
     text: >-
-      Cannabis cultivation is prohibited by the [2008 drug
+      Kosovo has no licensed commercial growing. Cannabis cultivation is prohibited by the [2008 drug
       law](/history/kosovo-narcotics-law-2008/), and Table I cannabis activities are restricted
       to scientific research, education and police work.[@l128] Article 16 permits licensed
       institutions to acquire, possess and use Table I substances for research, with Interior

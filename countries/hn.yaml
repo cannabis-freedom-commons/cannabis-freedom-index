@@ -142,14 +142,16 @@ context:
       - penal
   consequences:
     text: >-
-      A conviction under article 311 is a prison sentence.[@penal] The repealed article 26 internment rule
-      is not the current penalty, and the repealed article 27 expulsion rule is not restated here.[@vigencia]
-      [A 2012 commission draft](/history/honduras-draft-drug-law-2012/) would have replaced the 1989 law altogether, down to shooting down
-      drug planes.
-      [The 1989 law set the old penalties.](/history/honduras-drug-law-1989/)
+      A conviction for trafficking or helping others use drugs illegally means prison.[@penal] The
+      [1989 drug law](/history/honduras-drug-law-1989/) also allowed forced stays in a rehabilitation
+      centre for personal use and the expulsion of foreigners; both rules ended on 25 June
+      2020.[@law,vigencia] A [2012 commission draft](/history/honduras-draft-drug-law-2012/) would
+      have replaced that law.[@tnihn]
     sources:
       - penal
+      - law
       - vigencia
+      - tnihn
   planting:
     seeds: illegal
     seeds_trade: banned

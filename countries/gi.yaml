@@ -156,9 +156,10 @@ context:
   production:
     status: none
     text: >-
-      Unauthorised production is criminal, and cultivating cannabis has its own offence.[@law]
-      The [2021 medicinal-cannabis Act](/history/gibraltar-medicinal-cannabis-act-2021/) is
-      still marked Not In Force; commencement requires a ministerial notice.[@m21]
+      No licences to produce medicinal cannabis are available yet: the [2021
+      Act](/history/gibraltar-medicinal-cannabis-act-2021/) that would allow them is still marked Not
+      In Force and needs a minister's notice to start.[@m21] Unauthorised production is criminal, and
+      cultivating cannabis has its own offence.[@law]
     sources:
       - law
       - m21

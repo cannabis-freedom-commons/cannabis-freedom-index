@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 275
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   The West Bank punishes personal use with six months to two years; trafficking reaches fifteen to
   twenty-five years. Gaza's 2013 law is harsher: three to fifteen years for use and death available
@@ -59,7 +59,7 @@ segments:
       fine of 1,000–5,000 dinars, or both.[@pa2015] Growing in order to sell is article 21:
       life imprisonment, defined as fifteen to twenty-five years, and a fine of at least 15,000
       dinars.[@pa2015,pa2018] In Gaza, growing for use carries three to fifteen years and
-      5,000–20,000 dinars; growing for sale carries five years to life and 20,000–40,000 dinars, with
+      5,000–20,000 dinars; growing for sale carries fifteen years to life and 20,000–40,000 dinars, with
       death available in aggravated cases.[@gaza2013]
     sources:
       - pa2015
@@ -90,7 +90,8 @@ segments:
       - label: Gaza growing for sale (article 28)
         treatment: criminal
         term: Cultivation for sale
-        prison_min: 5 years
+        prison_min: 15 years
+        life: possible
         note: Up to life imprisonment; death available in aggravated cases
         fine_min: 20000
         fine: 40000
@@ -113,7 +114,7 @@ segments:
       In the West Bank, dealing in order to traffic is article 21: life imprisonment of fifteen to
       twenty-five years and a fine of at least 15,000 dinars.[@pa2015] Supplying a drug for payment
       can bring at least ten years and a fine of at least 10,000 dinars; without payment, at least
-      three years and a 3,000–5,000 dinar fine.[@pa2015] In Gaza, trafficking carries five years to
+      three years and a 3,000–5,000 dinar fine.[@pa2015] In Gaza, trafficking carries fifteen years to
       life and 20,000–40,000 dinars, with death available where the offence involves protected
       places, firearms, a repeat offence or a trafficking gang.[@gaza2013]
     sources:
@@ -135,7 +136,8 @@ segments:
       - label: Gaza trafficking (article 28)
         treatment: criminal
         term: Trafficking
-        prison_min: 5 years
+        prison_min: 15 years
+        life: possible
         fine_min: 20000
         fine: 40000
         note: Up to life; death available in aggravated cases
@@ -143,6 +145,7 @@ segments:
         treatment: criminal
         term: Aggravated trafficking
         death: true
+        life: possible
         note: Death or life and a 20,000–60,000 dinar fine
         fine_min: 20000
         fine: 60000

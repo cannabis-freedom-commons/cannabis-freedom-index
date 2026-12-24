@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 231
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Possession for personal use can bring up to seven years' rigorous imprisonment and a fine of up
   to 50,000 Birr. Supply with the intent to traffic starts at five years.
@@ -139,17 +139,20 @@ context:
       - et525
   medical:
     text: >-
-      No medical cannabis. [A 2010 health law](/history/ethiopia-drug-permits-health-law-2010/) had replaced the 1999 drug law with a special-permit
-      regime for narcotic drugs, later rewritten in the 2019 food-and-medicine
-      law. In March 2019 the health minister said
+      Ethiopia has no medical cannabis programme. In March 2019 the health minister said
       growing cannabis for medical purposes had never been recognised or approved, and the
       Investment Commission said it would issue no permit to grow it, after a proposed farm in the
-      Amhara region caused a public outcry.[@rep19,fort19] The code draws no hemp distinction
-      either: all forms, including CBD and hemp, count as illicit.[@zennjet]
+      Amhara region caused a public outcry.[@rep19,fort19] Handling any narcotic drug takes a special
+      permit, a rule set by [a 2010 health
+      law](/history/ethiopia-drug-permits-health-law-2010/) and rewritten in the 2019 food and
+      medicine law.[@health661,food1112] The criminal code punishes growing or using narcotic plants
+      without authorisation and mentions no exception for CBD or hemp.[@et525]
     sources:
       - rep19
       - fort19
-      - zennjet
+      - health661
+      - food1112
+      - et525
   consequences:
     text: >-
       The retained sources describe no consequence beyond the sentence itself: personal use
@@ -262,3 +265,13 @@ sources:
   zennjet:
     title: ZennJet — Ethiopia RED travel guide (2025)
     url: https://zennjet.com/wp-content/uploads/2025/08/58-ETHIOPIA-RED.pdf
+  health661:
+    type: law
+    title: Ethiopia — Food, Medicine and Health Care Administration and Control Proclamation 661/2009
+    url: https://faolex.fao.org/docs/pdf/eth94419.pdf
+    locator: Articles 18–20; gazette published 13 January 2010
+  food1112:
+    type: law
+    title: Ethiopia — Food and Medicine Administration Proclamation 1112/2019
+    url: https://faolex.fao.org/docs/pdf/eth208821.pdf
+    locator: Articles 31–33

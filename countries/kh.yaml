@@ -227,14 +227,14 @@ context:
   recreational:
     text: >-
       No legal recreational supply exists, though 'happy pizza' restaurants and street sellers
-      operate openly in some cities, tolerated rather than licensed. Unlawful possession carries two
-      to five years in prison.[@cann,law]
-      French rule had put [cannabis extracts and
+      operate openly in some cities, tolerated rather than licensed.[@cann] Unlawful possession
+      carries two to five years in prison.[@law] French rule had put [cannabis extracts and
       resin](/history/cambodia-indochina-narcotics-schedule-1949/) on the narcotics list in 1949,
-      but not the herb.
+      but not the herb.[@un1949]
     sources:
       - cann
       - law
+      - un1949
   production:
     status: none
     text: >-
@@ -454,3 +454,8 @@ sources:
       Media Selangor (via Xinhua) — Cambodia sees rise in drug arrests, drop in seizures within
       first 10 months (1 November 2026)
     url: https://newswav.com/article/cambodia-sees-rise-in-drug-arrests-drop-in-seizures-within-first-10-months-A2611_bmU64T
+  un1949:
+    type: law
+    title: United Nations — E/NL.1950/111-114, Indochina narcotics legislation (29 December 1950)
+    url: https://digitallibrary.un.org/record/1629404/files/E_NL-1950_111-114-EN.pdf
+    locator: Decree No. 49-1011 of 26 July 1949, Article 3, Schedule B
