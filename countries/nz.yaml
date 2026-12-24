@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 554
 recreational: illegal
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Illegal, but since 2019 police must consider a health-based response before prosecuting. A
   legalisation referendum narrowly failed in 2020; the medical scheme has operated since.
@@ -133,6 +133,19 @@ segments:
       - ref
       - pmcsa
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in New Zealand published 45 papers mentioning cannabis in 2025, and 6
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] A clinical trial of cannabis as a treatment needs a medicinal
+      cannabis licence that covers research, and the Director-General of Health must approve
+      any trial of a medicine.[@mca26] A product that counts as CBD may not need the
+      licence.[@mca26]
+    sources:
+      - openalex
+      - ctgov
+      - mca26
   production:
     status: medical
     text: >-
@@ -293,6 +306,16 @@ context:
       - beryl25
       - blackout26
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  mca26:
+    title: "New Zealand Ministry of Health — Overview of the Medicinal Cannabis Licensing Scheme (May 2026, PDF)"
+    url: https://www.health.govt.nz/system/files/2026-05/guideline-on-the-regulation-of-medicinal-cannabis-in-new-zealand-overview-of-the-medicinal-cannabis-licensing-scheme-may2026.pdf
+    locator: "Section 3.3, research activity"
   survey26:
     title: "New Zealand Ministry of Health — Annual Update of Key Results 2025/26, 18 November 2026"
     url: "https://www.health.govt.nz/publications/annual-update-of-key-results-202526-new-zealand-health-survey"

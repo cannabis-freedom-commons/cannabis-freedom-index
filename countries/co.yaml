@@ -132,6 +132,19 @@ segments:
       - cato
       - lc
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Colombia published 78 papers mentioning cannabis in 2025, and 2
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] Cannabis licences come in a research version, covering seeds,
+      high-THC plants and extracts.[@d811] Applicants must be organisations set up to do
+      research, with a documented project, and may not sell under a research seed
+      licence.[@d811]
+    sources:
+      - openalex
+      - ctgov
+      - d811
   recreational:
     text: >-
       Decriminalised but with no market. Adults may carry up to 20 g and grow up to 20 plants for
@@ -281,6 +294,12 @@ context:
       - pike26
       - enriquez25
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   pike26:
     title: >-
       Pike, Kozik & Terán — A trio-binning approach for genome assembly: Punto Rojo and

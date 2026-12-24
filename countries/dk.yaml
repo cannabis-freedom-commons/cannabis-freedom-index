@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 208
 recreational: illegal
 medical: legal
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Possession is punished with fines. The medical cannabis programme became permanent in 2026, and
   Denmark hosts licensed producers. Christiania's open market was shut down in 2024.
@@ -116,6 +116,21 @@ segments:
       - pusher
       - medical
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Denmark published 44 papers mentioning cannabis in 2025, and 11
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] Cannabis is on the strictest drug list, so nobody may hold it,
+      not even for science, unless the medicines agency grants permission in very special
+      circumstances and on set terms.[@bek25] A parliamentary committee had [asked for more
+      cannabis research](/history/denmark-cannabis-research-recommendation-1969/) as early as
+      1969.[@bet69]
+    sources:
+      - openalex
+      - ctgov
+      - bek25
+      - bet69
   recreational:
     text: >-
       There is no legal way to buy cannabis. Most adults buy hashish from dealers and smoke at
@@ -255,6 +270,22 @@ context:
     sources:
       - unodc_crimes26
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  bek25:
+    type: law
+    title: "Denmark — Executive Order on euphoriant substances, LTA 2025/90 (PDF)"
+    url: https://www.retsinformation.dk/eli/lta/2025/90/Pdf
+    locator: "Sections 2 and 3; list A, no. 59 (cannabis)"
+  bet69:
+    type: report
+    title: "Folketing — committee report on L 133 and L 121 (29 May 1969)"
+    url: https://www.folketingstidende.dk/samling/19681/lovforslag/L133/19681_L133_betaenkning.pdf
+    locator: "Columns 2641–2648"
   supply26:
     title: Danish Medicines Agency — Expected supply problems for some medical cannabis products from 2027 (27 November 2026)
     url: https://laegemiddelstyrelsen.dk/da/nyheder/2026/forventede-leveringsproblemer-for-visse-medicinske-cannabisprodukter-fra-2027/

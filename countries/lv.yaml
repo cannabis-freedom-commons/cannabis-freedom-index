@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 428
 recreational: decriminalised
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The first-offence small-quantity tier depends on the product: up to 1 g dried cannabis, 5 g
   undried, 0.1 g hashish or 0.05 g resin/oil/extract. Above the relevant ceiling, or after a repeat
@@ -123,6 +123,18 @@ words:
   - { word: Kaņepe, lang: Latvian, meaning: "hemp, cannabis (the plant)", sources: [wiktionary-kanepe] }
   - { word: Marihuāna, lang: Latvian, meaning: "marijuana, the psychoactive substance", sources: [wiktionary-marihuana-lv] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Latvia published 3 papers mentioning cannabis in 2025, and 2
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] Researchers can get a permit from the State Agency of Medicines
+      to grow cannabis or handle it for medical and veterinary studies, chemical analysis and
+      teaching.[@control]
+    sources:
+      - openalex
+      - ctgov
+      - control
   recreational:
     text: >-
       There is no legal recreational supply. First-offence small possession brings an
@@ -256,6 +268,12 @@ context:
       - agriculture2024
       - lvp10
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   de_cang:
     title: Bundesgesundheitsministerium — FAQ zum Cannabisgesetz (non-profit cultivation associations, since 2024)
     url: https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz

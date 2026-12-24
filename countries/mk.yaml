@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 807
 recreational: decriminalised
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Since February 2023, the Criminal Code expressly excludes possession for personal use from
   punishment. Drug use still brings a separate misdemeanour fine, and unauthorised production and
@@ -139,6 +139,17 @@ words:
   - { word: Марихуана, lang: Macedonian, meaning: "marijuana", sources: [wiktionary-marihuana-mk] }
   - { word: Хашиш, lang: Macedonian, meaning: "hashish", sources: [wiktionary-hasis-mk] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in North Macedonia published 8 papers mentioning cannabis in
+      2025.[@openalex] Institutions that do medical or scientific research may grow, import
+      and hold cannabis for a study, in the amounts it needs, with a permit from the medicines
+      agency.[@drugs] They must keep records of every plant and preparation they use or
+      destroy.[@drugs]
+    sources:
+      - openalex
+      - drugs
   recreational:
     text: >-
       Personal possession is expressly excluded from criminal punishment by the 2023
@@ -287,6 +298,9 @@ context:
       - gi24
       - complaint26
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   licences26:
     title: North Macedonia Government — Six medical cultivation approvals withdrawn, 24 February 2026
     url: https://vlada.mk/mk-MK/odnosi-so-javnost/soopstenija/aliu-sektorot-za-odgleduvanje-kanabis-za-medicinski-celi-mora-da-funkcionira-strogo-zakonski-transparentno-bez-sivi-zoni-bez-privilegirani-i-bez-zastiteni-odzemeni-se-odobrenija-za-odgleduvanje-kanabis-za-medicinski-celi-kaj-6-pravni-subjekti

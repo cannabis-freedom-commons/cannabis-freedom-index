@@ -223,6 +223,19 @@ segments:
       - cnsa23
       - ccra_scope
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Pakistan published 96 papers mentioning cannabis in 2025, and 3
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] The cannabis regulator offers a research and development licence,
+      with classes for university work, industrial work and clinical trials.[@ccra_scope]
+      Applicants send a research protocol and the qualifications of the lead scientist;
+      clinical trials also need an ethics committee's approval.[@ccra_scope]
+    sources:
+      - openalex
+      - ctgov
+      - ccra_scope
   recreational:
     text: >-
       Illegal on paper, widely used in practice: charas is smoked widely and police often ignore it,
@@ -368,6 +381,12 @@ context:
       - younas24
       - mcpsmall20
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   younas24:
     title: >-
       Younas et al. — Geo-climatic factors co-drive the phenotypic diversity of wild hemp in

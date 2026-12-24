@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 36
 recreational: partial
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   In the ACT an adult is outside the local small-possession and one-or-two-plant offences, within
   the limits ACT Policing states. Elsewhere, infringement notices, expiation fees, cautions and
@@ -186,6 +186,23 @@ segments:
     sources:
       - actpolice
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Australia published 339 papers mentioning cannabis in 2025, and 39
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] Growing or producing cannabis for studies into medicinal cannabis
+      takes a cannabis research licence, plus a permit fixing which plants and how
+      much.[@nda16] The University of Sydney's Lambert Initiative studies cannabinoid
+      medicines in the laboratory and in patients.[@lambert] A research exception is old: when
+      Australia [limited cannabis imports in 1926](/history/australia-ban-1926/), it kept them
+      open for medicine and science.[@nda1926]
+    sources:
+      - openalex
+      - ctgov
+      - nda16
+      - lambert
+      - nda1926
   production:
     status: medical
     text: >-
@@ -334,6 +351,25 @@ context:
     sources:
       - unodc_szr
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  nda16:
+    type: law
+    title: "Australia — Narcotic Drugs Amendment Act 2016 (cannabis research licences)"
+    url: https://www.legislation.gov.au/C2016A00012/asmade/2016-02-29/text/original/epub/OEBPS/document_1/document_1.html
+    locator: "Simplified outline on cannabis licences; section 9D"
+  lambert:
+    title: "University of Sydney — Lambert Initiative for Cannabinoid Therapeutics: Our research"
+    url: https://www.sydney.edu.au/lambert/our-research.html
+  nda1926:
+    type: law
+    title: "Commonwealth of Australia Gazette No. 115, 25 November 1926 — Customs Proclamations 134 and 135"
+    url: https://www.legislation.gov.au/files/gazettes/historic/1926/1926GN115.pdf
+    locator: "pp. 2039–2041"
   qldDiversion26:
     title: Queensland — Expanding Adult Crime, Adult Time and Taking a Strong Stance on Drugs and Anti-Social Behaviour Amendment Act 2026
     url: https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-007

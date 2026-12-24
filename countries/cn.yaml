@@ -168,6 +168,23 @@ segments:
       - cms
       - cmsg
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in China published 355 papers mentioning cannabis in 2025, and 8
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] The narcotics law allows drugs, cannabis among them, to be used
+      for science, but experimental research takes a state licence.[@ncl08] For new medicines
+      that approval has lasted five years instead of three since 2025.[@nmpa25] In 2021 [a
+      study of cannabis genomes from around the
+      world](/history/china-cannabis-domestication-genomes-2021/) proposed that the plant was
+      first domesticated in East Asia.[@ren21]
+    sources:
+      - openalex
+      - ctgov
+      - ncl08
+      - nmpa25
+      - ren21
   recreational:
     text: >-
       All recreational use is prohibited.[@psapl25] Small possession and use bring administrative
@@ -330,6 +347,15 @@ context:
       - ren21
       - chen21
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  nmpa25:
+    title: "NMPA — Policy interpretation of the Provisions on the Experimental Research of Narcotic Drugs and Psychotropic Substances (21 July 2025)"
+    url: https://english.nmpa.gov.cn/2025-07/21/c_1144037.htm
   ren21:
     title: >-
       Ren et al. — Large-scale whole-genome resequencing unravels the domestication history

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 454
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The 2020 Cannabis Regulation Act legalised cultivation for medical and industrial use,
   including industrial hemp at up to 1% THC, under a licensing authority. Recreational
@@ -121,6 +121,16 @@ segments:
     sources:
       - giq
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Malawi published 2 papers mentioning cannabis in 2025.[@openalex]
+      The Cannabis Regulatory Authority can grant a permit for a research programme that
+      brings in a new variety's seed or uses a cannabis medicine.[@cra20] The application must
+      name the varieties and the most seed to be used each season.[@cra20]
+    sources:
+      - openalex
+      - cra20
   production:
     status: medical
     text: >-
@@ -304,6 +314,9 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   roadtraffic:
     title: "Malawi Government Trade Portal — Road Traffic Act, Chapter 69:01 (PDF)"
     url: https://portal.trade.gov.mw/upload/files/Malawi%20Road%20Traffic%20Act-%20MoTPW.pdf

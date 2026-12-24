@@ -145,6 +145,16 @@ answers:
     answer: no
     text: No legal source; only authorised medical and scientific handling
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Algeria published 7 papers mentioning cannabis in 2025.[@openalex]
+      Scientific work with cannabis needs the health minister's authorisation, which covers
+      growing, holding and importing it, and is given only for medical or scientific
+      ends.[@care07]
+    sources:
+      - openalex
+      - care07
   recreational:
     text: >-
       There is no legal recreational market. Personal use or possession carries two months to two
@@ -272,6 +282,9 @@ context:
     sources:
       - road_code26
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   road_code26:
     title: "Algeria — Law 26-09 of 12 May 2026, Road Code, Official Gazette 36 of 17 May 2026"
     url: https://www.joradp.dz/FTP/jo-francais/2026/F2026036.pdf

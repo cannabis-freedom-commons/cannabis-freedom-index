@@ -166,6 +166,21 @@ answers:
     label: Fine or prison
     text: "Use alone carries two months to one year in prison or a fine; possession can be charged far more heavily"
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Morocco published 87 papers mentioning cannabis in 2025.[@openalex]
+      Growing and processing cannabis takes a permit from the cannabis agency, ANRAC, which
+      the 2021 law has work with research centres under agreements.[@anrac_law] In June 2025
+      it and Mohammed VI Polytechnic University agreed to study the plant's active compounds
+      and what they could treat.[@hesp25] A second agreement, with the university's genome
+      centre, is to map the genes of beldia, the local variety, so that it can be traced and
+      protected.[@telquel25]
+    sources:
+      - openalex
+      - hesp25
+      - telquel25
+      - anrac_law
   recreational:
     text: >-
       There is no legal recreational market. Traditional kif smoking is widely tolerated in the
@@ -325,6 +340,15 @@ context:
       - atalayar24
       - chouvy24
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  hesp25:
+    title: "Hespress — L'ANRAC et l'UM6P signent une convention pour le développement de la recherche (24 June 2025)"
+    url: https://fr.hespress.com/430215-cannabis-lanrac-et-lum6p-signent-une-convention-pour-le-developpement-de-la-recherche.html
+  telquel25:
+    title: "TelQuel — L'UM6P et l'ANRAC s'associent pour booster la recherche appliquée autour du cannabis thérapeutique (24 June 2025)"
+    url: https://telquel.ma/instant-t/2025/06/24/lum6p-et-lanrac-sassocient-pour-booster-la-recherche-appliquee-autour-du-cannabis-therapeutique_1939313/
   benkirane24:
     title: >-
       Benkirane et al. — Population structure and genetic diversity of Moroccan cannabis

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 268
 recreational: partial
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Private cannabis consumption is legal, while possession, growing and sale remain restricted.
   Parliament restored prison for possessing more than 5 g of dried cannabis in July 2025. In June
@@ -205,6 +205,16 @@ segments:
       - idpc
       - nlaw
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Georgia published 11 papers mentioning cannabis in 2025.[@openalex]
+      Cannabis is on the strictest drug list, but the law allows it for teaching, scientific
+      research and forensic work.[@nlaw] State institutions and legal bodies authorised for
+      the purpose may use and import it for studies.[@nlaw]
+    sources:
+      - openalex
+      - nlaw
   recreational:
     text: >-
       Private use is legal, but there is no legal way to buy cannabis. Up to 5 g of dried cannabis
@@ -328,6 +338,9 @@ context:
       - mgebrishvili
       - meduza26
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   admin:
     type: law
     title: >-

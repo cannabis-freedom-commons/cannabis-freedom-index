@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 32
 recreational: decriminalised
 medical: legal
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The Supreme Court's Arriola ruling (2009) protects private personal use. The REPROCANN registry
   lets patients grow their own or use a designated grower.
@@ -150,6 +150,19 @@ segments:
       - res
       - sechat
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Argentina published 71 papers mentioning cannabis in 2025, and 1
+      clinical trial with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] The medical cannabis law was written around research: its
+      national programme is meant to back studies by the science council CONICET, universities
+      and patient groups.[@inta24] In 2024 the health ministry approved a project by the farm
+      research institute INTA to grow cannabis of steady quality for use in studies.[@inta24]
+    sources:
+      - openalex
+      - ctgov
+      - inta24
   recreational:
     text: >-
       Decriminalised but with no market. Adults may hold a small amount for personal use in
@@ -316,6 +329,16 @@ context:
       - thc23
       - lanacion
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  inta24:
+    type: law
+    title: "Argentina — Health Ministry resolution approving the INTA cannabis research project, Boletín Oficial (2 May 2024, PDF)"
+    url: https://www.boletinoficial.gob.ar/pdf/aviso/primera/240480/20240502
   chubut26:
     title: "Chubut Health Secretariat — Ley Salomé and Decree 1680/2026, 28 October 2026"
     url: "https://secretariadesalud.chubut.gov.ar/notices/1765"

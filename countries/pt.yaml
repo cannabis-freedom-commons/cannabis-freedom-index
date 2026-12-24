@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 620
 recreational: decriminalised
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   All drugs were decriminalised in 2001. Since 1 October 2023, 25 g of flower and 5 g of hashish are
   the ten-day reference amounts: proven personal possession stays an administrative matter for a
@@ -151,6 +151,15 @@ words:
   - { word: Charro, lang: Portuguese, meaning: "Portugal informal: a hashish or marijuana cigarette", sources: [priberam-charro] }
   - { word: Cânhamo, lang: Portuguese, meaning: "the standard word; from Latin cannabis", sources: [priberam-canhamo] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Portugal published 71 papers mentioning cannabis in
+      2025.[@openalex] Growing, making or importing cannabis for scientific research needs an
+      authorisation, applied for in the same way as one for medicinal cannabis.[@portaria83]
+    sources:
+      - openalex
+      - portaria83
   recreational:
     text: >-
       Possession and consumption for personal use are administrative offences, handled through
@@ -307,6 +316,14 @@ context:
       - goulao26
       - use
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  portaria83:
+    type: law
+    title: "Portugal — Portaria 83/2021 on authorisations for medicinal cannabis activities"
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/83-2021-161433504
+    locator: "Preamble, citing article 6-A of Decree-Law 8/2019"
   audits26:
     title: "INFARMED — Medical cannabis export certificate, guidance updated 17 November 2026"
     url: "https://www.infarmed.pt/documents/15786/1559752/Certificado+de+exporta%C3%A7%C3%A3o+de+can%C3%A1bis+para+fins+medicinais/87df1994-98f8-8d15-45b2-22d810742ba3"

@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 484
 recreational: partial
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   The Supreme Court struck down the ban on personal use in 2021, but Congress never passed a
   regulatory law. Adults can seek a permit to grow and consume; there is no legal market.
@@ -105,6 +105,19 @@ segments:
       - cms
       - yuc
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Mexico published 112 papers mentioning cannabis in 2025, and 4
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] A study of cannabis medicines needs its protocol approved by the
+      health regulator, COFEPRIS.[@dof] With that approval, researchers can ask the farm
+      inspectorate, SENASICA, for a permit to sow, but only at an approved enclosed
+      site.[@dof]
+    sources:
+      - openalex
+      - ctgov
+      - dof
   recreational:
     text: >-
       Partly lawful, with no market. Adults may seek a COFEPRIS authorization to grow and
@@ -269,6 +282,12 @@ context:
       - santa
       - salazar
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   courtfood26:
     title: "Supreme Court of Mexico — Summary of Recurso de inconformidad 13/2025, decided 10 September 2026"
     url: "https://www.scjn.gob.mx/sites/default/files/sinopsis_asuntos_destacados/documento/2026-10/TP-100926-LBG.pdf"
