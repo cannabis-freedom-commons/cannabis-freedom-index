@@ -16,7 +16,7 @@ words:
     meaning: The word the 1969 inquiry into the 1968 disturbances used for the drug when it found search powers interpreted too widely in marijuana policing
     sources:
       - wooding69
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Simple possession of seven grams of cannabis or less has been decriminalised since 20 December
   2017, while police may seize it and unauthorised use, growing and supply remain offences.
@@ -215,7 +215,62 @@ context:
       - drugs
       - decrim
       - court
+  driving:
+    status: zero
+    text: >-
+      Any trace of cannabis in the body is enough for a conviction. The road law makes it an
+      offence to drive, or be in charge of a vehicle, while a "dangerous drug" is present,
+      and that covers cannabis compounds and what the body turns them into.[@rta47] The
+      section has no exception for medical patients.[@rta47] Driving while actually impaired
+      by a drug is a separate offence with the same penalties: up to $1,500, 12 months in
+      prison or both the first time, rising to $5,000 or two years for a third
+      offence.[@topa76] The court must also take the licence away for 18 months, then three
+      years, then five.[@topa76] Refusing a sample for drug analysis is punished in the same
+      way.[@topa76]
+    sources:
+      - rta47
+      - topa76
+  arrests:
+    text: >-
+      Police said 29 people were arrested for drug offences in 2025; 11 were charged and
+      five convicted.[@bps25] The count covers all drugs. In 2024 officers took drugs in 693
+      enforcement actions, and cannabis was what they seized most often.[@berdin25] The
+      government's drug information network lists arrests, and the number of people stopped
+      and warned for cannabis, among the figures it lacks.[@berdinmeet] Holding up to seven
+      grams [is no longer a crime](/history/bermuda-decriminalisation-2017/).
+    sources:
+      - bps25
+      - berdin25
+      - berdinmeet
 sources:
+  rta47:
+    title: >-
+      Bermuda Laws Online — Road Traffic Act 1947, consolidated
+    url: https://www.bermudalaws.bm/Laws/Consolidated%20Law/1947/Road%20Traffic%20Act%201947
+    locator: >-
+      Sections 35AA, 35B and 35F
+  topa76:
+    title: >-
+      Bermuda Laws Online — Traffic Offences (Penalties) Act 1976, consolidated
+    url: https://www.bermudalaws.bm/Laws/Consolidated%20Law/1976/Traffic%20Offences%20(Penalties)%20Act%201976
+    locator: >-
+      Schedule 1, entries for sections 35AA, 35B(1) and 35F(3)
+  bps25:
+    title: >-
+      Expo Bermuda, from The Royal Gazette — Police seize nearly $30 million worth of drugs
+      throughout 2025
+    url: https://expobermuda.com/index.php/releases/1537-police-seize-nearly-30-million-worth-of-drugs-throughout-2025
+  berdin25:
+    title: >-
+      Government of Bermuda — Release of the 2025 Annual Report of the Bermuda Drug
+      Information Network
+    url: https://www.gov.bm/news/release-2025-annual-report-bermuda-drug-information-network-berdin
+  berdinmeet:
+    title: >-
+      Bermuda Drug Information Network — 14th annual meeting, slides (2025)
+    url: https://www.gov.bm/files/media-library/20260413/58edd5ba-2025-annual-berdin-meeting.pdf
+    locator: >-
+      Slide 20, data gaps
   consult26:
     title: "Introduction of the Draft Medical Cannabis Bill 2026 for Consultation - Government of Bermuda"
     url: "https://www.gov.bm/news/introduction-of-the-draft-medical-cannabis-bill-2026-for-consultation"

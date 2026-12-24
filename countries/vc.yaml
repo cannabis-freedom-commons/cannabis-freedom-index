@@ -9,7 +9,7 @@ words:
     meaning: Cannabis as the inalienable holy sacrament; Rastafari representatives told the 2018 select committee the state cannot grant what is already theirs
     sources:
       - iwnsvg
-updated: 2026-10-10
+updated: '2026-12-24'
 summary: >-
   Up to 2 oz is decriminalised and a licensed medical industry, including traditional growers,
   operates since 2018.
@@ -158,7 +158,21 @@ context:
       - mci_act
       - jo22
       - wiki
+  arrests:
+    text: >-
+      Cannabis made up most drug arrests in the last detailed figures: 351 people in 2004,
+      against 63 for cocaine.[@caricomcrime] Between 2000 and 2004 police made 1,849
+      cannabis arrests.[@caricomcrime] The figures are older than the [reform that took
+      effect in 2020](/history/saint-vincent-decriminalisation-2018/) and ended arrests for
+      up to 56 grams. No newer national count was found.
+    sources:
+      - caricomcrime
 sources:
+  caricomcrime:
+    title: >-
+      CARICOM Secretariat — Crime Statistics, CARICOM Member States and Associate Members:
+      2000–latest available year (PDF)
+    url: https://caricom.org/documents/13580-crime_tables_caricommsandam.pdf
   jo22:
     title: Jamaica Observer — First cannabis consumption lounge opens in St Vincent and the Grenadines (7 May 2022)
     url: >-

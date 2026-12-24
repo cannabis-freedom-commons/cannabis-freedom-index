@@ -17,7 +17,7 @@ words:
     meaning: The word the local press uses for the drug — a USVI visitor brought weed in to help him relax
     sources:
       - fine
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis possession, supply, cultivation and use are offences. The House passed
   medical-licensing and record-clearing bills in 2020, but an official July 2026 review still
@@ -209,7 +209,32 @@ context:
     sources:
       - law
       - fine
+  driving:
+    status: unknown
+    text: >-
+      Police who suspect that a driver is unfit through drugs must take them to a government
+      doctor and ask for blood or urine.[@rta13] Driving "with alcohol or drugs above the
+      prescribed limits" is an offence, but the act sets a figure only for alcohol, so it is
+      unclear how much THC is needed for a conviction.[@rta13] In the 2013 text the penalty
+      is up to $500 or six months in prison, and twelve months without a licence.[@rta13] A
+      second conviction can cost the licence for life.[@rta13] An amending act that took
+      effect in October 2025 raised many traffic fines, so the current amount may be
+      higher.[@rta25]
+    sources:
+      - rta13
+      - rta25
 sources:
+  rta13:
+    title: >-
+      Virgin Islands — Road Traffic Act, revised edition as at 30 June 2013 (PDF)
+    url: https://laws.gov.vg/sites/default/files/2024-07/Road%20Traffic%20Act%20.pdf
+    locator: >-
+      Sections 27–29
+  rta25:
+    title: >-
+      Government of the Virgin Islands — Road Traffic (Amendment) Act 2025, press release (3
+      December 2025)
+    url: https://www.gov.vg/print/pdf/node/2344
   law:
     title: Virgin Islands — Drugs (Prevention of Misuse) Act, revised to 1 January 2020
     url: https://www.bvifsc.vg/sites/default/files/drugs_prevention_of_misuse_act_0.pdf

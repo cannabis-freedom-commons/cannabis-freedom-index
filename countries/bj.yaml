@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 204
 recreational: illegal
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Unauthorised possession carries two to five years in prison and a fine, and growing any amount of
   cannabis five to ten years. Giving it away free of charge can be punished like dealing.
@@ -194,7 +194,21 @@ context:
       not comparable across borders.[@unodc_szr]
     sources:
       - unodc_szr
+  arrests:
+    text: >-
+      Police dealt with 1,115 people over drug offences in 2024, more than twice the 490 of
+      2023.[@undrugcrimes] In 2023, 196 people were prosecuted.[@undrugcrimes] The
+      government does not separate users from dealers in what it reports to the
+      UN.[@undrugcrimes] The figures cover all drugs and do not say how many cases were
+      about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   cp2018:
     type: law
     title: Bénin — Loi n° 2018-16 portant code pénal, adopted 4 June 2018 (Assemblée nationale)

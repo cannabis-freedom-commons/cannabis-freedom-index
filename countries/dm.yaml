@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 212
 recreational: legal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The 2020 reform exempts up to 28 g from ordinary possession penalties and permits three plants
   at a permanent home. School-premises possession can trigger a rebuttable trafficking
@@ -209,7 +209,20 @@ context:
       established from the reviewed text.[@trafficpublished]
     sources:
       - trafficpublished
+  arrests:
+    text: >-
+      Police counted 465 drug offences in 2011, the most since 1990 and up from 269 the year
+      before.[@caricomcrime] Almost all of those arrested were Dominicans, and 27 were
+      juveniles.[@caricomcrime] The table covers all drugs and gives no separate number for
+      cannabis.[@caricomcrime] No newer national count was found.
+    sources:
+      - caricomcrime
 sources:
+  caricomcrime:
+    title: >-
+      CARICOM Secretariat — Crime Statistics, CARICOM Member States and Associate Members:
+      2000–latest available year (PDF)
+    url: https://caricom.org/documents/13580-crime_tables_caricommsandam.pdf
   trafficpublished:
     title: "Dominica Government — Vehicles and Road Traffic Act, Chapter 46:50 (PDF)"
     url: https://www.dominica.gov.dm/laws/chapters/chap46-50.pdf

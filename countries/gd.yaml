@@ -10,7 +10,7 @@ words:
     sources:
       - bigdrum
       - wiki
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Since February 2026 adults 21 and over may possess up to 56 g. Four plants at a household are
   outside the growing offence, and the agriculture ministry says a grower registers with the
@@ -291,7 +291,28 @@ context:
       medical-use exception was established here.
     sources:
       - roadtrafficpublished
+  arrests:
+    text: >-
+      Police made 583 cannabis arrests in 2017, slightly fewer than the 601 of 2015, and 68%
+      of them were for possession.[@caricom18] In 2011 the police had recorded 493 cases of
+      cannabis possession and 19 of growing.[@caricomcrime] All these figures are older than
+      the [2026 reform](/history/grenada-decriminalisation-2026/), which lets adults hold up
+      to 56 grams. No newer national count was found.
+    sources:
+      - caricom18
+      - caricomcrime
 sources:
+  caricom18:
+    title: >-
+      Report of the CARICOM Regional Commission on Marijuana (2018), PDF copy
+    url: http://undrugcontrol.info/images/stories/documents/CARICOM-Marijuana-Report-FINAL-July2018.pdf
+    locator: >-
+      Section on marijuana-related arrests in Grenada, Barbados, the Bahamas and Guyana
+  caricomcrime:
+    title: >-
+      CARICOM Secretariat — Crime Statistics, CARICOM Member States and Associate Members:
+      2000–latest available year (PDF)
+    url: https://caricom.org/documents/13580-crime_tables_caricommsandam.pdf
   cap84a:
     type: law
     title: Grenada — Drug Abuse (Prevention and Control) Act, Chapter 84A (Act No. 7 of 1992)

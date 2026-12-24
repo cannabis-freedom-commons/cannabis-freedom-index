@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 140
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Cannabis is prohibited. The 2001 drug law distinguishes small personal possession and
   growing from ordinary production and trafficking, with a fine alone possible for small personal quantities.
@@ -243,7 +243,20 @@ context:
     sources:
       - unodc_szr
       - rnl2024
+  arrests:
+    text: >-
+      The government told the UN that police dealt with 210 people for drug trafficking in
+      2022, almost all of them men, and only 12 in 2023.[@undrugcrimes] In 2024 it reported
+      eight prosecutions.[@undrugcrimes] The figures cover all drugs and do not say how many
+      cases were about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   law2001:
     title: Central African Republic — Drug Law 01.011 of 18 July 2001, complete text held by UNODC
     url: https://sherloc.unodc.org/cld/uploads/res/document/caf/loi-01011_html/CAF-_loi_01011-fr.pdf

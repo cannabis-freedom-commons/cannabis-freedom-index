@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 558
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Under 5 g is a minor offence punished with day-fines and community service. Between 5 and 20 g, or
   one to five plants, brings up to three years in prison; more than that brings up to eight.
@@ -217,7 +217,39 @@ context:
       [Marihuana was criminalised in 1964.](/history/nicaragua-marihuana-law-1964/)
     sources:
       - cp641
+  driving:
+    status: impairment
+    text: >-
+      Driving under the effects of narcotics is in the most dangerous class of traffic
+      offence, with a fine of C$4,000.[@ley431] A first offence also brings a licence
+      suspension of three months to a year.[@ley431] The case can go on to a criminal
+      court.[@ley431] Traffic police may test drivers at the roadside if they have the
+      equipment; otherwise the test is done at a designated centre.[@ley431] The law gives
+      blood limits for alcohol but none for THC.[@ley431]
+    sources:
+      - ley431
+  arrests:
+    text: >-
+      Police dealt with 2,080 people for using or possessing drugs in 2022, against 2,207 in
+      2020.[@undrugcrimes] Another 950 were caught up in trafficking cases in
+      2022.[@undrugcrimes] Courts convicted 907 people of use or possession that year, 204
+      of them minors.[@undrugcrimes] The figures cover all drugs and do not say how many
+      cases were about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  ley431:
+    title: >-
+      Nicaragua — Ley de reformas y adiciones a la Ley N.º 431, Ley para el régimen de
+      circulación vehicular e infracciones de tránsito
+    url: https://nicaragua.justia.com/nacionales/leyes/ley-de-reformas-y-adiciones-a-la-ley-n-431-ley-para-el-regimen-de-circulacion-vehicular-e-infracciones-de-transito-apr-7/gdoc
+    locator: >-
+      Articles 26, 27 bis and 27 ter, and the article on first-offence suspension
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   l1216:
     type: law
     title: Nicaragua National Assembly — Law 1216 of 4 September 2024 reforming the Penal Code

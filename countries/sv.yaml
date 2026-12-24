@@ -9,7 +9,7 @@ words:
     meaning: The word Salvadoran courts and press use for the drug — a man drew six years for carrying marijuana on a motorbike
     sources:
       - em
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Article 34 sets prison for under 2 g, but since 2012 possession for one's own use is outside
   criminal punishment. Weight alone does not decide.
@@ -208,7 +208,36 @@ context:
       - tni
       - protest
       - em
+  driving:
+    status: unknown
+    text: >-
+      Drivers caught after using drugs face prison: two to five years in a private car, and
+      five to ten in public transport or a goods vehicle.[@mundo26] Before December 2024 the
+      crime of dangerous driving required drugs that limited the ability to drive.[@mundo24]
+      The Legislative Assembly then rewrote the crime, and press reports say that simply
+      having taken alcohol or drugs is now enough.[@edh25,mundo26] The published text of the
+      reform was not found, so the exact test for cannabis is unconfirmed. The licence is
+      suspended for twelve months, and cancelled after a repeat offence.[@edh25]
+    sources:
+      - mundo26
+      - mundo24
+      - edh25
 sources:
+  mundo26:
+    title: >-
+      Diario El Mundo — Estas son las tres conductas que la ley sanciona como conducción
+      peligrosa (1 January 2026)
+    url: https://diario.elmundo.sv/nacionales/estas-son-las-tres-conductas-que-la-ley-sanciona-como-conduccion-peligrosa
+  mundo24:
+    title: >-
+      Diario El Mundo — Asamblea aprueba que todo nivel de alcohol se considere delito de
+      conducción peligrosa (December 2024)
+    url: https://diario.elmundo.sv/politica/unanime-asamblea-aprueba-que-todo-nivel-de-alcohol-se-considere-delito-de-conduccion-peligrosa
+  edh25:
+    title: >-
+      El Diario de Hoy — report on arrests under the dangerous-driving reform (6 January
+      2025)
+    url: https://www.elsalvador.com/?p=1192043
   dec338:
     type: law
     title: El Salvador — Decreto Legislativo 338, 30 March 2022, reform of the drug law

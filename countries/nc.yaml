@@ -12,7 +12,7 @@ words:
   - { word: paka, lang: New Caledonian French, meaning: "cannabis, the local slang name", sources: [lnc26] }
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis, locally called paka, is illegal and grown illicitly, and even CBD is still listed as a
   narcotic, unlike in mainland France. In June 2026 the Congress adopted a 2026–2030 plan to build
@@ -116,7 +116,30 @@ context:
       There is no legal supply for anyone; even CBD products are banned.[@lnc24]
     sources:
       - lnc24
+  arrests:
+    text: >-
+      The number of people police dealt with for using or selling drugs reached its highest
+      level since 2016 in 2023, after the French state made drugs a priority and set up
+      special units.[@hc23] Using, growing and selling herbal cannabis made up most of the
+      drug offences they recorded.[@hc23] Roadside checks found 257 drug-driving offences
+      that year, more than twice as many as in 2022.[@hc23] In 2025 officers seized 212 kg
+      of cannabis.[@lnc25] The reports give no separate count of people caught with
+      cannabis.
+    sources:
+      - hc23
+      - lnc25
 sources:
+  hc23:
+    title: >-
+      Haut-commissariat de la République en Nouvelle-Calédonie — Bilan de la délinquance
+      2023 et stratégie 2024 (PDF)
+    url: https://www.nouvelle-caledonie.gouv.fr/contenu/telechargement/11325/97737/file/BILAN+DE+LA+DELINQUANCE+2023+ET+STRATEGIE+2024+V06032024.pdf
+    locator: >-
+      Pages 8, 10 and 14
+  lnc25:
+    title: >-
+      Les Nouvelles calédoniennes — Bilan de la délinquance 2025
+    url: https://www.lnc.nc/article/bilan-de-la-delinquance-2025-explosion-des-cambriolages-et-hausse-des-violences-sexuelles
   escapad23:
     type: report
     title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025

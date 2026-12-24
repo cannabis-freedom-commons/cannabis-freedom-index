@@ -9,7 +9,7 @@ words:
     meaning: The Rastafari word for cannabis as a daily sacrament, quoted in the Barbadian press debate over the sacramental law
     sources:
       - bt
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Up to 14 g is a fixable fine; a medical industry is licensed and Rastafari sacramental use is
   permitted.
@@ -213,7 +213,22 @@ context:
       borders.
     sources:
       - unodc_szr
+  arrests:
+    text: >-
+      Police recorded 996 drug offences in 2023: 289 for use or possession, 264 for
+      trafficking and 443 of other kinds.[@undrugcrimes] In the same year 81 people were
+      convicted, 41 of them for use or possession.[@undrugcrimes] The figures cover all
+      drugs and do not say how many cases were about cannabis.[@undrugcrimes] Since 2021 [a
+      200-dollar ticket](/history/barbados-fines-2021/) has replaced prosecution for up to
+      14 grams of cannabis.
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   cap131:
     type: law
     title: Barbados — Drug Abuse (Prevention and Control) Act, Cap. 131 (1990-14), as printed in 1991

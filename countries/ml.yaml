@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 466
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis is illegal. The 2001 law gives small personal supplies, including cultivation,
   a lighter penalty with a fine-only option. Ordinary high-risk drug cultivation carries
@@ -247,7 +247,20 @@ context:
       are not comparable across borders.[@unodc_szr]
     sources:
       - unodc_szr
+  arrests:
+    text: >-
+      Police dealt with 181 people for using or possessing drugs in 2022, 31 of them
+      women.[@undrugcrimes] The justice system reported 288 people prosecuted for use or
+      possession that year, twice as many as in 2021.[@undrugcrimes] The figures cover all
+      drugs and do not say how many cases were about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   law:
     title: Mali — Law 01-078 of 18 July 2001, original official gazette
     url: https://sgg-mali.ml/JO/2002/mali-jo-2002-29.pdf

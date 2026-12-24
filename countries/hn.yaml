@@ -9,7 +9,7 @@ words:
     meaning: The word army seizure reports and the press use for the drug, from field-eradication communiqués to the marijuana boom
     sources:
       - pl25
-updated: 2026-10-23
+updated: '2026-12-24'
 summary: >-
   Since 25 June 2020 the criminal code punishes cannabis trafficking, cultivation and possession
   for those purposes with four to seven years, or one to three when the case is of lesser
@@ -200,7 +200,21 @@ context:
     sources:
       - tnihn
       - penal
+  arrests:
+    text: >-
+      Police dealt with 3,336 people over drugs in 2022, 553 of them for use or possession
+      rather than trafficking.[@undrugcrimes] Prosecutions for use or possession then rose
+      sharply, from 630 people in 2023 to 2,438 in 2024.[@undrugcrimes] In 2022 courts gave
+      46 people a prison sentence for use or possession.[@undrugcrimes] The figures cover
+      all drugs and do not say how many cases were about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   tnihn:
     title: Transnational Institute — About drug law reform in Honduras
     url: https://www.tni.org/en/publication/about-drug-law-reform-in-honduras

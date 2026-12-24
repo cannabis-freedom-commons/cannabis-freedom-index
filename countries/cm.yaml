@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 120
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Growing cannabis is banned. The main offences allow 10 to 20 years in prison, a fine,
   or both; a small amount possessed, bought or grown for personal use falls under a
@@ -265,7 +265,20 @@ context:
     sources:
       - unodc_szr
       - abena17
+  arrests:
+    text: >-
+      Cameroon told the UN that police dealt with 123 people over drug offences in 2024 and
+      182 in 2023.[@undrugcrimes] In 2024, 97 people were prosecuted.[@undrugcrimes] The
+      figures cover all drugs and do not say how many cases were about
+      cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   spm17:
     title: "Cameroon, Prime Minister's Office — presentation by magistrate Bikele Noah Lambert on the legal framework and penalties for cannabis, 23 August 2017 (PDF)"
     url: https://www.spm.gov.cm/site/sites/default/files/expos%C3%A9_bikele.pdf

@@ -10,7 +10,7 @@ dependency:
     including under the UN drug conventions.
 recreational: illegal
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Cannabis is a Class B drug, but small amounts are usually settled at a Parish Hall enquiry
   with a written caution or a fine, neither of which appears on the person's criminal record.
@@ -205,7 +205,53 @@ context:
     sources:
       - mdl
       - scrutiny22
+  driving:
+    status: impairment
+    text: >-
+      The prosecution must show that the driver's ability was impaired, because Jersey has
+      no legal limit for THC.[@rtl56] Driving or being in charge of a vehicle while unfit
+      through drugs carries up to twelve months in prison and a fine.[@rtl56] A first
+      conviction normally costs the licence for twelve months, and a second within ten years
+      for three years.[@rtl56] In March 2026 the infrastructure minister withdrew a plan for
+      roadside drug tests and a limit of 5 micrograms of THC per litre of blood.[@jep26]
+      Patients had objected that it gave no protection to people taking prescribed cannabis
+      as directed.[@jep26b]
+    sources:
+      - rtl56
+      - jep26
+      - jep26b
+  arrests:
+    text: >-
+      Police recorded 83 sanctions for simple possession of cannabis in 2023 and 62 in
+      2024.[@foi8602] Written cautions were the most common outcome, with 41 in 2023 and 44
+      in 2024, followed by fines.[@foi8602] Four people were sent to prison in 2023 and none
+      in 2024.[@foi8602] The police warned that the 2024 total would rise, as some cases
+      were still open in June 2025.[@foi8602]
+    sources:
+      - foi8602
 sources:
+  rtl56:
+    title: >-
+      Road Traffic (Jersey) Law 1956, current consolidation
+    url: https://www.jerseylaw.je/laws/current/l_26_1956
+    locator: >-
+      Article 27
+  jep26:
+    title: >-
+      Jersey Evening Post — Drug-driving proposition withdrawn (25 March 2026)
+    url: https://jerseyeveningpost.com/news/2026/03/25/drug-driving-proposition-withdrawn/
+  jep26b:
+    title: >-
+      Jersey Evening Post — “We're concerned that this is being rushed through” (17 February
+      2026)
+    url: https://jerseyeveningpost.com/news/2026/02/17/were-concerned-that-this-is-being-rushed-through/
+  foi8602:
+    title: >-
+      States of Jersey Police — Number of prosecutions for the possession of cannabis in
+      2023 to date, freedom of information response (13 June 2025)
+    url: https://www.gov.je/Government/FreedomOfInformation/pages/foi.aspx?ReportID=8602
+    locator: >-
+      Table 1 (PDF attachment)
   mdl:
     title: >-
       Jersey Legal Information Board — Misuse of Drugs (Jersey) Law 1978, consolidated to 5

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 24
 recreational: illegal
 medical: none
-updated: 2026-10-13
+updated: '2026-12-24'
 summary: >-
   Holding or using cannabis (liamba) for personal use is a crime with up to three months in prison,
   or up to a year above three days' supply; a court can suspend the sentence for treatment.
@@ -206,7 +206,33 @@ context:
       - unodc_szr
       - afpress24
       - afpress23
+  driving:
+    status: impairment
+    text: >-
+      Driving under the influence of narcotics is forbidden, and the driver counts as
+      influenced when a medical or expert report says so after an examination.[@estrada08]
+      Police may order a test when they see signs of drug use, and must do so after a crash
+      with deaths or serious injuries.[@estrada08] Cannabis is one of the four drug groups
+      the tests look for, and officers have a checklist of signs of its use.[@dp186] No THC
+      limit is set.[@estrada08,dp186] The road code treats the offence as very serious and
+      bans the driver for two to 24 months.[@estrada08]
+    sources:
+      - estrada08
+      - dp186
 sources:
+  estrada08:
+    title: >-
+      Angola — Código de Estrada, Decreto-Lei n.º 5/08, reproduced text (PDF)
+    url: https://nurul-gc.github.io/gevt/assets/codigo_estrada_2008.pdf
+    locator: >-
+      Articles 80 and 157, and the list of very serious infractions
+  dp186:
+    title: >-
+      Angola — Decreto Presidencial n.º 186/12 of 17 August 2012, on checking drivers for
+      alcohol and narcotics
+    url: https://lex.ao/docs/presidente-da-republica/2012/decreto-presidencial-n-o-186-12-de-17-de-agosto/
+    locator: >-
+      Articles 10 and 11, annex C
   l399:
     title: Lei n.º 3/99 sobre o tráfico e consumo de estupefacientes, substâncias psicotrópicas e precursores (AngoLEX)
     url: https://angolex.com/paginas/leis/lei-do-trafico-e-consumo-de-estupefaciente.html

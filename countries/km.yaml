@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 174
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The 2021 Penal Code punishes holding, buying or using narcotics with 10 to 15 years in prison and
   production with 10 to 20 years. Cannabis was briefly legal here from 1975 to 1978.
@@ -188,7 +188,19 @@ context:
     sources:
       - unodc_szr
       - who2025
+  arrests:
+    text: >-
+      Police dealt with 78 people over drug offences in 2024, up from 24 the year
+      before.[@undrugcrimes] That year 21 people were prosecuted.[@undrugcrimes] The figures
+      cover all drugs and do not say how many cases were about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   pc2020:
     title: Comores — Code pénal 2020, Loi n° 20-038/AU du 29 décembre 2020, promulguée par décret n° 21-018/PR du 16 février 2021 (droit-afrique.com copy)
     url: https://counterterrorlaw.info/assets/downloads/Comores_Code_p%C3%A9nal_(2020).pdf

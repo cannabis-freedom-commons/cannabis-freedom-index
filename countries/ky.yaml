@@ -16,7 +16,7 @@ words:
     meaning: The Law Reform Commission's word for the drug in police statistics — 73 ganja-possession and 15 ganja-supply offences recorded in 2023
     sources:
       - lrc
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis possession, use, growing and supply remain criminal offences. A doctor may prescribe
   extracts and tinctures through the medical route introduced in 2016. Voters backed decriminalising
@@ -248,7 +248,27 @@ context:
     sources:
       - lrc
       - law
+  driving:
+    status: zero
+    text: >-
+      A driver whose blood shows illegal drugs commits an offence, however well they were
+      driving.[@traffic26] Driving while impaired by any drug is an offence too, and both
+      rules also apply to someone in charge of a parked vehicle or supervising a
+      learner.[@traffic26] The first conviction brings a fine of $1,000, six months in
+      prison or both; later ones $2,000 and twelve months.[@traffic26] The court must take
+      the licence away for at least twelve months each time.[@traffic26] Causing a death
+      while unfit through drugs carries up to ten years in prison.[@traffic26] The blood
+      rule speaks of "illegal drugs" and does not say how it applies to a patient with a
+      prescription.[@traffic26]
+    sources:
+      - traffic26
 sources:
+  traffic26:
+    title: >-
+      Cayman Islands — Traffic Act (2026 Revision), as at 31 December 2025 (PDF)
+    url: https://www.dvdl.gov.ky/documents/Traffic-Act-2026-Revision-2026-02-24-13-03-26.pdf
+    locator: >-
+      Sections 82 and 83
   law:
     title: Cayman Islands — Misuse of Drugs Act (2026 Revision)
     url: >-

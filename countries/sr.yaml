@@ -9,7 +9,7 @@ words:
     meaning: The colonial administration's own word for cannabis, carried to Suriname by Asian immigrants; their association petitioned in 1921 to lift the ban and grant an import-and-sales concession
     sources:
       - wiki
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Up to thirteen years for possession, with no Dutch-style tolerance. The 2023 industrial-hemp law
   provides licences for certified crops with no more than 1% THC.
@@ -180,7 +180,44 @@ context:
     sources:
       - wvm
       - wiki
+  driving:
+    status: impairment
+    text: >-
+      It is forbidden to drive while so affected by alcohol or "other intoxicating
+      substances" that one cannot handle the vehicle properly.[@rijwet71] The law names no
+      drugs and gives no THC figure, while alcohol has fixed limits.[@rijwet71,rijwet22]
+      Since a 2022 reform the penalty is up to two years in prison, a fine or
+      both.[@rijwet22] It rises to as much as six years after the most serious
+      crashes.[@rijwet22] Police can take the licence at once.[@rijwet71]
+    sources:
+      - rijwet71
+      - rijwet22
+  arrests:
+    text: >-
+      Police dealt with 172 people for using or possessing drugs in 2021, 30 of them
+      women.[@undrugcrimes] This is the only year Suriname has reported in the UN
+      table.[@undrugcrimes] The figures cover all drugs and do not say how many cases were
+      about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  rijwet71:
+    title: >-
+      Suriname — Rijwet 1971, consolidated text (PDF)
+    url: https://www.sris.sr/wp-content/uploads/2017/10/24.rijwet_1971.pdf
+    locator: >-
+      Articles 3 and 11
+  rijwet22:
+    title: >-
+      Suriname — S.B. 2022 no. 33, Law of 11 March 2022 amending the Rijwet 1971 (PDF)
+    url: https://www.sris.sr/wp-content/uploads/2022/04/S.B.-2022-no.-33-WET-van-11-maart-2022-houdende-nadere-wijziging-van-de-Rijwet-1971-G.B.-1971-no.-65-zoals-laatstelijk-gewijzigd-bij-S.B.-2007-no.-92..pdf
+    locator: >-
+      Amended articles 3, 19 and 20
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   hemp23:
     type: law
     title: Suriname — Wet Industriële Hennepteelt, 13 September 2023, Staatsblad 2023 no. 137

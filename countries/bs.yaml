@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 44
 recreational: illegal
 medical: none
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Cannabis remains criminal. The 2024 Act created a Cannabis Authority, but its possession,
   medical-use and licensing provisions have not been brought into force.
@@ -197,7 +197,21 @@ context:
       comparable across borders.[@unodc_szr]
     sources:
       - unodc_szr
+  arrests:
+    text: >-
+      Police made 1,460 cannabis arrests in 2017, and 838 of them were for
+      possession.[@caricom18] That was up from 1,337 in 2015 but far below the 3,874 of
+      2005.[@caricom18] The numbers come from a Caribbean commission that studied the
+      effects of prohibition.[@caricom18] No newer national count was found.
+    sources:
+      - caricom18
 sources:
+  caricom18:
+    title: >-
+      Report of the CARICOM Regional Commission on Marijuana (2018), PDF copy
+    url: http://undrugcontrol.info/images/stories/documents/CARICOM-Marijuana-Report-FINAL-July2018.pdf
+    locator: >-
+      Section on marijuana-related arrests in Grenada, Barbados, the Bahamas and Guyana
   rollout26:
     title: "ZNS Bahamas — Cannabis Rollout Set For 1st Quarter of 2027, 8 December 2026"
     url: "https://znsbahamas.com/cannabis-rollout-set-for-1st-quarter-of-2027/"

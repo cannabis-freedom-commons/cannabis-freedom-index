@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 148
 recreational: illegal
 medical: none
-updated: 2026-10-21
+updated: '2026-12-24'
 summary: >-
   Chad prohibits cannabis. Its 2000 pharmacy law provides prison and fine alternatives for
   narcotics offences and compulsory treatment powers. The full 1995 drug law and a current
@@ -170,7 +170,20 @@ context:
       law (see the [2025 burn](https://tracker.cannabisfreedom.fyi/report/chad-police-burn-2025/)).
     sources:
       - unodc_szr
+  arrests:
+    text: >-
+      Chad told the UN that police dealt with 68 people for drug trafficking in 2023, and
+      that all 68 were prosecuted and convicted.[@undrugcrimes] In 2021 it had reported 139
+      people for drug offences of all kinds.[@undrugcrimes] The figures cover all drugs and
+      do not say how many cases were about cannabis.[@undrugcrimes]
+    sources:
+      - undrugcrimes
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   decree1966:
     title: Chad — Decree 75/66/PR of 14 April 1966 on poisonous substances, Articles 16 and 62
     url: https://faolex.fao.org/docs/pdf/cha39525.pdf

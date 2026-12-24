@@ -9,7 +9,7 @@ words:
     meaning: The Penal Code's own name for the plant — unauthorised cultivation of Cannabis, known as marihuana; the rebels' 1958 order punished smoking marihuana
     sources:
       - ley151
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: Simple cannabis possession can bring six months to two years, a fine or both. Cultivation carries four to ten years; aggravated drug offences can carry life imprisonment or death.
 scores:
   possession: 0
@@ -223,7 +223,26 @@ context:
       [689 people were sanctioned in 2023.](https://tracker.cannabisfreedom.fyi/report/cuba-courts-689-sanctioned-2023/)
     sources:
       - oncuba23
+  driving:
+    status: impairment
+    text: >-
+      Nobody may drive under the effects of drugs if these reduce their ability to drive,
+      even slightly.[@ley109] A driver found under the effects of drugs without a
+      prescription can lose the licence for more than three and up to five years, once a
+      medical certificate confirms it and the type and amount are judged a danger to
+      traffic.[@ley109] New drivers face the same loss for any drug in any
+      circumstances.[@ley109] Refusing a drug test is also a ground for losing the
+      licence.[@ley109] The code, reissued in August 2026, sets no THC limit.[@ley109]
+    sources:
+      - ley109
 sources:
+  ley109:
+    title: >-
+      Cuba — Ley 109 “Código de Seguridad Vial”, annotated edition, Gaceta Oficial
+      Extraordinaria No. 10 (10 August 2026), PDF copy
+    url: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-es10.pdf
+    locator: >-
+      Articles 93, 288 and 289
   ley151:
     title: Cuba — Law 151, Penal Code, Gaceta Oficial No. 93 (1 September 2022), articles 235–238
     url: https://bwcimplementation.org/sites/default/files/resource/Cuba_PenalCode_2022_0.pdf
