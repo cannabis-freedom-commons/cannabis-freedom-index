@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 170
 recreational: decriminalised
 medical: legal
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The 'personal dose' of 20 g and up to 20 plants are protected by constitutional case law. A
   licensed medical industry exists; adult-use market bills have repeatedly fallen short.
@@ -266,7 +266,31 @@ context:
       [A field study found marijuana farming in the Sierra Nevada in 1973.](/history/colombia-santa-marta-cannabis-economy-1973/)
     sources:
       - partridge
+  genetics:
+    text: >-
+      Colombia's best-known local plant is Punto Rojo, "red point", named after the red tint
+      of its new shoots and flowers.[@pike26] It is thought to descend from African cannabis
+      brought over in the 17th century, and it copes with heat and poor soil without
+      irrigation or fertiliser.[@pike26] American smokers prized the smuggled crop in the
+      1960s and 1970s.[@pike26] The [landrace](/culture/language/landrace/) has since
+      entered the legal system: a licensed company registered a selected plant with the
+      [Colombian Agricultural Institute](https://www.ica.gov.co/), and its genome was
+      published in 2026.[@pike26] A 2025 survey of 156 plants grown around the country found
+      four chemical types and unusual terpenes.[@enriquez25]
+    sources:
+      - pike26
+      - enriquez25
 sources:
+  pike26:
+    title: >-
+      Pike, Kozik & Terán — A trio-binning approach for genome assembly: Punto Rojo and
+      Cherry Pie, G3 (2026)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12869074/
+  enriquez25:
+    title: >-
+      Enríquez et al. — Unveiling Colombia's medicinal Cannabis sativa treasure trove,
+      Phytochemical Analysis (2025), abstract
+    url: https://doi.org/10.1002/pca.3436
   cp:
     type: law
     title: Ley 599 de 2000, Código Penal, articles 375 and 376 as amended (Secretaría del Senado)

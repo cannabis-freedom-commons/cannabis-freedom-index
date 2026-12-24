@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 376
 recreational: decriminalised
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Possession and use for personal consumption are administrative offences carrying a fixed fine, not
   a criminal record, but police issued no such fines between 2022 and 2025. Above 15 g the law
@@ -275,7 +275,49 @@ context:
       is unusually large and why the country is a centre of cannabinoid science.
     sources:
       - mechoulam2020
+  research:
+    status: licensed
+    text: >-
+      Researchers need a licence from the Health Ministry's [Medical Cannabis
+      Unit](https://www.gov.il/en/service/cannabis-research-feasibility) for any study of
+      the plant, and must submit a protocol and disclose who owns the company behind
+      it.[@form108] The field began with [Raphael
+      Mechoulam](/culture/people/raphael-mechoulam/), whose group [isolated THC in
+      1964](/history/israel-mechoulam-thc-1964/) from hashish the police had
+      seized.[@mechoulam2020] The Hebrew University opened a centre for cannabinoid research
+      in 2017.[@jta17] The patient programme is itself a source of data: Israeli groups have
+      published trials and long follow-up studies of people using the whole plant, most
+      reporting improved wellbeing.[@aviram2025] By October 2026, 43 studies with a cannabis
+      treatment had started in the country, and its researchers published 128 papers in
+      2025.[@ctgov,openalex]
+    sources:
+      - form108
+      - mechoulam2020
+      - jta17
+      - aviram2025
+      - ctgov
+      - openalex
 sources:
+  form108:
+    title: >-
+      Israel Ministry of Health — Application for Cannabis Research, Form 108-1 (updated 16
+      June 2026)
+    url: https://www.gov.il/en/service/cannabis-research-feasibility
+  jta17:
+    title: >-
+      JTA — Hebrew University launches cannabis research center with high aspirations (5
+      April 2017)
+    url: https://www.jta.org/2017/04/05/israel/hebrew-university-launches-cannabis-research-center-with-high-aspirations
+  openalex:
+    title: >-
+      OpenAlex — works mentioning cannabis or cannabinoids, by author country
+      (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: >-
+      ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention,
+      as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   duty26:
     title: "The Jerusalem Post — Interim duties on Canadian medical cannabis, 2 December 2026"
     url: "https://www.jpost.com/business-and-innovation/all-news/article-916907"

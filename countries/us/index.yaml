@@ -347,7 +347,72 @@ context:
       - wikihash
       - wikihempfest
       - wikibrownie
+  genetics:
+    text: >-
+      Hemp still grows wild across the Midwest, descended from farm crops that peaked at
+      about 176,000 acres in 1943, when the government needed fibre for the war.[@aina25]
+      Researchers collected plants from twelve states in 2022 and 2023 and sorted 760 of
+      them into five regional groups; 78% were of the CBD type and 6% of the THC
+      type.[@aina25] Prohibition kept hemp out of the national seed collections from 1937
+      until 2021, when the Department of Agriculture opened a hemp repository in Geneva, New
+      York.[@aina25] It held 581 samples by 2025, of which 57 could be sent out to breeders
+      and scientists.[@aina25] A 2021 genome study placed two wild American plants beside
+      old Chinese ones, probably because 19th-century growers brought in Chinese
+      seed.[@ren21]
+    sources:
+      - aina25
+      - ren21
+  research:
+    status: licensed
+    text: >-
+      No country publishes more on cannabis: 3,171 papers in 2025 had an author working in
+      the United States, and 682 studies with a cannabis treatment had started there by
+      October 2026.[@openalex,ctgov] Scientists need a federal registration to handle the
+      plant, and for decades all of it had to come from one farm at the University of
+      Mississippi.[@filter25] A [2022 law](/history/us-marijuana-research-act-2022/) gave
+      the government 60 days to approve a complete application or ask for more information,
+      for researchers and for growers who supply them.[@pl117215] By July 2025 seven growers
+      were approved.[@filter25] The [National Institute on Drug
+      Abuse](https://nida.nih.gov/), which gives cannabis to approved studies free of
+      charge, [stopped ordering new crops that
+      year](/history/us-nida-research-cannabis-orders-halted-2025/) and said it was drawing
+      on its stock.[@filter25]
+    sources:
+      - openalex
+      - ctgov
+      - filter25
+      - pl117215
 sources:
+  aina25:
+    title: >-
+      Aina et al. — Genetic diversity, population structure, and cannabinoid variation in
+      feral Cannabis sativa germplasm from the United States, Scientific Reports (2025)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12215616/
+  ren21:
+    title: >-
+      Ren et al. — Large-scale whole-genome resequencing unravels the domestication history
+      of Cannabis sativa, Science Advances 7 (2021)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8284894/
+  openalex:
+    title: >-
+      OpenAlex — works mentioning cannabis or cannabinoids, by author country
+      (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: >-
+      ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention,
+      as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  filter25:
+    title: >-
+      Filter — NIDA says it halted research-cannabis orders due to DOGE directive (21 July
+      2025)
+    url: https://filtermag.org/nida-halted-cannabis-orders-doge-directive/
+  pl117215:
+    title: >-
+      Medical Marijuana and Cannabidiol Research Expansion Act, Public Law 117-215 (2
+      December 2022)
+    url: https://www.govinfo.gov/content/pkg/PLAW-117publ215/html/PLAW-117publ215.htm
   mm_farm26:
     title: Marijuana Moment — Trump signs farm bill changing hemp crop rules, 23 December 2026
     url: https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/

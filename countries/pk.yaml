@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 586
 recreational: illegal
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Illegal, yet charas is widely used and largely tolerated in parts of the country. The cannabis
   regulator publishes licence categories and application requirements for medicinal cultivation,
@@ -353,7 +353,31 @@ context:
     sources:
       - wiki
       - malang20
+  genetics:
+    text: >-
+      Cannabis is a common wild plant in Pakistan's uplands, from Khyber Pakhtunkhwa and
+      Azad Kashmir to the Potohar Plateau around Islamabad.[@younas24] A study of 35 places
+      in 2023 found that the plants differ mainly with temperature, and that those of the
+      cool, damp lower Himalaya form a group of their own.[@younas24] Its authors see them
+      as material for conservation and breeding.[@younas24] The country also lies within the
+      home range of the broad-leafed hashish plant of Central Asia, sold abroad as
+      "Indica".[@mcpsmall20] Botanists list that plant and its wild relatives as critically
+      endangered, because crosses with other drug varieties have spread for fifty
+      years.[@mcpsmall20]
+    sources:
+      - younas24
+      - mcpsmall20
 sources:
+  younas24:
+    title: >-
+      Younas et al. — Geo-climatic factors co-drive the phenotypic diversity of wild hemp in
+      the Potohar Plateau and Lesser Himalayas, BMC Plant Biology (2024)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11523834/
+  mcpsmall20:
+    title: >-
+      McPartland & Small — A classification of endangered high-THC cannabis domesticates and
+      their wild relatives, PhytoKeys 144 (2020)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7148385/
   motortraffic:
     title: >-
       Pakistan Ministry of Law and Justice — Provincial Motor Vehicles Ordinance 1965 (Pakistan

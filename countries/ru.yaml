@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 643
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The administrative tier is product-specific: up to 6 g of marijuana plant material, 2 g of hashish
   or 0.4 g of cannabis oil. Above the relevant threshold, criminal penalties apply. Drug propaganda
@@ -323,7 +323,31 @@ context:
       - plants
       - archaeology
       - soviet1960
+  genetics:
+    text: >-
+      St Petersburg keeps one of the great cannabis seed collections, at the [Vavilov
+      Institute](https://www.vir.nw.ru/).[@vir98] It nearly failed after the Soviet Union
+      collapsed and the money ran out, since old seed dies unless it is sown and harvested
+      again.[@vir98] From 1993 the International Hemp Association paid for a rescue, and
+      over five years institutes in Russia, Ukraine, Italy and Yugoslavia regrew 379 of the
+      496 samples, despite thefts and bad weather.[@vir98] The collection is still in use: a
+      2025 study compared its plants with commercial varieties and found that different
+      genes were active in their leaves.[@thiry25]
+    sources:
+      - vir98
+      - thiry25
 sources:
+  vir98:
+    title: >-
+      Journal of the International Hemp Association 5(2) — The VIR/IHA Cannabis Germplasm
+      Preservation Project, five-year report (1998)
+    url: https://druglibrary.net/olsen/HEMP/IHA/jiha5207.html
+  thiry25:
+    title: >-
+      Thiry et al. — A molecular analysis in leaves of in vitro-cultivated commercial and
+      non-commercial Cannabis sativa genotypes, Industrial Crops and Products (2025),
+      abstract
+    url: https://doi.org/10.1016/j.indcrop.2025.121921
   koap69:
     title: Russia — Code of Administrative Offences, Article 6.9 (text at zakonrf.info)
     url: https://www.zakonrf.info/koap/6.9/

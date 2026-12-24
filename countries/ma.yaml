@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 504
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Law 13-21 (2021) licenses cultivation for medical, cosmetic and industrial use in the Rif
   provinces. Recreational kif remains illegal but is widely tolerated; thousands of growers were
@@ -308,7 +308,44 @@ context:
       cutoff or medical-cannabis exemption was verified.[@road_code24]
     sources:
       - road_code24
+  genetics:
+    text: >-
+      The Rif's own cannabis is called beldia, "local", and it now grows beside imported
+      hybrids such as Critical.[@benkirane24] A 2024 study of plants from four northern
+      regions found beldia far more diverse genetically than Critical, and the two belong to
+      separate gene pools.[@benkirane24] Genes are already passing between them, and the
+      authors call for conservation before the local plant erodes.[@benkirane24] Researchers
+      with two decades of fieldwork in the Rif contrast beldia with the hybrids, which are grown with heavy use of water and chemicals.[@afsahi25] Since 2024 the state has [licensed beldiya as
+      a legal crop](/history/morocco-beldiya-authorised-2024/).[@atalayar24] An appellation
+      of origin, like those for wine, has been proposed as the best available way to protect
+      it and the hashish made from it.[@chouvy24]
+    sources:
+      - benkirane24
+      - afsahi25
+      - atalayar24
+      - chouvy24
 sources:
+  benkirane24:
+    title: >-
+      Benkirane et al. — Population structure and genetic diversity of Moroccan cannabis
+      germplasm, Genetic Resources and Crop Evolution (2024), abstract
+    url: https://doi.org/10.1007/s10722-023-01754-x
+  afsahi25:
+    title: >-
+      Afsahi, Tinasti & Mouna — Ecological dimensions of cannabis regulation in the Rif,
+      Morocco, International Journal of Drug Policy (2025), abstract
+    url: https://doi.org/10.1016/j.drugpo.2025.105045
+  atalayar24:
+    title: >-
+      Atalayar — Morocco issues more than 3,000 authorisations for the legal use of cannabis
+      (21 August 2024)
+    url: https://www.atalayar.com/en/articulo/society/morocco-issues-more-than-3000-authorisations-for-the-legal-use-of-cannabis/20240821115205204329.html
+  chouvy24:
+    title: >-
+      Chouvy — International property rights for Cannabis landraces and terroir products:
+      the case of Moroccan Cannabis and hashish, International Journal of Drug Policy
+      (2024), abstract
+    url: https://doi.org/10.1016/j.drugpo.2024.104479
   interior26:
     title: "Hespress — Morocco cuts illegal cannabis cultivation by over 88% since 2003, 4 November 2026"
     url: "https://en.hespress.com/148542-morocco-cuts-illegal-cannabis-cultivation-by-over-88-since-2003.html"

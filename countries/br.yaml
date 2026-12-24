@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 76
 recreational: decriminalised
 medical: limited
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   In 2024 the Supreme Court decriminalised possession of up to 40 g or six female plants, now an
   administrative matter. Medical products are sold in pharmacies; policing remains uneven.
@@ -245,7 +245,47 @@ context:
       - macrae22
       - labate11
       - souza15
+  research:
+    status: licensed
+    text: >-
+      Until 2026 Brazilian scientists had no general rule that let them grow cannabis, so
+      each laboratory needed a special permit or a court order.[@fapesp26] The [Federal
+      University of Rio Grande do Norte](/history/brazil-anvisa-research-cultivation-2022/)
+      got a permit in 2022, while universities in Viçosa, Rio de Janeiro and Santa Catarina
+      went to court.[@fapesp26] A São Paulo State University team was refused three times
+      when it asked to study oil made by a patient association.[@fapesp26] The [rules
+      published in 2026](/history/brazil-cultivation-rules-2026/) created a route for
+      research growing with no THC limit.[@futuro26] The state farm-research company
+      [Embrapa](https://www.embrapa.br/) won a [three-year permit in November
+      2025](/history/brazil-embrapa-cannabis-research-2025/) to build a seed bank and breed
+      plants for Brazil, and may sell nothing it produces.[@gazeta25] Researchers in Brazil
+      published 471 papers on cannabis in 2025.[@openalex]
+    sources:
+      - fapesp26
+      - futuro26
+      - gazeta25
+      - openalex
 sources:
+  fapesp26:
+    title: >-
+      Pesquisa FAPESP — Embrapa consegue autorização especial para cultivo e melhoramento
+      genético de cannabis (updated 24 February 2026)
+    url: https://revistapesquisa.fapesp.br/embrapa-consegue-autorizacao-especial-para-cultivo-e-melhoramento-genetico-de-cannabis/
+  futuro26:
+    title: >-
+      Futuro da Saúde — Permissão de cultivo e oportunidades de pesquisa marcam novo momento
+      da regulação da cannabis medicinal (2026)
+    url: https://futurodasaude.com.br/cannabis-medicinal-regulacao-novo-momento/
+  gazeta25:
+    title: >-
+      Gazeta do Povo — Anvisa autoriza Embrapa a cultivar Cannabis para pesquisa (21
+      November 2025)
+    url: https://www.gazetadopovo.com.br/agronegocio/embrapa-cannabis-autorizacao-anvisa/
+  openalex:
+    title: >-
+      OpenAlex — works mentioning cannabis or cannabinoids, by author country
+      (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   ctbdrive:
     title: Brazil — Código de Trânsito Brasileiro (Lei 9.503/1997), Articles 165, 165-A and 306
     url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm

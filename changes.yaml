@@ -11227,6 +11227,26 @@
     - title: "Le Cannabiste — Polynésie : neuf producteurs lancent le cannabis thérapeutique (4 August 2026)"
       url: https://lecannabiste.com/cannabis-therapeutique-la-polynesie-francaise-lance-sa-filiere-de-culture/
 
+- id: brazil-embrapa-cannabis-research-2025
+  date: "2025-11-19"
+  category: medical
+  tags: [science]
+  country: br
+  title: Brazil lets its state farm-research company grow cannabis for science
+  description: >-
+    The health regulator gave Embrapa a special three-year permit to build a cannabis seed bank,
+    study plants for medicine and prepare hemp varieties for fibre and seed.[@1] Nothing it
+    produces may be sold.[@1] The company had asked in September 2024, and work had to wait for an
+    inspection of its closed, camera-watched greenhouses.[@2] At the time Brazil had no general
+    rule for research growing, and some universities had gone to court for permission.[@2]
+  unscored: A permit for one state research company; nothing changed for users or patients.
+  checked: true
+  sources:
+    - title: Gazeta do Povo — Anvisa autoriza Embrapa a cultivar Cannabis para pesquisa (21 November 2025)
+      url: https://www.gazetadopovo.com.br/agronegocio/embrapa-cannabis-autorizacao-anvisa/
+    - title: Pesquisa FAPESP — Embrapa consegue autorização especial para cultivo e melhoramento genético de cannabis (updated 24 February 2026)
+      url: https://revistapesquisa.fapesp.br/embrapa-consegue-autorizacao-especial-para-cultivo-e-melhoramento-genetico-de-cannabis/
+
 - id: brazil-cultivation-rules-2026
   date: "2026-08-04"
   category: medical
@@ -11866,6 +11886,24 @@
   sources:
     - title: Department of Justice and Constitutional Development — Invitation for public comments on the draft Cannabis Regulations (Government Gazette No. 54061, 2 February 2026)
       url: https://www.justice.gov.za/legislation/invitations/20260202-InviteToComment-Draft%20Cannabis%20Regulations.pdf
+
+- id: turkey-first-hemp-varieties-2021
+  date: "2021"
+  category: hemp
+  tags: [hemp, seeds]
+  country: tr
+  title: Türkiye registers its first home-bred hemp varieties
+  description: >-
+    Farmers got the prospect of Turkish hemp seed bred for low THC when Narlı and Vezir were
+    registered.[@1] Ondokuz Mayıs University in Samsun developed them with the Black Sea
+    Agricultural Research Institute, and planned to have seed ready for growers in 2023.[@1] The
+    breeders said ordinary Turkish hemp held 1 to 5% THC and the new plants 0.3 to 0.4%.[@2]
+  checked: true
+  sources:
+    - title: Ondokuz Mayıs University — Local and national hemp counting the days for harvest (1 October 2021)
+      url: https://www.omu.edu.tr/node/9298
+    - title: Sözcü — Kenevirde 2 yeni tür tohum üretildi (15 June 2020)
+      url: https://www.sozcu.com.tr/kenevirde-2-yeni-tur-tohum-uretildi-wp5874741
 
 - id: turkey-hemp-regulation-2026
   date: "2026-01-31"
@@ -15128,6 +15166,43 @@
   sources:
     - title: The Voice — St. Vincent to export medicinal cannabis to Europe (12 January 2022)
       url: https://thevoiceslu.com/2022/01/st-vincent-to-export-medicinal-cannabis-to-europe/
+
+- id: us-marijuana-research-act-2022
+  date: "2022-12-02"
+  category: medical
+  tags: [science]
+  country: us
+  title: The United States makes it easier to get permission to study cannabis
+  description: >-
+    Scientists who want to work with cannabis must now get an answer within 60 days of a complete
+    application: approval, or a request for more information.[@1] The same deadline covers growers
+    who want to supply researchers when the government seeks more of them, and officials must check
+    every year that there is enough cannabis for studies.[@1] For decades a single farm at the
+    University of Mississippi had grown all of it.[@2]
+  unscored: Rules for licensed scientists; nothing changed for users or patients.
+  checked: true
+  sources:
+    - title: Medical Marijuana and Cannabidiol Research Expansion Act, Public Law 117-215
+      url: https://www.govinfo.gov/content/pkg/PLAW-117publ215/html/PLAW-117publ215.htm
+    - title: Filter — NIDA says it halted research-cannabis orders due to DOGE directive (21 July 2025)
+      url: https://filtermag.org/nida-halted-cannabis-orders-doge-directive/
+
+- id: us-nida-research-cannabis-orders-halted-2025
+  date: "2025-07"
+  category: other
+  tags: [science]
+  country: us
+  title: The U.S. government stops ordering cannabis for research from Mississippi
+  description: >-
+    The National Institute on Drug Abuse confirmed in July 2025 that it had placed no new orders
+    with the University of Mississippi, its only supplier, after a cost-cutting review started by
+    the Trump administration.[@1] The institute gives cannabis to approved studies free of charge
+    and said its stock would cover them.[@1] The contract itself runs until 2028. Other approved
+    growers warned that future studies were at risk.[@1]
+  checked: true
+  sources:
+    - title: Filter — NIDA says it halted research-cannabis orders due to DOGE directive (21 July 2025)
+      url: https://filtermag.org/nida-halted-cannabis-orders-doge-directive/
 
 - id: us-dea-seed-letter-2022
   date: "2022-01-06"

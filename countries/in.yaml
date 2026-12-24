@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 356
 recreational: death
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   The NDPS Act bans flower and resin. Leaf-only bhang falls outside its cannabis definition, but
   state law differs: some states license shops, while Maharashtra restricts unauthorised possession
@@ -268,8 +268,77 @@ context:
       disqualification for at least six months on a section 185 conviction.[@mva_driving]
     sources:
       - mva_driving
+  genetics:
+    text: >-
+      Cannabis grows wild along the Indian Himalaya, and most stands tested are of the intoxicating type.[@pandey23] Scientists who took 42 wild samples at fourteen places in the
+      northern mountains found wide chemical and genetic variety and recommended the most
+      diverse as parents for Indian breeding.[@pandey23] Botanists class the old ganja
+      plants of South Asia and their wild Himalayan relatives as separate varieties, both
+      critically endangered, because half a century of crossing with imported plants has
+      blurred them.[@mcpsmall20] By 1980 Afghan plants were being grown for hashish in
+      southern Kashmir, and hybrids blamed on foreigners were reported in Kullu in
+      1988.[@mcpsmall20] The state laboratory in Jammu holds more than 500 samples collected
+      around the country.[@pib23]
+    sources:
+      - pandey23
+      - mcpsmall20
+      - pib23
+  research:
+    status: licensed
+    text: >-
+      Indian cannabis science goes back to Calcutta, where [William
+      O'Shaughnessy](/culture/people/william-oshaughnessy/) tested the drug on animals and
+      patients and [published his results in
+      1839](/history/india-oshaughnessy-cannabis-tincture-1839/).[@mills03] Today a
+      laboratory needs a state licence to grow the plant.[@pib23] The [Indian Institute of
+      Integrative Medicine](https://iiim.res.in/) in Jammu obtained the [country's
+      first](/history/india-research-licence-2017/) and works with a Canadian company on
+      medicines for cancer pain and epilepsy.[@pib23] In July 2023 its application to
+      manufacture trial-grade material had long been waiting for the regional excise
+      department, which held up tests on patients.[@pib23] Researchers in India published
+      278 papers on cannabis in 2025, but only four studies with a cannabis treatment were
+      on the international trial register by October 2026.[@openalex,ctgov]
+    sources:
+      - mills03
+      - pib23
+      - openalex
+      - ctgov
 
 sources:
+  pandey23:
+    title: >-
+      Pandey et al. — Phytochemical and genetic marker study of natural populations of
+      Cannabis sativa from the North-Indian Himalaya, Industrial Crops and Products (2023),
+      abstract
+    url: https://doi.org/10.1016/j.indcrop.2023.116892
+  mcpsmall20:
+    title: >-
+      McPartland & Small — A classification of endangered high-THC cannabis domesticates and
+      their wild relatives, PhytoKeys 144 (2020)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7148385/
+  pib23:
+    title: >-
+      Press Information Bureau, India — Jammu to pioneer India's first cannabis medicine
+      project (23 July 2023)
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=1941898
+  mills03:
+    type: book
+    title: "Cannabis Britannica: Empire, Trade, and Prohibition, 1800–1928"
+    authors: [James H. Mills]
+    publisher: Oxford University Press
+    year: 2003
+    isbn: "0-19-924938-5"
+    locator: "pp. 38–46, 69–74"
+  openalex:
+    title: >-
+      OpenAlex — works mentioning cannabis or cannabinoids, by author country
+      (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: >-
+      ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention,
+      as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   hp26:
     title: "Moneycontrol — Himachal Pradesh issues two cannabis licences, 19 November 2026"
     url: "https://www.moneycontrol.com/news/business/himachal-pradesh-allows-legal-cannabis-cultivation-two-licences-issued-for-fy27-14085123.html/amp"

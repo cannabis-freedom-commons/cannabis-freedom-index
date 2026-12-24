@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 792
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Possession carries two to five years, often converted to probation and treatment. Hemp is licensed
   in selected provinces; cannabinoid medicines have a tightly controlled individual import route.
@@ -247,7 +247,42 @@ context:
     sources:
       - euda_szr
       - tubim2025
+  genetics:
+    text: >-
+      Türkiye's old hemp varieties are being turned into registered seed.[@omu21] [Ondokuz
+      Mayıs University](https://www.omu.edu.tr/) in Samsun and the Black Sea Agricultural
+      Research Institute [registered Narlı and
+      Vezir](/history/turkey-first-hemp-varieties-2021/), the country's first industrial
+      hemp varieties, in 2021.[@omu21] They were bred for low THC: the breeders reported 1
+      to 5% in ordinary Turkish hemp and 0.3 to 0.4% in the new plants.[@sozcu20] A third
+      variety, Gizlence, was selected from Turkish plants in a programme begun in 2013–2014
+      and is aimed at textile fibre, with release hoped for in 2027.[@dha] A study published
+      in 2025 found that Turkish landraces carried between 0.55 and 8.05% CBD and were more
+      varied than the foreign plants it compared them with.[@alsaleh25]
+    sources:
+      - omu21
+      - sozcu20
+      - dha
+      - alsaleh25
 sources:
+  omu21:
+    title: >-
+      Ondokuz Mayıs University — Local and national hemp counting the days for harvest (1
+      October 2021)
+    url: https://www.omu.edu.tr/node/9298
+  sozcu20:
+    title: >-
+      Sözcü — Kenevirde 2 yeni tür tohum üretildi (15 June 2020)
+    url: https://www.sozcu.com.tr/kenevirde-2-yeni-tur-tohum-uretildi-wp5874741
+  dha:
+    title: >-
+      DHA — 'Gizlence', Türkiye'nin 3'üncü yeni kenevir çeşidi olacak
+    url: https://www.dha.com.tr/foto-galeri/gizlence-turkiyenin-3uncu-yeni-kenevir-cesidi-olacak-2560301
+  alsaleh25:
+    title: >-
+      Alsaleh & Yılmaz — Exploring cannabidiol variations and genetic diversity in
+      industrial hemp, Genetic Resources and Crop Evolution (2025), abstract
+    url: https://doi.org/10.1007/s10722-024-02015-1
   productguide26:
     title: "TİTCK — Guide on the use of hemp-derived health and support products"
     url: "https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ06KENEVRDENELDEEDLENSALIKVEDESTEKRNLERKULLANIMKILAVUZU_d5db150d-20bf-4362-ba61-b811b5e2e72f.pdf"

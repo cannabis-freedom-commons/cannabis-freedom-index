@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 156
 recreational: death
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Use brings administrative detention and possible compulsory rehabilitation; trafficking can carry
   the death penalty. China is nonetheless a leading industrial hemp producer.
@@ -315,7 +315,31 @@ context:
       - cmsg
       - wiki
       - cms
+  genetics:
+    text: >-
+      China's wild plants and old farm varieties may be the closest living relatives of the
+      first cannabis crop.[@ren21] A [2021 study of 110
+      genomes](/history/china-cannabis-domestication-genomes-2021/) concluded that people
+      first domesticated the plant in East Asia, and that all of today's hemp and drug
+      varieties split from a stock now represented by Chinese wild plants and
+      landraces.[@ren21] A second team, in a paper released before peer review, singled out
+      the wild plants of Xinjiang as important in that process.[@chen21] It found that wild
+      plants from the far north flower early, while farmed varieties have adapted to the day
+      length of each latitude, from 23 to 51 degrees north.[@chen21]
+    sources:
+      - ren21
+      - chen21
 sources:
+  ren21:
+    title: >-
+      Ren et al. — Large-scale whole-genome resequencing unravels the domestication history
+      of Cannabis sativa, Science Advances 7 (2021)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8284894/
+  chen21:
+    title: >-
+      Chen et al. — Whole-genome resequencing of wild and cultivated cannabis (2021),
+      preprint, abstract
+    url: https://doi.org/10.21203/rs.3.rs-1135527/v1
   criminal347:
     type: law
     title: China — Criminal Law, Articles 347–348 (Supreme People’s Procuratorate, English)

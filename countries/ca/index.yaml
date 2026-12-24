@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 124
 recreational: legal
 medical: legal
-updated: 2026-10-25
+updated: '2026-12-24'
 summary: >-
   Fully legal since October 2018: 30 g in public, four plants per household in most provinces,
   gifting between adults, and licensed retail and delivery across the country.
@@ -112,17 +112,6 @@ context:
     sources:
       - act
       - hc
-  products:
-    text: >-
-      Flower, pre-rolls, oils, edibles, drinks, vapes, concentrates and topicals are all legal.
-      Limits: edibles are capped at 10 mg THC per package, extracts at 1,000 mg per container, with
-      plain packaging, health warnings and a near-total ban on promotion.
-      Health Canada's classification guidance treats ingestible products marketed for mixing
-      with food or drinks as edibles, subject to the 10 mg limit.
-    sources:
-      - hc
-      - justice
-      - classification
   medical:
     text: >-
       Any physician or nurse practitioner can authorise medical use with no list of qualifying
@@ -225,6 +214,62 @@ context:
       2024, by 2,272 incidents.
     sources:
       - statcan25
+  recreational:
+    text: >-
+      Adults buy cannabis over the counter or online from shops their province or territory
+      has authorised, and may also grow it or be given it.[@hcprov,hc_grow] In Health
+      Canada's 2024 survey 26% of people aged 16 and over said they had used it for
+      non-medical reasons in the past year, up from 22% in 2018; the survey tends to give
+      higher figures than others.[@ccs24] Dried flower was still the most common form, used
+      by 63% of them, followed by edibles at 55% and vapes at 37%.[@ccs24] [Edibles,
+      extracts and vapes became legal in 2019](/history/canada-edibles-2019/).[@justice] An
+      edible may hold at most 10 mg of THC per container and an extract 1,000
+      mg.[@classification] Products sold for mixing into food or drink are [treated as
+      edibles](/history/canada-ingestible-classification-guidance-2024/), with the lower
+      limit.[@classification] Oils, drinks, concentrates and creams are sold too, all in plain
+      packaging with health warnings and almost no advertising allowed.[@hc]
+    sources:
+      - hc
+      - hcprov
+      - hc_grow
+      - ccs24
+      - justice
+      - classification
+  hemp:
+    status: standard
+    text: >-
+      Hemp is a licensed crop with a limit of 0.3% THC in the flowering heads and leaves,
+      and farmers must sow approved varieties.[@hc_cbd] The [programme dates from
+      1998](/history/canada-industrial-hemp-regulations-1998/).[@hempfaq] At the end of 2023
+      there were 737 hemp licences, down from 1,269 in 2020, and the quarter of
+      growers who filed reports had about 15,600 hectares that year, most of it in Alberta,
+      Manitoba and Saskatchewan.[@hempstats] CBD has no exemption: whatever plant it comes from, it is
+      regulated as cannabis and sold only by authorised cannabis shops or licensed medical
+      sellers.[@hc_cbd] A hemp farmer may sell the flowers to a licensed cannabis company
+      but needs a further licence to extract CBD.[@hc_cbd] Hemp-seed oil is outside the
+      Cannabis Act if it has no more than 10 parts per million of THC and no added
+      cannabinoids.[@hc_cbd]
+    sources:
+      - hc_cbd
+      - hempfaq
+      - hempstats
+  research:
+    status: licensed
+    text: >-
+      Scientists need a research licence from Health Canada, either for a single project or
+      for a whole university or hospital.[@hc_reslic] An institution with the broad licence
+      can start new projects without sending in each protocol, but it must have its
+      oversight rules reviewed and report every year.[@hc_reslic] By October 2026, 126
+      studies with a cannabis treatment had started in Canada, and its researchers published
+      656 papers on cannabis in 2025.[@ctgov,openalex] The government also runs its own
+      yearly [Canadian Cannabis
+      Survey](https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/research-data.html),
+      which tracks use, prices and where people buy.[@ccs24]
+    sources:
+      - hc_reslic
+      - ctgov
+      - openalex
+      - ccs24
 words:
   - { word: cannabis, lang: English and French, meaning: the word of the 2018 Cannabis Act, atlas: cannabis, sources: [act] }
   - { word: weed, lang: English, meaning: informal, sources: [wikt_weed] }
@@ -232,6 +277,32 @@ words:
   - { word: herbe, lang: French, meaning: "'grass'; familiar", atlas: grass, sources: [wikt_herbe] }
   - { word: marihuana, lang: English, meaning: "the law's spelling until 2018", atlas: marijuana, sources: [mmar] }
 sources:
+  hc_cbd:
+    title: >-
+      Health Canada — Cannabidiol (CBD)
+    url: https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/about/cannabidiol.html
+  hempfaq:
+    title: >-
+      Health Canada — Hemp and the hemp industry: Frequently Asked Questions
+    url: https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/producing-selling-hemp/about-hemp-canada-hemp-industry/frequently-asked-questions.html
+  hempstats:
+    title: >-
+      Health Canada — Industrial hemp licensing statistics, 2018 to 2023
+    url: https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/producing-selling-hemp/about-hemp-canada-hemp-industry/statistics-reports-fact-sheets-hemp.html
+  hc_reslic:
+    title: >-
+      Health Canada — Before you start applying for a cannabis research licence
+    url: https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/research-licensing-application/before-you-start.html
+  openalex:
+    title: >-
+      OpenAlex — works mentioning cannabis or cannabinoids, by author country
+      (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: >-
+      ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention,
+      as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
   wikt_weed:
     title: Wiktionary — weed (English noun, sense "cannabis")
     url: https://en.wiktionary.org/wiki/weed
