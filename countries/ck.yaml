@@ -143,7 +143,31 @@ context:
     sources:
       - mfem24
       - cin25atiu
+  driving:
+    status: impairment
+    text: >-
+      It is an offence to drive when a drug leaves you unable to control the vehicle
+      properly.[@ta07,ta16] There is a legal limit for alcohol but none for THC.[@ta07] The
+      2007 law set the penalty at up to 12 months in prison, a fine of up to $1,000 or both,
+      and the court must take the licence away for at least 12 months.[@ta07] It covers
+      medicines as well as illegal drugs, so a prescription for medicinal cannabis is no
+      protection for an impaired driver.[@ta07]
+    sources:
+      - ta07
+      - ta16
 sources:
+  ta07:
+    title: >-
+      Cook Islands — Transport Amendment Act 2007 (PacLII)
+    url: https://paclii.org/ck/legis/num_act/taa2007233/
+    locator: >-
+      Section 2, definition of drug; section 6, new sections 28 to 28F
+  ta16:
+    title: >-
+      Cook Islands — Transport Amendment Act 2016 (PacLII)
+    url: https://paclii.org/ck/legis/num_act/taa2016233/
+    locator: >-
+      Amendment of section 28(1)
   mfem24:
     title: >-
       Cook Islands Ministry of Finance and Economic Management — Customs and Police joint

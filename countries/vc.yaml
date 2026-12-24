@@ -180,7 +180,30 @@ context:
     sources:
       - ocindex25
       - svt26
+  driving:
+    status: impairment
+    text: >-
+      Driving under the influence of a drug brings a fine of EC$1,500 and six months in
+      prison, according to a 2024 summary of the traffic law.[@ons24] A second conviction
+      raises that to EC$2,500 and one year.[@ons24] The licence is lost for twelve months
+      the first time and for good the second time.[@ons24] There are no roadside breath
+      tests, so police go by how a person drives, speaks and behaves, and drivers can
+      contest that in court.[@ons26]
+    sources:
+      - ons24
+      - ons26
 sources:
+  ons24:
+    title: >-
+      One News St Vincent — Have you been guilty of any of these? (30 January 2024)
+    url: https://onenewsstvincent.com/2024/01/30/have-you-been-guilty-of-any-of-these
+    locator: >-
+      Section 47 of the Motor Vehicles and Road Traffic Act
+  ons26:
+    title: >-
+      One News St Vincent — Superintendent Browne: breathalyzer testing still a work in
+      progress (2 April 2026)
+    url: https://onenewsstvincent.com/2026/04/02/superintendent-browne-breathalyzer-testing-still-a-work-in-progress
   ocindex25:
     title: >-
       Global Organized Crime Index 2025 — Saint Vincent and the Grenadines country profile,

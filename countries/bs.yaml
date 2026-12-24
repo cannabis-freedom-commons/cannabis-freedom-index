@@ -205,7 +205,25 @@ context:
       effects of prohibition.[@caricom18] No newer national count was found.
     sources:
       - caricom18
+  driving:
+    status: unknown
+    text: >-
+      The law is unclear on cannabis. The offence is titled "driving under the influence of
+      liquor or drugs", but in the 2006 edition the part on driving names only an alcohol
+      limit.[@rta06] Being in charge of a parked vehicle while unfit to drive is a separate
+      offence, with a fine of $200, two months in prison or both.[@rta06] Police may ask for
+      blood or urine if a doctor suspects a drug, and may hold a person whose ability to
+      drive is impaired by drugs.[@rta06] No newer edition was found, so later changes may
+      be missing here.
+    sources:
+      - rta06
 sources:
+  rta06:
+    title: >-
+      Bahamas — Road Traffic Act, chapter 220 (edition of 1 January 2006, PDF)
+    url: https://roadtraffic.gov.bs/wp-content/uploads/2016/04/RoadTrafficAct_1.pdf
+    locator: >-
+      Sections 49 to 49E
   caricom18:
     title: >-
       Report of the CARICOM Regional Commission on Marijuana (2018), PDF copy

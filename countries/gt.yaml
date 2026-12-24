@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 320
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Acquiring or possessing cannabis for personal consumption carries four months to two years in
   prison plus a fine. A reasonable amount for immediate use and the circumstances determine personal
@@ -240,7 +240,25 @@ context:
       cannabis alone.[@unodc_crimes26]
     sources:
       - unodc_crimes26
+  driving:
+    status: impairment
+    text: >-
+      Driving under the influence of drugs is an offence even if nothing happens.[@d4516]
+      The Criminal Code sets a fine of 5,000 to 25,000 quetzales and takes the licence away
+      for three months to five years; a repeat adds a third.[@d4516] If someone is hurt or
+      something is damaged, it is three to five years in prison.[@d4516] The penalties
+      double for drivers of buses and lorries.[@d4516] The law gives no limit for
+      THC.[@d4516]
+    sources:
+      - d4516
 sources:
+  d4516:
+    title: >-
+      Guatemala — Decreto 45-2016, Ley para el Fortalecimiento de la Seguridad Vial (PDF)
+    url: https://transito.gob.gt/wp-content/uploads/2018/06/DECRETO-45-2016-Ley-para-el-Fortalecimiento-de-la-Seguirdad-Vial.pdf
+    locator: >-
+      Article 10, new article 40 bis of the traffic law; article 15, new article 157 of the
+      Criminal Code
   law:
     type: law
     title: >-

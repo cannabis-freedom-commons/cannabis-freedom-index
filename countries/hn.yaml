@@ -211,7 +211,29 @@ context:
       all drugs and do not say how many cases were about cannabis.[@undrugcrimes]
     sources:
       - undrugcrimes
+  driving:
+    status: impairment
+    text: >-
+      Driving under the effects of drugs counts as reckless driving.[@cp323] If it puts
+      people in real danger, it carries six months to three years in prison and a driving
+      ban of one to six years.[@cp323] Under the traffic law it is also a serious infraction
+      with a fine of 600 lempiras.[@hrn26] A bill presented in October 2026 would raise the
+      prison terms, to as much as ten years in some cases, but it was not law at the time of
+      the report.[@hrn26]
+    sources:
+      - cp323
+      - hrn26
 sources:
+  cp323:
+    title: >-
+      Honduras — Criminal Code, Decreto 130-2017, article 323, La Gaceta no. 34,940 (copy of
+      the national police, PDF)
+    url: https://policianacional.gob.hn/wp-content/uploads/2026/01/CONDUCCION-TEMERARIA-ARTICULO-323-RESALTADO-DEL-CODIGO-PENAL-HONDURENO.pdf
+  hrn26:
+    title: >-
+      Radio HRN — Proponen estas penas de cárcel por conducir ebrio o drogado en Honduras
+      (13 October 2026)
+    url: https://www.radiohrn.hn/carcel-para-conductores-manejen-ebrios-drogados-honduras-2026-10-13
   undrugcrimes:
     title: >-
       UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes

@@ -141,7 +141,47 @@ context:
     sources:
       - ncla26
       - ncoct26
+  driving:
+    status: consumption
+    text: >-
+      Driving after using drugs is an offence, and police can take the licence on the
+      spot.[@nc17] The government can then suspend it within 72 hours, before any
+      trial.[@nc17] Since February 2017 this normally means three months, and six for people
+      who have had a licence for less than two years.[@nc17a,nc17c] Refusing the test can
+      also cost the licence for six months.[@nc17a] Checks in 2023 found 257 drug-driving
+      offences.[@hc23] In May 2026 the hospital in Nouméa was given money for a machine to
+      analyse roadside saliva samples locally.[@lnc26b]
+    sources:
+      - nc17
+      - nc17a
+      - nc17c
+      - hc23
+      - lnc26b
 sources:
+  nc17:
+    title: >-
+      Gouvernement de la Nouvelle-Calédonie — Sécurité routière, communiqué (26 December
+      2017, PDF)
+    url: https://gouv.nc/sites/default/files/atoms/files/2017.12.26_cp_securite_routiere.pdf
+    locator: >-
+      Suspension under article R. 247-2 of the local road code
+  nc17a:
+    title: >-
+      Gouvernement de la Nouvelle-Calédonie — Suspension du permis de conduire, communiqué
+      (3 January 2017, PDF)
+    url: https://gouv.nc/sites/default/files/atoms/files/2017.01.03_cp_suspension_permis_de_conduire.pdf
+  nc17c:
+    title: >-
+      Gouvernement de la Nouvelle-Calédonie — Sécurité routière, dossier de presse (23 March
+      2017, PDF)
+    url: https://gouv.nc/sites/default/files/atoms/files/2017.03.23_dp_securite_routiere.pdf
+    locator: >-
+      Section on stronger penalties
+  lnc26b:
+    title: >-
+      Les Nouvelles calédoniennes — Le Médipôle bientôt capable d'analyser les tests
+      salivaires et capillaires (20 May 2026)
+    url: https://www.lnc.nc/article/securite-routiere-le-medipole-bientot-capable-d-analyser-les-tests-salivaires-et-capillaires
   ncla26:
     title: >-
       Nouvelle-Calédonie La 1ère — Cannabis : les réseaux sociaux, nouvelles vitrines des

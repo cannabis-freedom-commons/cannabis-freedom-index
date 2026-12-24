@@ -248,7 +248,30 @@ context:
     sources:
       - cc2425
       - iomt25
+  driving:
+    status: unknown
+    text: >-
+      Drivers can be convicted for the amount of cannabis in their blood. Limits for drugs
+      came into force in January 2022.[@mrdd22] Courts work with a limit of two for
+      cannabis, according to local reports, which do not name the unit.[@iomdd26] In January
+      2026 a man who had smoked a joint the evening before was fined £1,000 and banned for
+      two years, after a result of 9.1.[@iomdd26] Police say more and more drivers point to
+      a medical prescription as a defence, which the law allows.[@cc2425] Of 99 positive
+      samples in 2024–25, 58% were for cannabis alone.[@cc2425]
+    sources:
+      - mrdd22
+      - iomdd26
+      - cc2425
 sources:
+  mrdd22:
+    title: >-
+      Manx Radio — Driving ban for man caught over cannabis limit (4 July 2022)
+    url: https://www.manxradio.com/news/isle-of-man-news/driving-ban-for-man-caught-over-cannabis-limit/
+  iomdd26:
+    title: >-
+      Isle of Man Today — Ramsey man banned from driving after cannabis offence (31 January
+      2026)
+    url: https://www.iomtoday.co.im/news/courts/ramsey-man-banned-from-driving-after-cannabis-offence-874262
   cc2425:
     title: >-
       Isle of Man Constabulary — Chief Constable's Annual Report 2024–2025 (PDF)

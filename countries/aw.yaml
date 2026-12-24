@@ -203,7 +203,25 @@ context:
       reliable street price was found.
     sources:
       - omaw25
+  driving:
+    status: impairment
+    text: >-
+      Drivers may not be so affected by any substance that they can no longer drive
+      properly.[@wv97] The law sets a limit for alcohol but none for THC.[@wv97] Police can
+      ban an affected driver from driving for up to 24 hours, and a prosecutor can order a
+      blood test.[@wv97] The offence carries up to two years in prison or a fine, and a
+      court can take the licence away for up to five years.[@wv97] If an impaired driver
+      injures or kills someone, the prison terms can be raised by half.[@wv97]
+    sources:
+      - wv97
 sources:
+  wv97:
+    title: >-
+      Aruba — Landsverordening wegverkeer, AB 1997 no. 18 (consolidated text, August 2018,
+      PDF)
+    url: https://archive.org/download/DWJZ-09.01AB97.018/0901AB97.018.pdf
+    locator: >-
+      Articles 5, 25–28, 40 and 41
   omaw25:
     title: >-
       Openbaar Ministerie Aruba — Jaarverslag 2025 (June 2026, PDF)

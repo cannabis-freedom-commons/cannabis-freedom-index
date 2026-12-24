@@ -222,7 +222,31 @@ context:
     sources:
       - gpol25
       - gpol24
+  driving:
+    status: unknown
+    text: >-
+      New laws against drug-driving were still on their way in September 2026, when the
+      Guernsey Press expected them by the end of the year.[@gp26] They are meant to set
+      legal limits for certain drugs and allow roadside drug tests.[@p20244] In 2023 the
+      home affairs committee said police could not use such tests because the law did not
+      provide for them.[@p20244] It named cannabis among the drugs most often suspected in
+      drivers, and warned that resold medical cannabis could add to the problem.[@p20244] No
+      THC limit or start date was found.
+    sources:
+      - gp26
+      - p20244
 sources:
+  gp26:
+    title: >-
+      Guernsey Press — Drug-driving should be illegal by end of the year (19 September 2026)
+    url: https://guernseypress.com/news/2026/09/19/drug-driving-should-be-illegal-by-end-of-the-year
+  p20244:
+    title: >-
+      States of Guernsey — Policy letter P.2024/4 on hazardous driving, drink-driving and
+      drug-driving (30 October 2023)
+    url: https://parliament.gg/parliamentary-business/assets/propositions/p2024-4
+    locator: >-
+      Propositions vi to viii; paragraphs 2.2 to 2.8
   gpol25:
     title: >-
       Guernsey Police — Annual Report 2025 (PDF)

@@ -228,7 +228,23 @@ context:
       to 61 kg in 2010.[@cpa] No newer study was found.
     sources:
       - cpa
+  driving:
+    status: impairment
+    text: >-
+      It is forbidden to drive when alcohol or another intoxicating substance leaves you
+      unable to drive properly.[@wvsxm] Cannabis is not named, and the driving rule sets no
+      THC limit.[@wvsxm] The same applies to someone supervising a learner driver.[@wvsxm]
+      Police can order an affected driver not to drive for a set time.[@wvsxm] The penalty
+      for driving on cannabis was not confirmed.
+    sources:
+      - wvsxm
 sources:
+  wvsxm:
+    title: >-
+      Sint Maarten — Road Traffic Ordinance (Wegenverkeersverordening, overheid.nl)
+    url: https://lokaleregelgeving.overheid.nl/CVDR207068
+    locator: >-
+      Articles 6 to 8
   cpa:
     title: >-
       KLPD Dienst IPOL and Korps Politie Sint Maarten — Criminaliteitsbeeldanalyse Sint

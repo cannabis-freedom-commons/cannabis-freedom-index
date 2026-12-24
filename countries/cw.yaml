@@ -225,7 +225,24 @@ context:
       stayed stable.[@raad20] No newer national figures were found.
     sources:
       - raad20
+  driving:
+    status: impairment
+    text: >-
+      Drivers may not be so affected by a substance that they can no longer drive
+      properly.[@oge24] The rule covers any substance that a driver knows, or should know,
+      can reduce the ability to drive.[@oge24] For alcohol there is also a fixed limit in
+      blood; no limit for THC was found.[@oge24] The text of the traffic ordinance itself
+      could not be read, so the penalty for driving on cannabis is not given here.
+    sources:
+      - oge24
 sources:
+  oge24:
+    title: >-
+      Court of First Instance — ruling ECLI:NL:OGEABES:2024:155 on a fatal crash in Curaçao,
+      quoting article 22 of the 2000 traffic ordinance
+    url: https://wetten-overheid.nl/rechtspraak/ECLI:NL:OGEABES:2024:155
+    locator: >-
+      The charges, count 2
   raad20:
     title: >-
       Raad voor de Rechtshandhaving — Inspection report on the approach to drug crime in
