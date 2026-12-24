@@ -4,7 +4,7 @@ summary: Across Europe, farmers believed hemp would grow as tall as they could j
 also: [taniec na len i konopie, taniec na konopie, hanfeier, Midsummer fire, St Andrew's Eve, sympathetic magic]
 countries: [pl, de, ua, fr, ee]
 history: [poland-hemp-act-2022, ukraine-ten-plants-2009, germany-cannabis-act-2024]
-related: [traditions/kanapinis-the-hemp-man, traditions/halloween-hemp-seed-divination, traditions/siemieniotka, language/hemp]
+related: [traditions/kanapinis-the-hemp-man, traditions/the-hemp-beaters-tales, traditions/halloween-hemp-seed-divination, traditions/siemieniotka, language/hemp]
 image:
   src: ../../src/assets/culture/zapusty-w-karczmie-grzegorzak-1984.jpg
   fit: contain

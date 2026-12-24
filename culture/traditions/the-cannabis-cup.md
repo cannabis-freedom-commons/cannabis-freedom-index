@@ -55,7 +55,7 @@ The winners show the history of the plant over a decade.
 
 | Year | Overall winner |
 |---|---|
-| 1988 | Skunk #1 |
+| 1988 | [Skunk #1](/culture/language/skunk/) |
 | 1990 | Northern Lights #5 |
 | 1994 | Jack Herer |
 | 1995 | White Widow |

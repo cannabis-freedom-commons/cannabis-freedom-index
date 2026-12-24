@@ -70,4 +70,4 @@ Among the Shaiva orders, charas is venerated as an aspect of Shiva. The Naga sad
 | Pakistan | [Prohibition order, 1979](/history/pakistan-prohibition-1979/), and the act of 1997 | Banned; personal use is often overlooked, and in some tribal areas it is sold in markets |
 | Iran | [Penal law of 1926](/history/iran-penal-law-1926/) | Punished public intoxication with charas |
 
-The word has outlasted every ban. It is still what the resin is called from Peshawar to Kathmandu, and in Pakistan cannabis is "widely consumed as charas and bhang".
+The word has outlasted every ban. It is still what the resin is called from Peshawar to Kathmandu, and in Pakistan cannabis is "widely consumed as charas and bhang". The [malangs](/culture/traditions/malangs-and-the-shrines-of-pakistan/) smoke it at Sufi shrines.

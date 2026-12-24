@@ -7,7 +7,7 @@ also: [Qutb al-Din Haydar, Haydar, Heydar, Haidar, Haydariyya, Haydari dervishes
 countries: [ir, eg, tr]
 history: [egypt-cafour-cannabis-destruction-1253, egypt-cairo-cannabis-destruction-1324, egypt-hashish-suppression-1378, iran-tahmasp-bang-prohibition-1534, iran-cannabis-ban-1959]
 history_cards: []
-related: [language/hashish, language/esrar, traditions/hashish-in-egypt, traditions/sadhus-and-the-chillum]
+related: [language/hashish, language/esrar, traditions/hashish-in-egypt, traditions/sadhus-and-the-chillum, traditions/malangs-and-the-shrines-of-pakistan]
 image:
   src: ../../src/assets/culture/qutb-ad-din-haydar-tomb-2019.jpg
   alt: Interior of a tall domed tomb with red and white star patterns overhead and a green wooden grave enclosure below
@@ -77,4 +77,4 @@ A story of a holy discoverer may also have been useful. It gave a poor man's ple
 
 From Khorasan the habit moved west, through Iraq and Syria to [Egypt](/country/eg/).[@5] There the rulers fought it as a public nuisance. Hashish plants in Cairo's Cafour garden [were burned by 1244](/history/egypt-cafour-cannabis-destruction-1253/). In 1324 the governor [burned confiscated hashish at a city gate](/history/egypt-cairo-cannabis-destruction-1324/), and around 1378 people convicted of eating it [had teeth pulled out](/history/egypt-hashish-suppression-1378/).
 
-In Haydar's own country a shah [banned bang in 1534](/history/iran-tahmasp-bang-prohibition-1534/), along with wine. Modern Iran [made cannabis illegal in 1959](/history/iran-cannabis-ban-1959/). His tomb still stands at Torbat-e Heydarieh, the town that took its name from it.[@1]
+In Haydar's own country a shah [banned bang in 1534](/history/iran-tahmasp-bang-prohibition-1534/), along with wine. Modern Iran [made cannabis illegal in 1959](/history/iran-cannabis-ban-1959/). In Pakistan the [malangs](/culture/traditions/malangs-and-the-shrines-of-pakistan/), wandering holy men of a related kind, still smoke at the shrines of their saints. Haydar's own tomb still stands at Torbat-e Heydarieh, the town that took its name from it.[@1]

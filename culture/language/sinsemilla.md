@@ -38,7 +38,7 @@ The same thing had long been done elsewhere. In Morocco the [kif](/culture/langu
 | Ordinary street marijuana | 1.8% |
 | Sinsemilla | 6% |
 
-The figures are from an American study of that year. Sinsemilla is a way of growing, not a variety, and should not be confused with *skunk*, which is a name for strains bred for high potency.
+The figures are from an American study of that year. Sinsemilla is a way of growing, not a variety, and should not be confused with [skunk](/culture/language/skunk/), which began as the name of one hybrid and became a British word for strong cannabis in general.
 
 American smokers shortened the word to *sinse*, *sense* and *sensi*.
 

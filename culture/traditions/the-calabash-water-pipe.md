@@ -3,7 +3,7 @@ title: The Calabash Water Pipe
 summary: A hollow gourd made into a smoking vessel, documented in nineteenth-century Angola and across much of Africa. Its air-control opening also challenges histories that begin with the modern bong.
 also: [mutopa, nkondo, gourd pipe]
 countries: [ao, cd]
-related: [language/diamba, traditions/bena-riamba, traditions/the-morning-pipe]
+related: [language/bong, language/diamba, traditions/bena-riamba, traditions/the-morning-pipe]
 history: [dr-congo-bena-riamba-1881, us-water-pipe-patent-1980, cape-verde-coconut-water-pipe-1672]
 image:
   src: ../../src/assets/culture/mutopa-calabash-pipe-1890.jpg
@@ -29,7 +29,7 @@ sources:
 
 A calabash water pipe uses a hollow gourd as its water container and smoke chamber. In nineteenth-century Angola, such vessels belonged to a wider African repertoire of smoking technologies made from gourds, horns, bamboo, wood and other available materials. The pipe pictured here was published as a *mutopa* by the Portuguese traveller Henrique Dias de Carvalho in 1890.
 
-Its importance is both social and technical. Shared pipes accompanied conversation, hospitality and political allegiance, while their makers developed ways to control airflow. Geographer Chris S. Duvall uses these designs to challenge accounts that recognise Asian and American water pipes while overlooking African examples.
+Its importance is both social and technical. Shared pipes accompanied conversation, hospitality and political allegiance, while their makers developed ways to control airflow. Geographer Chris S. Duvall uses these designs to challenge accounts that recognise Asian and American water pipes while overlooking African examples. The entry on the [bong](/culture/language/bong/) follows the bamboo pipe and its Thai name.
 
 ## A material that could travel
 

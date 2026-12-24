@@ -50,7 +50,7 @@ Its Germanic relatives include German *Hanf* and Old Norse *hampr*. The word was
 
 ## The plant becomes a material
 
-Hemp stems contain long outer fibres and a woody inner core. The fibres can be spun into thread, woven into cloth or twisted into rope. Traditional processing includes retting, which loosens the fibres, followed by separating them from the stem. The seeds supply food and oil. These uses explain why a reference to hemp does not, by itself, describe smoking or intoxication.
+Hemp stems contain long outer fibres and a woody inner core. The fibres can be spun into thread, woven into cloth or twisted into rope. Traditional processing includes retting, which loosens the fibres, followed by separating them from the stem. In [Kentucky](/culture/traditions/the-hemp-breakers-of-kentucky/) that was the winter work of enslaved men; in [central France](/culture/traditions/the-hemp-beaters-tales/) it was done at night, to the sound of stories. The seeds supply food and oil. These uses explain why a reference to hemp does not, by itself, describe smoking or intoxication.
 
 Nor does every material sold under a name containing hemp come from cannabis. Manila hemp is abacá, a banana relative. Names of commercial fibres can group useful materials together without expressing botanical relationships.
 
