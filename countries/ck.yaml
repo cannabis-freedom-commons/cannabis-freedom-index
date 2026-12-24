@@ -10,7 +10,7 @@ dependency:
     not by New Zealand's.
 recreational: illegal
 medical: limited
-updated: '2026-11-15'
+updated: '2026-12-23'
 summary: >-
   Cannabis is illegal under the Narcotics and Misuse of Drugs Act 2004, with up to 20 years for
   growing it, twice New Zealand's maximum. Since 2 July 2024 patients with a prescription may bring
@@ -87,10 +87,14 @@ segments:
       Since 2 July 2024 the Narcotics and Misuse of Drugs Amendment Act 2023 and the Narcotics
       Amendment Regulations 2024 let anyone with a prescription, resident or visitor, bring in up to
       a month's supply of medicinal cannabis, and eligible pharmacies may import it.[@health24,ib24]
-      There is no local production.[@health24]
+      By June 2025 about 400 Cook Islanders had permission to bring it in, according to the health
+      minister.[@cin25] There is no local production.[@health24] [Voters backed the change in
+      2022.](/history/cook-islands-cannabis-referendum-2022/) [It took effect in
+      2024.](/history/cook-islands-medicinal-cannabis-2024/)
     sources:
       - health24
       - ib24
+      - cin25
 context:
   production:
     status: none
@@ -128,6 +132,9 @@ context:
     sources:
       - cin21
 sources:
+  cin25:
+    title: Cook Islands News — 400 Cook Islanders permitted to bring in medicinal cannabis (25 June 2025)
+    url: https://www.cookislandsnews.com/internal/national/health/parliament/400-cook-islanders-permitted-to-bring-in-medicinal-cannabis/
   health24:
     title: Cook Islands Ministry of Health — Minister's media release on medicinal cannabis (2 July 2024)
     url: https://www.health.gov.ck/wp-content/uploads/2024/07/Minister-MEDIA-RELEASE-MEDICINAL-CANNABIS.pdf

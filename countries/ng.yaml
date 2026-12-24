@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 566
 recreational: illegal
 medical: none
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   Cannabis possession carries long mandatory prison terms. Cultivation carries life under the NDLEA
   Act; the older Indian Hemp Act prescribes at least 21 years after its amendments. An October 2026
@@ -71,6 +71,12 @@ segments:
       - idpc17
       - gaz25
       - aa
+    penalties:
+      - label: Selling, buying, offering for sale or otherwise dealing
+        treatment: criminal
+        term: Dealing
+        life: possible
+        note: Courts have imposed shorter terms, such as 16 years for 407 grams in 2025
   consumption:
     text: >-
       Under the NDLEA Act, possession and use carry fifteen to twenty-five years.[@idpc17]

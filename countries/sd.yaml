@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 729
 recreational: death
 medical: limited
-updated: "2026-10-15"
+updated: "2026-12-23"
 summary: >-
   Personal use and possession for use carry up to five years under the published narcotics statute.
   Unpaid supply carries at least ten years; aggravated trafficking can carry death. Current wartime
@@ -18,34 +18,47 @@ scores:
 segments:
   possession:
     text: >-
-      Article 20(1) of the published 1994 Act text punishes use, acquisition, import, production or
-      possession for personal consumption with up to five years and a court-set fine. Article 20(2)
-      bars prosecution of a dependent user who voluntarily seeks treatment or requests it before
-      trial. Trafficking intent brings the separate, much harsher article 15 regime. The available
-      text includes later references; a complete amendment chronology was not established.
+      Holding cannabis for one's own use carries up to five years in prison and a fine set by the
+      court.[@act1994] A dependent user who asks for treatment, or requests it before trial, is not
+      prosecuted.[@act1994] If the court finds an intention to deal, the penalty is life in prison, or
+      death in aggravated cases.[@act1994] The published text of the [1994
+      act](/history/sudan-narcotics-act-1994/) includes later amendments whose dates were not
+      established.[@actfull]
     sources:
       - act1994
       - actfull
     penalties:
       - label: Personal use, Article 20(1)
         treatment: criminal
+        term: Personal use
         prison: 5 years
         note: Up to five years plus a court-set fine; treatment bar for dependent users who seek help
   cultivation:
     text: >-
-      Article 20(1) expressly includes cultivation to extract drugs for personal consumption in the
-      up-to-five-year offence, with a fine. Cultivation with trafficking intent falls under article
-      15: life imprisonment and a fine, with death in specified aggravated cases. Personal
-      cultivation therefore has a distinct lesser penalty, although it remains imprisonable.
+      Growing cannabis to use oneself carries up to five years in prison and a fine, the same as
+      possession.[@act1994] Growing with the intention to deal carries life in prison and a fine, and
+      death in aggravated cases.[@act1994]
     sources:
       - act1994
+    penalties:
+      - label: Growing for one's own use
+        treatment: criminal
+        term: Personal use
+        prison: 5 years
+        note: Article 20(1); plus a court-set fine
+      - label: Growing with intent to deal
+        treatment: criminal
+        term: Trafficking
+        life: possible
+        death: true
+        note: Article 15; life and a fine, death in specified aggravated cases
   enforcement:
     text: >-
-      A National Supreme Court ruling, finalised on 16 November 2018 and published in its 2019
-      collection, upheld life imprisonment for possession of 657.3 grams of hashish with trafficking
-      intent; it reduced the fine to 10,000 pounds. The court inferred intent from quantity in that
-      case, without stating a universal threshold. This does not establish how small personal-use
-      cases are handled, especially during the current conflict.
+      In a ruling made final on 16 November 2018, the National Supreme Court upheld life in prison for
+      a person holding 657.3 grams of hashish and cut the fine to 10,000 pounds.[@hashishcase] The
+      judges inferred an intention to deal from the quantity but set no general
+      threshold.[@hashishcase] How small personal-use cases are handled, especially during the present
+      war, was not established.
     sources:
       - hashishcase
   sharing:
@@ -70,19 +83,16 @@ segments:
         note: Death or life imprisonment for repeat, minors, schools, or organised-crime cases
   consumption:
     text: >-
-      Use itself is prohibited by article 12(2) and punishable under article 20(1) by up to five
-      years and a fine. Article 20(2) provides a treatment-related bar to prosecution for dependent
-      users who seek help voluntarily or before trial; it is not general decriminalisation of
-      consumption.
+      Using cannabis is a crime with up to five years in prison and a fine.[@act1994] A dependent user
+      who seeks treatment, or asks for it before trial, is not prosecuted, but this does not make use
+      legal.[@act1994]
     sources:
       - act1994
-      - actfull
   access:
     text: >-
-      Articles 12 and 14 allow ministerially licensed medical or scientific activities, including
-      research institutions holding controlled plants or seeds. A cannabis patient programme,
-      dispensing service or recreational supply route was not established by the reviewed material,
-      so the general licensing power is not counted as observed access.
+      There is no legal source for recreational use. A minister may license medical or scientific work,
+      and research institutes may hold controlled plants and seeds.[@actfull] No patient programme or
+      dispensing service was found.
     sources:
       - actfull
 context:
@@ -96,54 +106,58 @@ context:
       - actfull
   death_penalty:
     text: >-
-      The published 1994 Act text distinguishes ordinary and aggravated offences. Article 15 starts
-      trafficking at life imprisonment plus a fine, with death in specified aggravated cases.
-      Article 16 permits death or life for aggravated supply; article 17 prescribes death for
-      specified international organised-crime connections. These are distinct from the personal-use
-      offence in article 20.
+      Drug trafficking starts at life in prison and can carry death in aggravated cases.[@act1994]
+      Aggravated supply can bring death or life, and trafficking tied to international organised crime
+      carries death.[@act1994] None of this applies to possession, growing or use for
+      oneself.[@act1994]
     sources:
       - act1994
+  hemp:
+    status: none
+    text: >-
+      Hemp is treated as the drug. The 1994 act defines hashish as Indian hemp and any plant of the
+      cannabis genus, with its parts, extracts and mixtures, and sets no THC limit.[@actfull] No
+      licensed hemp growing was found.
+    sources:
+      - actfull
   production:
     status: none
     text: >-
       No lawful production was found. The illicit crop is large: Sudanese police rank the El Radoom
       district of South Darfur first in Africa for cannabis, called bango, much of it made into
-      hashish. Campaigns there destroyed 6,500 acres of farms in 2016 and about 500 farms in 2017.
+      hashish.[@dab16] Campaigns there destroyed 6,500 acres of farms in 2016, when the vice-president
+      [asked growers to switch to rice](/history/sudan-radom-rice-appeal-2016/), and about 500 farms in
+      2017.[@dab16,dab17]
     sources:
       - dab16
       - dab17
   medical:
     text: >-
-      Article 12 permits medical and scientific activities under ministerial licence, and article 14
-      allows recognised universities and research institutions to hold controlled drugs, plants and
-      seeds for scientific purposes. These powers do not prove that a cannabis treatment programme
-      or accessible cannabis medicines operate.
+      The law allows medical and scientific work with controlled drugs under a minister's licence, and
+      lets recognised universities and research institutes hold drugs, plants and seeds for
+      science.[@actfull] No cannabis treatment programme or medicine was found.
     sources:
       - actfull
   consequences:
     text: >-
-      Article 22(2) requires deportation of a foreign national for article 15 or 16 offences and
-      permits it for personal-use offences under article 20(1), in addition to the sentence. Article
-      21 provides confiscation and destruction rules for drugs, plants, seeds and property involved
-      in specified supply offences.
+      A foreigner convicted of dealing or supply must be deported after the sentence, and one convicted
+      of personal use may be.[@actfull] Courts also confiscate and destroy drugs, plants and seeds, and
+      take property used in supply offences.[@actfull]
     sources:
       - actfull
   clubs:
     status: none
     text: >-
-      Article 16(1)(c) criminalises preparing or managing a home or other place for drug use or
-      dealing outside authorised cases, within the minimum-ten-year supply provision. The reviewed
-      statute provides no recreational social-club exemption; this does not establish whether
-      informal associations exist.
+      Running a home or any other place for drug use or dealing carries at least ten years in
+      prison.[@act1994] The law has no exception for clubs.[@act1994]
     sources:
       - act1994
   visitors:
     status: none
     text: >-
-      There is no visitor exemption from the reviewed personal-use or supply offences. Article 22(2)
-      makes deportation compulsory for foreign nationals convicted under articles 15 or 16 and
-      discretionary for article 20(1) personal-use offences. No lawful recreational supply route for
-      visitors was established.
+      There is no legal supply for anyone, and visitors face the same penalties as
+      residents.[@actfull] Deportation is compulsory after a conviction for dealing or supply and
+      possible after one for personal use.[@actfull]
     sources:
       - actfull
   planting:
@@ -152,10 +166,9 @@ context:
     clones: illegal
     clones_trade: banned
     text: >-
-      Article 13 prohibits importing or dealing in controlled plants and seeds, including
-      cultivation, ownership, sale, transfer and transport, at any stage of growth. Article 14
-      allows licensed scientific possession by recognised research institutions. That exception is
-      not a general home-growing or seed-import permission.
+      Importing, owning, growing, selling or moving controlled plants and their seeds is banned at any
+      stage of growth.[@actfull] Only recognised research institutes can be licensed to hold
+      them.[@actfull]
     sources:
       - actfull
 sources:

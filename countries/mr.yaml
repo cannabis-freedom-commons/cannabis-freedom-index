@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 478
 recreational: death
 medical: none
-updated: "2026-10-28"
+updated: "2026-12-23"
 summary: >-
   The 1993 law treats possession of any amount as high-risk trafficking: 15–30 years and a large
   fine, with death on a repeat conviction. Simple use can bring up to two years. Executions have
@@ -138,10 +138,13 @@ context:
       Article 5, with 15–30 years and a large fine, while simple use carries up to two years.[@l9337]
       The death penalty applies on a repeat trafficking conviction, but no executions have been
       carried out since 1987.[@ecpm2025]
-      [The 1993 law set the framework.](/history/mauritania-drug-law-1993/)
+      [The 1993 law set the framework.](/history/mauritania-drug-law-1993/) Parliament [passed a
+      replacement in November 2026](/history/mauritania-assembly-drug-law-2026/), but no signature or
+      publication was found, so the older penalties are given here.[@madar2026]
     sources:
       - l9337
       - ecpm2025
+      - madar2026
   death_penalty:
     text: >-
       Death is prescribed for a repeat conviction under Articles 3–5, and Article 13 allows it on a
@@ -244,6 +247,9 @@ context:
       - lecalame2026
       - northafrica2016
 sources:
+  madar2026:
+    title: Madar — L'Assemblée adopte une nouvelle loi antidrogue, 3 November 2026
+    url: https://fr.madar.mr/actualites/mauritanie/mauritania-national-assembly-passes-narcotics-psychotropic-substances-law-organised-crime-treatment-20261103
   l9337:
     title: "Mauritania — Law 93-037 of 20 July 1993 on narcotic drugs and psychotropic substances (UNODC SHERLOC copy)"
     url: https://sherloc.unodc.org/cld/uploads/res/document/mrt/loi-93-37_html/mauritania-loi_stupefiants.pdf

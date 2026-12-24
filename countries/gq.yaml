@@ -3,11 +3,11 @@ region: Africa
 iso_numeric: 226
 recreational: illegal
 medical: none
-updated: "2026-10-15"
+updated: "2026-12-23"
 summary: >-
-  Drug possession remains a serious offence. The 1993 decree expressly covered cultivation,
-  possession, use and gifts; its penalties need reconciliation with the 2022 Penal Code. A report of
-  open use in 2000 does not establish current tolerance.
+  Growing or dealing carries up to three years in prison and a heavy fine under the Penal Code of
+  2022. That code does not list possession or use, which an older decree of 1993 still covers. A
+  report of open use in 2000 does not show how the law is applied today.
 scores:
   possession: 1
   cultivation: 1
@@ -18,26 +18,42 @@ scores:
 segments:
   possession:
     text: >-
-      The 1993 decree’s article 4 expressly included possession and prescribed medium-term
-      imprisonment plus a CFA fine.[@decree1993] Current British travel advice still warns of
-      severe penalties including prison.[@fcdo] The decree’s exact relationship to the Penal Code
-      effective in December 2022 has not been verified, so the former one-to-twenty-year claim is
-      removed and no current numerical custody range is asserted.[@decree1993,un2023] The
-      possession rating remains provisional.[@un2023]
+      The Penal Code in force since December 2022 punishes storing drugs without permission, but its
+      drug offences do not mention simple possession.[@code2022] The 1993 drug decree does: it sets a
+      medium-term prison sentence and a fine for possession.[@decree1993] The new code cancels older
+      rules only where they conflict with it and does not name the decree, so possession is best
+      treated as still punishable.[@code2022,decree1993] No figure for the present sentence was
+      confirmed.
     sources:
+      - code2022
       - decree1993
-      - un2023
-      - fcdo
+    currency: XAF
+    penalties:
+      - label: Storing drugs without permission (Penal Code)
+        treatment: criminal
+        term: Depósito
+        prison_min: 28 months
+        prison: 3 years
+        fine_min: 7525000
+        fine: 50000000
+        note: The 1993 decree also punishes simple possession; its present sentence is unconfirmed
   cultivation:
     text: >-
-      Article 4 of the 1993 decree expressly criminalised unauthorised cultivation alongside
-      manufacture and trafficking.[@decree1993] No recreational home-growing exemption was
-      established.[@decree1993] The later Penal Code and representative sentencing need further
-      review before a current tariff or typical outcome can be stated; the numerical rating
-      remains provisional.[@un2023]
+      Growing without permission carries two years and four months to three years in prison and a fine
+      of about 7.5 to 50 million CFA francs.[@code2022] The Penal Code sets no smaller penalty for a
+      few plants or for personal use.[@code2022] The fine is counted in months: 301 to 500 of them,
+      at 25,000 to 100,000 francs each.[@code2022]
     sources:
-      - decree1993
-      - un2023
+      - code2022
+    currency: XAF
+    penalties:
+      - label: Unauthorised growing, any amount
+        treatment: criminal
+        term: Cultivo
+        prison_min: 28 months
+        prison: 3 years
+        fine_min: 7525000
+        fine: 50000000
   enforcement:
     text: >-
       Current British travel advice describes drug possession as a serious offence punishable by
@@ -50,23 +66,46 @@ segments:
       - iol
   sharing:
     text: >-
-      The 1993 decree expressly included donation and facilitating illegal use within article 4,
-      without a general unpaid-gift exemption.[@decree1993] The reviewed evidence does not
-      establish a current lawful recreational gifting route.[@decree1993] Precise penalties and
-      the numerical rating require reconciliation with the later Penal Code and enforcement
-      evidence.[@un2023]
+      Dealing without permission carries two years and four months to three years in prison and a fine
+      of about 7.5 to 50 million CFA francs.[@code2022] Organising or hosting a gathering where drugs
+      are illegally supplied carries one to three years, or three to ten where minors are given drugs,
+      a public venue is used or the amount is large.[@code2022] The 1993 decree also banned giving
+      drugs away.[@decree1993]
     sources:
+      - code2022
       - decree1993
-      - un2023
+    currency: XAF
+    penalties:
+      - label: Dealing without permission
+        treatment: criminal
+        term: Tráfico
+        prison_min: 28 months
+        prison: 3 years
+        fine_min: 7525000
+        fine: 50000000
+      - label: Organising a gathering where drugs are supplied
+        treatment: criminal
+        term: Suministro
+        prison_min: 1 year
+        prison: 3 years
+        fine_min: 2525000
+        fine: 30000000
+      - label: The same, with minors, a public venue or a large amount
+        treatment: criminal
+        term: Suministro
+        prison_min: 3 years
+        prison: 10 years
+        fine_min: 7525000
+        fine: 50000000
   consumption:
     text: >-
-      Articles 1 and 4 of the 1993 decree expressly prohibited and punished use.[@decree1993] The
-      2000 report of open smoking is retained as historical context, not proof of present-day
-      tolerance.[@iol] Current cannabis-specific prosecutions and the effect of the 2022 Penal
-      Code remain gaps; the numerical rating is provisional.[@un2023]
+      The Penal Code of 2022 has no offence of simply using a drug; it punishes those who organise or
+      host drug use.[@code2022] The 1993 decree did ban and punish use, and no source shows that it
+      was withdrawn.[@decree1993] A news report from 2000 described open smoking, which says little
+      about today.[@iol]
     sources:
+      - code2022
       - decree1993
-      - un2023
       - iol
   access:
     text: >-
@@ -80,32 +119,31 @@ segments:
 context:
   recreational:
     text: >-
-      There is no legal way to get cannabis. The 1993 decree criminalised cultivation,
-      possession, use and gifts; how the 1993 tariffs interact with the Penal Code in force
-      since December 2022 is unverified.[@decree1993,un2023]
+      There is no legal way to get cannabis. Growing and dealing are crimes under the [Penal Code of
+      2022](/history/equatorial-guinea-penal-code-2022/), with up to three years in prison.[@code2022]
+      Possession, use and gifts were banned by the [1993
+      decree](/history/equatorial-guinea-drug-decree-1993/), which the code does not expressly
+      withdraw.[@decree1993,code2022]
     sources:
+      - code2022
       - decree1993
-      - un2023
   production:
-    status: medical
+    status: none
     text: >-
-      The 1993 decree criminalised cultivation and manufacture, while article 2 reserved medical
-      and scientific authorisations to the Health Ministry.[@decree1993] It does not establish
-      that a cannabis production licence was issued or that a lawful hemp industry
-      operates.[@decree1993] The later legislative position remains under
-      review.[@un2023]
+      No licensed grower or producer was found. Growing or making drugs is a crime unless
+      authorised, and the 1993 decree reserves permits for medical and scientific purposes to the
+      Health Ministry.[@code2022,decree1993]
     sources:
+      - code2022
       - decree1993
-      - un2023
   hemp:
     status: none
     text: >-
-      No industrial-hemp exception was verified: the 1993 decree covers cannabis with no low-THC
-      distinction, and no hemp production is documented.[@decree1993] Whether the 2022 Penal Code
-      changes that position remains under review.[@un2023]
+      No rule for industrial hemp was found. The 1993 decree covers cannabis with no low-THC
+      exception, and the Penal Code of 2022 does not mention hemp.[@decree1993,code2022]
     sources:
       - decree1993
-      - un2023
+      - code2022
   medical:
     text: >-
       Articles 2–3 of the 1993 decree expressly contemplated authorised medical and scientific use
@@ -118,14 +156,18 @@ context:
       - decree1993
   consequences:
     text: >-
-      Article 5(2) of the 1993 decree prescribed professional disqualification for a physician or
-      public official abusing their position, including specified health and pharmacy
-      personnel.[@decree1993] That is not a general employment ban for every cannabis
-      user.[@decree1993] Its present application must be checked against the later Penal
-      Code.[@un2023]
+      A prison sentence also takes away the right to vote and to hold public office.[@code2022] Doctors, teachers, social workers, officials and business owners who commit a
+      drug offence through their work are also barred from it.[@code2022] Drugs, vehicles, equipment
+      and profits are confiscated.[@code2022]
     sources:
-      - decree1993
-      - un2023
+      - code2022
+  driving:
+    status: impairment
+    text: >-
+      Driving under the influence of drugs is a crime punished with a fine of about 2.5 to 30 million
+      CFA francs.[@code2022] The Penal Code gives no THC limit.[@code2022]
+    sources:
+      - code2022
   clubs:
     status: none
     text: >-
@@ -138,13 +180,20 @@ context:
   visitors:
     status: none
     text: >-
-      There is no legal recreational supply for anyone.[@decree1993] Possession, use,
-      cultivation and gifts remain criminal offences under the 1993 decree, pending
-      reconciliation with the 2022 Penal Code.[@decree1993,un2023]
+      There is no legal supply for anyone, and the drug offences apply to visitors as to
+      residents.[@code2022,decree1993]
     sources:
+      - code2022
       - decree1993
-      - un2023
 sources:
+  code2022:
+    type: law
+    title: Equatorial Guinea — Penal Code, Law 4/2022 of 17 August (scan, FAOLEX)
+    url: https://faolex.fao.org/docs/pdf/eqg245922.pdf
+    year: 2022
+    locator: >-
+      Articles 30–31, 43–44, 64 and the table on p. 21 (sentence and fine levels), 242(3)–(4), 246–247
+      and 250–251 (drug offences), 253–254 (driving), repeal clause p. 168
   fcdo:
     title: "GOV.UK (FCDO) — Foreign travel advice: Equatorial Guinea, safety and security"
     url: https://www.gov.uk/foreign-travel-advice/equatorial-guinea/safety-and-security
@@ -158,12 +207,6 @@ sources:
     locator: >-
       Full three-page text; articles 1–6, additional provisions, repeal and commencement. This
       historical text is not a verified 2026 consolidation.
-  un2023:
-    title: UN Secretary-General — A/78/298, 9 August 2023
-    url: https://documents.un.org/doc/undoc/gen/n23/237/10/pdf/n2323710.pdf
-    locator: >-
-      Paragraph 31, printed page 9: the new Penal Code entered into force on 10 December 2022. Its
-      detailed interaction with the 1993 drug decree remains to be checked.
   code1966:
     title: Spain, Boletín Oficial del Estado — Decree 480/1966, published 1 March 1966
     url: https://boe.es/boe/dias/1966/03/01/pdfs/A02442-02442.pdf

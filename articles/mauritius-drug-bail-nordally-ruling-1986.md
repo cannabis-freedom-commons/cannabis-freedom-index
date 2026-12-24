@@ -15,6 +15,6 @@ This was a procedural safeguard within the drug-control system, not an
 exemption from cannabis offences or an automatic entitlement to
 release.[@1]
 
-The ruling is documented retrospectively in the Privy Council's 2006
-Khoyratty judgment, which has its own
-article.(/history/mauritius-drug-bail-khoyratty-ruling-2006/)
+The ruling is documented retrospectively in the Privy Council's [2006
+Khoyratty judgment](/history/mauritius-drug-bail-khoyratty-ruling-2006/), which has its own
+article.

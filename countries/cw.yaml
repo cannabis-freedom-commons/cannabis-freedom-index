@@ -10,7 +10,7 @@ dependency:
     prosecution service is shared with Sint Maarten and the Caribbean Netherlands.
 recreational: illegal
 medical: limited
-updated: '2026-10-27'
+updated: '2026-12-23'
 summary: >-
   Cannabis possession, use, growing and supply remain prohibited. Prosecutors’ guidance calls for
   confiscation and dismissal in the 0–25 g band, subject to exceptions, and a fine request in the
@@ -59,13 +59,27 @@ segments:
         note: Term and fine may be imposed together
   cultivation:
     text: >-
-      Growing any plant of the genus Cannabis is prohibited.[@law] Prosecutors assess grow cases
+      Growing any plant of the genus Cannabis is prohibited.[@law] When done on
+      purpose, the maximum is life in prison, a fixed term of up to 24 years or a fine of up to 6.25
+      million guilders.[@law] Prosecutors assess grow cases
       individually, considering plant numbers, location, professionalism and involvement.[@guide]
       The government may create exemptions through a separate decree, subject to prior parliamentary
       approval; the ordinance itself sets no personal plant allowance.[@law]
     sources:
       - law
       - guide
+    penalties:
+      - label: Intentional growing (statutory maximum)
+        treatment: criminal
+        term: Growing cannabis plants
+        life: possible
+        prison: 24 years
+        note: Or a fine of up to 6.25 million guilders, or both; prosecutors weigh each case
+      - label: Growing without intent (statutory maximum)
+        treatment: criminal
+        term: Growing cannabis plants
+        prison: 12 years
+        note: Or a fine of up to 3 million guilders, or both
   enforcement:
     text: >-
       The prosecution guideline calls for confiscation and dismissal in the 0–25 g band, subject to
@@ -82,9 +96,26 @@ segments:
       authorisation, and prohibits possessing or using herbal cannabis and resin outside its
       exceptions.[@law] The prosecution guideline removes its small-quantity dismissal approach
       where there are indications of dealing.[@guide]
+      An intentional offence can bring life in prison, or up to 24 years, a fine of up to Cg 6.25
+      million, or both.[@law]
     sources:
       - law
       - guide
+    currency: XCG
+    penalties:
+      - label: Intentional offence (statutory maximum)
+        treatment: criminal
+        term: Supply
+        life: possible
+        prison: 24 years
+        fine: 6250000
+        note: Same maximum for supplying extracts and for holding herbal cannabis or resin; term and fine may be combined
+      - label: Offence without intent (statutory maximum)
+        treatment: criminal
+        term: Supply
+        prison: 12 years
+        fine: 3000000
+        note: Term and fine may be combined
   consumption:
     text: >-
       The ordinance expressly prohibits using cannabis, resin and extracts outside its
@@ -113,8 +144,8 @@ context:
       to minors, repeat or dealing-indicated cases, or settings like carnival parades.[@guide,law] The
       older law and prosecution guidance state amounts in Netherlands Antillean guilders; the
       Caribbean guilder replaced that currency one for one in 2025.[@currency2025] The lineage runs
-      back to the Netherlands Antilles' ordinance of 30 July
-      1929.(/history/curacao-first-drug-ordinance-1929/)
+      back to the Netherlands Antilles' [ordinance of 30 July
+      1929](/history/curacao-first-drug-ordinance-1929/).
     sources:
       - guide
       - law
@@ -136,11 +167,11 @@ context:
       Authorised pharmacists and dispensing doctors have medical-purpose exemptions for handling
       extracts and tinctures, subject to medicines rules. People who establish their need for
       lawfully obtained personal treatment supplies also have an exemption; the ordinance controls
-      herbal cannabis and resin separately from those extracts and tinctures.[@law] The 2019
-      industry proposal concerned a bureau working with growers and
-      sellers;(/history/curacao-medical-cannabis-bill-2019/) it remained a bill awaiting approval
+      herbal cannabis and resin separately from those extracts and tinctures.[@law] [The 2019
+      industry proposal](/history/curacao-medical-cannabis-bill-2019/) concerned a bureau working with growers and
+      sellers; it remained a bill [awaiting approval](/history/curacao-medical-cannabis-opposition-2023/)
       in the April 2023
-      reporting.[@bill19,opposition](/history/curacao-medical-cannabis-opposition-2023/)
+      reporting.[@bill19,opposition]
     sources:
       - law
       - bill19
@@ -148,9 +179,9 @@ context:
   consequences:
     text: >-
       The 2024 replacement law retained the cannabis prohibitions and medical exceptions, added a
-      sales-advertising restriction and provided a route for future exemptions requiring
+      sales-advertising restriction and provided a route for future exemptions [requiring
       parliamentary
-      approval.[@law](/history/curacao-opium-exemptions-advice-2024/) The earlier
+      approval](/history/curacao-opium-exemptions-advice-2024/).[@law] The earlier
       medical-production bill had stalled after two
       parliamentary discussions, prompting opposition calls for answers in April 2023.[@opposition]
     sources:

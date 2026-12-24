@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 288
 recreational: illegal
 medical: none
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   The 2020 Narcotics Control Commission Act fines possession for personal use. Buying a narcotic
   drug or plant for personal use is a separate offence, and the Second Schedule allows a fine of
@@ -45,20 +45,25 @@ segments:
         note: Fine of 2,000–10,000 penalty units or four to ten years; court may order treatment
   cultivation:
     text: >-
-      Illegal. Growers of 'wee' are still arrested and remanded. The Act allows licences only for
+      Growing without a licence carries five to ten years in prison or a fine of 2,000 to 10,000 penalty
+      units (roughly GH¢24,000–120,000).[@acttext] Someone who does not pay the fine serves two to five
+      years.[@acttext] The Act allows licences only for
       cannabis with no more than 0.3% THC for industrial and medicinal purposes; that provision was
       struck down by the [Supreme Court in 2022](/history/ghana-supreme-court-section-43-2022/) on procedural grounds and re-enacted by Parliament in
       2023.[@act, graphic] On 31 July 2026 the commission issued the first two of those licences, to
       MG Adom Limited and Juliopta Limited.[@ncc2631]
     sources:
       - act
+      - acttext
       - graphic
       - ncc2631
     penalties:
       - label: Unlicensed cultivation
         treatment: criminal
-        term: Cultivation
-        note: Offence; growers of 'wee' are arrested and remanded; tariff not stated in the retained sources
+        term: Cultivation of plants for narcotic purposes
+        prison_min: 5 years
+        prison: 10 years
+        note: Or a fine of 2,000–10,000 penalty units (roughly GH¢24,000–120,000); two to five years if the fine is not paid
       - label: Licensed low-THC cultivation
         treatment: legal
         term: Licensed cultivation
@@ -73,9 +78,26 @@ segments:
       - acttext
       - idpc
   sharing:
-    text: Supply is trafficking, with long prison sentences.[@act]
+    text: >-
+      The law counts supplying and distributing as trafficking, whether or not money changes
+      hands.[@acttext] Holding cannabis for trafficking brings ten to twenty-five years in prison plus a
+      fine.[@acttext] Producing or distributing it carries the same prison range or a fine of 10,000 to
+      25,000 penalty units (roughly GH¢120,000–300,000).[@acttext]
     sources:
-      - act
+      - acttext
+    penalties:
+      - label: Holding for trafficking
+        treatment: criminal
+        term: Possession for trafficking
+        prison_min: 10 years
+        prison: 25 years
+        note: Plus a fine of 10,000–25,000 penalty units; three more years if it is not paid
+      - label: Producing or distributing
+        treatment: criminal
+        term: Prohibited business relating to narcotic plants
+        prison_min: 10 years
+        prison: 25 years
+        note: Or a fine of 10,000–25,000 penalty units; three years if it is not paid
   consumption:
     text: >-
       Drug use is treated as a public-health matter, with treatment as an alternative to punishment,

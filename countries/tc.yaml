@@ -9,10 +9,10 @@ dependency:
     laws; cannabis is controlled by the territory's Control of Drugs Ordinance, not by UK law.
 recreational: illegal
 medical: none
-updated: '2026-11-15'
+updated: '2026-12-23'
 summary: >-
-  Cannabis is a Class B drug under the Control of Drugs Ordinance, with up to seven years for
-  possession on indictment and fifteen for possession with intent to supply. There is no medical
+  Possessing cannabis can bring up to seven years in prison, growing it ten and supplying it
+  fifteen. There is no medical
   route; seizures from migrant boats and at the Providenciales transit shed are frequent.
 scores:
   possession: 1
@@ -24,13 +24,12 @@ scores:
 segments:
   possession:
     text: >-
-      Cannabis and cannabis resin are Class B drugs under the Control of Drugs Ordinance, revised
-      laws chapter 03.14.[@laws,wiki] Possession carries up to three years in prison or a $40,000
-      fine, or both, on summary conviction, and up to seven years or an unlimited fine before the
-      Supreme Court.[@wiki]
+      Cannabis and cannabis resin are Class B drugs.[@laws] Possession carries up to three years in
+      prison or a $40,000 fine, or both, before a magistrate, and up to seven years or an unlimited
+      fine before the Supreme Court.[@laws] [The islands have had their own drug law since
+      1976.](/history/turks-and-caicos-control-of-drugs-ordinance-1976/)
     sources:
       - laws
-      - wiki
     currency: USD
     penalties:
       - label: Possession, summary conviction
@@ -45,11 +44,23 @@ segments:
         note: Unlimited fine
   cultivation:
     text: >-
-      Growing cannabis is a production offence under the same ordinance, with no licensing route
-      for medical or industrial cultivation.[@laws,wiki]
+      Growing cannabis carries up to five years in prison or a $75,000 fine, or both, before a
+      magistrate, and up to ten years or an unlimited fine before the Supreme Court.[@laws] The
+      law sets no lower penalty for a few plants at home.[@laws]
     sources:
       - laws
-      - wiki
+    currency: USD
+    penalties:
+      - label: Growing cannabis, summary conviction
+        treatment: criminal
+        term: Unlicensed cultivation
+        prison: 5 years
+        fine: 75000
+      - label: Growing cannabis, on indictment
+        treatment: criminal
+        term: Unlicensed cultivation
+        prison: 10 years
+        note: Unlimited fine
   enforcement:
     text: >-
       Police and the Border Force make regular cannabis seizures, many from Haitian migrant boats
@@ -61,10 +72,13 @@ segments:
       - mm25
   sharing:
     text: >-
-      Possession with intent to supply carries up to four years or a $50,000 fine on summary
-      conviction and up to fifteen years or an unlimited fine before the Supreme Court.[@wiki]
+      Possession with intent to supply carries up to four years or a $50,000 fine before a
+      magistrate and up to fifteen years or an unlimited fine before the Supreme Court.[@laws]
+      [Since October 2024 courts must treat supply near schools, through a courier under 18 or for
+      organised crime as more serious.](/history/turks-and-caicos-supply-aggravation-2024/)[@amend24]
     sources:
-      - wiki
+      - laws
+      - amend24
     currency: USD
     penalties:
       - label: Possession with intent to supply, summary conviction
@@ -79,16 +93,17 @@ segments:
         note: Unlimited fine
   consumption:
     text: >-
-      There is no lawful use: any possession of cannabis is an offence under the Control of Drugs
-      Ordinance, and no decriminalisation or medical exemption has been adopted.[@wiki,fcdo]
+      There is no lawful way to use cannabis, because any possession is an offence.[@laws] The law
+      has no separate offence for smoking it, but whoever runs a place and knowingly lets people
+      smoke cannabis there commits a crime.[@laws]
     sources:
-      - wiki
-      - fcdo
+      - laws
   access:
     text: >-
-      No medical cannabis route exists; cannabis remains a Class B controlled drug.[@wiki]
+      There is no legal way to obtain cannabis, medical or otherwise, and no regulations have been
+      made under the ordinance to create one.[@laws]
     sources:
-      - wiki
+      - laws
 context:
   production:
     status: none
@@ -100,23 +115,27 @@ context:
       - mm25
   medical:
     text: >-
-      There is no medical cannabis programme or exemption in the Control of Drugs Ordinance.[@wiki]
+      There is no medical cannabis programme. Cannabis is a controlled drug, and no regulations have
+      been made that let patients have it.[@laws]
     sources:
-      - wiki
+      - laws
   consequences:
     text: >-
-      Possession can bring up to seven years in prison before the Supreme Court; the UK government
-      warns visitors that drug offences carry heavy fines and prison.[@wiki,fcdo]
+      Courts may confiscate anything used in a drug offence, after hearing any owner who objects.[@amend24]
+      People who do not belong to the islands must normally put up at least $50,000 to be released on
+      bail, except when they are charged with possessing no more than four ounces (113 g) of
+      cannabis.[@laws]
     sources:
-      - wiki
-      - fcdo
+      - laws
+      - amend24
   visitors:
     status: none
     text: >-
-      There is no legal supply for anyone; the UK travel advice warns that possession of drugs
-      leads to heavy fines or imprisonment.[@fcdo]
+      There is no legal supply for anyone, and visitors face the same penalties as residents.[@laws]
+      A visitor charged with more than four ounces (113 g) of cannabis must also put up at least
+      $50,000 to get bail.[@laws]
     sources:
-      - fcdo
+      - laws
   arrests:
     text: >-
       In August 2024 a string of Haitian migrant landings led to marijuana seizures worth about $2
@@ -128,15 +147,14 @@ context:
       - mm25
 sources:
   laws:
-    title: Turks and Caicos Islands Attorney General's Chambers — 2021 Revised Laws, 03.14 Control of Drugs Ordinance
-    url: https://gov.tc/agc/2021-revised-laws
-  wiki:
-    title: Wikipedia — Cannabis in the Turks and Caicos Islands
-    url: https://en.wikipedia.org/wiki/Cannabis_in_the_Turks_and_Caicos_Islands
-    locator: Class B under Part II of the Control of Drugs Ordinance 1976; Schedule 4 penalties for possession and possession with intent to supply.
-  fcdo:
-    title: UK Foreign, Commonwealth & Development Office — Turks and Caicos Islands travel advice, local laws and customs
-    url: https://www.gov.uk/foreign-travel-advice/turks-and-caicos-islands/local-laws-and-customs
+    type: law
+    title: Turks and Caicos Islands — Control of Drugs Ordinance, chapter 3.14, revised to 31 March 2018
+    url: https://gov.tc/agc/component/edocman/03-14-control-of-drugs-ordinance-2/viewdocument/1831?Itemid=
+    locator: Sections 5, 6, 9, 10 and 31; schedules 2 and 4
+  amend24:
+    type: law
+    title: Turks and Caicos Islands — Control of Drugs (Amendment) Ordinance 2024 (Ordinance 19 of 2024)
+    url: https://www.gov.tc/agc/component/edocman/19-of-2024-control-of-drugs-amendment-ordinance-2024/viewdocument/2369?Itemid=
   aol24:
     title: Miami Herald via AOL — String of Haitian migrant landings in Turks & Caicos lead to $2 million marijuana busts (August 2024)
     url: https://www.aol.com/string-haitian-migrant-landings-turks-150304876.html

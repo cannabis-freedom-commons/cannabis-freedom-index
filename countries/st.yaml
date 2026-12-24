@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 678
 recreational: illegal
 medical: none
-updated: '2026-10-24'
+updated: '2026-12-23'
 summary: >-
   Cannabis use, possession and personal growing are crimes. The Penal Code allows a fine instead
   of prison for a small personal quantity, and courts may excuse an occasional consumer. Giving
@@ -75,6 +75,17 @@ segments:
       obtain drugs for personal use.[@code2021]
     sources:
       - code2021
+    penalties:
+      - label: Trafficking, including giving
+        treatment: criminal
+        term: Trafficking
+        prison_min: 2 years
+        prison: 12 years
+      - label: Substantially less serious case
+        treatment: criminal
+        term: Lesser trafficking
+        prison_min: 1 year
+        prison: 5 years
   consumption:
     text: >-
       Using cannabis is itself a crime, carrying up to three months in prison or a fine of up to
@@ -113,9 +124,12 @@ context:
       No licensed cannabis production exists: unauthorised cultivation, production, manufacture,
       extraction or preparation falls under trafficking, normally carrying two to twelve years.
       Diverting drugs into illicit trade in breach of lawful-handling rules carries four to
-      fifteen years.[@code2021]
+      fifteen years.[@code2021] [A government plan to grow medical cannabis was dropped in
+      2021](/history/sao-tome-medical-cannabis-farm-plan-2021/), because no law allowed the
+      crop.[@stp2021]
     sources:
       - code2021
+      - stp2021
   medical:
     text: >-
       Cannabis flower, resin and oil are listed controlled drugs in Table I-C.[@code2021] The
@@ -167,6 +181,9 @@ context:
     sources:
       - code2021
 sources:
+  stp2021:
+    title: STP-Press — Governo não aprovou nenhum projecto para cultivo de cannabis (5 July 2021)
+    url: https://www.stp-press.st/2021/07/05/governo-nao-aprovou-nenhum-projecto-para-cultivo-de-cannabis-e-nem-podia-por-nao-existir-legislacao-para-o-efeito/
   code2021:
     type: law
     title: São Tomé and Príncipe — Penal Code republished with the 2021 amendment

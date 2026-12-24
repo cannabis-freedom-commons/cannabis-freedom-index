@@ -36,3 +36,10 @@ test("every link to /history/<id>/ leads to an entry", () => {
     .map((m) => m[1]).filter((id) => !PAGES.has(id) && !ids.has(id)).map((id) => `${f}: /history/${id}/`));
   assert.deepEqual([...new Set(missing)], [], `Links to history entries that do not exist. ${FIX}`);
 });
+
+test("every link has words to click on", () => {
+  // "text.(/history/x/)" and "text.[@source](/history/x/)" are not links: the page shows the address as plain text.
+  const files = ["changes.yaml", ...walk("countries", ".yaml"), ...walk("articles", ".md"), ...walk("culture", ".md")];
+  const raw = files.flatMap((f) => [...fs.readFileSync(f, "utf8").matchAll(/(?:\[@[^\]]+\]|[^\]])\(((?:\/(?:history|culture|country)\/|https:\/\/tracker\.)[^)\s]*)\)/g)].map((m) => `${f}: ${m[1]}`));
+  assert.deepEqual(raw, [], "Write these as [words](/history/<id>/), before the citation.");
+});

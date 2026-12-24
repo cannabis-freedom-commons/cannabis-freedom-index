@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 174
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   The 2021 Penal Code punishes holding, buying or using narcotics with 10 to 15 years in prison and
   production with 10 to 20 years. Cannabis was briefly legal here from 1975 to 1978.
@@ -71,6 +71,23 @@ segments:
       years).[@pc2020]
     sources:
       - pc2020
+    currency: KMF
+    penalties:
+      - label: Giving or offering for personal use
+        treatment: criminal
+        term: Giving or offering
+        prison_min: 5 years
+        prison: 10 years
+        fine_min: 3000000
+        fine: 5000000
+        note: At least 7 years when offered to minors or at schools
+      - label: Offering or transferring otherwise
+        treatment: criminal
+        term: Offering or transferring
+        prison_min: 10 years
+        prison: 15 years
+        fine_min: 10000000
+        fine: 20000000
   consumption:
     text: >-
       Article 208 punishes the unlawful "emploi" (use) of narcotics with 10 to 15
@@ -165,9 +182,9 @@ context:
       equivalents, and countries count seizures differently, so the figures are not
       comparable across borders.[@unodc_szr] At the June 2025 World Drug Day ceremony the
       interior minister said police, gendarmerie, coast guard and customs had seized 585 kg of
-      cannabis since 2023, alongside heroin and other substances, with 27 overdose deaths
+      cannabis since 2023, alongside heroin and other substances, with [27 overdose deaths](/history/comoros-drug-seizures-reported-2025/)
       recorded in the same
-      period.[@who2025](/history/comoros-drug-seizures-reported-2025/)
+      period.[@who2025]
     sources:
       - unodc_szr
       - who2025

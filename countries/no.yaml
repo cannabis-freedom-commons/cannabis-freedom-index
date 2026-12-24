@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 578
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Possession is fined. After 2022 Supreme Court rulings, people with dependency are generally not
   punished for small amounts.
@@ -68,7 +68,8 @@ segments:
       - tni
   sharing:
     text: >-
-      Supply is a crime.[@strl] When the Supreme Court ended punishment for dependent users in 2022,
+      Passing on cannabis, paid or not, brings a fine or up to two years in prison, and up to ten years in
+      aggravated cases.[@strl] When the Supreme Court ended punishment for dependent users in 2022,
       the Director of Public Prosecutions stressed that the judgments do not touch drugs meant
       for resale.[@ra22,hr22]
       [The 2022 judgments do not touch drugs meant for resale.](/history/norway-supreme-court-2022/)
@@ -76,6 +77,17 @@ segments:
       - ra22
       - hr22
       - strl
+    penalties:
+      - label: Passing on a narcotic (Penal Code section 231)
+        treatment: criminal
+        term: Narcotics offence (section 231)
+        prison: 2 years
+        note: Fine or up to two years
+      - label: Aggravated offence (Penal Code section 232)
+        treatment: criminal
+        term: Aggravated narcotics offence (section 232)
+        prison: 10 years
+        note: Three to fifteen years for a very large quantity, and up to 21 in extreme cases
   consumption:
     text: Use is itself an offence, fined in the same way as possession.[@sn]
     sources:

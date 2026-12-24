@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 780
 recreational: legal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: Adults may ordinarily hold up to 30 g and grow four plants, but possession around children at specified premises or on school buses can bring five years in prison. There is no legal market.
 # the search-result description, where the generated one runs long (src/lib/seo.js)
 seo_description: >-
@@ -101,10 +101,33 @@ segments:
     text: >-
       The 2019 amendment removed penalties for possession and growing, not for supply.[@tni] Giving
       cannabis to another person stays under the supply offences, and selling remains a
-      crime.[@wiki,tni]
+      crime.[@wiki,tni] Trafficking can bring up to life in prison and a fine of TT$3 million; the 2019
+      law dropped the old 25-year minimum.[@dda,act24]
     sources:
       - wiki
       - tni
+      - dda
+      - act24
+    currency: TTD
+    penalties:
+      - label: Trafficking, tried on indictment
+        treatment: criminal
+        term: Trafficking
+        life: possible
+        fine: 3000000
+        note: Prison and a fine; ten times the street value applies if that is higher
+      - label: Trafficking, tried summarily with the accused’s consent
+        treatment: criminal
+        term: Trafficking
+        prison: 10 years
+        fine: 750000
+        note: Prison and a fine; three times the street value applies if that is higher
+      - label: Possession above the legal amounts at a school or within 500 metres of one
+        treatment: criminal
+        term: Presumed trafficking
+        life: possible
+        fine: 3000000
+        note: The accused must prove the cannabis was not for trafficking; up to 30 g of cannabis or 5 g of resin is excluded
   consumption:
     text: >-
       Private use is generally lawful.[@legalaid] Public smoking or use falls under section 5A: a
@@ -262,6 +285,11 @@ context:
     sources:
       - wiki
 sources:
+  dda:
+    type: law
+    title: Dangerous Drugs Act, Chapter 11:25 — text before the 2019 amendment (Ministry of Legal Affairs)
+    url: https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/11.25.pdf
+    locator: Section 5(4), (5), (7), (7A) and (7B), read together with Act 24 of 2019, section 6(f)–(i)
   age26:
     title: "Trinidad and Tobago — Act No. 25 of 2026"
     url: "https://www.ttparliament.org/wp-content/uploads/2026/09/a2026-25g.pdf"

@@ -9,10 +9,11 @@ words:
     meaning: The word the French-language press uses for the drug — the Coast Guard seized $3.8 million worth of marijuana
     sources:
       - nouvelliste
-updated: 2026-10-13
+updated: '2026-12-23'
 summary: >-
   Holding or growing a small amount for personal use carries up to six months and a fine under the
-  2001 drug law; trafficking carries up to thirty years.
+  2001 drug law; trafficking carries up to thirty years. A new penal code due on 1 January
+  2027 drops the lighter rule for personal amounts in its 2020 text.
 scores:
   possession: 1
   cultivation: 1
@@ -30,8 +31,14 @@ segments:
       penalty.[@loi2001] Offering or giving drugs to someone for personal consumption carries 5 years (Article
       50); offering, selling or holding for supply carries up to 30 years (Article 49).[@loi2001]
       [The 2001 drug law set these terms.](/history/haiti-drug-law-2001/)
+      [A new penal code due on 1 January 2027](/history/haiti-penal-code-drug-terms-2020/)
+      would punish holding, buying or using any amount with five to seven years, as published in
+      2020.[@code2020,juno7] It was revised in 2025, and whether these terms changed is not
+      known.[@juno7]
     sources:
       - loi2001
+      - code2020
+      - juno7
     currency: HTG
     penalties:
       - label: Small quantity for personal consumption (Article 63)
@@ -83,18 +90,36 @@ segments:
       - loi2001
   sharing:
     text: >-
-      Giving or offering drugs to a person for their own use carries 5 years and a fine of 100,000
-      to 500,000 gourdes (Article 50); supplying in other ways carries up to 30 years (Article 49).[@loi2001]
+      Giving or offering drugs to a person for their own use carries 5 years, a fine of 100,000
+      to 500,000 gourdes, or both (Article 50); supplying in other ways carries up to 30 years (Article 49).[@loi2001]
       [The 2001 drug law set these terms.](/history/haiti-drug-law-2001/)
     sources:
       - loi2001
+    currency: HTG
+    penalties:
+      - label: Giving or offering for personal use
+        treatment: criminal
+        term: Giving or offering
+        prison: 5 years
+        fine_min: 100000
+        fine: 500000
+        note: Prison, a fine or both
+      - label: Selling, distributing or supplying
+        treatment: criminal
+        term: Trafficking
+        prison: 30 years
+        fine_min: 5000000
+        fine: 10000000
   consumption:
     text: >-
       Article 63 punishes growing, buying or holding for personal consumption; no separate offence
-      for use itself was found.[@loi2001]
+      for use itself was found.[@loi2001] [A new penal code due on 1 January 2027](/history/haiti-penal-code-drug-terms-2020/)
+      names use as an offence in its 2020 text, with five to seven years.[@code2020,juno7]
       [The 2001 drug law set these terms.](/history/haiti-drug-law-2001/)
     sources:
       - loi2001
+      - code2020
+      - juno7
   access:
     text: >-
       None for personal use. Licences are for medical or scientific purposes only.[@loi2001]
@@ -156,9 +181,9 @@ context:
       - loi2001
   culture:
     text: >-
-      The World Drug Report 2011 estimated that 1.4 percent of Haiti's population used cannabis
+      The World Drug Report 2011 [estimated that 1.4 percent](/history/haiti-prevalence-2011/) of Haiti's population used cannabis
       at least once a
-      year.[@wikiht](/history/haiti-prevalence-2011/)
+      year.[@wikiht]
     sources:
       - wikiht
   visitors:
@@ -199,6 +224,14 @@ context:
     sources:
       - loi2001
 sources:
+  code2020:
+    type: law
+    title: Haïti — Décret du 11 mars 2020 portant réforme du Code pénal, Le Moniteur, Spécial n° 10, 24 juin 2020 (FAOLEX)
+    url: https://faolex.fao.org/docs/pdf/hai210028.pdf
+    locator: Articles 872–889
+  juno7:
+    title: Juno7 — L'APM réclame un nouveau report de l'entrée en vigueur des Codes pénal et de procédure pénale (15 December 2026)
+    url: https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/
   loi2001:
     title: Haïti — Loi relative au contrôle et à la répression du trafic illicite de la drogue (promulguée le 24 septembre 2001), UNODC SHERLOC
     url: https://sherloc.unodc.org/cld/uploads/res/document/hti/loi-2001_html/LOI_RELATIVE_AU_CONTROLE_ET_A_LA_REPRESSION_DU_TRAFIC_ILLICITE_DE_LA_DROGUE.pdf

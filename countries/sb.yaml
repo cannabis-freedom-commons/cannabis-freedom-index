@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 90
 recreational: illegal
 medical: limited
-updated: 2026-10-28
+updated: '2026-12-23'
 summary: >-
   Cannabis possession, growing and gifting are offences. The published reprint gives up to six
   months on summary conviction or ten years on conviction with assessors, plus fines expressed in
@@ -73,8 +73,20 @@ segments:
       Section 8(b) expressly criminalises giving Indian hemp to another person as well as selling
       and possessing it. There is no exemption for an unpaid gift in that provision. The general
       penalties in section 39 depend on the mode of trial.[@act]
+      A magistrate can impose up to six months in prison, a fuller trial up to ten years.[@act]
     sources:
       - act
+    penalties:
+      - label: Summary conviction (section 39)
+        treatment: criminal
+        term: Supply
+        prison: 6 months
+        note: Or a fine of up to 5,000 penalty units, or both; units are not dollars
+      - label: Conviction with assessors (section 39)
+        treatment: criminal
+        term: Supply
+        prison: 10 years
+        note: Or a fine of up to 100,000 penalty units, or both; units are not dollars
   consumption:
     text: >-
       Officially published sections 7–8 expressly cover cultivation, possession, giving and sale of

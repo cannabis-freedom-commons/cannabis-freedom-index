@@ -2266,10 +2266,14 @@
   description: >-
     The death penalty disappeared from Equatorial Guinea's Penal Code when a new code took
     effect on 10 December 2022.[@1,2] The constitution still provides for capital punishment, so
-    the UN warns that it could be applied.[@1]
+    the UN warns that it could be applied.[@1] For drugs, the code set two years and four months to
+    three years in prison and a heavy fine for growing, making, storing or dealing without
+    permission.[@3] Simple possession and use are not among its drug offences, but the [1993
+    decree](/history/equatorial-guinea-drug-decree-1993/) that banned them was not named as
+    withdrawn.[@3]
   unscored: >-
-    The change covers general criminal law; no source read shows a different cannabis penalty
-    under the new code.
+    Growing and dealing remain crimes punished with prison, and it is unsettled how far the 1993
+    decree still governs possession and use, so no segment score moves.
   checked: true
   sources:
     - title: United Nations — Report of the Secretary-General on the Subregional Centre for Human Rights and Democracy in Central Africa, A/78/298 (2023)
@@ -2277,6 +2281,9 @@
       locator: "Para 31: Law 4/2022 of 17 August 2022, in force 10 December 2022"
     - title: International Commission against the Death Penalty — Equatorial Guinea excludes the death penalty for ordinary crimes from its new Penal Code, 22 September 2022
       url: https://icomdp.org/equatorial-guinea-excludes-the-death-penalty-for-ordinary-crimes-from-its-new-penal-code/
+    - title: Equatorial Guinea — Penal Code, Law 4/2022 of 17 August (scan, FAOLEX)
+      url: https://faolex.fao.org/docs/pdf/eqg245922.pdf
+      locator: Articles 242(3)–(4), 246–247; sentence table p. 21; repeal clause p. 168
 
 - id: guyana-industrial-hemp-2022
   date: "2022-08-11"
@@ -6394,15 +6401,11 @@
   country: py
   title: Paraguay promulgates special drug-investigation and judicial-cooperation rules
   description: >-
-    Law 1881 added a framework for international judicial assistance and
-    undercover operations to the drug-control law. Added Articles 82–83
-    allowed investigators to use temporary assumed identities in operations
-    authorised for a limited period by a judge, with prosecutorial involvement.
-    Judicial cooperation included evidence gathering, seizures and asset
-    freezing. These were investigative tools within existing prohibition,
-    covering drugs generally, rather than a new cannabis possession ban
-    or a change to the personal-use quantity exemption. The date is
-    promulgation, confirmed by the signed original on 24 June 2002.
+    Law 1881 let drug investigators work under false identities for a limited time, with a judge's
+    permission.[@1] It also set rules for helping other countries with evidence, seizures and frozen
+    assets.[@1] Taking drugs into or out of the country now carried five to ten years in prison,
+    where the 1988 law had said ten to twenty-five.[@2,3] The [exemption for ten grams for personal
+    use](/history/paraguay-ten-grams-1988/) was not among the articles it changed.[@2]
   checked: true
   related:
     - paraguay-ten-grams-1988
@@ -6410,6 +6413,14 @@
     - title: Paraguay Legislative Digest — signed original Law 1881
       url: https://digestolegislativo.gov.py/ups/leyes/9278%20.pdf
       locator: Article 2, added Articles 72–73 and 82–83; final signed page gives 24 June 2002 promulgation
+    - type: law
+      title: Paraguay — Ley 1881 of 24 June 2002 (Justia)
+      url: https://paraguay.justia.com/nacionales/leyes/ley-1881-jun-24-2002/gdoc
+      locator: Article 1, new text of Article 21
+    - type: law
+      title: Paraguay — Ley 1340 of 1988 on drug trafficking (text submitted to the WTO)
+      url: https://www.importlicensing.wto.org/sites/default/files/members/115/Ley%20No.1340_88%20-%20Modifica%20Ley%20No.35772%20tr%C3%A1fico%20il%C3%ADcito%20de%20estupefacientes%20y%20drogas%20peligrosas_27.10.1988.pdf
+      locator: Article 21
 
 - id: bolivia-drug-procedure-constitutional-ruling-2000
   date: "2000-03-03"
@@ -18785,16 +18796,16 @@
   checked: true
   sources:
     - type: law
-      title: Bolivia Directorate General of Civil Service — Law 913 of 16 March 2017
-      url: https://www.dgsc.gob.bo/normativa/leyes/Ley913.pdf
+      title: Bolivia (LexiVox) — Law 913 of 16 March 2017
+      url: https://www.lexivox.org/norms/BO-L-N913.html
       locator: Articles 1–8, 11–20, 26, 29–33; first repeal clause, List I and promulgation formula
     - type: law
-      title: Bolivia Directorate General of Civil Service — Law 1008 of 19 July 1988
-      url: https://www.dgsc.gob.bo/normativa/leyes/1008.html
+      title: Bolivia (LexiVox) — Law 1008 of 19 July 1988
+      url: https://www.lexivox.org/norms/BO-L-1008.html
       locator: Articles 33(m), 34, 37, 46, 48–51; original List I and promulgation formula
     - type: law
-      title: Bolivia Directorate General of Civil Service — Supreme Decree 3434 of 13 December 2017
-      url: https://www.dgsc.gob.bo/normativa/decretos/DS-3434.PDF
+      title: Bolivia (LexiVox) — Supreme Decree 3434 of 13 December 2017
+      url: https://www.lexivox.org/norms/BO-DS-N3434.html
       locator: "Title and opening provisions: implementation of Law 913; promulgation date"
   tags:
     - police-powers
@@ -26092,8 +26103,8 @@
   checked: true
   sources:
     - type: law
-      title: Bolivia Directorate General of Civil Service — Law 1008 of 19 July 1988
-      url: https://www.dgsc.gob.bo/normativa/leyes/1008.html
+      title: Bolivia (LexiVox) — Law 1008 of 19 July 1988
+      url: https://www.lexivox.org/norms/BO-L-1008.html
       locator: Articles 33(m), 34, 37, 46, 48–51; original List I and promulgation formula
     - type: law
       title: Bolivia — Law 171 of 10 January 1962, reproduced by Justia
@@ -26101,9 +26112,9 @@
       locator: Articles 1–12, 14–15 and 20; promulgation formula, 10 January 1962
     - type: law
       title: >-
-        Bolivia Directorate General of Civil Service — Supreme Decree 22099, implementing
+        Bolivia (LexiVox) — Supreme Decree 22099, implementing
         regulations
-      url: https://www.dgsc.gob.bo/normativa/decretos/DS22099-88.html
+      url: https://www.lexivox.org/norms/BO-RE-DS22099.html
       locator: Regulation article 26; decree header and closing formula, 28 December 1988
   tags:
     - thresholds
@@ -65193,13 +65204,13 @@
   sources:
     - type: law
       title: >-
-        Bolivia Directorate General of Civil Service — Supreme Decree 22099, implementing
+        Bolivia (LexiVox) — Supreme Decree 22099, implementing
         regulations
-      url: https://www.dgsc.gob.bo/normativa/decretos/DS22099-88.html
+      url: https://www.lexivox.org/norms/BO-RE-DS22099.html
       locator: Regulation article 26; decree header and closing formula, 28 December 1988
     - type: law
-      title: Bolivia Directorate General of Civil Service — Law 1008 of 19 July 1988
-      url: https://www.dgsc.gob.bo/normativa/leyes/1008.html
+      title: Bolivia (LexiVox) — Law 1008 of 19 July 1988
+      url: https://www.lexivox.org/norms/BO-L-1008.html
       locator: Articles 33(m), 34, 37, 46, 48–51; original List I and promulgation formula
 
 - id: bolivia-child-compassionate-import-2021
@@ -65236,8 +65247,8 @@
         Report published 23 November 2021 at 13:38; September 2020 application, changing
         requirements and compassionate-import resolution
     - type: law
-      title: Bolivia Directorate General of Civil Service — Law 913 of 16 March 2017
-      url: https://www.dgsc.gob.bo/normativa/leyes/Ley913.pdf
+      title: Bolivia (LexiVox) — Law 913 of 16 March 2017
+      url: https://www.lexivox.org/norms/BO-L-N913.html
       locator: Articles 1–8, 11–20, 26, 29–33; first repeal clause, List I and promulgation formula
 
 - id: bolivia-medical-access-bill-2026
@@ -80266,8 +80277,7 @@
     crimes for organising or financing criminal groups. It also proposes judge-authorised
     infiltration, electronic surveillance and phone interception, stronger asset freezing and
     confiscation, and a national drug-prevention commission, while keeping a treatment route for
-    users. The bill still needed parliament's approval, and no adoption had been reported by 28
-    October 2026.
+    users. [Parliament passed it in November](/history/mauritania-assembly-drug-law-2026/).
   unscored: >-
     A government bill, not yet law; it would tighten the existing regime rather than change what is
     currently permitted.
@@ -80296,8 +80306,8 @@
   description: >-
     The National Assembly's justice, defence and interior committee examined bill 26-040 with the
     justice minister, who presented its aims and technical provisions. The committee stage followed
-    the government's approval in August and a planned plenary debate; no vote or promulgation had
-    been reported by 28 October 2026. The bill would replace the existing drug law if passed.
+    the government's approval in August, and the full assembly [passed the bill on 3
+    November](/history/mauritania-assembly-drug-law-2026/).
   unscored: Parliamentary scrutiny of a bill; the law has not changed.
   checked: true
   sources:
@@ -89933,3 +89943,737 @@
   sources:
     - title: NBC News (Reuters) — Drug catapult discovered on Mexico border (26 January 2011)
       url: https://www.nbcnews.com/news/amp/wbna41282726
+
+- id: turks-and-caicos-supply-aggravation-2024
+  date: "2024-10-01"
+  category: tightening
+  tags: [trafficking, sentencing, youth]
+  country: tc
+  title: Turks and Caicos tells courts to punish some drug supply more severely
+  description: >-
+    From 1 October 2024 judges must treat supplying any controlled drug, cannabis included, as more
+    serious in set circumstances: near a school or a place where children gather, through a courier
+    under 18, with violence or weapons, as part of organised crime, or after an earlier
+    conviction.[@1,2] Courts may also confiscate anything used in a drug offence.[@1] The maximum
+    terms, up to fifteen years for supplying cannabis, stayed as they were.[@1,3]
+  unscored: Supply was already a serious crime, and the maximum terms did not change.
+  checked: true
+  sources:
+    - type: law
+      title: Turks and Caicos Islands — Control of Drugs (Amendment) Ordinance 2024 (Ordinance 19 of 2024)
+      url: https://www.gov.tc/agc/component/edocman/19-of-2024-control-of-drugs-amendment-ordinance-2024/viewdocument/2369?Itemid=
+      locator: Sections 3 and 4
+    - type: law
+      title: Turks and Caicos Islands — Notice of Commencement 2024 (Legal Notice 37 of 2024)
+      url: https://www.gov.tc/agc/component/edocman/37-of-2024-control-of-drugs-amendment-ordinance-2024-commencement-notice-2024/viewdocument/2381?Itemid=
+    - type: law
+      title: Turks and Caicos Islands — Control of Drugs Ordinance, chapter 3.14, revised to 31 March 2018
+      url: https://gov.tc/agc/component/edocman/03-14-control-of-drugs-ordinance-2/viewdocument/1831?Itemid=
+      locator: Schedule of penalties, section 5
+
+- id: turks-and-caicos-control-of-drugs-ordinance-1976
+  date: "1976-06-28"
+  category: other
+  tags: [colonial, home-growing]
+  country: tc
+  title: Turks and Caicos gets its own drug law
+  description: >-
+    The Control of Drugs Ordinance came into force on 28 June 1976 and replaced Jamaica's Dangerous
+    Drugs Law, which had applied in the islands until then.[@1] It is still the law that makes
+    possessing, growing and supplying cannabis a crime there, although it has been amended several
+    times since.[@1]
+  unscored: >-
+    Replaced an existing drug law; the penalties first set in 1976 were not found.
+  checked: true
+  sources:
+    - type: law
+      title: Turks and Caicos Islands — Control of Drugs Ordinance, chapter 3.14, revised to 31 March 2018
+      url: https://gov.tc/agc/component/edocman/03-14-control-of-drugs-ordinance-2/viewdocument/1831?Itemid=
+      locator: List of amendments; section 30(3) on the repealed Dangerous Drugs Law of Jamaica
+
+- id: cook-islands-medicinal-cannabis-2024
+  date: "2024-07-02"
+  category: medical
+  tags: [patients, trade]
+  country: ck
+  title: Cook Islands lets patients bring in prescribed cannabis
+  description: >-
+    Since 2 July 2024 anyone prescribed medicinal cannabis by a doctor abroad, resident or visitor,
+    may bring in and hold up to a month's supply.[@1] Parliament had passed the change in December
+    2023, after 62 percent of voters backed a review of the law.[@1,2] During the debate, members
+    from Aitutaki said many people from the island were in prison for growing cannabis, which stayed
+    a crime.[@2]
+  before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
+  related: [cook-islands-cannabis-referendum-2022]
+  checked: true
+  sources:
+    - title: Te Marae Ora Cook Islands Ministry of Health — Medicinal cannabis
+      url: https://www.health.gov.ck/medicinal-cannabis/
+    - title: "Cook Islands News — Green light for relief: Parliament passes medicinal cannabis import bill (15 December 2023)"
+      url: https://www.cookislandsnews.com/internal/national/health/parliament/green-light-for-relief-parliament-passes-medicinal-cannabis-import-bill/
+
+- id: cook-islands-cannabis-referendum-2022
+  date: "2022-08-01"
+  category: debate
+  tags: [referendum, patients]
+  country: ck
+  title: Cook Islands voters back a review of the cannabis law
+  description: >-
+    On general election day voters were asked whether the cannabis laws should be reviewed to allow
+    research and medicinal use, and 62 percent said yes.[@1,2] The vote was not binding, but Prime
+    Minister Mark Brown called it a mandate and set up a committee that November.[@1] It led to the
+    [2024 rule that lets patients bring in prescribed cannabis](/history/cook-islands-medicinal-cannabis-2024/).[@2]
+  related: [cook-islands-medicinal-cannabis-2024]
+  checked: true
+  sources:
+    - title: Office of the Prime Minister, Cook Islands — Steps closer to medicinal cannabis legislation (19 May 2023)
+      url: https://www.pmoffice.gov.ck/2023/05/19/steps-closer-to-medicinal-cannabis-legislation/
+    - title: Te Marae Ora Cook Islands Ministry of Health — Medicinal cannabis
+      url: https://www.health.gov.ck/medicinal-cannabis/
+
+- id: new-caledonia-hemp-plan-2026
+  date: "2026-06-05"
+  category: hemp
+  tags: [hemp, cbd]
+  country: nc
+  title: New Caledonia adopts a plan for a hemp industry
+  description: >-
+    Congress adopted a plan for 2026 to 2030 to grow and process hemp locally for building
+    materials, food and CBD extracts.[@1,2] It calls for a legal definition of hemp as cannabis with
+    at most 0.3 percent THC, and a yearly list of permitted varieties.[@2] CBD had been listed as a narcotic, like THC, and the plan did
+    not lift that by itself.[@2,3]
+  unscored: A plan; the ban on cannabis and CBD did not change.
+  related: [new-caledonia-cbd-hemp-motions-2024]
+  checked: true
+  sources:
+    - title: "Congrès de la Nouvelle-Calédonie — Chanvre : la filière est créée (délibération n° 562 du 5 juin 2026)"
+      url: https://www.congres.nc/chanvre-la-filiere-est-creee/
+    - title: Newsweed — La Nouvelle-Calédonie adopte une feuille de route historique pour le chanvre
+      url: https://www.newsweed.fr/nouvelle-caledonie-route-historique-chanvre/
+    - title: Les Nouvelles Calédoniennes — CBD motions before the Congress (17 January 2024)
+      url: https://www.lnc.nc/print/1423451
+
+- id: new-caledonia-cbd-hemp-motions-2024
+  date: "2024-01-18"
+  category: debate
+  tags: [cbd, hemp]
+  country: nc
+  title: New Caledonia's Congress asks for CBD to be taken off the drug list
+  description: >-
+    Members from both the loyalist and the pro-independence camps voted unanimously for three
+    motions: to remove CBD from the list of narcotics, to allow imports of certified products, and
+    to study a local hemp industry.[@1] They were requests to the government, so CBD stayed
+    banned.[@1,2]
+  related: [new-caledonia-hemp-plan-2026]
+  checked: true
+  sources:
+    - title: "Nouvelle-Calédonie la 1ère — CBD et chanvre : le Congrès donne son feu vert pour ouvrir les discussions (19 January 2024)"
+      url: https://la1ere.franceinfo.fr/nouvellecaledonie/cbd-et-chanvre-le-congres-donne-son-feu-vert-pour-ouvrir-les-discussions-1458383.html
+    - title: Les Nouvelles Calédoniennes — CBD motions before the Congress (17 January 2024)
+      url: https://www.lnc.nc/print/1423451
+
+- id: haiti-penal-code-drug-terms-2020
+  date: "2020-06-24"
+  category: tightening
+  tags: [sentencing, trafficking]
+  country: ht
+  title: Haiti publishes a penal code with much longer terms for drug users
+  description: >-
+    The new code punishes illegally holding, buying or using drugs with five to seven years in
+    prison and a fine of 500,000 to 1.5 million gourdes.[@1] Its drug chapter has no lighter rule for
+    small personal amounts, for which the [2001 law](/history/haiti-drug-law-2001/) allows at most
+    six months or treatment.[@1,2] The start has been put off several times and is now set for 1
+    January 2027.[@3,4] The code was revised in June 2025, and whether the drug terms changed is not
+    known.[@4]
+  unscored: >-
+    Not in force when entered; the 2001 law still applied. Score it when the code takes effect and
+    the revised 2025 text has been read.
+  related: [haiti-drug-law-2001]
+  checked: true
+  sources:
+    - type: law
+      title: Haïti — Décret du 11 mars 2020 portant réforme du Code pénal, Le Moniteur, Spécial n° 10, 24 juin 2020 (FAOLEX)
+      url: https://faolex.fao.org/docs/pdf/hai210028.pdf
+      locator: Articles 872–889, pages 169–171
+    - type: law
+      title: Haïti — Loi relative au contrôle et à la répression du trafic illicite de la drogue (2001), UNODC SHERLOC
+      url: https://sherloc.unodc.org/cld/uploads/res/document/hti/loi-2001_html/LOI_RELATIVE_AU_CONTROLE_ET_A_LA_REPRESSION_DU_TRAFIC_ILLICITE_DE_LA_DROGUE.pdf
+      locator: Article 63
+    - title: Tripfoumi — Le gouvernement reporte l'entrée en vigueur des nouveaux Codes pénal et de procédure pénale (24 December 2025)
+      url: https://www.tripfoumi.com/blog/2025/12/24/le-gouvernement-reporte-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale/
+    - title: Juno7 — L'APM réclame un nouveau report de l'entrée en vigueur des Codes pénal et de procédure pénale (15 December 2026)
+      url: https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/
+
+- id: el-salvador-gang-drug-sentences-2022
+  date: "2022-03-30"
+  category: tightening
+  tags: [sentencing, trafficking]
+  country: sv
+  title: El Salvador sets 20 to 30 years for any drug crime by a gang member
+  description: >-
+    Parliament added one sentence to the drug law: any offence in it brings twenty to thirty years
+    in prison when a member of a gang commits it.[@1] For anyone else, growing cannabis carries five to
+    fifteen years and possession at most six.[@2] The change was proposed by the president's
+    government as part of its campaign against the gangs.[@1]
+  unscored: Applies only to gang members; the terms for everyone else stayed the same.
+  related: [el-salvador-drug-law-2003, el-salvador-personal-use-possession-2012]
+  checked: true
+  sources:
+    - type: law
+      title: El Salvador — Decreto Legislativo 338, 30 March 2022, reform of the Ley Reguladora de las Actividades Relativas a las Drogas
+      url: https://www.asamblea.gob.sv/sites/default/files/documents/decretos/E9D2E8B6-34E1-483F-9674-183642574CE2.pdf
+      locator: Article 1, which adds a final paragraph to article 54
+    - type: law
+      title: Ley Reguladora de las Actividades Relativas a las Drogas (Justia)
+      url: https://el-salvador.justia.com/nacionales/leyes/ley-reguladora-de-las-actividades-relativas-a-las-drogas/gdoc/
+      locator: Articles 31 and 34
+
+- id: sao-tome-medical-cannabis-farm-plan-2021
+  date: "2021-07-05"
+  category: debate
+  tags: [patients, trade]
+  country: st
+  title: São Tomé and Príncipe drops a plan to grow medical cannabis
+  description: >-
+    In May 2021 the agriculture minister promised about 400 jobs, and 17 million
+    euros in revenue in the fifth year, from growing cannabis for medical oil with foreign
+    investors.[@1] The plan became an issue before that July's
+    presidential election, and the prime minister's own party distanced itself from it.[@2] On 5 July
+    the finance minister said nothing had been approved, because no law allowed the crop.[@3]
+  unscored: A plan that was never approved; no law changed.
+  checked: true
+  sources:
+    - title: "VOA Português — São Tomé e Príncipe: Governo quer legalizar o uso da cannabis para fins medicinais (17 May 2021)"
+      url: https://www.voaportugues.com/a/s%C3%A3o-tom%C3%A9-e-pr%C3%ADncipe-governo-quer-legalizar-o-uso-da-cannabis-para-fins-medicinais/5893913.html
+    - title: STP-Press — MLSTP distancia-se do projecto de plantação de cannabis em São Tomé e Príncipe (5 July 2021)
+      url: https://www.stp-press.st/2021/07/05/mlstp-distancia-se-do-projecto-de-plantacao-de-cannabis-em-sao-tome-e-principe/
+    - title: STP-Press — Governo não aprovou nenhum projecto para cultivo de cannabis (5 July 2021)
+      url: https://www.stp-press.st/2021/07/05/governo-nao-aprovou-nenhum-projecto-para-cultivo-de-cannabis-e-nem-podia-por-nao-existir-legislacao-para-o-efeito/
+
+- id: benin-penal-code-drug-offences-2018
+  date: "2018-06-04"
+  category: tightening
+  tags: [sentencing, home-growing, trafficking]
+  country: bj
+  title: Benin writes prison terms for cannabis into its new penal code
+  description: >-
+    Parliament passed a penal code that punishes growing cannabis with five to ten years in prison
+    and unauthorised possession of drugs with two to five years and a fine.[@1] Giving a banned drug
+    away for free can be punished like selling it, with five to fifteen years, though another article
+    sets one to five years or only a fine for buying from, or passing drugs to, someone without a
+    licence.[@1] The code has no lighter rule for a few plants.[@1] The [1997 drug
+    law](/history/benin-drug-law-1997/) had banned growing cannabis everywhere in the country.[@2]
+  unscored: Growing, holding and supplying cannabis were already crimes with prison terms.
+  related: [benin-drug-law-1997, benin-narcotics-penalties-treatment-law-1987]
+  checked: true
+  sources:
+    - type: law
+      title: Bénin — Loi n° 2018-16 portant code pénal, adopted 4 June 2018 (Assemblée nationale)
+      url: https://assemblee-nationale.bj/wp-content/uploads/2020/03/le-nouveau-code-penal-2018.pdf
+      locator: Articles 960–962, 964, 980 and 987
+    - type: law
+      title: Loi n° 97-025 du 18 juillet 1997 sur le contrôle des drogues et des précurseurs (UNODC SHERLOC)
+      url: https://sherloc.unodc.org/cld/uploads/res/document/ben/loi-97-025_html/Loi_n97-025.pdf
+      locator: Article 8
+
+- id: guadeloupe-medical-cannabis-project-2021
+  date: "2021-02-23"
+  category: debate
+  tags: [patients, trade]
+  country: gp
+  title: Guadeloupe businesses plan to grow medical cannabis for export
+  description: >-
+    A federation of small businesses and a Canadian partner presented a plan to grow medical cannabis
+    in high-tech greenhouses, first for export and later for France.[@1] They promised 1,000 to 1,500
+    jobs and research on pain relief for people with sickle-cell disease.[@1] Production could only
+    begin once French law allowed it.[@1]
+  unscored: A business plan; no law changed.
+  checked: true
+  sources:
+    - title: Guadeloupe la 1ère — Vers la production de cannabis thérapeutique en Guadeloupe (23 February 2021)
+      url: https://la1ere.franceinfo.fr/guadeloupe/vers-la-production-de-cannabis-therapeutique-en-guadeloupe-941692.html
+
+- id: overseas-france-teen-cannabis-survey-2023
+  date: "2023"
+  category: culture
+  tags: [youth, science]
+  country: fr
+  title: Survey finds two very different patterns of teenage use in overseas France
+  description: >-
+    A national survey of 17-year-olds found that 29.2 percent in New Caledonia and 20.5 percent in
+    French Polynesia had used cannabis in the past month, against 13.9 percent in mainland
+    France.[@1] In the Caribbean the figures were lower: 11.6 percent in Guadeloupe, 10.6 percent in
+    Martinique and 6.5 percent in French Guiana.[@1] Regular use had fallen since 2017 in all of these
+    places except French Polynesia, where it rose.[@1]
+  checked: true
+  sources:
+    - type: report
+      title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025
+      url: https://www.ofdt.fr/sites/ofdt/files/2025-08/note-drom-escapad-2025.pdf
+      locator: Tables 1–6 and figure 3; the mainland figures are from the 2022 survey
+
+- id: paraguay-medical-export-bill-2026
+  date: "2026-12-16"
+  category: debate
+  tags: [patients, trade]
+  country: py
+  title: Paraguay's Senate backs medical cannabis exports and shelves legalisation
+  description: >-
+    The Senate passed changes to the [2017 medical cannabis law](/history/paraguay-medical-2017/) that
+    would let licensed Paraguayan laboratories make, sell and export cannabis medicines.[@1,2] Five
+    days later the Chamber of Deputies put the bill off until March 2027 because committee reports
+    were missing.[@1] In the same Senate sitting, a separate bill to legalise recreational cannabis
+    was postponed with no new date.[@2]
+  unscored: Neither bill has become law.
+  related: [paraguay-medical-2017, paraguay-congress-hearing-2025]
+  checked: true
+  sources:
+    - title: ABC Color — Aceite de cannabis, Diputados posterga hasta marzo ley de exportación (21 December 2026)
+      url: https://www.abc.com.py/politica/2026/12/21/aceite-de-cannabis-diputados-posterga-hasta-marzo-ley-de-exportacion/
+    - title: RDN — Senado aplaza proyecto para legalizar marihuana recreativa (18 December 2026)
+      url: https://www.rdn.com.py/2026/12/18/senado-aplaza-proyecto-para-legalizar-marihuana-recreativa
+
+- id: us-farm-bill-hemp-rules-passed-2026
+  date: "2026-12-23"
+  category: hemp
+  tags: [hemp, thresholds]
+  country: us
+  title: US farm bill eases the rules for industrial hemp farmers
+  description: >-
+    President Trump signed a farm bill that the Senate had passed 88–9 on 18 December. It lets states
+    drop some THC sampling and testing for farmers who grow hemp only for uses such as fibre and
+    grain.[@1,2,3] States could also lift the
+    ten-year ban on hemp licences for people with drug felony convictions.[@1] The bill leaves the
+    [cap on THC in finished hemp products](/history/us-hemp-ban-takes-effect-2026/) in place.[@1,2]
+    A drafting mistake turned one protection for hemp farmers around, and an industry group wants
+    Congress to correct it.[@3]
+  unscored: The bill concerns hemp farming, not the rules for people who use cannabis.
+  related: [us-hemp-ban-takes-effect-2026, us-hemp-thc-limit-enacted-2025]
+  checked: true
+  sources:
+    - title: Marijuana Moment — Senate sends farm bill changing hemp crop rules to Trump's desk
+      url: https://www.marijuanamoment.net/senate-sends-farm-bill-changing-hemp-crop-rules-to-trumps-desk-but-it-has-a-drafting-error-undermining-grower-protections/
+    - title: The Marijuana Herald — President Trump expected to sign farm bill today
+      url: https://themarijuanaherald.com/2026/12/president-trump-expected-to-sign-farm-bill-today-easing-federal-hemp-testing-and-licensing-requirements/
+    - title: Marijuana Moment — Trump signs farm bill changing hemp crop rules, 23 December 2026
+      url: https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/
+
+- id: panama-drug-penalties-raised-2012
+  date: "2012-07-04"
+  category: tightening
+  tags: [sentencing, trafficking]
+  country: pa
+  title: Panama raises prison terms for drug possession beyond personal use
+  description: >-
+    Possessing drugs in circumstances that show they are not for personal use now brings eight to
+    twelve years in prison, up from five to ten.[@1,2] Trading in drugs brings ten to fifteen years,
+    and twice that when a minor is used or the sale happens at a school or public show.[@1] Bringing a
+    small amount into the country for personal use carries two to four years, a fine or
+    treatment.[@1] Small-scale possession inside the country stayed under the lighter [2008
+    rule](/history/panama-personal-possession-code-2008/).[@2]
+  unscored: The rule for small personal amounts did not change.
+  related: [panama-personal-possession-code-2008]
+  checked: true
+  sources:
+    - type: law
+      title: Panamá — Ley 40 de 4 de julio de 2012, Gaceta Oficial 27070-A (Asamblea Nacional, Legispan)
+      url: https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2012/LEY/Administrador%20Legispan_27070-A_2012_7_4_ASAMBLEA%20NACIONAL_40.pdf
+      locator: Articles 4, 9 and 12
+    - title: Universidad de Panamá, Facultad de Derecho — El delito de posesión agravada
+      url: https://facderecho.up.ac.pa/sites/facderecho/files/2023-06/5.El%20delito%20de%20Posesi%C3%B3n%20agravada.Gonzalez.pdf
+
+- id: seychelles-drug-enforcement-agency-2026
+  date: "2026-06-17"
+  category: enforcement
+  tags: [police-powers, trafficking]
+  country: sc
+  title: Seychelles' parliament approves a new drug enforcement agency
+  description: >-
+    The National Assembly approved an agency devoted to fighting drug trafficking, answerable to the
+    president.[@1,2] Under the bill as published, its agents may use undercover deliveries and covert
+    surveillance with the director's approval.[@2] Spying inside homes and private vehicles, using
+    informants and intercepting phones or computers need a judge's order.[@2] The Assembly amended
+    the bill before passing it.[@1]
+  unscored: A new agency and investigation powers; cannabis offences and penalties are unchanged.
+  related: [seychelles-misuse-of-drugs-2016]
+  checked: true
+  sources:
+    - title: Seychelles Nation — National Assembly approves creation of Drug Enforcement Agency Seychelles (19 June 2026)
+      url: https://www.nation.sc/articles/31178/national-assembly-approves-creation-of-drug-enforcement-agency-seychelles
+    - type: law
+      title: Drugs Enforcement Agency Seychelles Bill, 2026 (Bill No. 8 of 2026), Official Gazette
+      url: https://www.gazette.sc/sites/default/files/2026-05/Bill%20No.%208%20-%20Drugs%20Enforcement%20Agency%20Seychelles%20Bill%202026_0.pdf
+      locator: Clauses 9, 13 and 14; the bill as published, before amendments
+
+- id: barbados-ccj-small-dealing-sentence-2026
+  date: "2026-07-28"
+  category: easing
+  tags: [court, sentencing]
+  country: bb
+  title: Top court overturns a prison sentence for 90 grams of cannabis in Barbados
+  description: >-
+    The Caribbean Court of Justice cancelled Danny Husbands' three-month prison sentence for holding
+    90 grams of cannabis to sell and gave him a six-month good-behaviour bond instead.[@1] Judges in
+    Barbados may only send someone to prison when the offence is too serious for anything else, and
+    earlier convictions alone do not make it more serious.[@1] The court noted that prison for cannabis
+    dealing had been rare between 2018 and 2024, but it set no rule that small amounts never lead to
+    prison.[@1]
+  unscored: Supplying cannabis stays a crime; the ruling concerns when prison is justified.
+  related: [barbados-fines-2021, barbados-drug-abuse-act-1990]
+  checked: true
+  sources:
+    - type: law
+      title: Caribbean Court of Justice — Husbands v Commissioner of Police [2026] CCJ 10 (AJ) BB
+      url: https://ccj.org/wp-content/uploads/2026/07/2026_CCJ_10_AJ_BB.pdf
+      locator: Summary and paragraphs 1–3, 64 and 65
+
+- id: barbados-drug-abuse-act-1990
+  date: "1990"
+  category: tightening
+  tags: [sentencing, trafficking]
+  country: bb
+  title: Barbados sets up to twenty years for growing cannabis
+  description: >-
+    The Drug Abuse (Prevention and Control) Act made growing cannabis, holding it or passing it to
+    someone else punishable with up to twenty years in prison or a fine of 500,000 dollars in the
+    higher courts.[@1] Trafficking could bring life imprisonment.[@1] The act is still the main drug
+    law, and in 2021 [a 200-dollar ticket](/history/barbados-fines-2021/) was added for small
+    amounts.[@2]
+  unscored: Cannabis was already illegal; the act set new terms.
+  related: [barbados-narcotic-drugs-act-1973, barbados-fines-2021]
+  checked: true
+  sources:
+    - type: law
+      title: Barbados — Drug Abuse (Prevention and Control) Act, Cap. 131 (1990-14), as printed in 1991
+      url: https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/consolidatedlaws/actsofbarbados/DrugAbuse(PreventionandControl)CAP131.pdf
+      locator: Sections 5, 6, 11 and 18 and the penalty schedule
+    - type: law
+      title: Caribbean Court of Justice — Husbands v Commissioner of Police [2026] CCJ 10 (AJ) BB
+      url: https://ccj.org/wp-content/uploads/2026/07/2026_CCJ_10_AJ_BB.pdf
+      locator: Paragraphs 22–26
+
+- id: brazil-stf-patient-growing-order-2026
+  date: "2026-09-01"
+  category: medical
+  tags: [court, home-growing, patients]
+  country: br
+  title: Brazil's Supreme Court lets a patient keep a permit to grow cannabis
+  description: >-
+    Justice Alexandre de Moraes rejected prosecutors' attempt to cancel a court order that lets one
+    patient grow up to 120 flowering plants a year and import 40 seeds.[@1,2] He also wrote that
+    police who ignore such orders commit the crime of abuse of authority.[@1] One judge decided the
+    case, so other patients still need [their own court
+    order](/history/brazil-stj-home-growing-2022/).[@1]
+  unscored: One patient's court order was upheld; the rules for everyone else did not change.
+  related: [brazil-stj-home-growing-2022, brazil-supreme-court-2024]
+  checked: true
+  sources:
+    - title: Cannabis Medicinal — A Polícia pode entrar em um cultivo protegido por salvo-conduto?, 24 September 2026
+      url: https://cannabismedicinal.com.br/artigo/a-policia-pode-entrar-em-um-cultivo-protegido-por-salvo-conduto
+    - title: Boca do Povo News — Justiça mantém autorização para cultivo de cannabis medicinal
+      url: https://bocadopovonews.com.br/justica-mantem-autorizacao-para-cultivo-de-cannabis-medicinal/
+
+- id: grenada-drug-abuse-act-1992
+  date: "1992"
+  category: tightening
+  tags: [sentencing, trafficking, thresholds]
+  country: gd
+  title: Grenada sets up to twenty years in prison for cannabis
+  description: >-
+    The Drug Abuse (Prevention and Control) Act made holding, using, growing or passing on cannabis
+    punishable with up to twenty years in prison or a fine of 500,000 dollars in the higher
+    court.[@1] Anyone holding 15 grams or more could be treated as a trafficker and face life.[@1] The
+    act is still in force, but [since 2026](/history/grenada-decriminalisation-2026/) adults of 21 and over may
+    hold 56 grams and the trafficking line is 71 grams.[@2]
+  unscored: Cannabis was already illegal; the act set new terms.
+  related: [grenada-decriminalisation-2026]
+  checked: true
+  sources:
+    - type: law
+      title: Grenada — Drug Abuse (Prevention and Control) Act, Chapter 84A (Act No. 7 of 1992)
+      url: https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap84A-DRUG-ABUSE-PREVENTION-AND-CONTROL-ACT.pdf
+      locator: Section 18, Second and Fifth Schedules
+    - type: law
+      title: Grenada — Drug Abuse (Prevention and Control) (Amendment) Act, No. 1 of 2026
+      url: https://grenadaparliament.gd/wp-content/uploads/2026/02/Act-No.-1-of-2026-Drug-Abuse-Prevention-and-Control-Amendment-Act-2026.pdf
+      locator: Sections 5 and 14 and the Eighth Schedule
+
+- id: new-york-resentencing-appeals-ruling-2026
+  date: "2026-12-17"
+  category: easing
+  tags: [court, amnesty]
+  country: us
+  subunit: ny
+  title: New York's top court lets people appeal a reduced marijuana conviction
+  description: >-
+    New York's 2021 legalisation law lets courts replace an old marijuana conviction with a lighter one.
+    The state's highest court ruled 6 to 1 that this creates a new judgment, which the person can
+    appeal without asking permission.[@1] Keston Mayers, who pleaded guilty in 2017, wanted his
+    conviction cleared because it made steady work hard to find.[@1]
+  unscored: The ruling concerns appeals over old convictions; what adults may hold and grow is unchanged.
+  checked: true
+  sources:
+    - title: The Marijuana Herald — New York’s highest court rules people have right to appeal reduced marijuana convictions, December 2026
+      url: https://themarijuanaherald.com/2026/12/new-yorks-highest-court-rules-people-have-right-to-appeal-reduced-marijuana-convictions-under-legalization-law/
+
+- id: canada-nova-scotia-marshall-retrial-2026
+  date: "2026-10-29"
+  category: enforcement
+  tags: [court, retail]
+  country: ca
+  subunit: ns
+  title: Nova Scotia court orders a new trial for a Mi'kmaw cannabis seller
+  description: >-
+    The Nova Scotia Supreme Court cancelled Darren Marshall's cannabis and excise convictions because
+    the trial judge decided his guilt before hearing his lawyer's closing argument.[@1] Police had
+    raided his shop at Millbrook First Nation in June 2021.[@1] The court did not decide his claim that
+    treaty rights cover selling cannabis, so that question stays open.[@1]
+  unscored: A ruling on an unfair trial; the rules for selling cannabis did not change.
+  checked: true
+  sources:
+    - title: Micmac Rights Association — Mi’kmaq cannabis convictions overturned (R. v. Marshall, 2026 NSSC 332), 6 November 2026
+      url: https://micmacrights.com/2026/11/06/mikmaq-cannabis-convictions-overturned-nova-scotia-supreme-court-quashes-convictions-entered-by-judge-ronda-van-der-hoek/
+
+- id: mexico-joint-cannabis-permit-ruling-2026
+  date: "2026-06-25"
+  category: debate
+  tags: [court]
+  country: mx
+  title: Mexico's top court accepts one cannabis permit for nine people
+  description: >-
+    Nine people had asked the health regulator for permission to grow and use cannabis themselves,
+    and in 2022 received a single joint permit.[@1] They wanted one each, but the Supreme Court ruled that
+    a shared permit is enough when it names every holder.[@1] Adults in Mexico still have to apply for
+    a permit to use cannabis lawfully, as they have since [the 2021
+    ruling](/history/mexico-supreme-court-2021/).[@1]
+  unscored: The ruling settles the form of a permit, not who can get one.
+  related: [mexico-supreme-court-2021, mexico-permit-home-prepared-foods-2026]
+  checked: true
+  sources:
+    - title: Infobae — Suprema Corte valida que un solo permiso ampare a varias personas para el consumo lúdico de marihuana, 25 June 2026
+      url: https://www.infobae.com/mexico/2026/06/25/suprema-corte-valida-que-un-solo-permiso-ampare-a-varias-personas-para-el-consumo-ludico-de-marihuana/
+
+- id: mexico-buying-as-commerce-ruling-2026
+  date: "2026-05-14"
+  category: enforcement
+  tags: [court, trafficking]
+  country: mx
+  title: Mexico's top court keeps buying drugs in the legal definition of dealing
+  description: >-
+    A man caught in Mexico City in 2022 buying 21.2 grams of cannabis for 50 pesos argued that the
+    health law treats buyers like sellers.[@2] The Supreme Court rejected his challenge.[@1,2] It said the
+    law only defines the word “commerce” and does not automatically make every buyer a criminal; that
+    depends on other articles about amounts and intent to sell.[@1]
+  unscored: The court left the existing law in place.
+  checked: true
+  sources:
+    - title: El Imparcial — La Suprema Corte determinó que la ley puede definir la compra de droga como “comercio”, 14 May 2026
+      url: https://www.elimparcial.com/mexico/2026/05/15/ya-es-oficial-la-suprema-corte-determino-que-la-ley-puede-definir-la-compra-de-droga-como-comercio-en-casos-de-narcomenudeo-pero-aclaro-que-esto-no-significa-castigar-en-automatico-a-los-consumidores-para-evitar-que-se-les-trate-como-delincuentes-por-la-sola-definicion-legal/
+    - title: Diario Mensajero — Máximo tribunal constitucional confirma sentencia contra procesado por posesión de cannabis
+      url: https://diariomensajero.com/maximo-tribunal-constitucional-confirma-sentencia-contra-procesado-por-posesion-de-cannabis/
+
+- id: spain-supreme-court-leaves-not-drug-2026
+  date: "2026-01-28"
+  category: easing
+  tags: [court, trafficking]
+  country: es
+  title: Spain's top court says cannabis leaves without buds are not a drug
+  description: >-
+    Police found 832 cuttings and 156 young plants in a home near Granada, all tested as leaves with about
+    2% THC.[@1] The Supreme Court upheld the owner's acquittal: the UN drug treaty covers only the
+    flowering tops, so possessing loose leaves or cuttings is not drug trafficking.[@1,2] It can
+    still bring a fine, and growing remains a separate crime.[@2] In a case reported in April, the
+    court also left stems and loose leaves out of the weight used to set two growers' sentences.[@3]
+  unscored: The ruling narrows what counts in trafficking cases; the rules on personal possession and growing are unchanged.
+  checked: true
+  sources:
+    - title: Joint Defense Team — Spanish Supreme Court cannabis ruling, analysis of judgment 47/2026
+      url: https://www.joint-defense-team.com/post/spanish-supreme-court-cannabis-ruling-sts-47-2026-international-law
+      locator: ECLI:ES:TS:2026:248, 28 January 2026
+    - title: Alonso Sala Abogados — Hojas y esquejes de cannabis, no son droga según el Tribunal Supremo
+      url: https://alonsosala.com/blog/trafico-drogas-hojas-esquejes-cannabis
+    - title: Canal Sur — El Supremo reduce penas por cannabis al declarar que sólo cuenta el cogollo y no las hojas, 28 April 2026
+      url: https://www.canalsur.es/noticias/andalucia/el-supremo-reduce-penas-por-cannabis-al-declarar-que-solo-cuenta-el-cogollo-y-no-las-hojas/2268699.html
+
+- id: hungary-eu-court-un-cannabis-vote-2026
+  date: "2026-01-27"
+  category: international
+  tags: [court]
+  country: hu
+  title: EU's top court rules Hungary broke EU law with its UN cannabis vote
+  description: >-
+    EU countries had agreed how to vote when the [UN reconsidered its cannabis controls in December
+    2020](/history/un-cannabis-rescheduled-2020/), but Hungary voted against the agreed position.[@1] The European Commission took
+    it to court. The judges ruled that Hungary broke a binding EU decision, acted where only the EU
+    may act and failed in its duty to cooperate loyally.[@1] Hungary must pay the legal costs.[@1]
+  unscored: The judgment concerns voting at the UN; Hungarian drug law is unchanged.
+  checked: true
+  sources:
+    - title: Court of Justice of the European Union — judgment in Case C-271/23, Commission v Hungary, 27 January 2026
+      url: https://www.courthousenews.com/wp-content/uploads/2026/01/commission-v-hungary-cjeu-2026-judgment.pdf
+      locator: Operative part, pp. 37–38 (copy hosted by Courthouse News)
+
+- id: ghana-licence-fee-lawsuit-2026
+  date: "2026-02-27"
+  category: debate
+  tags: [court, hemp]
+  country: gh
+  title: A Ghanaian farmer challenges cannabis licence fees at the Supreme Court
+  description: >-
+    Mariam Alhassan, a farmer from Techiman, asked the court to strike down the licensing rules for
+    low-THC cannabis.[@1] She says charges of up to $45,000 a hectare, on top of yearly levies, shut
+    ordinary farmers out and breach the constitution's promise of fair treatment.[@1]
+  unscored: A pending case; the licensing rules remain in force.
+  checked: true
+  sources:
+    - title: Adomonline — Farmer drags gov’t to Supreme Court over fees and restrictive licensing for industrial cannabis
+      url: https://www.adomonline.com/farmer-drags-govt-to-supreme-court-over-extortionate-fees-and-restrictive-licensing-for-industrial-cannabis/
+
+- id: ireland-hemp-high-court-challenge-2026
+  date: "2026-09"
+  category: debate
+  tags: [court, hemp]
+  country: ie
+  title: An Irish hemp grower asks the High Court to stop treating hemp as a drug
+  description: >-
+    Irish law controls hemp like any other cannabis. A County Clare grower charged with possessing
+    cannabis for sale says the crop seized in May 2025 was hemp, a farm product.[@1,2] He asks the
+    High Court to declare that banning hemp with 0.3% THC or less breaks EU law.[@1,2] In September
+    the criminal case was put on hold again until that ruling.[@1]
+  unscored: A pending case; Irish law is unchanged.
+  checked: true
+  sources:
+    - title: Limerick Post — Pilot claims alleged €10m drugs seizure was “agricultural goods”, 12 September 2026
+      url: https://www.limerickpost.ie/site/2026/09/12/pilot-claims-alleged-e10m-drugs-seizure-was-agricultural-goods/
+    - title: Business of Cannabis — As the EU moves to protect hemp, Ireland still treats it as a drug
+      url: https://businessofcannabis.com/as-the-eu-moves-to-protect-hemp-ireland-still-treats-it-as-a-drug
+
+- id: chad-parliament-drug-report-2026
+  date: "2026-12-11"
+  category: debate
+  tags: [youth, trafficking]
+  country: td
+  title: Chad's security minister answers to parliament over drugs
+  description: >-
+    Questioned by members of parliament, Security Minister Ali Ahmat Aghabache said teenagers most
+    often used cannabis, tramadol and solvents, and that people started at about 16 on average.[@1]
+    He admitted that corruption protects some trafficking networks and that Chad keeps no regular
+    drug statistics.[@1] He asked courts for maximum sentences, but said punishment had to go together
+    with prevention and rehabilitation.[@1]
+  unscored: A report to parliament; no law changed.
+  checked: true
+  sources:
+    - title: >-
+        Alwihda Info — Stupéfiants au Tchad : le ministre de la Sécurité dévoile l'ampleur du trafic et
+        appelle à la fermeté, December 2026
+      url: https://www.alwihdainfo.com/stupefiants-au-tchad-le-ministre-de-la-securite-devoile-lampleur-du-trafic-et-appelle-a-la-fermete/
+      locator: Session of 11 December 2026
+
+- id: benin-road-code-drug-driving-2026
+  date: "2026-11-10"
+  category: tightening
+  tags: [driving, police-powers]
+  country: bj
+  title: Benin makes driving after drug use a crime
+  description: >-
+    President Romuald Wadagni signed a new road code that replaces rules from 1956.[@1,2] Drivers may
+    not take the wheel after using drugs, and police test them after accidents and at special
+    checkpoints.[@1] Refusing a test is an offence as well, and a driver who has an accident after
+    using drugs loses the licence at once.[@1] The code sets no THC limit and leaves the punishment to
+    the penal code.[@1]
+  unscored: A driving rule; it does not change what an adult may hold, grow, share or use.
+  checked: true
+  related: [benin-drug-law-1997]
+  sources:
+    - title: >-
+        Republic of Benin — Law 2026-18 of 10 November 2026, Road Code (scan published by La Météo)
+      url: https://www.lameteo.info/wp-content/uploads/2026/11/decret-2026-18-Nouveau-code-de-la-Route.pdf
+      locator: Articles 9, 10, 116 and 117
+    - title: La Nouvelle Tribune — Wadagni promulgue le nouveau Code de la route, November 2026
+      url: https://lanouvelletribune.info/2026/11/benin-wadagni-promulgue-le-nouveau-code-de-la-route-voici-ce-qui-change/
+
+- id: mauritania-assembly-drug-law-2026
+  date: "2026-11-03"
+  category: debate
+  tags: [sentencing, treatment, police-powers]
+  country: mr
+  title: Mauritania's parliament passes a tougher drug law
+  description: >-
+    The National Assembly approved the bill that is to replace Mauritania's drug law from the
+    1990s.[@1,2] It raises sentences for organised groups and for crimes involving weapons, minors or
+    schools, and lets judges authorise infiltration and phone tapping.[@1] People who use drugs could
+    be sent to treatment, by choice or by court order.[@1,2] The reports give no sentences for
+    possession, and no signature or publication of the law was found by 23 December 2026.
+  unscored: Passed by parliament, but no promulgation or penalty figures were found.
+  checked: true
+  related: [mauritania-drug-law-reform-2026, mauritania-drug-bill-committee-2026]
+  sources:
+    - title: Madar — L'Assemblée adopte une nouvelle loi antidrogue, 3 November 2026
+      url: https://fr.madar.mr/actualites/mauritanie/mauritania-national-assembly-passes-narcotics-psychotropic-substances-law-organised-crime-treatment-20261103
+    - title: "Le Calame — Lutte contre les stupéfiants et les substances psychotropes: Une nouvelle loi adoptée"
+      url: https://www.lecalame.info/?q=node%2F19113
+
+- id: somaliland-drug-law-2021
+  date: "2021-01-18"
+  category: tightening
+  tags: [sentencing, home-growing, trafficking]
+  country: xs
+  title: Somaliland punishes drug use with lashes and prison
+  description: >-
+    President Muse Bihi Abdi signed a rewritten drug law that covers anything that alters the
+    mind.[@1] Anyone convicted of using a drug faces 40 lashes and two to three years in prison, which
+    cannot be replaced by a fine.[@1] Growing, importing, making or dealing carries five to fifteen
+    years.[@1] The law replaced the drug articles of the old Somali penal code, and patients treated by
+    a recognised doctor are spared.[@1]
+  before: {possession: 0, cultivation: 0, enforcement: 1, sharing: 0, consumption: 1, access: 0}
+  checked: true
+  related: [somaliland-parliament-drug-law-votes-2020, somaliland-narcotics-act-2001, somaliland-penal-code-1964]
+  sources:
+    - type: law
+      title: >-
+        Republic of Somaliland — Law 21/2021 amending and supplementing the Law on Combating Drugs, with
+        the presidential decree of 18 January 2021 (Somali)
+      url: http://www.somalilandlaw.com/Wax-ka-beddelka-iyo-Kaabista-Xeerka-Ladagaalanka-Maan-dooriyaha-Xeer-Lr.-21-2021.pdf
+      locator: Articles 2–7; read in Somali
+
+- id: somaliland-parliament-drug-law-votes-2020
+  date: "2020-08-15"
+  category: debate
+  tags: [sentencing]
+  country: xs
+  title: Somaliland's MPs vote for lashes for drug users
+  description: >-
+    Somaliland's lower house approved 40 lashes and two to three years in prison for people convicted
+    of using drugs.[@1] Many members argued against allowing drugs as medicine.[@1] The upper house
+    passed the bill on 15 September and rewrote the fines for vehicles caught carrying drugs.[@2] The
+    law was [signed in January 2021](/history/somaliland-drug-law-2021/).
+  unscored: A vote on a bill; the law took effect when the president signed it in 2021.
+  checked: true
+  related: [somaliland-drug-law-2021]
+  sources:
+    - title: Oodweyne News — Golaha Wakiilada Somaliland oo maanta ansixiyay xeerka la dagaalanka maandooriyaha, 15 August 2020 (Somali)
+      url: https://www.oodweynemedia.com/2020/08/15/daawo-golaha-wakiilada-somaliland-oo-maanta-ansixiyay-xeerka-la-dagaalanka-maandooriyaha/
+    - title: HCTV — Golaha Guurtida Somaliland oo ansixiyay xeerka la'dagaalanka maandooriyaha, 15 September 2020 (Somali)
+      url: https://www.hctv.tv/2020/09/15/golaha-guurtida-somaliland-oo-ansixiyay-xeerka-ladagaalanka-maandooriyaha/
+
+- id: somaliland-narcotics-act-2001
+  date: "2001"
+  category: other
+  tags: [trafficking]
+  country: xs
+  title: Somaliland adopts a narcotics law of its own
+  description: >-
+    Ten years after declaring independence, Somaliland had a law of its own against narcotics,
+    numbered 21/2001.[@1] Its text was not found; it is known from the [law that rewrote
+    it](/history/somaliland-drug-law-2021/) two decades later. Parliament then said its punishments
+    were too weak to control smuggling and dealing.[@1]
+  unscored: The text and its penalties were not found, so its effect cannot be scored.
+  checked: true
+  related: [somaliland-drug-law-2021, somaliland-constitutional-legal-continuity-2001]
+  sources:
+    - type: law
+      title: >-
+        Republic of Somaliland — Law 21/2021 amending and supplementing the Law on Combating Drugs, with
+        the presidential decree of 18 January 2021 (Somali)
+      url: http://www.somalilandlaw.com/Wax-ka-beddelka-iyo-Kaabista-Xeerka-Ladagaalanka-Maan-dooriyaha-Xeer-Lr.-21-2021.pdf
+      locator: Preamble, which names Law 21/2001 as the law being amended

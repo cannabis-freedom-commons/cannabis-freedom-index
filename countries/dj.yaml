@@ -49,8 +49,8 @@ segments:
         note: No personal-growing tier; reductions possible under Articles 70–73
   enforcement:
     text: >-
-      In August 2026, the Einguella gendarmerie reported seizing 88 cannabis packages weighing
-      12 kg at a Balbala storage site.[@rtd2026](https://tracker.cannabisfreedom.fyi/report/djibouti-balbala-cannabis-network-2026/)
+      In August 2026, the Einguella gendarmerie reported seizing [88 cannabis packages](https://tracker.cannabisfreedom.fyi/report/djibouti-balbala-cannabis-network-2026/) weighing
+      12 kg at a Balbala storage site.[@rtd2026]
       Several suspects were held in police custody
       pending presentation to justice authorities.[@rtd2026] This report does not establish the
       usual outcome of personal-use cases.
@@ -91,9 +91,9 @@ segments:
   access:
     text: >-
       The Penal Code criminalises illicit acquisition, possession, offering and
-      supply.[@cp] Free-zone rules also expressly exclude cannabis, hashish and cannabis resin
+      supply.[@cp] Free-zone rules also [expressly exclude cannabis, hashish and cannabis resin](/history/djibouti-free-zone-drug-exclusion-2003/)
       from the goods admitted to those commercial
-      zones.[@freezone](/history/djibouti-free-zone-drug-exclusion-2003/)
+      zones.[@freezone]
     sources:
       - cp
       - freezone
@@ -103,9 +103,9 @@ context:
       Cannabis is prohibited across the board: illicit acquisition, possession, offering and
       supply are criminal offences, with possession alone running to ten years and a 500 million
       franc fine before sentencing discretion.[@cp] In August 2026 the Einguella gendarmerie
-      seized 12 kg of cannabis at a Balbala storage site, with suspects held pending
+      seized [12 kg of cannabis](https://tracker.cannabisfreedom.fyi/report/djibouti-balbala-cannabis-network-2026/) at a Balbala storage site, with suspects held pending
       presentation to justice
-      authorities.[@rtd2026](https://tracker.cannabisfreedom.fyi/report/djibouti-balbala-cannabis-network-2026/)
+      authorities.[@rtd2026]
     sources:
       - cp
       - rtd2026

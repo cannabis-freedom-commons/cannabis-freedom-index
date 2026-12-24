@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 598
 recreational: illegal
 medical: none
-updated: 2026-10-28
+updated: '2026-12-24'
 summary: >-
   Cannabis possession and cultivation are prohibited. The Controlled Substance Act has quantity
   tiers, including up to two years for 10 g or less and life for more than 2 kg or more than 20
@@ -115,6 +115,14 @@ segments:
     sources:
       - controlled
       - csa21
+    currency: PGK
+    penalties:
+      - label: Helping another person use cannabis, free or paid
+        treatment: criminal
+        term: Facilitating use
+        prison: 12 months
+        fine: 50000
+        note: Prison or a fine; larger-scale selling falls under the possession amounts for trafficking
   consumption:
     text: >-
       The Act does not set out a separate simple own-use offence, but consuming cannabis ordinarily

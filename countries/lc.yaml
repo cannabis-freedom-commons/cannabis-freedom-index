@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 662
 recreational: legal
 medical: none
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   Adults have a 30 g possession exemption and may grow four plants per dwelling-house, subject
   to school-location restrictions. There is no legal market.
@@ -65,11 +65,27 @@ segments:
       - schoolgrow
   sharing:
     text: >-
-      The 2021 amendment is limited to personal private use. Supplying cannabis to others remains an
-      offence.
+      The 2021 amendment covers only personal private use, so supplying cannabis to others remains an
+      offence.[@mh,law] A magistrate can impose up to three years in prison or a fine of up to
+      EC$100,000.[@sch3] A higher court can impose up to 14 years and EC$200,000.[@sch3]
     sources:
       - mh
       - law
+      - sch3
+    currency: XCD
+    penalties:
+      - label: Supplying cannabis, summary conviction
+        treatment: criminal
+        term: Supply
+        prison: 3 years
+        fine: 100000
+        note: Prison or a fine
+      - label: Supplying cannabis, conviction on indictment
+        treatment: criminal
+        term: Supply
+        prison: 14 years
+        fine: 200000
+        note: Prison and a fine
   consumption:
     text: Private use only. Smoking in public places remains an offence.
     sources:
@@ -191,6 +207,11 @@ context:
       - traffic106
       - traffic2026
 sources:
+  sch3:
+    type: law
+    title: Revised Laws of Saint Lucia (2023) — Drugs (Prevention of Misuse) Act, Schedule 3
+    url: https://attorneygeneralchambers.com/laws-of-saint-lucia/drugs-prevention-of-misuse-act/schedule-3
+    locator: Section 6(3), Class B column; Schedule 2 lists cannabis and cannabis resin in Class B
   bills26:
     title: "St. Lucia Times — Parliament passes landmark cannabis laws, 18 December 2026"
     url: "https://stluciatimes.com/186905/2026/12/parliament-passes-landmark-cannabis-laws/"

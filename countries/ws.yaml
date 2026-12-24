@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 882
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Possession, use and supply carry up to 14 years; a 2017 recommendation to regulate medicinal use
   was not adopted. There is no medical, hemp or CBD exemption.
@@ -73,6 +73,11 @@ segments:
       with no fine option.[@ag2023]
     sources:
       - ag2023
+    penalties:
+      - label: Supplying or giving
+        treatment: criminal
+        term: Supply of a Class B narcotic
+        prison: 14 years
   consumption:
     text: >-
       Use is an offence under section 7 of the Narcotics Act, which covers procuring, consuming and

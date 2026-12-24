@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 203
 recreational: legal
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   Since 1 January 2026 adults aged 21+ may grow three plants and keep 100 g of cannabis at home or
   25 g elsewhere. Recreational sales remain illegal. Pharmacies dispense medical cannabis on
@@ -99,6 +99,24 @@ segments:
       sentences for aggravated cases.[@z40]
     sources:
       - z40
+    penalties:
+      - label: Selling or giving
+        treatment: criminal
+        term: Unlawful handling of cannabis
+        prison: 1 year
+      - label: Larger amount
+        treatment: criminal
+        term: Unlawful handling of cannabis
+        prison: 2 years
+      - label: Organised group, repeat offence or considerable amount
+        treatment: criminal
+        term: Unlawful handling of cannabis
+        prison: 3 years
+      - label: Large-scale supply, or supply to a child
+        treatment: criminal
+        term: Unlawful handling of cannabis
+        prison: 5 years
+        note: Longer terms, up to eighteen years, apply in the gravest cases
   consumption:
     text: >-
       Adults aged 21+ may possess cannabis for their own use within the legal limits.[@z167] Smoking

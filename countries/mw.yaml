@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 454
 recreational: illegal
 medical: limited
-updated: 2026-10-27
+updated: '2026-12-23'
 summary: >-
   The 2020 Cannabis Regulation Act legalised cultivation for medical and industrial use,
   including industrial hemp at up to 1% THC, under a licensing authority. Recreational
@@ -97,6 +97,13 @@ segments:
       - cra20
       - pana00
       - fom25
+    currency: MWK
+    penalties:
+      - label: Distributing against the 2020 Act
+        treatment: criminal
+        term: Distribution
+        prison: 25 years
+        fine: 50000000
   consumption:
     text: >-
       Smoking chamba recreationally remains a criminal offence. The March 2024 amendment

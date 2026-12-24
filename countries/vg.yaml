@@ -17,7 +17,7 @@ words:
     meaning: The word the local press uses for the drug — a USVI visitor brought weed in to help him relax
     sources:
       - fine
-updated: "2026-10-23"
+updated: '2026-12-23'
 summary: >-
   Cannabis possession, supply, cultivation and use are offences. The House passed
   medical-licensing and record-clearing bills in 2020, but an official July 2026 review still
@@ -59,14 +59,27 @@ segments:
   cultivation:
     text: >-
       Growing any cannabis plant is prohibited, subject to regulations authorising activities
-      under the Act.[@law] The 2020 licensing bill proposed a regulated cultivation system, but
+      under the Act.[@law] It carries up to fourteen years in prison and a fine of $200,000 on indictment,
+      or three years and $100,000 before a magistrate.[@law] The 2020 licensing bill proposed a regulated cultivation system, but
       the governor set preparatory work and a UK Home Office agreement as conditions for assent,
-      and the July 2026 legal review still reported it awaiting
-      assent.[@bill, lrc](/history/bvi-cannabis-bills-held-2020/)
+      and the July 2026 legal review [still reported it awaiting
+      assent](/history/bvi-cannabis-bills-held-2020/).[@bill, lrc]
     sources:
       - law
       - bill
       - lrc
+    currency: USD
+    penalties:
+      - label: Growing any cannabis plant, tried on indictment
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        prison: 14 years
+        fine: 200000
+      - label: Growing any cannabis plant, tried by a magistrate
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        prison: 3 years
+        fine: 100000
   enforcement:
     text: >-
       The Act provides imprisonment and fines for possession and cultivation; its schedules
@@ -80,8 +93,26 @@ segments:
       Supplying, offering to supply or participating in supply of controlled drugs is an
       offence, subject to authorised exceptions.[@law] The Act defines supply to include
       distribution.[@law]
+      A drug trafficking offence carries three to ten years in prison before a magistrate and ten to
+      fifteen on indictment, with fines of $100,000 and $200,000 or three times the street value.[@law]
     sources:
       - law
+    currency: USD
+    penalties:
+      - label: Drug trafficking offence, tried by a magistrate
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 3 years
+        prison: 10 years
+        fine: 100000
+        note: A fine instead of or on top of prison; three times the street value if higher
+      - label: Drug trafficking offence, tried on indictment
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 10 years
+        prison: 15 years
+        fine: 200000
+        note: A fine instead of or on top of prison; three times the street value if higher
   consumption:
     text: >-
       The Act expressly makes smoking or otherwise using a controlled drug an offence.[@law] It
@@ -92,11 +123,11 @@ segments:
   access:
     text: >-
       The Act provides powers for ministerial licences and regulations authorising specified
-      activities.[@law] In January 2023 Premier Wheatley proposed using existing legislation to
+      activities.[@law] In January 2023 Premier Wheatley [proposed using existing legislation](/history/bvi-medical-cannabis-way-forward-2023/) to
       arrange medical administration by
-      doctors.[@premier](/history/bvi-medical-cannabis-way-forward-2023/) The broader 2020
-      licensing bill still lacked assent in the July 2026 official
-      review.[@lrc](/history/bvi-cannabis-bills-held-2020/) The published 2020 bill had proposed
+      doctors.[@premier] The broader 2020
+      licensing bill [still lacked assent](/history/bvi-cannabis-bills-held-2020/) in the July 2026 official
+      review.[@lrc] The published 2020 bill had proposed
       dispensary sales with different requirements for proof of age, a declaration of therapeutic
       use or a medical document.[@bill]
     sources:
@@ -108,12 +139,12 @@ context:
   recreational:
     text: >-
       There is no legal recreational market. Possessing cannabis is an offence, with a rebuttable
-      supply presumption above 50 g; the 2020 licensing and record-clearing bills never received
-      assent after the governor set preparatory work and a UK agreement as
-      conditions.[@law](/history/bvi-cannabis-bills-held-2020/) In 2023 the premier proposed a
-      doctors' route under existing legislation instead.[@premier] The drug law descends from the
-      Leeward Islands' 1937 Act, the same federal law that covered
-      Antigua.(/history/leeward-islands-dangerous-drugs-act-1937-antigua/)
+      supply presumption above 50 g; the 2020 licensing and record-clearing bills [never received
+      assent](/history/bvi-cannabis-bills-held-2020/) after the governor set preparatory work and a UK agreement as
+      conditions.[@law] In 2023 the premier proposed a
+      doctors' route under existing legislation instead.[@premier] The drug law descends from [the
+      Leeward Islands' 1937 Act](/history/leeward-islands-dangerous-drugs-act-1937-antigua/), the same federal law that covered
+      Antigua.
     sources:
       - law
       - premier
@@ -132,11 +163,11 @@ context:
     text: >-
       The Act gives the minister powers to regulate authorised controlled-drug activities,
       including professional medical and pharmacy handling, subject to specified
-      restrictions.[@law] Premier Wheatley said in 2023 that work remained on arrangements for
-      doctors to administer medical
-      cannabis.[@premier](/history/bvi-medical-cannabis-way-forward-2023/) The 2020 licensing
-      bill still lacked assent in the July 2026
-      review.[@lrc](/history/bvi-cannabis-bills-held-2020/)
+      restrictions.[@law] Premier Wheatley said in 2023 that [work remained on arrangements for
+      doctors](/history/bvi-medical-cannabis-way-forward-2023/) to administer medical
+      cannabis.[@premier] The 2020 licensing
+      bill [still lacked assent](/history/bvi-cannabis-bills-held-2020/) in the July 2026
+      review.[@lrc]
     sources:
       - law
       - premier
@@ -145,8 +176,8 @@ context:
     status: none
     text: >-
       No hemp programme operates. The 2020 licensing bill concerned cannabis licensing and
-      record-clearing, not an operating hemp market, and it never received
-      assent.[@bill, lrc](/history/bvi-cannabis-bills-held-2020/)
+      record-clearing, not an operating hemp market, and it [never received
+      assent](/history/bvi-cannabis-bills-held-2020/).[@bill, lrc]
     sources:
       - bill
       - lrc
@@ -154,11 +185,11 @@ context:
     text: >-
       The law permits forfeiture of drugs and property connected with offences, with special
       rules for conveyances used or intended for drug trafficking and procedures for owners to
-      seek restoration — extended to trafficking conveyances in
-      1996.[@law](/history/bvi-trafficking-vehicle-forfeiture-1996/) A 2020 bill proposed clearing
+      seek restoration — [extended to trafficking conveyances in
+      1996](/history/bvi-trafficking-vehicle-forfeiture-1996/).[@law] A 2020 bill proposed clearing
       some historic cannabis convictions,
-      but it remained unassented in the July 2026
-      review.[@lrc](/history/bvi-cannabis-bills-held-2020/)
+      but it [remained unassented](/history/bvi-cannabis-bills-held-2020/) in the July 2026
+      review.[@lrc]
     sources:
       - law
       - lrc

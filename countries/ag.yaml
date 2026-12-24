@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 28
 recreational: legal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   Adults may hold up to 15 g and a household may grow four plants; Rastafari sacramental use is
   recognised. Dispensaries serve patients only.
@@ -24,29 +24,43 @@ segments:
     text: >-
       Since March 2018 a person holding up to 15 g of cannabis or resin 'is not guilty of an
       offence' — the lower house voted the reform that February with the prime minister calling
-      cannabis part of the country's culture.[@wiki,idpc1] Above 15 g remains criminal. Registered
+      cannabis part of the country's culture.[@wiki,idpc1] Above 15 g, the law
+      sets up to seven years in prison in the higher court, or two years and a fine of $5,000 to $200,000 before
+      a magistrate.[@cap283] Registered
       members of religious bodies such as Rastafari may hold more.[@idpc2]
     sources:
       - wiki
       - idpc1
       - idpc2
+      - cap283
+    currency: XCD
     penalties:
       - treatment: legal
         term: Not an offence
         upto: 15 g
         note: Cannabis or resin; registered religious members may hold more
-      - label: Over 15 g
+      - label: Over 15 g, tried in the higher court
         treatment: criminal
-        term: Ordinary criminal offence
-        note: Amounts and sentences not stated in the retained sources
+        term: Possession of a Class B drug
+        prison: 7 years
+        note: Plus a fine with no stated maximum
+      - label: Over 15 g, tried by a magistrate
+        treatment: criminal
+        term: Possession of a Class B drug
+        prison: 2 years
+        fine_min: 5000
+        fine: 200000
   cultivation:
     text: >-
       Up to four plants per household for personal use.[@wiki] Registered religious adherents may grow more
       for sacramental purposes — the 2018 Cannabis Bill let them register to exceed both the plant
-      and possession thresholds.[@idpc2]
+      and possession thresholds.[@idpc2] Growing beyond the allowance carries up to two years in prison and a fine of
+      $10,000 to $100,000.[@cap283]
     sources:
       - wiki
       - idpc2
+      - cap283
+    currency: XCD
     penalties:
       - treatment: legal
         term: Home growing allowance
@@ -56,6 +70,12 @@ segments:
         treatment: legal
         term: Registered religious adherents may grow more
         note: Sacramental purposes within a registered religious body
+      - label: Beyond the allowance
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        prison: 2 years
+        fine_min: 10000
+        fine: 100000
   enforcement:
     text: >-
       Nothing within the 15 g and four-plant limits. Larger amounts and all dealing remain criminal
@@ -65,11 +85,26 @@ segments:
       - idpc1
   sharing:
     text: >-
-      The amendment did not remove penalties for supply, so giving or selling cannabis remains an
-      offence — except sacramental dispensing within a registered religious body.
+      The 2018 reform did not remove penalties for supply, so giving or selling cannabis remains an
+      offence, except sacramental dispensing within a registered religious body.[@wiki,idpc2] Supply
+      carries up to seven years in prison in the higher court or two before a magistrate, with fines up
+      to $500,000.[@cap283]
     sources:
       - wiki
       - idpc2
+      - cap283
+    currency: XCD
+    penalties:
+      - label: Supplying or offering, tried in the higher court
+        treatment: criminal
+        term: Supply of a Class B drug
+        prison: 7 years
+        note: Plus a fine with no stated maximum
+      - label: Supplying or offering, tried by a magistrate
+        treatment: criminal
+        term: Supply of a Class B drug
+        prison: 2 years
+        fine: 500000
   consumption:
     text: >-
       Adults may use cannabis at home.[@wiki,idpc1] Smoking in public can bring a fine of up to
@@ -212,6 +247,11 @@ context:
     sources:
       - unodc_szr
 sources:
+  cap283:
+    type: law
+    title: Antigua and Barbuda — Misuse of Drugs Act, Cap. 283
+    url: http://laws.gov.ag/wp-content/uploads/2018/08/cap-283.pdf
+    locator: Section 25, First and Second Schedules
   pardons25:
     title: Antigua News — Cabinet report on the meeting of 4 June 2025
     url: https://antigua.news/2025/06/05/cabinet-reports-of-wednesday-4th-june-2025

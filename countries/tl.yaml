@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 626
 recreational: illegal
 medical: none
-updated: '2026-10-23'
+updated: '2026-12-23'
 summary: >-
   Cannabis use, possession and growing solely for personal consumption carry up to one year or a
   fine; above 5 g of herb, 2.5 g of resin or 1.25 g of oil the ceiling is two years. Trafficking
@@ -81,6 +81,22 @@ segments:
       dealer’s own use carries up to two years or a fine.[@law]
     sources:
       - law
+    penalties:
+      - label: Trafficking
+        treatment: criminal
+        term: Trafficking
+        prison_min: 5 years
+        prison: 15 years
+      - label: Considerably less serious case
+        treatment: criminal
+        term: Lesser trafficking
+        prison_min: 1 year
+        prison: 5 years
+      - label: Dealing only to supply one’s own use
+        treatment: criminal
+        term: Trafficker-consumer
+        prison: 2 years
+        note: Or a fine
   consumption:
     text: >-
       Illicit consumption is a separate offence carrying up to one year in prison or a 120-day fine

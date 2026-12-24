@@ -9,7 +9,7 @@ words:
     meaning: The Rastafari word for cannabis as a daily sacrament, quoted in the Barbadian press debate over the sacramental law
     sources:
       - bt
-updated: 2026-10-14
+updated: '2026-12-23'
 summary: >-
   Up to 14 g is a fixable fine; a medical industry is licensed and Rastafari sacramental use is
   permitted.
@@ -26,11 +26,12 @@ segments:
       Possession remains an offence, but since 2021 police may offer anyone with 14 g or less a
       fixed-penalty notice: a $200 fine payable within 30 days, with no court appearance and no
       conviction.[@bill,gis] Under-18s must also attend an assessment and counselling.[@bill]
-      Above 14 g the ordinary penalties
-      apply.(/history/barbados-narcotic-drugs-act-1973/)
+      Above 14 g the ordinary penalties [set in 1990](/history/barbados-drug-abuse-act-1990/) apply: up to
+      twenty years in prison in the higher courts and up to five before a magistrate.[@cap131]
     sources:
       - bill
       - gis
+      - cap131
     currency: BBD
     penalties:
       - treatment: civil
@@ -41,14 +42,32 @@ segments:
       - treatment: criminal
         term: Ordinary penalties including prison
         over: 14 g
-        note: Amounts and sentences per the standing drug law, not the ticket scheme
+        prison: 20 years
+        fine: 500000
+        note: Higher-court maximum; up to 5 years or 250,000 dollars before a magistrate
   cultivation:
     text: >-
-      Not permitted for personal use. Cultivation is lawful only under a medicinal cannabis licence,
-      or for registered Rastafari worship.
+      Growing for personal use is a crime with up to twenty years in prison in the higher courts and up
+      to five before a magistrate.[@cap131] Cultivation is lawful only under a medicinal cannabis licence,
+      or for registered Rastafari worship.[@mci_act,gis] The [1990 drug
+      law](/history/barbados-drug-abuse-act-1990/) set these terms.[@cap131]
     sources:
+      - cap131
       - mci_act
       - gis
+    currency: BBD
+    penalties:
+      - label: Unlicensed growing, tried in a higher court
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        prison: 20 years
+        fine: 500000
+        note: Prison, a fine or both; terms as printed in 1991
+      - label: Unlicensed growing, tried by a magistrate
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        prison: 5 years
+        fine: 250000
   enforcement:
     text: >-
       A $200 ticket for small amounts. Above 14 g the ordinary penalties apply, including prison for
@@ -58,11 +77,29 @@ segments:
       - gis
   sharing:
     text: >-
-      Supply remains an offence. The Sacramental Cannabis Act allows use within registered Rastafari
-      places of worship only.
+      Passing cannabis to someone else is supply, with up to twenty years in prison in the higher
+      courts, and trafficking can bring life.[@cap131] In practice small-scale dealing rarely leads to
+      prison, and in July 2026 the region's top court [overturned a prison
+      sentence](/history/barbados-ccj-small-dealing-sentence-2026/) for 90 grams held for sale.[@ccj10]
+      The Sacramental Cannabis Act allows use within registered Rastafari places of worship
+      only.[@cijn,bt]
     sources:
+      - cap131
+      - ccj10
       - cijn
       - bt
+    currency: BBD
+    penalties:
+      - label: Supplying, tried in a higher court
+        treatment: criminal
+        term: Supply of a controlled drug
+        prison: 20 years
+        fine: 500000
+        note: Prison, a fine or both; terms as printed in 1991
+      - label: Trafficking, tried in a higher court
+        treatment: criminal
+        term: Trafficking
+        life: possible
   consumption:
     text: >-
       Use is still unlawful outside the sacramental exemption, which Rastafari groups criticised as
@@ -82,9 +119,9 @@ context:
       conviction; under-18s are also sent for assessment and counselling.[@bill,gis] Rastafari
       sacramental use is allowed within registered places of worship only, and growing for
       personal use stays unlawful — cultivation needs a medicinal licence or registered
-      worship status.[@cijn,mci_act,bt] The standing drug law descends from the 1936 Dangerous
-      Drugs Act, replaced by the Narcotic Drugs Act
-      1973.(/history/barbados-dangerous-drugs-act-1936/)(/history/barbados-narcotic-drugs-act-1973/)
+      worship status.[@cijn,mci_act,bt] The standing drug law descends from the [1936 Dangerous
+      Drugs Act](/history/barbados-dangerous-drugs-act-1936/), replaced by the [Narcotic Drugs Act
+      1973](/history/barbados-narcotic-drugs-act-1973/).
     sources:
       - bill
       - gis
@@ -114,8 +151,8 @@ context:
     text: >-
       Legal under the 2019 Act on prescription from a medical practitioner, dispensed through
       licensed therapeutic dispensaries. The first licensed
-      medicinal [dispensary](/culture/language/dispensary/) opened on 14 June
-      2025.(/history/barbados-first-dispensary-2025/)
+      medicinal [dispensary](/culture/language/dispensary/) [opened on 14 June
+      2025](/history/barbados-first-dispensary-2025/).
     sources:
       - mci_act
       - first_dispensary
@@ -177,6 +214,16 @@ context:
     sources:
       - unodc_szr
 sources:
+  cap131:
+    type: law
+    title: Barbados — Drug Abuse (Prevention and Control) Act, Cap. 131 (1990-14), as printed in 1991
+    url: https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/consolidatedlaws/actsofbarbados/DrugAbuse(PreventionandControl)CAP131.pdf
+    locator: Sections 5, 11 and 18 and the penalty schedule
+  ccj10:
+    type: law
+    title: Caribbean Court of Justice — Husbands v Commissioner of Police [2026] CCJ 10 (AJ) BB
+    url: https://ccj.org/wp-content/uploads/2026/07/2026_CCJ_10_AJ_BB.pdf
+    locator: Summary and paragraph 64
   roadtraffic2022:
     title: "Barbados Ministry of Transport and Works — Road Traffic Act, Cap. 295, consolidated through Act 2022-21 (PDF)"
     url: https://mtw.gov.bb/index.php/wp-content/uploads/2024/04/Road-Traffic-Act-295-consolidated-up-to-2022-21-2022-12-23-1-1.pdf

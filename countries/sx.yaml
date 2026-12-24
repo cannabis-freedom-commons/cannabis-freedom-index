@@ -11,7 +11,7 @@ dependency:
     Saint-Martin, follows French law.
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Cannabis possession remains an offence. Prosecutors can dismiss cases in the 0–25 g band after
   confiscation, subject to exceptions. The ordinance includes medical exemptions, while
@@ -84,17 +84,34 @@ segments:
       The small-quantity policy governs prosecutors’ decisions and sentencing
       requests.[@guideline] Above the 25–50 g band, its cannabis requests are half those in the
       cocaine/heroin table.[@guideline] For qualifying resident defendants, prosecutors
-      generally seek a wholly or partly suspended sentence with three years’
-      probation.[@guideline](/history/sint-maarten-prosecution-guideline-2018/)
+      generally seek [a wholly or partly suspended sentence](/history/sint-maarten-prosecution-guideline-2018/) with three years’
+      probation.[@guideline]
     sources:
       - guideline
   sharing:
     text: >-
       The ordinance controls cannabis possession and supply-related activities, while
       indications of dealing remove the small-quantity dismissal policy.[@law, guideline]
+      An intentional offence can bring life in prison, or up to 24 years, a fine of up to 6.25 million
+      guilders, or both.[@law]
     sources:
       - law
       - guideline
+    currency: XCG
+    penalties:
+      - label: Intentional offence (statutory maximum)
+        treatment: criminal
+        term: Supply
+        life: possible
+        prison: 24 years
+        fine: 6250000
+        note: Same maximum for supplying extracts and for holding herbal cannabis or resin; term and fine may be combined
+      - label: Offence without intent (statutory maximum)
+        treatment: criminal
+        term: Supply
+        prison: 12 years
+        fine: 3000000
+        note: Term and fine may be combined
   consumption:
     text: >-
       The ordinance prohibits possessing or using cannabis outside its exemptions.[@law] The
@@ -106,16 +123,16 @@ segments:
   access:
     text: >-
       The ordinance prohibits recreational growing and unauthorised possession, while providing
-      specified medical exemptions.[@law] The government formed a committee to prepare a
+      specified medical exemptions.[@law] The government [formed a committee](/history/sint-maarten-cannabis-committee-2024/) to prepare a
       regulated industry in
-      2024.[@committee](/history/sint-maarten-cannabis-committee-2024/) In March 2026 a
+      2024.[@committee] In March 2026 a
       parliamentary committee heard a proposed framework with an oversight commission and
-      licensing; the hearing was
-      adjourned.(/history/sint-maarten-cannabis-framework-hearing-2026/) In August the prime
-      minister warned against rushing sales
-      legislation,(/history/sint-maarten-pm-cannabis-caution-2026/) and in October the health
-      minister was still seeking regional advice before decisions on
-      reform.[@health](/history/sint-maarten-health-review-cannabis-2026/)
+      licensing; [the hearing was
+      adjourned](/history/sint-maarten-cannabis-framework-hearing-2026/). In August the prime
+      minister [warned against rushing sales
+      legislation](/history/sint-maarten-pm-cannabis-caution-2026/), and in October the health
+      minister was [still seeking regional advice](/history/sint-maarten-health-review-cannabis-2026/) before decisions on
+      reform.[@health]
     sources:
       - law
       - committee
@@ -126,9 +143,9 @@ context:
       There is no legal recreational market. Prosecutors confiscate and may conditionally dismiss
       the 0–25 g band, and request a fine of up to Cg 500 in the 25–50 g band — but the guidance
       does not apply to minors, repeat or dealing-indicated cases, or settings like carnival
-      parades.[@guideline] The lineage runs back to the Netherlands Antilles' ordinance of 30
-      July 1929, shared with Curaçao and
-      Aruba.(/history/curacao-first-drug-ordinance-1929/)
+      parades.[@guideline] The lineage runs back to the Netherlands Antilles' [ordinance of 30
+      July 1929](/history/curacao-first-drug-ordinance-1929/), shared with Curaçao and
+      Aruba.
     sources:
       - guideline
   production:

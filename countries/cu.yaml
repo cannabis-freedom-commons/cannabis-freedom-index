@@ -9,7 +9,7 @@ words:
     meaning: The Penal Code's own name for the plant — unauthorised cultivation of Cannabis, known as marihuana; the rebels' 1958 order punished smoking marihuana
     sources:
       - ley151
-updated: 2026-10-14
+updated: '2026-12-23'
 summary: Simple cannabis possession can bring six months to two years, a fine or both. Cultivation carries four to ten years; aggravated drug offences can carry life imprisonment or death.
 scores:
   possession: 0
@@ -25,8 +25,8 @@ segments:
       derivatives without the required authorisation or prescription with six months to two
       years in prison, a fine of 200–500 quotas, or both.[@ley151] This is separate from the higher
       trafficking ranges. The provision establishes no lawful personal-use quantity.[@ley151]
-      An earlier 1979 code had punished simple possession with six months to three
-      years.(/history/cuba-drug-penalties-code-1979/)
+      [An earlier 1979 code](/history/cuba-drug-penalties-code-1979/) had punished simple possession with six months to three
+      years.
       [The 2022 Code kept six months to two years.](/history/cuba-penal-code-2022/)
       [Simple possession drew a fine from 1994.](/history/cuba-cannabis-possession-fine-1994/)
     sources:
@@ -73,6 +73,19 @@ segments:
       [The 2022 Code broadened aggravations.](/history/cuba-penal-code-2022/)
     sources:
       - ley151
+    penalties:
+      - label: Providing drugs to another person
+        treatment: criminal
+        term: Trafficking or providing
+        prison_min: 4 years
+        prison: 10 years
+      - label: Aggravated cases, including international trafficking
+        treatment: criminal
+        term: Aggravated trafficking
+        death: true
+        life: possible
+        prison_min: 10 years
+        prison: 30 years
   consumption:
     text: >-
       The government describes its drug policy as zero tolerance.[@oncuba] Cannabis possession can

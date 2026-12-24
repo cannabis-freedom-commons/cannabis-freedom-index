@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 170
 recreational: decriminalised
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   The 'personal dose' of 20 g and up to 20 plants are protected by constitutional case law. A
   licensed medical industry exists; adult-use market bills have repeatedly fallen short.
@@ -50,20 +50,32 @@ segments:
       Up to 20 plants may be grown exclusively for personal use. The written rules explicitly exempt
       this autocultivo from licensing and state quotas; the harvest, seeds, plants and derivatives may
       not be sold or given to a third party.[@d811] The Supreme Court also confirmed in 2015 that up
-      to twenty personal-use plants did not constitute the cultivation crime.[@cr]
+      to twenty personal-use plants did not constitute the cultivation crime.[@cr] Unlicensed growing
+      of 21 to 100 plants carries a little over five to nine years in prison, and more than 100 plants
+      eight to eighteen years.[@cp]
       [Twenty plants were confirmed personal in 2015.](/history/colombia-twenty-plants-2015/)
     sources:
       - d811
       - cr
+      - cp
     penalties:
       - label: Up to 20 plants for exclusive personal use
         treatment: tolerated
         term: Personal cultivation (autocultivo)
         note: Exempt from licensing and quotas; nothing may be sold or given away
-      - label: Larger or commercial growing
+      - over: 20 plants
+        upto: 100 plants
         treatment: criminal
         term: Unlawful cultivation
-        note: Prosecuted as a drug crime
+        prison_min: 64 months
+        prison: 108 months
+        note: Plus a fine of 13.33 to 75 monthly minimum wages
+      - over: 100 plants
+        treatment: criminal
+        term: Unlawful cultivation
+        prison_min: 96 months
+        prison: 216 months
+        note: Plus a fine of 266.66 to 2,250 monthly minimum wages
   enforcement:
     text: >-
       Users within the personal dose are not prosecuted under Sentencia C-221/94, though stops, searches and confiscation are
@@ -74,12 +86,32 @@ segments:
       - c221
   sharing:
     text: >-
-      Buying and selling are illegal, and there is no rule protecting gifts.[@lc] Passing cannabis to
-      another person can be treated as supply.[@cato]
+      Buying and selling are illegal, and there is no rule protecting gifts.[@lc] The penal code punishes
+      supplying drugs “on any basis”, so a gift can count as trafficking.[@cp] For up to a kilogram of
+      cannabis the sentence is a little over five to nine years in prison.[@cp]
       [The court protected the personal dose in 1994.](/history/colombia-personal-dose-1994/)
     sources:
       - lc
-      - cato
+      - cp
+    penalties:
+      - label: Up to 1 kg of cannabis or 200 g of hashish
+        treatment: criminal
+        term: Trafficking
+        prison_min: 64 months
+        prison: 108 months
+        note: Plus a fine of 2 to 150 monthly minimum wages
+      - label: Up to 10 kg of cannabis or 3 kg of hashish
+        treatment: criminal
+        term: Trafficking
+        prison_min: 96 months
+        prison: 144 months
+        note: Plus a fine of 124 to 1,500 monthly minimum wages
+      - label: Larger amounts
+        treatment: criminal
+        term: Trafficking
+        prison_min: 128 months
+        prison: 360 months
+        note: Plus a fine of 1,334 to 50,000 monthly minimum wages
   consumption:
     text: >-
       The Constitutional Court struck down the blanket ban on public consumption in 2019.[@c253] Use is
@@ -235,6 +267,11 @@ context:
     sources:
       - partridge
 sources:
+  cp:
+    type: law
+    title: Ley 599 de 2000, Código Penal, articles 375 and 376 as amended (Secretaría del Senado)
+    url: http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr014.html
+    locator: Fines are set in monthly minimum wages; licensed medical and scientific use is exempt
   hempmin:
     title: Colombia Ministry of Justice — Cannabis for medicinal, scientific and industrial purposes
     url: >-

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 232
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   Cannabis remains prohibited. Eritrea’s published 2015 drug penalties were still awaiting
   enforcement in the government’s 2024 account and a 2025 UN report.
@@ -17,30 +17,44 @@ scores:
 segments:
   possession:
     text: >-
-      The government identified the Transitional Penal Code as the working law in November
-      2024.[@gov2024] The
-      older code published by the Justice Ministry includes unauthorised acquisition, receipt and
-      storage of narcotic substances among its drug offences.[@workingCode] A current cannabis-specific possession
-      tariff has not been verified; the six-to-twelve-month tariff in the published 2015 replacement
-      is not an established operative
-      penalty.[@pc2015,gov2024,un2025](/history/eritrea-new-code-awaits-enforcement-2024/)
+      The code the Justice Ministry publishes as the Penal Code punishes acquiring, receiving or
+      storing narcotics without permission with three months to three years in prison and a fine of up
+      to 20,000 dollars, the currency of the 1957 text.[@workingCode] The government named this older
+      code as the working law in November 2024.[@gov2024] The milder penalties for personal possession
+      in the [code published in 2015](/history/eritrea-penal-code-2015/) [are not yet in
+      force](/history/eritrea-new-code-awaits-enforcement-2024/).[@pc2015,gov2024,un2025] How courts
+      treat small amounts of cannabis was not established.
     sources:
       - workingCode
       - gov2024
       - un2025
       - pc2015
+    penalties:
+      - label: Acquiring, receiving or storing without permission
+        treatment: criminal
+        term: Simple imprisonment
+        prison_min: 3 months
+        prison: 3 years
+        note: Article 510 of the 1957 code; plus a fine
   cultivation:
     text: >-
-      The published 2015 code would distinguish personal cultivation from commercial growing, but
-      the government and a 2025 UN report said that code was not in
-      force.[@pc2015,gov2024,un2025](/history/eritrea-new-code-awaits-enforcement-2024/) The older narcotics
-      provision covers unauthorised production.[@workingCode] The current cannabis-specific growing penalty and
-      any subsidiary plant-control rules remain unverified.[@gov2024,un2025]
+      Producing narcotics without permission carries three months to three years in prison and a fine
+      under the older code still in use.[@workingCode,gov2024] It names no plant and sets no smaller
+      penalty for personal growing.[@workingCode] The 2015 code would separate personal from
+      commercial growing, but it [is not yet in
+      force](/history/eritrea-new-code-awaits-enforcement-2024/).[@pc2015,gov2024,un2025]
     sources:
       - workingCode
       - gov2024
       - un2025
       - pc2015
+    penalties:
+      - label: Producing without permission
+        treatment: criminal
+        term: Simple imprisonment
+        prison_min: 3 months
+        prison: 3 years
+        note: Article 510 of the 1957 code; plus a fine
   enforcement:
     text: >-
       Canadian government advice warns of prison sentences and heavy fines for possession, use and
@@ -53,17 +67,28 @@ segments:
       - un2025
   sharing:
     text: >-
-      The older code’s narcotics offence covers unauthorised distribution and procuring substances
-      for another person, with more serious provisions for organised or professional
-      trafficking.[@workingCode]
-      The published 2015 definition that expressly includes giving and transferring drugs cannot
-      establish the current rule while that code awaits
-      commencement.[@pc2015,gov2024,un2025](/history/eritrea-new-code-awaits-enforcement-2024/)
+      Selling, distributing or getting narcotics for someone else carries three months to three years
+      in prison and a fine.[@workingCode] Organised gangs, professional dealers and people who
+      knowingly supply a child, a mentally ill person or an addict for gain face up to five
+      years.[@workingCode] The 2015 code also names giving and transferring drugs, but it [is not yet
+      in force](/history/eritrea-new-code-awaits-enforcement-2024/).[@pc2015,gov2024,un2025]
     sources:
       - workingCode
       - gov2024
       - un2025
       - pc2015
+    penalties:
+      - label: Selling, distributing or procuring for another
+        treatment: criminal
+        term: Simple imprisonment
+        prison_min: 3 months
+        prison: 3 years
+        note: Plus a fine
+      - label: Organised or professional dealing, or supply to a child or addict for gain
+        treatment: criminal
+        term: Rigorous imprisonment
+        prison: 5 years
+        note: Plus a higher fine
   consumption:
     text: >-
       Canadian government advice describes illegal drug use as punishable by imprisonment and heavy
@@ -77,8 +102,8 @@ segments:
   access:
     text: >-
       No lawful recreational source is established by the reviewed materials.[@gov2024,travelCanada] The government’s
-      account identifies the older transitional criminal law as the working
-      system.[@gov2024](/history/eritrea-new-code-awaits-enforcement-2024/)
+      account identifies [the older transitional criminal law](/history/eritrea-new-code-awaits-enforcement-2024/) as the working
+      system.[@gov2024]
     sources:
       - gov2024
       - travelCanada
@@ -88,8 +113,8 @@ context:
       Cannabis is prohibited: the working Transitional Penal Code criminalises narcotics offences
       including unauthorised acquisition, supply and production, with no personal-use allowance
       established.[@workingCode,gov2024] Eritrea confirmed in 2024 that the published 2015
-      replacement code was still awaiting
-      enforcement.(/history/eritrea-new-code-awaits-enforcement-2024/)
+      replacement code was [still awaiting
+      enforcement](/history/eritrea-new-code-awaits-enforcement-2024/).[@gov2024]
     sources:
       - workingCode
       - gov2024
@@ -157,7 +182,7 @@ sources:
     url: https://mojeritrea.net/wp-content/uploads/2023/05/Penal-Code.pdf
     locator: >-
       Ministry laws page labels this Penal Code; downloaded text is 1957 code, not 2015; Article 510
-      at PDF pp. 164–165
+      at PDF pp. 164–165, Article 105 (simple imprisonment lasts ten days to three years)
   gov2024:
     type: report
     title: Government of Eritrea — Replies to the Committee on the Rights of the Child, CRC/C/ERI/RQ/5-6

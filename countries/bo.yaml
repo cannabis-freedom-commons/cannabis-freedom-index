@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 68
 recreational: illegal
 medical: none
-updated: "2026-10-22"
+updated: '2026-12-24'
 summary: >-
   Recreational cannabis remains prohibited. A medically assessed personal-use quantity leads to
   compulsory treatment; possession above it falls under trafficking, with ten to twenty-five years
@@ -77,6 +77,19 @@ segments:
       [Possession drew compulsory treatment from 1988.](/history/bolivia-law-1008-1988/)
     sources:
       - l1008
+    penalties:
+      - label: Supplying a controlled drug to someone, any amount
+        treatment: criminal
+        term: Supply
+        prison_min: 8 years
+        prison: 12 years
+        note: Plus a fine set in daily units
+      - label: Trafficking
+        treatment: criminal
+        term: Trafficking
+        prison_min: 10 years
+        prison: 25 years
+        note: Plus a fine set in daily units; the definition includes delivery and donation
   consumption:
     text: >-
       Consumption of listed controlled substances is prohibited.[@l1008] Dependent and occasional users
@@ -247,8 +260,8 @@ sources:
       public-transport rules; older fine amounts not treated as current
   l1008:
     type: law
-    title: Bolivia Directorate General of Civil Service — Law 1008 of 19 July 1988
-    url: https://www.dgsc.gob.bo/normativa/leyes/1008.html
+    title: Bolivia (LexiVox) — Law 1008 of 19 July 1988
+    url: https://www.lexivox.org/norms/BO-L-1008.html
     locator: Articles 33(m), 34, 37, 46, 48–51; original List I and promulgation formula
   eju24:
     title: >-
@@ -264,13 +277,13 @@ sources:
       https://www.lostiempos.com/actualidad/seguridad/20240716/confiscan-alrededor-169-toneladas-marihuana-cocaina-que-va-del-ano
   reg22099:
     type: law
-    title: Bolivia Directorate General of Civil Service — Supreme Decree 22099, implementing regulations
-    url: https://www.dgsc.gob.bo/normativa/decretos/DS22099-88.html
+    title: Bolivia (LexiVox) — Supreme Decree 22099, implementing regulations
+    url: https://www.lexivox.org/norms/BO-RE-DS22099.html
     locator: Regulation article 26; decree header and closing formula, 28 December 1988
   law913:
     type: law
-    title: Bolivia Directorate General of Civil Service — Law 913 of 16 March 2017
-    url: https://www.dgsc.gob.bo/normativa/leyes/Ley913.pdf
+    title: Bolivia (LexiVox) — Law 913 of 16 March 2017
+    url: https://www.lexivox.org/norms/BO-L-N913.html
     locator: Articles 1–8, 11–20, 26, 29–33; first repeal clause, List I and promulgation formula
   compassionate:
     type: web

@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 32
 recreational: decriminalised
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   The Supreme Court's Arriola ruling (2009) protects private personal use. The REPROCANN registry
   lets patients grow their own or use a designated grower.
@@ -109,11 +109,30 @@ segments:
       - lc
   sharing:
     text: >-
-      No protection. Supplying cannabis free of charge is a specific offence under the drug law,
-      with a lighter sentence when occasional and clearly for personal use.[@lc]
+      There is no protection for sharing. Selling cannabis carries four to fifteen years in prison, and
+      giving it away free three to twelve.[@ley23737] An occasional free gift of a small amount, clearly
+      for the other person's own use, carries six months to three years.[@ley23737]
       [Supply offences date from 1989.](/history/argentina-law-23737-1989/)
     sources:
-      - lc
+      - ley23737
+    penalties:
+      - label: Selling, or holding or moving cannabis to sell
+        treatment: criminal
+        term: Trafficking
+        prison_min: 4 years
+        prison: 15 years
+        note: Plus a fine set in legal units
+      - label: Giving it away free
+        treatment: criminal
+        term: Supply
+        prison_min: 3 years
+        prison: 12 years
+        note: Plus a fine set in legal units
+      - label: Occasional free gift of a small amount for the other person's own use
+        treatment: criminal
+        term: Supply
+        prison_min: 6 months
+        prison: 3 years
   consumption:
     text: >-
       Private use by adults is constitutionally protected.[@lc] Use in public is not, and can lead

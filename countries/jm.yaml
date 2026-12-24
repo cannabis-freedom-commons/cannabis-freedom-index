@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 388
 recreational: decriminalised
 medical: legal
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Since 2015 up to 2 oz is a petty offence with no record, five plants per household are allowed,
   and Rastafari sacramental use is legal. Licensed herb houses serve patients and visitors.
@@ -78,18 +78,28 @@ segments:
     text: >-
       Each household may legally grow up to five ganja plants on its premises; where several
       households share a property, each gets five.[@moj15,fact] More than that is an offence unless
-      licensed.[@moj15]
+      licensed.[@moj15] The law allows up to three years in prison before a magistrate and up to 35 in
+      the Circuit Court.[@dda]
     sources:
       - moj15
       - fact
+      - dda
+    currency: JMD
     penalties:
       - upto: 5 plants
         treatment: legal
         note: Per household, on its own premises
-      - over: 5 plants
+      - label: Over 5 plants, tried in the Circuit Court
         treatment: criminal
-        term: Criminal offence
-        note: Unless licensed, or authorised for Rastafari sacramental or research purposes
+        term: Unlicensed cultivation
+        prison: 35 years
+        note: Prison, a fine or both; fines start from J$200 an ounce; licensed, Rastafari sacramental and research growing is exempt
+      - label: Over 5 plants, tried by a magistrate
+        treatment: criminal
+        term: Unlicensed cultivation
+        prison: 3 years
+        fine: 500000
+        note: Prison, a fine of J$100 to J$200 an ounce up to this limit, or both
   enforcement:
     text: >-
       Small-scale possession and public smoking mean a ticket.[@fact] Possession over 2 oz, unlicensed
@@ -100,10 +110,25 @@ segments:
   sharing:
     text: >-
       There is no provision for gifting.[@fact] Supplying ganja to another person outside the licensed
-      medical system or sacramental use remains dealing.[@facts2]
+      medical system or sacramental use remains dealing.[@facts2] A magistrate can impose up to three years in
+      prison, and the Circuit Court up to 35.[@dda]
     sources:
       - fact
       - facts2
+      - dda
+    currency: JMD
+    penalties:
+      - label: Tried in the Circuit Court
+        treatment: criminal
+        term: Dealing
+        prison: 35 years
+        note: Prison, a fine or both; fines start from J$200 an ounce
+      - label: Tried by a magistrate
+        treatment: criminal
+        term: Dealing
+        prison: 3 years
+        fine: 500000
+        note: Prison, a fine of J$100 to J$200 an ounce up to this limit, or both
   consumption:
     text: >-
       Smoking in public places is prohibited on the same terms as tobacco, with a J$500
@@ -313,6 +338,11 @@ context:
         - mh
 
 sources:
+  dda:
+    type: law
+    title: Dangerous Drugs Act, section 7B (Ministry of Justice, Jamaica)
+    url: https://laws.moj.gov.jm/library/statute/the-dangerous-drugs-act/download
+    locator: Consolidated print with 1994 penalties; the 2015 amendment added exemptions to section 7B
   cjm:
     title: Wikipedia — Cannabis in Jamaica
     url: https://en.wikipedia.org/wiki/Cannabis_in_Jamaica

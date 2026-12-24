@@ -12,7 +12,7 @@ words:
   - { word: paka, lang: New Caledonian French, meaning: "cannabis, the local slang name", sources: [lnc26] }
 recreational: illegal
 medical: none
-updated: '2026-11-15'
+updated: '2026-12-23'
 summary: >-
   Cannabis, locally called paka, is illegal and grown illicitly, and even CBD is still listed as a
   narcotic, unlike in mainland France. In June 2026 the Congress adopted a 2026–2030 plan to build
@@ -62,13 +62,23 @@ segments:
       - wiki
   access:
     text: >-
-      No medical route exists, and CBD itself remains a scheduled narcotic; a January 2024 Congress
-      motion asked to remove CBD from the narcotics list and allow certified CBD oils.[@lnc24]
-      The 2026 hemp plan aims to develop CBD and CBG for medical use.[@delib26]
+      No medical route exists, and CBD itself remains a scheduled narcotic; in January 2024 the Congress
+      [voted to ask the government to take CBD off the list](/history/new-caledonia-cbd-hemp-motions-2024/)
+      and allow certified CBD oils.[@lnc24,la1ere24] The [2026 hemp plan](/history/new-caledonia-hemp-plan-2026/) aims to develop CBD and CBG for medical use.[@delib26]
     sources:
       - lnc24
+      - la1ere24
       - delib26
 context:
+  recreational:
+    text: >-
+      There is no legal way to get cannabis, and even CBD is banned.[@lnc24] It is still widely used:
+      in a [2023 survey](/history/overseas-france-teen-cannabis-survey-2023/), 51.2 percent of
+      17-year-olds had tried cannabis and 29.2 percent had used it in the past month, about twice the
+      share in mainland France.[@escapad23]
+    sources:
+      - lnc24
+      - escapad23
   production:
     status: none
     text: >-
@@ -91,7 +101,7 @@ context:
   medical:
     text: >-
       There is no medical cannabis route; CBD remains a narcotic, and the January 2024 motions to
-      delist it were proposals.[@lnc24]
+      delist it were only requests to the government.[@lnc24]
     sources:
       - lnc24
   consequences:
@@ -107,6 +117,11 @@ context:
     sources:
       - lnc24
 sources:
+  escapad23:
+    type: report
+    title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025
+    url: https://www.ofdt.fr/sites/ofdt/files/2025-08/note-drom-escapad-2025.pdf
+    locator: "Table 6"
   wiki:
     title: Wikipedia — Cannabis in New Caledonia
     url: https://en.wikipedia.org/wiki/Cannabis_in_New_Caledonia
@@ -114,12 +129,15 @@ sources:
     title: Les Nouvelles Calédoniennes — CBD motions before the Congress (17 January 2024)
     url: https://www.lnc.nc/print/1423451
     locator: CBD "demeure interdit" and is classed on the narcotics list "au même titre que le THC"; three motions to delist CBD, allow certified oils and study a hemp sector.
+  la1ere24:
+    title: "Nouvelle-Calédonie la 1ère — CBD et chanvre : le Congrès donne son feu vert pour ouvrir les discussions (19 January 2024)"
+    url: https://la1ere.franceinfo.fr/nouvellecaledonie/cbd-et-chanvre-le-congres-donne-son-feu-vert-pour-ouvrir-les-discussions-1458383.html
   lnc26:
     title: Les Nouvelles Calédoniennes — Deux ans de prison ferme pour une femme qui faisait passer du cannabis au Camp-Est (6 October 2026)
     url: https://www.lnc.nc/print/1432390
   delib26:
     title: Congrès de la Nouvelle-Calédonie — Délibération n° 562 du 5 juin 2026 relative au plan stratégique de structuration de la filière chanvre
-    url: https://juridoc.gouv.nc/juridoc/jdtextes.nsf/0/395984df134430db4b258e18000111a1/$file/deliberation_562_05-06-2026_chg.pdf
+    url: https://www.congres.nc/chanvre-la-filiere-est-creee/
     locator: Plan 2026–2030; action 3, define hemp legally at ≤0.3% THC and list authorised varieties; objective to develop CBD and CBG for medical use.
   customs26:
     title: Haut-commissariat de la République en Nouvelle-Calédonie — arrêté HC/DRD/23/MO/26 du 30 avril 2026

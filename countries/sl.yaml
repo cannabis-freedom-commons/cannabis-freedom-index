@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 694
 recreational: illegal
 medical: none
-updated: "2026-10-27"
+updated: '2026-12-23'
 summary: >-
   Cannabis possession and use remain crimes. The Pharmacy Board has rules for licensed medical
   cultivation and processing for export; patient access through local pharmacies has not been
@@ -65,11 +65,22 @@ segments:
     text: >-
       The pharmacy law prohibits supplying cannabis prepared for smoking, and its
       cannabis-specific penalty requires at least fifteen years in prison for an individual
-      convicted under the Act.[@pharmacy2001] The 2008 Act also punishes unlawful drug supply
-      and prevails where the laws conflict.[@act]
+      convicted under the Act.[@pharmacy2001] The 2008 Act sets at least five years for
+      selling any listed drug and prevails where the laws conflict.[@act]
     sources:
       - pharmacy2001
       - act
+    penalties:
+      - label: Selling any listed drug (2008 Act)
+        treatment: criminal
+        term: Dealing
+        prison_min: 5 years
+        note: Courts may impose a shorter term or a fine where that would be harsh
+      - label: Cannabis offences (Pharmacy and Drugs Act)
+        treatment: criminal
+        term: Supply
+        prison_min: 15 years
+        note: The 2008 Act prevails where the two laws conflict
   consumption:
     text: >-
       The 2008 Act makes taking a drug by smoking, inhaling, sniffing, injecting or otherwise

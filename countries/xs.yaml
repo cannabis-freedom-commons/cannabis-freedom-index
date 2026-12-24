@@ -8,131 +8,234 @@ disputed:
 flag: 🏳️
 recreational: illegal
 medical: limited
-updated: "2026-10-23"
+updated: "2026-12-23"
 summary: >-
-  Cannabis is controlled through inherited Somali drug laws, with prison terms for unauthorised
-  possession, cultivation and supply. Those laws contain medical licensing provisions.
-  Somaliland police reported a cultivation arrest in Hargeisa in 2023.
+  Since 2021 Somaliland has punished drug use with 40 lashes and two to three years in prison, and
+  growing or dealing with five to fifteen years. The law names no drug, but covers anything that
+  alters the mind; an older Somali schedule lists cannabis by name.
 scores:
   possession: 0
   cultivation: 0
-  enforcement: 1
+  enforcement: 0
   sharing: 0
-  consumption: 1
+  consumption: 0
   access: 0
 segments:
   possession:
     text: >-
-      The inherited 1970 drug law sets two to seven years in prison and a fine for unauthorised
-      acquisition or possession of listed narcotics.[@law] The accompanying schedule expressly
-      lists cannabis, hashish and Indian hemp.[@schedule] Somaliland’s constitution keeps
-      compatible earlier laws in force until replacement.[@constitution]
+      Holding a drug in order to deal in it carries five to fifteen years under the 2021 drug
+      law.[@law2021] That law does not mention holding a drug for one's own use, but using it brings
+      40 lashes and two to three years.[@law2021] The inherited Somali law of 1970 separately sets
+      two to seven years and a fine for unauthorised possession, and its schedule lists cannabis and
+      hashish.[@law,schedule] The 2021 law cancels only the older rules that conflict with
+      it.[@law2021]
     sources:
+      - law2021
       - law
       - schedule
-      - constitution
+    penalties:
+      - label: Unauthorised possession (1970 law)
+        treatment: criminal
+        term: Possession
+        prison_min: 2 years
+        prison: 7 years
+        note: Plus a fine
+      - label: Holding drugs to deal in them (2021 law)
+        treatment: criminal
+        term: Dealing
+        prison_min: 5 years
+        prison: 15 years
+        note: The prison term cannot be replaced by a fine
   cultivation:
     text: >-
-      The 1970 law requires health-ministry authorisation to cultivate, harvest or process
-      plants yielding controlled drugs, with six months to two years in prison and a fine for a
-      breach.[@law] Cannabis appears in the controlled list.[@schedule] Police reported a
-      Hargeisa home-cultivation arrest in October 2023.[@arrest]
+      Growing a drug carries five to fifteen years in prison, the same as importing or dealing, and
+      the court orders the crop and the equipment destroyed.[@law2021] The law makes no exception for
+      a few plants or for personal use.[@law2021] Police reported a Hargeisa home-growing arrest in
+      October 2023.[@arrest]
     sources:
-      - law
-      - schedule
+      - law2021
       - arrest
+    penalties:
+      - label: Growing, any amount
+        treatment: criminal
+        term: Cultivation
+        prison_min: 5 years
+        prison: 15 years
+        note: The prison term cannot be replaced by a fine; crop and equipment are destroyed
   enforcement:
     text: >-
-      Police reported arresting a man accused of growing cannabis in the yard of a house he
-      owned in Hargeisa’s Ga’an Libaah district in October 2023.[@arrest] The published account
-      describes traffic police working with the district station.[@arrest]
+      A court that convicts someone of drug use must order 40 lashes as well as prison, and the
+      prison term cannot be bought off with a fine.[@law2021] How often the lashes are carried out
+      was not established. In October 2023 police arrested a man accused of growing cannabis in the
+      yard of his house in Hargeisa.[@arrest]
     sources:
+      - law2021
       - arrest
   sharing:
     text: >-
-      The 1970 law restricts transfers even without payment to authorised recipients.[@law] The
-      later 1984 decree sets ten years in prison and a fine for unlawful manufacture,
-      production, import, dealing or supplying drugs to another person.[@decree]
+      Dealing carries five to fifteen years, and helping to bring drugs into the country five to
+      ten.[@law2021] Giving a drug to a child under 15 or to a person of unsound mind carries five to
+      eight years, and forcing someone to take one seven to ten.[@law2021] For other gifts, the
+      inherited 1984 decree set ten years for supplying another person.[@decree]
     sources:
-      - law
+      - law2021
       - decree
+    penalties:
+      - label: Dealing, importing or making drugs
+        treatment: criminal
+        term: Trafficking
+        prison_min: 5 years
+        prison: 15 years
+      - label: Helping to smuggle drugs in
+        treatment: criminal
+        term: Assistance
+        prison_min: 5 years
+        prison: 10 years
+      - label: Giving a drug to a child under 15
+        treatment: criminal
+        term: Supply
+        prison_min: 5 years
+        prison: 8 years
+        note: Also covers giving one to a person of unsound mind
+      - label: Forcing someone to take a drug
+        treatment: criminal
+        term: Coercion
+        prison_min: 7 years
+        prison: 10 years
   consumption:
     text: >-
-      The 1984 decree punishes allowing a public or private place to be used for drug
-      consumption with five years in prison and a fine.[@decree] Entering such a place to
-      consume carries three years and a fine.[@decree]
+      Use is a crime in itself: a conviction brings 40 lashes and two to three years in
+      prison.[@law2021] Using in public, or being intoxicated in public, adds a fine of 5 to 10
+      million Somaliland shillings.[@law2021] After a second conviction the term rises to three to
+      five years.[@law2021] A patient given a drug as medicine by a recognised doctor is not
+      punished.[@law2021]
     sources:
-      - decree
+      - law2021
+    currency: SLS
+    penalties:
+      - label: Use, first conviction
+        treatment: criminal
+        term: Use
+        prison_min: 2 years
+        prison: 3 years
+        caning: [40, 40]
+        note: The strokes are lashes with a whip
+      - label: Use or intoxication in public
+        treatment: criminal
+        term: Public use
+        prison_min: 2 years
+        prison: 3 years
+        fine_min: 5000000
+        fine: 10000000
+        caning: [40, 40]
+      - label: Habitual use, convicted at least twice
+        repeat: 2
+        treatment: criminal
+        term: Habitual use
+        prison_min: 3 years
+        prison: 5 years
+        caning: [40, 40]
+        note: The law allows the lashes, the prison term or both
   access:
     text: >-
-      The inherited drug law provides for authorised medical institutions and pharmacies, with
-      prescription dispensing in medicinal doses and records of supply.[@law] Recreational
-      acquisition, possession and supply fall under its criminal offences.[@law] Cannabis is
-      included in the controlled list.[@schedule]
+      There is no legal source for recreational use. The 2021 law spares patients treated by a
+      recognised doctor, and the 1970 law lets authorised institutions and pharmacies dispense
+      controlled drugs on prescription.[@law2021,law] No cannabis medicine or patient programme was
+      found.
     sources:
+      - law2021
       - law
-      - schedule
 context:
+  recreational:
+    text: >-
+      There is no legal way to get or use cannabis. Under the [drug law signed in January
+      2021](/history/somaliland-drug-law-2021/), a user faces 40 lashes and two to three years in
+      prison, and a grower or dealer five to fifteen years.[@law2021] The law names no substances; it
+      defines a drug as anything whose use alters the mind and can intoxicate.[@law2021] Cannabis and
+      hashish are listed by name in the [1970
+      schedule](/history/somaliland-cannabis-schedule-1970/).[@schedule]
+    sources:
+      - law2021
+      - schedule
+  hemp:
+    status: none
+    text: >-
+      No rule for industrial hemp was found. The 1970 schedule lists cannabis and Indian hemp without
+      a THC limit, and growing any plant the courts treat as a drug carries five to fifteen
+      years.[@schedule,law2021]
+    sources:
+      - schedule
+      - law2021
   production:
     status: none
     text: >-
-      The 1970 law places narcotic production under health-ministry control, with licences,
-      annual production limits for authorised laboratories and records of quantities
-      handled.[@law] The 1984 decree separately punishes unlawful drug manufacture and
-      production with ten years in prison and a fine.[@decree]
+      No licensed cannabis production was found. The 1970 law puts narcotic production under
+      health-ministry licences and yearly limits, while the 2021 law punishes unlawful growing and
+      manufacture with five to fifteen years.[@law,law2021]
     sources:
       - law
-      - decree
-  products:
-    text: >-
-      The 1970 schedule lists cannabis, hashish and Indian hemp.[@schedule] The law’s pharmacy
-      route concerns drugs supplied as pharmaceutical preparations in medicinal doses on
-      prescription.[@law]
-    sources:
-      - schedule
-      - law
+      - law2021
   medical:
     text: >-
-      The inherited 1970 law provides a general medical route for controlled drugs through
-      authorised institutions and prescription dispensing.[@law] It requires patient
-      identification, prescribing details and pharmacy records, and punishes prescribing to
-      encourage drug abuse.[@law]
+      The 2021 law does not punish a person who was given a drug as medicine by a recognised
+      doctor.[@law2021] The inherited 1970 law sets out how authorised institutions and pharmacies
+      dispense controlled drugs on prescription.[@law] Neither names cannabis medicines, and no
+      patient programme was found.
     sources:
+      - law2021
       - law
   consequences:
     text: >-
-      The constitution requires crimes and punishments to be laid down by law and presumes
-      accused people innocent until convicted.[@constitution] A person arrested on suspicion of
-      an offence has a right to appear before a court within 48 hours, to legal representation
-      and to appeal a conviction.[@constitution]
+      A home where drugs are sold can be lost. The person responsible for it faces five to fifteen
+      years, and the owner gets a written warning, then fines of 2% and 5% of the building's value,
+      and on a fourth finding the building is seized.[@law2021] A vehicle caught with drugs costs its
+      owner 20% of its value, then 50%, and is taken the third time.[@law2021]
     sources:
-      - constitution
+      - law2021
   clubs:
     status: none
     text: >-
-      Recreational growing and supply fall under the drug law’s authorisation requirements and
-      criminal offences, without a club exemption.[@law] Even unpaid transfers must go to
-      authorised recipients.[@law]
+      The law leaves no room for clubs: growing and use are both crimes, and whoever runs a building
+      where drugs are sold faces the same five to fifteen years as a dealer.[@law2021]
     sources:
-      - law
+      - law2021
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Growing a drug plant is a crime at any size, which covers live clones.[@law2021] The 2021 law
+      does not mention seeds.[@law2021]
+    sources:
+      - law2021
   arrests:
     text: >-
-      A published police account in October 2023 described one arrest for alleged cannabis
-      cultivation at a Hargeisa house.[@arrest] It named the Eastern Division and Ga’an Libaah
-      station commanders as the officers reporting the arrest.[@arrest]
+      No national figures were found. Police announced a cannabis-growing arrest at a Hargeisa house
+      in October 2023.[@arrest]
     sources:
       - arrest
   visitors:
     status: none
     text: >-
-      The inherited penal code applies to citizens and foreigners in the territory, subject to
-      exceptions in national or international law.[@code] Cannabis possession and supply are
-      covered by the separate drug law and controlled-substance list.[@law, schedule]
+      There is no legal supply for anyone, and the drug law makes no exception for foreigners: a
+      visitor convicted of use faces the same lashes and prison term.[@law2021] The penal code applies
+      to citizens and foreigners alike.[@code]
     sources:
+      - law2021
       - code
-      - law
-      - schedule
 sources:
+  law2021:
+    type: law
+    title: >-
+      Republic of Somaliland — Law 21/2021 amending and supplementing the Law on Combating Drugs, with
+      the presidential decree of 18 January 2021 (Somali)
+    url: >-
+      http://www.somalilandlaw.com/Wax-ka-beddelka-iyo-Kaabista-Xeerka-Ladagaalanka-Maan-dooriyaha-Xeer-Lr.-21-2021.pdf
+    year: 2021
+    locator: >-
+      Article 2 (definitions), 3 (use), 4 (dealing, growing, import, vehicles, buildings), 5
+      (assistance), 6 (repeal), 7 (commencement); read in Somali
   code:
     title: Somali Republic — Penal Code, Legislative Decree 5 of 16 December 1962 (UNODC text)
     url: >-
@@ -152,11 +255,6 @@ sources:
     title: Somali Democratic Republic — Decree-Law 5 of 18 May 1984 on drug offences
     url: https://arcadia.sba.uniroma3.it/handle/2307/29253
     locator: Official Gazette 1 June 1984, pp. 394–395, articles 1–7
-  constitution:
-    title: Republic of Somaliland — Constitution approved by referendum on 31 May 2001
-    url: >-
-      https://aceproject.org/ero-en/regions/africa/SO/somaliland-constitution-2001/at_download/file
-    locator: Preamble; articles 26–27, 128 and 130(5)
   arrest:
     title: The Horn Tribune — Police arrest man accused of planting cannabis, 13 October 2023
     url: https://horntribune.com/2023/10/13/police-arrest-man-accused-of-planting-cannabis/

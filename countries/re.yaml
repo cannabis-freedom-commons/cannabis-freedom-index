@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-23'
 summary: >-
   French prohibition applies: cannabis use, possession and growing are criminal offences, and the
   only patient route is the restricted national French medical framework. Locally the plant is
@@ -96,10 +96,14 @@ context:
       and is smoked despite the ban; ordinary illicit use is a criminal offence carrying up to
       one year in prison and a €3,750 fine, with the national fixed-fine procedure for ordinary
       cases.[@benoist,csp,cidj]
+      In a [2023 survey](/history/overseas-france-teen-cannabis-survey-2023/), 31.4 percent of
+      17-year-olds had tried cannabis and 15.3 percent had used it in the past month, against 29.9
+      and 13.9 percent in mainland France.[@escapad23]
     sources:
       - benoist
       - csp
       - cidj
+      - escapad23
   production:
     status: none
     text: >-
@@ -167,12 +171,12 @@ context:
     text: >-
       Trafficking runs on small networks built on mutual acquaintance, with local production
       and no transformation into resin — resin arrives imported, by post or by mules.[@ofdt21]
-      Local zamal quality has declined over the last decade while its price rose from about
+      Local zamal quality has declined over the last decade while [its price rose](/history/reunion-ofdt-trend-2021-2022/) from about
       €0.50 to €5 a gram; imported hybrids fill the
-      gap.[@ofdt21](/history/reunion-ofdt-trend-2021-2022/) By 2025 home-grown zamal sold at about €10
-      a roll of roughly 10 g with quality still declining, imported skunk at €10 a gram was
+      gap.[@ofdt21] By 2025 home-grown zamal sold at about €10
+      a roll of roughly 10 g with quality still declining, [imported skunk](/history/reunion-drug-trend-2025-2026/) at €10 a gram was
       supplanting it, and imported resin sold at about €20 a
-      gram.[@ofdtre25](/history/reunion-drug-trend-2025-2026/)
+      gram.[@ofdtre25]
     sources:
       - ofdt21
       - ofdtre25
@@ -207,6 +211,11 @@ context:
     sources:
       - benoist
 sources:
+  escapad23:
+    type: report
+    title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025
+    url: https://www.ofdt.fr/sites/ofdt/files/2025-08/note-drom-escapad-2025.pdf
+    locator: "Table 4"
   benoist:
     title: 'Jean Benoist, Réunion: Cannabis in a Pluricultural and Polyethnic Society, in Vera Rubin (ed.), Cannabis and Culture (Mouton, 1975), pp. 227–234'
   cx:

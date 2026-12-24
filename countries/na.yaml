@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 516
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-23'
 summary: >-
   Prohibited under a 1971 Act; over 115 g is presumed dealing. Court challenges by cannabis
   activists have failed so far.
@@ -90,6 +90,20 @@ segments:
     sources:
       - act41
       - unam17
+    currency: NAD
+    penalties:
+      - label: Dealing, first conviction
+        treatment: criminal
+        term: Dealing
+        prison: 15 years
+        fine: 30000
+        note: Rands in the 1971 text; covers giving away without payment
+      - label: Dealing, second or later conviction
+        treatment: criminal
+        term: Dealing
+        prison: 25 years
+        fine: 50000
+        note: Rands in the 1971 text
   consumption:
     text: >-
       Section 2(b) expressly criminalises use as well as possession of a prohibited drug

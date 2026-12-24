@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 690
 recreational: illegal
 medical: limited
-updated: '2026-10-21'
+updated: '2026-12-23'
 summary: >-
   CBD medicine rules introduced in 2020 require specialist assessment and public-health approval;
   recreational cannabis remains illegal.
@@ -18,8 +18,8 @@ segments:
   possession:
     text: >-
       Cannabis is a Class B controlled drug and unauthorised possession remains a criminal
-      offence.[@ahkong] The governing 1990 Act came into operation in
-      1995.(/history/seychelles-misuse-of-drugs-act-1990/) The 2016 law removed the old mandatory
+      offence.[@ahkong] [The governing 1990 Act](/history/seychelles-misuse-of-drugs-act-1990/) came into operation in
+      1995. The 2016 law removed the old mandatory
       minimum for the cannabis trafficking offence considered in R v Ah Kong; the judge gave that
       first offender a suspended sentence and a fine.[@ahkong]
     sources:
@@ -42,16 +42,18 @@ segments:
     text: >-
       Sentences depend on the offence and circumstances. In October 2016 Paul Ah Kong received a
       suspended two-year term and a 15,000-rupee fine for trafficking 115 grams of
-      cannabis.[@ahkong] In January 2023 the Seychelles Kanabis Association protested custodial
-      cannabis sentences given to two other
-      men.[@nation23](/history/seychelles-kanabis-association-sentencing-2023/)
+      cannabis.[@ahkong] In January 2023 the Seychelles Kanabis Association [protested custodial
+      cannabis sentences](/history/seychelles-kanabis-association-sentencing-2023/) given to two other
+      men.[@nation23] In June 2026 the National Assembly [approved a new drug enforcement
+      agency](/history/seychelles-drug-enforcement-agency-2026/).[@deas26]
     sources:
       - ahkong
       - nation23
+      - deas26
   sharing:
     text: >-
-      Possession with intent to traffic carries up to fifty years under the 1990
-      Act.[@wiki](/history/seychelles-misuse-of-drugs-act-1990/)
+      Possession with intent to traffic carries up to fifty years [under the 1990
+      Act](/history/seychelles-misuse-of-drugs-act-1990/).[@wiki]
     sources:
       - wiki
     penalties:
@@ -107,9 +109,9 @@ context:
       treatments and likely benefits and risks before submitting an application.[@reg]
       Public-health approval, a permit and a prescription are required.[@reg] The rules followed
       Ralph Volcere’s case seeking access for his mother, who had Alzheimer’s
-      disease.[@volcere] An earlier court order to write medical rules was lifted on appeal in
+      disease.[@volcere] An earlier court order to write medical rules was [lifted on appeal](/history/seychelles-geers-medical-rules-appeal-2019/) in
       Alexander Geers’s separate
-      case.(/history/seychelles-geers-medical-rules-appeal-2019/) Only approved
+      case. Only approved
       cannabidiol-based medical products are lawful; no flower
       or other recreational product is.[@reg]
     sources:
@@ -193,6 +195,9 @@ context:
     sources:
       - unodc_crimes26
 sources:
+  deas26:
+    title: Seychelles Nation — National Assembly approves creation of Drug Enforcement Agency Seychelles (19 June 2026)
+    url: https://www.nation.sc/articles/31178/national-assembly-approves-creation-of-drug-enforcement-agency-seychelles
   roadtransportpublished:
     title: >-
       Seychelles Attorney General — Laws of Seychelles, linked Road Transport Act Cap. 206, 2010

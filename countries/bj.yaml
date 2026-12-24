@@ -3,10 +3,10 @@ region: Africa
 iso_numeric: 204
 recreational: illegal
 medical: none
-updated: 2026-10-13
+updated: "2026-12-23"
 summary: >-
-  Illegal for all purposes; possession is reported to carry two to five years in prison, with some
-  informal tolerance outside the cities.
+  Unauthorised possession carries two to five years in prison and a fine, and growing any amount of
+  cannabis five to ten years. Giving it away free of charge can be punished like dealing.
 scores:
   possession: 1
   cultivation: 1
@@ -19,34 +19,40 @@ words:
 segments:
   possession:
     text: >-
-      Cannabis is illegal for all purposes under the 1997 drug-control Act and the 2018 Penal
-      Code.[@wiki] Unauthorised possession of a narcotic is reported to carry two to five years in
-      prison and a fine of 500,000 to 5 million CFA francs.[@wiki] There is some informal tolerance
-      in parts of the country, but raids and arrests are active in Cotonou and at
-      borders.[@wiki]
+      Holding drugs without authorisation carries two to five years in prison and a fine of 500,000
+      to 5 million CFA francs.[@cp2018] The penal code sets no lighter rule for a small personal
+      amount.[@cp2018] For drugs that are banned outright, another article sets five to fifteen years
+      for holding as well as for dealing, and the code does not say which of the two applies to a
+      cannabis user.[@cp2018] Buying from someone without a licence carries one to five years, a fine,
+      or both.[@cp2018] [The penal code has set these terms since 2018.](/history/benin-penal-code-drug-offences-2018/)[@cp2018]
     sources:
-      - wiki
+      - cp2018
     currency: XOF
     penalties:
-      - label: Unauthorised possession of a narcotic
+      - label: Unauthorised possession (Article 980)
         treatment: criminal
         term: Possession
         prison_min: 2 years
         prison: 5 years
+        fine_min: 500000
         fine: 5000000
-        note: Reported figures; fine of 500,000–5,000,000 CFA francs
+        note: Prison and fine together; no lighter rule for a personal amount
   cultivation:
     text: >-
-      Article 8 of Law 97-025 bans growing the cannabis plant anywhere in the country and obliges
-      landowners and occupiers to destroy plants that come up.[@l97025] No cultivation-specific
-      sentence was verified in the retained sources.
+      Growing cannabis carries five to ten years in prison, with no lighter rule for a few plants at
+      home.[@cp2018] Anyone who knowingly leaves cannabis standing on land they occupy faces the same
+      sentence.[@cp2018] The 1997 drug law bans the crop everywhere in the country.[@l97025] [The penal code has set these terms since 2018.](/history/benin-penal-code-drug-offences-2018/)[@cp2018]
     sources:
+      - cp2018
       - l97025
+    currency: XOF
     penalties:
-      - label: Unauthorised cultivation (Article 8 ban)
+      - label: Growing cannabis, any amount (Article 960)
         treatment: criminal
         term: Cultivation
-        note: Article 8 bans growing and requires destruction; no cultivation-specific sentence verified in the retained sources
+        prison_min: 5 years
+        prison: 10 years
+        note: A fine of 500,000–1,000,000 CFA francs is added for a repeat offence
   enforcement:
     text: >-
       A 2017 review of the 1997 Act found that it fixes minimum fines and prison terms which
@@ -58,20 +64,33 @@ segments:
       - wiki
   sharing:
     text: >-
-      The 1997 Act punishes export, import and international transport of drugs with five to ten
-      years in prison and a fine of three times the value of the drugs seized (Article
-      96).[@idpc17] Benin serves increasingly as a transit point: seizures of cannabis rose from
-      82 kg in 2006 to 2,444 kg in 2021.[@wiki]
+      Handing over a banned drug carries five to fifteen years in prison and a fine of 5 to 10
+      million CFA francs, whether it is sold or given away.[@cp2018] A second article sets one to five
+      years, or only a fine, for passing drugs to someone without a licence, and the code does not say
+      how the two fit together.[@cp2018] Using a child to produce or
+      traffic drugs carries two to ten years.[@cp2018] Benin serves increasingly as a transit point:
+      seizures of cannabis rose from 82 kg in 2006 to 2,444 kg in 2021.[@wiki] [The penal code has set these terms since 2018.](/history/benin-penal-code-drug-offences-2018/)[@cp2018]
     sources:
-      - idpc17
+      - cp2018
       - wiki
+    currency: XOF
     penalties:
-      - label: Export, import and international transport (Article 96)
+      - label: Selling, giving, offering or transporting (Article 961)
         treatment: criminal
         term: Trafficking
         prison_min: 5 years
-        prison: 10 years
-        note: Fine of three times the value seized
+        prison: 15 years
+        fine_min: 5000000
+        fine: 10000000
+        note: The same range applies to paid and free supply
+      - label: Passing drugs to, or buying from, someone without a licence (Article 964)
+        treatment: criminal
+        term: Unlicensed transfer
+        prison_min: 1 year
+        prison: 5 years
+        fine_min: 500000
+        fine: 5000000
+        note: Prison, a fine or both
   consumption:
     text: >-
       Use is prohibited, but a 2017 review of the 1997 Act found that the law does not state a
@@ -92,12 +111,15 @@ context_not_applicable:
 context:
   recreational:
     text: >-
-      There is no legal way to get cannabis. Possession is reported to carry two to five years
-      and a fine of 500,000 to 5 million CFA francs; there is some informal tolerance outside
-      the cities, but raids and arrests are active in Cotonou and at borders.[@wiki] The 1997
-      drug-control law is traced in the [1997 law](/history/benin-drug-law-1997/).
+      There is no legal way to get cannabis. Possession carries two to five years in prison and a
+      fine, and growing five to ten years.[@cp2018] There is some informal tolerance outside the
+      cities, but raids and arrests are active in Cotonou and at borders.[@wiki] The [1997 drug
+      law](/history/benin-drug-law-1997/) and the [2018 penal
+      code](/history/benin-penal-code-drug-offences-2018/) set the rules.[@l97025,cp2018]
     sources:
+      - cp2018
       - wiki
+      - l97025
   hemp:
     status: none
     text: >-
@@ -121,10 +143,11 @@ context:
       - idpc17
   consequences:
     text: >-
-      The retained sources describe no consequence beyond the sentence itself: the 1997 Act
-      fixes minimum fines and prison terms with no alternatives to prison.[@idpc17]
+      Someone convicted of holding drugs without authorisation is fined on top of the prison
+      sentence, at least 500,000 CFA francs.[@cp2018] An employer can be made to pay the fines of a
+      worker who broke the rules for pharmacies and licensed drugs.[@cp2018]
     sources:
-      - idpc17
+      - cp2018
   planting:
     seeds: grey
     seeds_trade: unclear
@@ -140,18 +163,29 @@ context:
   clubs:
     status: none
     text: >-
-      No cannabis clubs are known, and the law leaves no room for them: growing cannabis and
-      supplying it to another person are both prohibited.[@wiki]
+      The law leaves no room for clubs: it bans growing cannabis anywhere in the country and, for the
+      drugs in its strictest class, any supply, paid or free.[@l97025]
     sources:
-      - wiki
+      - l97025
+  driving:
+    status: consumption
+    text: >-
+      Driving after using drugs is a criminal offence under the [road code signed in November
+      2026](/history/benin-road-code-drug-driving-2026/).[@route2026] Police test drivers for drugs
+      after an accident and at special checkpoints, and refusing the test is an offence
+      too.[@route2026] A driver who has an accident after using drugs loses the licence on the
+      spot.[@route2026] The code gives no THC limit and leaves the sentence to the penal
+      code.[@route2026]
+    sources:
+      - route2026
   visitors:
     status: none
     text: >-
-      There is no legal recreational supply for anyone.[@idpc17] The 1997 Act prohibits drug use,
-      and importing or carrying drugs across the border brings five to ten years in prison and a
-      fine of three times their value.[@idpc17]
+      There is no legal supply for anyone, and visitors face the same penalties as
+      residents.[@cp2018] Bringing drugs into the country without authorisation carries five to
+      fifteen years in prison and a fine of 5 to 10 million CFA francs.[@cp2018]
     sources:
-      - idpc17
+      - cp2018
   black_market:
     text: >-
       Figures reported by the government to the UN drugs office record 1,209 kg of herbal
@@ -161,12 +195,24 @@ context:
     sources:
       - unodc_szr
 sources:
+  cp2018:
+    type: law
+    title: Bénin — Loi n° 2018-16 portant code pénal, adopted 4 June 2018 (Assemblée nationale)
+    url: https://assemblee-nationale.bj/wp-content/uploads/2020/03/le-nouveau-code-penal-2018.pdf
+    locator: Articles 958–962, 964, 969, 980 and 987
   idpc17:
     title: "International Drug Policy Consortium and West Africa Commission on Drugs — Drug laws in West Africa, annex of country profiles, November 2017 (PDF)"
     url: https://cdn.sanity.io/files/6u5teakk/production/559d15d25cdb6c043b435899a1926f1abcb7f8f6.pdf?dl=
   l97025:
     title: Loi n° 97-025 du 18 juillet 1997 sur le contrôle des drogues et des précurseurs (UNODC SHERLOC, PDF)
     url: https://sherloc.unodc.org/cld/uploads/res/document/ben/loi-97-025_html/Loi_n97-025.pdf
+  route2026:
+    type: law
+    title: >-
+      Republic of Benin — Law 2026-18 of 10 November 2026, Road Code (scan published by La Météo)
+    url: https://www.lameteo.info/wp-content/uploads/2026/11/decret-2026-18-Nouveau-code-de-la-Route.pdf
+    year: 2026
+    locator: Articles 9–10 (ban and testing), 116 (licence withdrawal), 117 (offences)
   wiki:
     title: Wikipedia — Cannabis in Benin
     url: https://en.wikipedia.org/wiki/Cannabis_in_Benin

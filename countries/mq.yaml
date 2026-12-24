@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-11-15'
+updated: '2026-12-23'
 summary: >-
       French prohibition applies: cannabis use, possession and growing are criminal offences, and the
       only patient route is the restricted national French medical framework. Herb, grown locally or
@@ -92,9 +92,13 @@ context:
       market since the 1970s and 1980s, in the wake of the Rastafari movement, and is sold at
       numerous, scattered points of sale.[@ofdt_mq] Ordinary illicit use is a criminal offence with up
       to one year in prison and a €3,750 fine.[@csp]
+      In a [2023 survey](/history/overseas-france-teen-cannabis-survey-2023/), 21.6 percent of
+      17-year-olds had tried cannabis and 10.6 percent had used it in the past month, against 29.9
+      and 13.9 percent in mainland France.[@escapad23]
     sources:
       - ofdt_mq
       - csp
+      - escapad23
   production:
     status: none
     text: >-
@@ -149,6 +153,11 @@ context:
     sources:
       - onisr
 sources:
+  escapad23:
+    type: report
+    title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025
+    url: https://www.ofdt.fr/sites/ofdt/files/2025-08/note-drom-escapad-2025.pdf
+    locator: "Table 2"
   ofdt_mq:
     title: OFDT — Pratiques d'usages et prise en charge des usagers de drogues en Martinique en 2022 (August 2024)
     url: https://www.ofdt.fr/publication/2024/pratiques-d-usages-et-prise-en-charge-des-usagers-de-drogues-en-martinique-en-2022

@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-11-15'
+updated: '2026-12-23'
 summary: >-
       French prohibition applies: cannabis use, possession and growing are criminal offences, and the
       only patient route is the restricted national French medical framework. Herb is grown locally
@@ -92,18 +92,25 @@ context:
       illegal product on the island, sold at urban points of sale and in small towns, through
       apps or among acquaintances, and many users see it as a natural, mild substance.[@ofdt_gp]
       Ordinary illicit use is a criminal offence with up to one year in prison and a €3,750 fine.[@csp]
+      In a [2023 survey](/history/overseas-france-teen-cannabis-survey-2023/), 22.1 percent of
+      17-year-olds had tried cannabis and 11.6 percent had used it in the past month, against 29.9
+      and 13.9 percent in mainland France.[@escapad23]
     sources:
       - ofdt_gp
       - csp
+      - escapad23
   production:
     status: none
     text: >-
       Herb is grown locally, often in small plantations, or imported from neighbouring islands,
       the Dominican Republic being the most cited; all of it is outside any legal regime, and
-      growing is a production offence.[@ofdt_gp,cidj]
+      growing is a production offence.[@ofdt_gp,cidj] In 2021 local businesses [presented a plan to
+      grow medical cannabis for export](/history/guadeloupe-medical-cannabis-project-2021/), which
+      depended on a change in French law.[@la1ere21]
     sources:
       - ofdt_gp
       - cidj
+      - la1ere21
   hemp:
     status: standard
     text: >-
@@ -149,6 +156,14 @@ context:
     sources:
       - onisr
 sources:
+  la1ere21:
+    title: Guadeloupe la 1ère — Vers la production de cannabis thérapeutique en Guadeloupe (23 February 2021)
+    url: https://la1ere.franceinfo.fr/guadeloupe/vers-la-production-de-cannabis-therapeutique-en-guadeloupe-941692.html
+  escapad23:
+    type: report
+    title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025
+    url: https://www.ofdt.fr/sites/ofdt/files/2025-08/note-drom-escapad-2025.pdf
+    locator: "Table 1"
   ofdt_gp:
     title: OFDT — Drogues et conduites addictives en Guadeloupe (June 2026)
     url: https://www.ofdt.fr/publication/2026/drogues-et-conduites-addictives-en-guadeloupe-2691

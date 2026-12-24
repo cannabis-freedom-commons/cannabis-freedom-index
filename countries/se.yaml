@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 752
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: "Zero-tolerance model: use itself is criminal and police can compel drug tests."
 scores:
   possession: 1
@@ -43,14 +43,28 @@ segments:
         prison: 3 years
         note: Up to three years
   cultivation:
-    text: Cultivation is a drug offence, prosecuted with prison for anything beyond a plant or two.[@nordic]
+    text: >-
+      Growing cannabis for use as a drug counts as producing narcotics, with up to three years in
+      prison.[@nsl] A minor case brings a fine or up to six months, and a gross one two to seven
+      years.[@nsl] In practice anything beyond a plant or two leads to prison.[@nordic]
     sources:
+      - nsl
       - nordic
     penalties:
-      - label: Beyond a plant or two
+      - label: Minor drug offence
         treatment: criminal
-        term: Cultivation
-        note: Prosecuted with prison; tariff not stated in retained sources
+        term: Producing narcotics
+        prison: 6 months
+        note: Fine or up to six months
+      - label: Ordinary drug offence
+        treatment: criminal
+        term: Producing narcotics
+        prison: 3 years
+      - label: Gross drug offence
+        treatment: criminal
+        term: Producing narcotics
+        prison_min: 2 years
+        prison: 7 years
   enforcement:
     text: >-
       Zero tolerance in practice: tens of thousands of use and possession cases a year, almost all

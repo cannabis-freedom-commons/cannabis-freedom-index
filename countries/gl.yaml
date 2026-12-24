@@ -10,7 +10,7 @@ dependency:
     differs from Denmark's; Denmark answers for it internationally.
 recreational: illegal
 medical: limited
-updated: '2026-10-29'
+updated: '2026-12-23'
 summary: >-
   Recreational cannabis possession and supply remain prohibited. Greenland’s own rules provide
   medical and prescription permissions and an exception for products with no more than 0.2% THC
@@ -30,9 +30,19 @@ segments:
       authorised activities and people receiving medicines on valid prescriptions.[@law]
       Separate rules exempt qualifying products with no more than 0.2% THC when imported through
       an authorised legal entity for local distribution.[@order]
+      A breach is dealt with under Greenland’s Criminal Code.[@law] That code lets a court choose
+      between a warning, a fine, a suspended sentence, supervision, community service and detention of
+      up to ten years, without a set penalty for each drug offence.[@kl08]
     sources:
       - law
       - order
+      - kl08
+    penalties:
+      - label: Any breach of the drug law
+        treatment: criminal
+        term: Drug offence
+        prison: 10 years
+        note: General ceiling for every crime; courts can also give a warning, fine, supervision or community service
   cultivation:
     text: >-
       Cultivation of controlled cannabis is restricted to activities permitted under the
@@ -146,6 +156,11 @@ context:
       - order
       - response
 sources:
+  kl08:
+    type: law
+    title: Kriminallov for Grønland — lov nr. 306 of 30 April 2008 (Retsinformation)
+    url: https://www.retsinformation.dk/eli/lta/2008/306
+    locator: "§§ 118–121, 146 and 147; text as adopted in 2008"
   law:
     title: Greenland — Inatsisartut Act 24 of 25 November 2022 on euphoriant substances
     url: https://nalunaarutit.gl/groenlandsk-lovgivning/2022/l-24-2022?sc_lang=da

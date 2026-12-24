@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 600
 recreational: decriminalised
 medical: limited
-updated: '2026-10-26'
+updated: '2026-12-23'
 summary: >-
   Up to 10 g exclusively for personal use may be exempt from punishment, subject to judicial
   assessment. A December 2025 medical THC/CBD pilot regulates specialist prescriptions and
@@ -21,13 +21,33 @@ segments:
       Article 30 of the drug law exempts from punishment a person holding a small amount exclusively
       for personal use, with 10 g of cannabis as the guideline.[@iba] It is not automatic: a judge,
       advised by a forensic doctor, decides whether it was personal use, so arrest and prosecution
-      remain possible.[@iba]
+      remain possible.[@iba] A user found with more than a personal amount faces two to four years in
+      prison, and any other unauthorised possession carries five to fifteen.[@l1340]
     sources:
       - iba
+      - l1340
+    penalties:
+      - upto: 10 g
+        label: Exclusively for personal use
+        treatment: tolerated
+        term: Personal possession
+        note: Exempt from punishment if a judge accepts it was for personal use
+      - label: User with more than a personal amount (Article 30)
+        treatment: criminal
+        term: Possession
+        prison_min: 2 years
+        prison: 4 years
+      - label: Other unauthorised possession (Article 27)
+        treatment: criminal
+        term: Possession
+        prison_min: 5 years
+        prison: 15 years
+        note: Plus a fine of four times the value
   cultivation:
     text: >-
-      Illegal for personal use, and enforced — in 2024 a woman in her sixties was jailed over two
-      plants.[@ln] A bill letting patients with a medical certificate grow at home was passed by
+      Growing any amount carries ten to twenty years in prison, with no lighter rule for a few
+      plants.[@l1340] In 2024 [a woman in her sixties was
+      jailed](/history/paraguay-two-plants-jailing-2024/) over two plants.[@ln] A bill letting patients with a medical certificate grow at home was passed by
       Congress in August 2020[@uh] and vetoed by the president that September;[@lnveto] the Senate voted for
       it again in November 2020,[@lnsen] and in April 2022 it was still pending in the Chamber of
       Deputies. No report that it took effect was found.[@uh]
@@ -36,6 +56,14 @@ segments:
       - uh
       - lnveto
       - lnsen
+      - l1340
+    penalties:
+      - label: Sowing, growing or harvesting, any amount (Article 33)
+        treatment: criminal
+        term: Cultivation
+        prison_min: 10 years
+        prison: 20 years
+        note: The crop is destroyed
   enforcement:
     text: >-
       The personal-use exemption depends on a judge,[@iba] and small growers are still imprisoned.[@ln]
@@ -44,9 +72,32 @@ segments:
       - ln
       - iba
   sharing:
-    text: Supply is trafficking under the drug law.[@iba]
+    text: >-
+      Supplying drugs without authorisation carries ten to twenty-five years in prison and a fine of
+      four times their value; the law makes no exception for unpaid sharing.[@l1340] Dealing in them
+      knowingly carries five to fifteen years.[@l1340] Taking drugs into or out of the country has
+      carried five to ten years [since 2002](/history/paraguay-special-drug-investigations-2002/).[@l1881]
     sources:
-      - iba
+      - l1340
+      - l1881
+    penalties:
+      - label: Unauthorised supply (Article 14)
+        treatment: criminal
+        term: Supply
+        prison_min: 10 years
+        prison: 25 years
+        note: Plus a fine of four times the value
+      - label: Trading in drugs (Article 44)
+        treatment: criminal
+        term: Trafficking
+        prison_min: 5 years
+        prison: 15 years
+      - label: Import or export (Article 21)
+        treatment: criminal
+        term: Trafficking
+        prison_min: 5 years
+        prison: 10 years
+        note: Plus a fine of four times the value
   consumption:
     text: Personal use within the exemption is not punished; public use risks arrest.[@iba]
     sources:
@@ -121,8 +172,12 @@ context:
       medicinal products with variable proportions of THC, CBD and other cannabinoids, made by
       licensed producers and supplied under specialist prescription and traceability. These pilot
       products have an exceptional registration regime; the rules do not demonstrate named
-      products currently in stock.[@pilot488]
+      products currently in stock.[@pilot488] A bill to allow the sale and export of cannabis medicines
+      made in Paraguay [passed the Senate in December
+      2026](/history/paraguay-medical-export-bill-2026/), and the deputies postponed it until March
+      2027.[@abc26]
     sources:
+      - abc26
       - ferrere
       - pilot488
       - uh
@@ -218,6 +273,19 @@ context:
       - traffic6868
       - traffic6842
 sources:
+  l1340:
+    type: law
+    title: Paraguay — Ley 1340 of 1988 on drug trafficking (text submitted to the WTO)
+    url: https://www.importlicensing.wto.org/sites/default/files/members/115/Ley%20No.1340_88%20-%20Modifica%20Ley%20No.35772%20tr%C3%A1fico%20il%C3%ADcito%20de%20estupefacientes%20y%20drogas%20peligrosas_27.10.1988.pdf
+    locator: Articles 14, 27, 30, 33 and 44
+  l1881:
+    type: law
+    title: Paraguay — Ley 1881 of 24 June 2002, amending Ley 1340 (Justia)
+    url: https://paraguay.justia.com/nacionales/leyes/ley-1881-jun-24-2002/gdoc
+    locator: Article 1, new text of Article 21
+  abc26:
+    title: ABC Color — Aceite de cannabis, Diputados posterga hasta marzo ley de exportación (21 December 2026)
+    url: https://www.abc.com.py/politica/2026/12/21/aceite-de-cannabis-diputados-posterga-hasta-marzo-ley-de-exportacion/
   traffic5016:
     title: "Paraguay Congressional Library — National Traffic and Road Safety Law 5016/2014"
     url: https://www.bacn.gov.py/leyes-paraguayas/4418/ley-n-5016-nacional-de-

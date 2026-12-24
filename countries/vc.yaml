@@ -51,9 +51,9 @@ segments:
   enforcement:
     text: >-
       No prison for two ounces or less; a modest fine instead. Larger quantities, unlicensed growing
-      and trafficking remain criminal. Hillside eradication runs deep here: the 2009 Operation
-      Vincy Pac burned fields and shanties, and three men were shot dead at
-      Vermont.(/history/saint-vincent-vincy-pac-2009/)
+      and trafficking remain criminal. Hillside eradication runs deep here: the 2009 [Operation
+      Vincy Pac](/history/saint-vincent-vincy-pac-2009/) burned fields and shanties, and three men were shot dead at
+      Vermont.
     sources:
       - drugs_amend
   sharing:
@@ -118,9 +118,9 @@ context:
   medical:
     text: >-
       Legal since December 2018 on a medical recommendation, supplied as flower and preparations
-      by licensed local producers through dispensaries and a pharmacy. Green Lava Labs Pharmacy
+      by licensed local producers through dispensaries and a pharmacy. [Green Lava Labs Pharmacy](/history/saint-vincent-first-pharmacy-2020/)
       opened at Bentick Square in Kingstown, opposite the main
-      hospital.(/history/saint-vincent-first-pharmacy-2020/)
+      hospital.
     sources:
       - mci_act
       - agriculture
@@ -128,10 +128,10 @@ context:
     text: >-
       For [Rastafari](/culture/traditions/rastafari-sacrament/) cannabis is a sacrament
       the state cannot grant: representatives told the 2018 select committee the right was already
-      theirs, and the government withdrew its religious-use
-      bill.[@iwnsvg](/history/saint-vincent-religious-bill-dropped-2018/) The standing prohibition
-      descends from the 1937 Dangerous Drugs
-      Ordinance.(/history/saint-vincent-dangerous-drugs-1937/)
+      theirs, and the government [withdrew its religious-use
+      bill](/history/saint-vincent-religious-bill-dropped-2018/).[@iwnsvg] The standing prohibition
+      descends from the [1937 Dangerous Drugs
+      Ordinance](/history/saint-vincent-dangerous-drugs-1937/).
     sources:
       - iwnsvg
   consequences:

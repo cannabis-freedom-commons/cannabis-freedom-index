@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 40
 recreational: decriminalised
 medical: limited
-updated: 2026-10-28
+updated: '2026-12-23'
 summary: >-
   People caught with cannabis for personal use can have their case dropped after probation and any
   required health measures. Growing to obtain the drug is a crime. Patients can receive cannabinoid
@@ -80,6 +80,36 @@ segments:
       [Austria replaced its drug law and kept diversion in 1998.](/history/austria-narcotics-act-1998/)
     sources:
       - ris
+    penalties:
+      - label: Offering or giving cannabis to someone, basic offence
+        treatment: criminal
+        term: Supply
+        prison: 1 year
+        note: Or up to 360 day-fines
+      - label: Selling as a regular source of income, or supply by an adult to a minor more than two years younger
+        treatment: criminal
+        term: Supply
+        prison: 3 years
+      - label: Supply above the legal threshold quantity
+        treatment: criminal
+        term: Drug trafficking
+        prison: 5 years
+      - label: More than 15 times the threshold, or as a member of a criminal group
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 1 year
+        prison: 10 years
+      - label: More than 25 times the threshold
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 1 year
+        prison: 15 years
+      - label: Leading a large trafficking organisation
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 10 years
+        prison: 20 years
+        life: possible
   consumption:
     text: >-
       The law punishes acquiring and possessing cannabis, including for personal consumption.[@ris]

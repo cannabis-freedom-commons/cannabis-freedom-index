@@ -9,7 +9,7 @@ words:
     meaning: The word Salvadoran courts and press use for the drug — a man drew six years for carrying marijuana on a motorbike
     sources:
       - em
-updated: 2026-10-23
+updated: '2026-12-23'
 summary: >-
   Article 34 sets prison for under 2 g, but since 2012 possession for one's own use is outside
   criminal punishment. Weight alone does not decide.
@@ -29,8 +29,8 @@ segments:
       punishment, and that those two bands must be read that way.[@inc2012] The weight is one factor
       among others, not a rule by itself.[@inc2012] Prison remains when the court finds the drugs were
       meant for trafficking, cultivation, processing or promoting use.[@inc2012] Holding less than 2 g
-      is still a crime when that purpose is proved.[@inc2012] Before the 2003 law, possession drew
-      three to six years outright.(/history/el-salvador-drug-law-1991/)
+      is still a crime when that purpose is proved.[@inc2012] [Before the 2003 law](/history/el-salvador-drug-law-1991/), possession drew
+      three to six years outright.
       [The 2003 law set the two-gram line.](/history/el-salvador-drug-law-2003/)
       [Own-use possession left punishment in 2012.](/history/el-salvador-personal-use-possession-2012/)
     sources:
@@ -80,9 +80,12 @@ segments:
     text: >-
       Carrying or selling brings multi-year sentences — six years in one reported case of a man
       transporting marijuana on a motorbike.[@em]
-      [The 2003 law set the supply terms.](/history/el-salvador-drug-law-2003/)
+      [The 2003 law set the supply terms.](/history/el-salvador-drug-law-2003/) [Since 2022 any drug
+      crime by a gang member brings twenty to thirty
+      years.](/history/el-salvador-gang-drug-sentences-2022/)[@dec338]
     sources:
       - em
+      - dec338
   consumption:
     text: >-
       The Constitutional Chamber held that an adult's decision to affect their own health by
@@ -206,7 +209,13 @@ context:
       - protest
       - em
 sources:
+  dec338:
+    type: law
+    title: El Salvador — Decreto Legislativo 338, 30 March 2022, reform of the drug law
+    url: https://www.asamblea.gob.sv/sites/default/files/documents/decretos/E9D2E8B6-34E1-483F-9674-183642574CE2.pdf
+    locator: Article 1, adding a final paragraph to article 54
   lrard:
+
     title: Ley Reguladora de las Actividades Relativas a las Drogas, Decreto 153 de 2003 (Universidad de El Salvador, PDF)
     url: https://www.jurisprudencia.ues.edu.sv/oajc/leyes/LegislacionPenal/ley%20reguladora%20de%20las%20actividades%20relativas%20a%20las%20drogas.pdf
   justia:

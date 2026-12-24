@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 840
 recreational: partial
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Adult-use cannabis is still federally illegal, yet about half the states run licensed markets and
   40 allow medical use; in April 2026 state-licensed medical cannabis was moved to Schedule III.
@@ -244,11 +244,14 @@ context:
       The December change also excludes products containing cannabinoids made outside the plant even
       when the plant can make them naturally.[@hhc26] The Fourth Circuit [struck down the DEA’s
       separate HHC rule](/history/us-fourth-circuit-hhc-rule-2026/) under the earlier law.[@hhc26]
+      A [farm bill signed on 23 December 2026](/history/us-farm-bill-hemp-rules-passed-2026/)
+      lets states ease THC testing for farmers who grow only industrial hemp.[@mm_farm26]
     sources:
       - dlapiper25
       - crshemp
       - hempDec
       - hhc26
+      - mm_farm26
   black_market:
     text: >-
       Legal states have not ended the illegal trade, and no national figure for its share was
@@ -345,6 +348,9 @@ context:
       - wikihempfest
       - wikibrownie
 sources:
+  mm_farm26:
+    title: Marijuana Moment — Trump signs farm bill changing hemp crop rules, 23 December 2026
+    url: https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/
   hempCode26:
     title: US Code — 7 USC 1639o, definition of hemp
     url: https://uscode.house.gov/us/usc/t7/chapter38-subchapterVII.html

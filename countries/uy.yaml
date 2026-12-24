@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 858
 recreational: legal
 medical: legal
-updated: 2026-10-27
+updated: '2026-12-23'
 summary: >-
   First country to legalise (2013). Registered residents choose between growing six plants, joining
   a club, or buying up to 40 g a month in pharmacies at state-set prices.
@@ -76,9 +76,31 @@ segments:
       registered home grow, is not penalised.[@sndmar] The 2026 national evaluation counts that sharing as
       legal access: 20.9% of people who had used cannabis in the past year most often got it that
       way.[@sndmar] Buying cannabis for someone else, and sharing cannabis from an unregistered grow or from
-      a dealer, sit outside that rule.[@sndmar] Sale without a licence remains a criminal offence.[@sndmar]
+      a dealer, sit outside that rule.[@sndmar] Sale without a licence remains a
+      criminal offence.[@sndmar] It carries two to twelve years in prison, and supplying cannabis without
+      authorisation, even free, two to ten.[@uy1494]
     sources:
       - sndmar
+      - uy1494
+    penalties:
+      - label: Sharing cannabis that was obtained legally
+        treatment: legal
+        term: Not penalised
+      - label: Supplying cannabis without authorisation, paid or free
+        treatment: criminal
+        term: Supply
+        prison_min: 2 years
+        prison: 10 years
+      - label: Selling without a licence, or holding cannabis to sell
+        treatment: criminal
+        term: Trafficking
+        prison_min: 2 years
+        prison: 12 years
+      - label: The same as part of an organised criminal group
+        treatment: criminal
+        term: Trafficking
+        prison_min: 3 years
+        prison: 12 years
   consumption:
     text: >-
       Smoking is allowed wherever tobacco is: not in enclosed public spaces, workplaces, schools or
@@ -297,9 +319,9 @@ context:
 sources:
   uy1494:
     type: law
-    title: Decreto-Ley N° 14.294, articles 30 and 31, as amended (IMPO)
+    title: Decreto-Ley N° 14.294, articles 30, 31 and 34, as amended (IMPO)
     url: https://www.impo.com.uy/bases/decretos-ley/14294-1974
-    locator: "Art. 30: unauthorised production, 20 months to 10 years for cannabis; art. 31: possession not for personal use, 2 to 12 years; 40 g presumed personal"
+    locator: "Art. 30: unauthorised production, 20 months to 10 years for cannabis; art. 31: possession not for personal use, 2 to 12 years; 40 g presumed personal; art. 34: supply, paid or free, 2 to 10 years"
   mujica:
     title: "Brookings / WOLA — Walsh and Ramsey, Uruguay's Drug Policy: Major Innovations, Major Challenges (2015)"
     url: https://www.brookings.edu/wp-content/uploads/2016/07/Walsh-Uruguay-final.pdf

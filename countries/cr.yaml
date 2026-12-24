@@ -9,7 +9,7 @@ words:
     meaning: The standard Spanish word in Costa Rican press and law debates, from legalisation interviews to the 2024 court ruling coverage
     sources:
       - obs
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Personal possession is not penalised, and courts require evidence of trafficking before
   punishing home cultivation. A 2022 law legalised medical cannabis and hemp.
@@ -72,10 +72,23 @@ segments:
       - court2018
   sharing:
     text: >-
-      Any supply to another person is trafficking.[@law8204]
+      Any supply to another person is trafficking and carries eight to fifteen years in
+      prison.[@law8204] Supplying under-18s, or supplying in schools or prisons, raises the maximum to
+      twenty years.[@law8204]
       [Unauthorised cultivation is a trafficking offence.](/history/costa-rica-law-8204-2001/)
     sources:
       - law8204
+    penalties:
+      - label: Supplying or selling to another person
+        treatment: criminal
+        term: Trafficking
+        prison_min: 8 years
+        prison: 15 years
+      - label: Aggravated cases, such as supplying under-18s or supplying in schools or prisons
+        treatment: criminal
+        term: Trafficking
+        prison_min: 8 years
+        prison: 20 years
   consumption:
     text: >-
       Personal use is not punished.[@law8204,obs] Smoking in public can lead to confiscation and police

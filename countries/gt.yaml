@@ -79,6 +79,15 @@ segments:
       [The 1992 law set the trafficking terms.](/history/guatemala-ley-contra-la-narcoactividad-1992/)
     sources:
       - law
+    currency: GTQ
+    penalties:
+      - label: Distributing, supplying or selling
+        treatment: criminal
+        term: Commerce, trafficking and storage
+        prison_min: 12 years
+        prison: 20 years
+        fine_min: 50000
+        fine: 1000000
   consumption:
     text: >-
       The law criminalises acquiring or possessing drugs for personal consumption, with four months

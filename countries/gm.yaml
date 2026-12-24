@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 270
 recreational: illegal
 medical: none
-updated: '2026-10-21'
+updated: '2026-12-23'
 summary: >-
   First-time possession of 0.1–150 grams carries a 50,000–100,000-dalasi fine, one to two years in
   prison, or both.
@@ -79,8 +79,8 @@ segments:
   enforcement:
     text: >-
       Prison remains possible for first-time cannabis possession, alongside a fine
-      alternative.[@amend2014] The drug agency, autonomous since
-      2005,(/history/gambia-autonomous-drug-agency-2005/) described burdensome fines in its
+      alternative.[@amend2014] The drug agency, [autonomous since
+      2005](/history/gambia-autonomous-drug-agency-2005/), described burdensome fines in its
       2019–2023 strategy, prison sentences and limited rehabilitation, and called for alternatives
       for young and first-time offenders.[@strategy2019]
     sources:
@@ -97,6 +97,14 @@ segments:
       - law2003
       - amend2010
       - amend2011
+    currency: GMD
+    penalties:
+      - label: Trafficking
+        treatment: criminal
+        term: Trafficking
+        prison_min: 10 years
+        fine_min: 10000000
+        note: Presumed above 2 kg of cannabis or 10 g of resin
   consumption:
     text: >-
       Use is prosecuted through possession.[@point]

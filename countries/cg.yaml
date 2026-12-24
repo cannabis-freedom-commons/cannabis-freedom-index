@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 178
 recreational: illegal
 medical: none
-updated: "2026-10-27"
+updated: '2026-12-23'
 summary: >-
   The 2025 law allows a fine alone for small personal possession, purchase or growing; cannabis
   derivatives other than oil carry a one-to-six-month prison range.
@@ -94,6 +94,24 @@ segments:
       both.[@loi2025]
     sources:
       - loi2025
+    currency: XAF
+    penalties:
+      - label: Giving or offering for personal use
+        treatment: criminal
+        term: Giving or offering
+        prison_min: 1 year
+        prison: 2 years
+        fine_min: 500000
+        fine: 1000000
+        note: Prison, a fine or both
+      - label: Supplying otherwise
+        treatment: criminal
+        term: Supply of a high-risk drug
+        prison_min: 2 years
+        prison: 10 years
+        fine_min: 5000000
+        fine: 20000000
+        note: Prison, a fine or both
   consumption:
     text: >-
       Article 52 prohibits drug use outside medical prescriptions and permits confiscation even

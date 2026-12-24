@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 212
 recreational: legal
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-23'
 summary: >-
   The 2020 reform exempts up to 28 g from ordinary possession penalties and permits three plants
   at a permanent home. School-premises possession can trigger a rebuttable trafficking
@@ -44,7 +44,7 @@ segments:
       A person aged 18 or older may grow up to three cannabis plants at the place where
       they permanently live (section 8(1A)).[@act2020] Any other growing remains unlawful unless
       regulations allow it, punishable on summary conviction with three years and $100,000 or
-      on indictment with fourteen years and $200,000.[@act1988](/history/dominica-drugs-prevention-act-1988/)
+      on indictment with [fourteen years and $200,000](/history/dominica-drugs-prevention-act-1988/).[@act1988]
     sources:
       - act2020
       - act1988
@@ -75,10 +75,30 @@ segments:
   sharing:
     text: >-
       The amendment covers possession and home growing only.[@act2020] Supplying cannabis to another person
-      remains an offence.[@act1988]
+      remains an offence.[@act1988] It carries up to fourteen years in prison in the higher
+      court or three before a magistrate.[@act1988]
     sources:
       - act2020
       - act1988
+    currency: XCD
+    penalties:
+      - label: Supplying or offering, tried in the higher court
+        treatment: criminal
+        term: Supply of a Class B drug
+        prison: 14 years
+        fine: 200000
+      - label: Supplying or offering, tried by a magistrate
+        treatment: criminal
+        term: Supply of a Class B drug
+        prison: 3 years
+        fine: 100000
+      - label: Trafficking in a school or prison, tried by a magistrate
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 7 years
+        prison: 15 years
+        fine: 150000
+        note: Life in the higher court; fine up to three times the street value if higher
   consumption:
     text: >-
       Use at a private home is lawful.[@act2020] Smoking or using cannabis in a public place, vaping
@@ -155,9 +175,9 @@ context:
     text: >-
       All sales are illegal.[@act1988] Police figures suggest cannabis is a small part of the drugs
       moving through the island next to cocaine: of drugs worth about 53 million East
-      Caribbean dollars burned by police in November 2025, cannabis accounted for about 1.2
+      Caribbean dollars [burned by police in November 2025](https://tracker.cannabisfreedom.fyi/report/dominica-drug-burn-2025/), cannabis accounted for about 1.2
       million and cocaine for about 52
-      million.[@dno25](https://tracker.cannabisfreedom.fyi/report/dominica-drug-burn-2025/)
+      million.[@dno25]
     sources:
       - act1988
       - dno25

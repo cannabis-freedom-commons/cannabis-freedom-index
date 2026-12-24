@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 84
 recreational: decriminalised
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-23'
 summary: >-
   Since 2017 adults may possess up to 10 g and use it on private premises. A regulated market law
   was shelved.
@@ -32,8 +32,8 @@ segments:
       and a ticket of 100 Belize dollars after that, with no arrest and no criminal record.[@act] A
       person under 18 found with cannabis must attend a treatment or counselling programme.[@act] More
       than 10 g is a criminal offence, punishable as a Class B drug with up to three years or a
-      $50,000 fine.[@act2000] Decriminalisation had been under discussion since
-      2012.(/history/belize-decriminalisation-considered-2012/)
+      $50,000 fine.[@act2000] Decriminalisation had been [under discussion since
+      2012](/history/belize-decriminalisation-considered-2012/).
     sources:
       - act
       - act2000
@@ -87,10 +87,32 @@ segments:
       - tni
       - act2000
   sharing:
-    text: Supply of any kind remains a crime; the 2017 amendment covers possession and use only.[@act,act2000]
+    text: >-
+      Supply of any kind remains a crime; the 2017 amendment covers possession and use only.[@act,act2000]
+      Drug trafficking brings three to ten years in prison before a magistrate and five to fourteen in
+      the higher court, plus a fine.[@act2000] Below five kilograms of cannabis the court may, for special
+      reasons, impose only the fine.[@act2000]
     sources:
       - act
       - act2000
+    currency: BZD
+    penalties:
+      - label: Drug trafficking, tried by a magistrate
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 3 years
+        prison: 10 years
+        fine_min: 10000
+        fine: 100000
+        note: Fine up to three times the street value if higher; under 5 kg the court may impose only the fine
+      - label: Drug trafficking, tried in the higher court
+        treatment: criminal
+        term: Drug trafficking
+        prison_min: 5 years
+        prison: 14 years
+        fine_min: 50000
+        fine: 250000
+        note: Fine up to three times the street value if higher; under 5 kg the court may impose only the fine
   consumption:
     text: >-
       Smoking is lawful on private premises with the owner's permission.[@act] Use in public places is an
@@ -101,10 +123,10 @@ segments:
     text: >-
       No lawful source at all: cannabis may be possessed but neither grown nor bought, since the
       2017 amendment covers possession and use only and supply of any kind remains a crime.[@act,tni] A 2022
-      law to license a commercial industry was passed by parliament but put on hold after church
+      law to license a commercial industry was passed by parliament but [put on hold after church
       groups demanded a
-      referendum.[@sps22](/history/belize-legalisation-bill-shelved-2022/) A 2025 Caye Caulker referendum on a
-      regulated industry voted no.[@gbm25ref](/history/belize-caye-caulker-referendum-2025/)
+      referendum](/history/belize-legalisation-bill-shelved-2022/).[@sps22] A 2025 Caye Caulker referendum on a
+      regulated industry [voted no](/history/belize-caye-caulker-referendum-2025/).[@gbm25ref]
     sources:
       - act
       - tni
@@ -116,9 +138,9 @@ context:
       There is no legal recreational supply: up to 10 g may be possessed and used on private
       premises, but nothing may be grown or bought since supply of any kind stays a
       crime.[@act,act2000] Smoking is lawful on private premises with the owner's permission and
-      an offence in public places.[@act] The 2022 commercial-licensing law was shelved after
+      an offence in public places.[@act] The 2022 commercial-licensing law [was shelved](/history/belize-legalisation-bill-shelved-2022/) after
       church groups demanded a
-      referendum.[@tni,sps22](/history/belize-legalisation-bill-shelved-2022/)
+      referendum.[@tni,sps22]
     sources:
       - act
       - act2000
@@ -143,10 +165,10 @@ context:
     text: >-
       There is no licensed production of higher-THC cannabis: supply of any kind remains a
       crime.[@act,act2000] Industrial hemp may be grown in
-      registered commercial fields; the shelved 2022 cannabis bill would have created a broader
-      licensing commission.[@hemp_regs,sps22](/history/belize-legalisation-bill-shelved-2022/) Until the 1980s
-      Belize was a major export-crop producer before US-backed eradication cut production
-      sharply.(/history/belize-eradication-1985/)
+      registered commercial fields; the [shelved 2022 cannabis bill](/history/belize-legalisation-bill-shelved-2022/) would have created a broader
+      licensing commission.[@hemp_regs,sps22] Until the 1980s
+      Belize was a major export-crop producer before [US-backed eradication](/history/belize-eradication-1985/) cut production
+      sharply.
     sources:
       - act
       - act2000

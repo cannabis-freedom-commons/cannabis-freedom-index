@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 862
 recreational: illegal
 medical: none
-updated: 2026-10-25
+updated: '2026-12-24'
 summary: >-
   Personal-use cases are dealt with through court-ordered rehabilitation. Separate criminal
   possession can bring one to two years even within the twenty-gram cannabis band. Growing
@@ -93,6 +93,22 @@ segments:
       [Supply terms rose in 2010.](/history/venezuela-drug-law-2010/)
     sources:
       - lod
+    penalties:
+      - label: Up to 500 g of cannabis
+        treatment: criminal
+        term: Trafficking
+        prison_min: 8 years
+        prison: 12 years
+      - label: Up to 5 kg of cannabis
+        treatment: criminal
+        term: Trafficking
+        prison_min: 12 years
+        prison: 18 years
+      - label: Larger amounts
+        treatment: criminal
+        term: Trafficking
+        prison_min: 15 years
+        prison: 25 years
   consumption:
     text: >-
       Article 130 requires court-ordered rehabilitation for people placed under the consumer

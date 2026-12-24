@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 591
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: Medical cannabis has a legal framework dating from 2021; licensed CBD sales began in 2026. Recreational cannabis remains illegal.
 scores:
   possession: 1
@@ -15,31 +15,44 @@ scores:
 segments:
   possession:
     text: >-
-      Recreational possession is illegal. Small amounts for personal use are often dealt with by a
-      fine, a security measure or referral to treatment, but imprisonment remains possible and
-      foreigners can be deported.[@cl]
-      [A separate small-possession penalty began in 2008.](/history/panama-personal-possession-code-2008/)
-      [Penalties were recast in 1986.](/history/panama-drug-law-penal-revision-1986/)
+      Buying or holding a small amount of drugs for personal use is an offence punished with 50 to 250
+      day-fines, weekend arrest or community work.[@cp_pa] Someone dependent on the drug is ordered into
+      a treatment measure instead.[@cp_pa] The law sets no gram limit: forensic doctors decide in each case
+      whether the amount is small.[@cp_pa] Possession that is clearly not for personal use carries eight
+      to twelve years in prison, [raised in 2012](/history/panama-drug-penalties-raised-2012/).[@cp_pa]
+      The lighter rule for small amounts [dates from
+      2008](/history/panama-personal-possession-code-2008/).[@cp_pa]
     sources:
-      - cl
+      - cp_pa
     penalties:
-      - label: Small amounts for personal use
+      - label: Small amount for personal use (Article 320)
         treatment: criminal
         term: Personal possession
-        note: Often a fine, a security measure or referral to treatment; imprisonment remains possible
+        note: 50–250 day-fines, weekend arrest or community work; a treatment measure for dependent users
+      - label: Possession not for personal use (Article 321)
+        treatment: criminal
+        term: Possession
+        prison_min: 8 years
+        prison: 12 years
   cultivation:
     text: >-
-      Cultivation is a crime; only licensed medical producers may grow.[@hs,cl]
-      [A man got 80 months for 12 plants in 2023.](https://tracker.cannabisfreedom.fyi/report/panama-los-santos-cultivation-2023/)
-      [The 1986 revision recast penalties.](/history/panama-drug-law-penal-revision-1986/)
+      Growing plants or keeping seeds to produce drugs for sale carries ten to fifteen years in
+      prison, as does keeping or financing a plantation.[@cp_pa] The code has no lighter rule for a few
+      plants at home.[@cp_pa] In 2023 [a man got 80 months for 12
+      plants](https://tracker.cannabisfreedom.fyi/report/panama-los-santos-cultivation-2023/).[@mp23]
+      Only licensed medical producers may grow.[@hs,cl]
     sources:
+      - cp_pa
+      - mp23
       - hs
       - cl
     penalties:
-      - label: Unauthorised cultivation (article 314)
+      - label: Growing or keeping seeds for sale, or running a plantation (Article 314)
         treatment: criminal
         term: Unlawful cultivation
-        note: 80 months' imprisonment in the reported 2023 Los Santos case (12 plants, 279 seeds)
+        prison_min: 10 years
+        prison: 15 years
+        note: 80 months in a 2023 case with 12 plants and 279 seeds
   enforcement:
     text: >-
       Fines or treatment for small amounts in many cases, prison for larger amounts and trafficking.[@cl]
@@ -48,10 +61,19 @@ segments:
       - cl
   sharing:
     text: >-
-      Supply is trafficking.[@cl]
-      [Penalties were recast in 1986.](/history/panama-drug-law-penal-revision-1986/)
+      Buying, selling, storing or passing on drugs for illicit trade carries ten to fifteen years in
+      prison, and twice that when a minor is used or the deal takes place at a school or public
+      show.[@cp_pa] The code does not mention unpaid sharing between adults.[@cp_pa] [Penalties were
+      raised in 2012.](/history/panama-drug-penalties-raised-2012/)[@cp_pa]
     sources:
-      - cl
+      - cp_pa
+    penalties:
+      - label: Selling or passing on drugs for trade (Article 318)
+        treatment: criminal
+        term: Trafficking
+        prison_min: 10 years
+        prison: 15 years
+        note: Doubled when a minor is used, or at schools, prisons and public shows
   consumption:
     text: >-
       Recreational use is prohibited.[@cl]
@@ -149,10 +171,13 @@ context:
       There is no legal recreational supply for residents or visitors.[@registration2026,register2026] The medical framework requires
       certification and approved registration for controlled medicines; a pharmacy selling CBD does
       not establish access to THC products.[@registration2026,register2026]
+      Bringing even a small personal amount of a drug into the country carries two to four years in
+      prison, a fine or treatment.[@cp_pa]
       [Patient registration was set out in 2026.](/history/panama-patient-registration-2026/)
     sources:
       - registration2026
       - register2026
+      - cp_pa
   driving:
     status: impairment
     text: >-
@@ -213,6 +238,11 @@ context:
     sources:
       - wikipa
 sources:
+  cp_pa:
+    type: law
+    title: Panamá — Texto Único del Código Penal (Procuraduría General de la Nación, 2019)
+    url: https://ministeriopublico.gob.pa/wp-content/uploads/2016/09/CODIGO-PENAL-2019-FINAL-1.pdf
+    locator: Articles 313, 314 and 318–321
   resolution126:
     title: "Panama Ministry of Health — Resolution 126, Gaceta Oficial 30669, 9 December 2026"
     url: "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30669/GacetaNo_30669_20261209.pdf"

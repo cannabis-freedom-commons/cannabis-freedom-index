@@ -16,7 +16,7 @@ words:
     meaning: The word the 1969 inquiry into the 1968 disturbances used for the drug when it found search powers interpreted too widely in marijuana policing
     sources:
       - wooding69
-updated: '2026-12-20'
+updated: '2026-12-23'
 summary: >-
   Simple possession of seven grams of cannabis or less has been decriminalised since 20 December
   2017, while police may seize it and unauthorised use, growing and supply remain offences.
@@ -53,13 +53,28 @@ segments:
   cultivation:
     text: >-
       Growing a plant of the genus Cannabis is prohibited unless authorised under the drug law’s
-      regulations. The 2019 hemp definition excludes low-THC hemp from the definition of cannabis,
-      but the cultivation clause still refers to any plant of the genus. The broader personal and
-      commercial licensing plan was blocked in 2022.
+      regulations.[@drugs] The 2019 hemp definition excludes low-THC hemp from the definition of cannabis,
+      but the cultivation clause still refers to any plant of the genus.[@hemp,drugs] The broader personal and
+      commercial licensing plan was blocked in 2022.[@blocked]
+      The maximum is life in prison in the Supreme Court or ten years before a magistrate, with fines
+      up to 1 million dollars; the law names no lighter term for a few plants.[@drugs]
     sources:
       - drugs
       - hemp
       - blocked
+    currency: BMD
+    penalties:
+      - label: Growing any cannabis plant, tried in the Supreme Court
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        life: possible
+        fine: 1000000
+        note: Or three times the street value if that is higher; prison, a fine or both
+      - label: Growing any cannabis plant, tried by a magistrate
+        treatment: criminal
+        term: Cultivation of cannabis plant
+        prison: 10 years
+        fine: 500000
   enforcement:
     text: >-
       The seven-gram exemption concerns simple possession;[@decrim] police retain seizure powers, and supply
@@ -74,12 +89,27 @@ segments:
       - fact
   sharing:
     text: >-
-      Unauthorised supply or an offer to supply a controlled drug remains an offence. The law
+      Unauthorised supply or an offer to supply a controlled drug remains an offence.[@drugs] The law
       contains no general exemption for giving cannabis away without payment, and the seven-gram
-      possession exemption does not authorise supply.
+      possession exemption does not authorise supply.[@drugs,decrim]
+      Supply carries up to life in prison in the Supreme Court and up to ten years before a
+      magistrate.[@drugs]
     sources:
       - drugs
       - decrim
+    currency: BMD
+    penalties:
+      - label: Supply, paid or unpaid, tried in the Supreme Court
+        treatment: criminal
+        term: Supply of a controlled drug
+        life: possible
+        fine: 1000000
+        note: Or three times the street value if that is higher; prison, a fine or both
+      - label: Supply, paid or unpaid, tried by a magistrate
+        treatment: criminal
+        term: Supply of a controlled drug
+        prison: 10 years
+        fine: 500000
   consumption:
     text: >-
       Unauthorised cannabis use remains an offence. The government’s explanation of the seven-gram
