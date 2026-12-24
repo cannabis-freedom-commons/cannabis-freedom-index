@@ -164,8 +164,9 @@ context:
       against 63 for cocaine.[@caricomcrime] Between 2000 and 2004 police made 1,849
       cannabis arrests.[@caricomcrime] The figures are older than the [reform that took
       effect in 2020](/history/saint-vincent-decriminalisation-2018/) and ended arrests for
-      up to 56 grams. No newer national count was found.
+      up to 56 grams.[@drugs_amend] No newer national count was found.
     sources:
+      - drugs_amend
       - caricomcrime
 sources:
   caricomcrime:
