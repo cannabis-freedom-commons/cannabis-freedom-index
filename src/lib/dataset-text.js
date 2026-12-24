@@ -62,7 +62,7 @@ export const CHART_OF = {
 export const GROUPS = ["Use", "Law", "Society", "Plant and market"];
 // datasets without a map view of their own sit with the views they belong to
 const GROUP_OF = {
-  cannabis_use: "Use", youth_use: "Use", germany_use_by_age: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use",
+  cannabis_use: "Use", survey_coverage: "Use", youth_use: "Use", germany_use_by_age: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use",
   canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society",
   population_by_age: "Society", consumer_prices: "Society",
   malta_seizures: "Law",

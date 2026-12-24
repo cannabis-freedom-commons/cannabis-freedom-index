@@ -1,0 +1,5 @@
+country,year,survey,ages,participants,sample_drawn,participation_pct,follow_up,mode,residence,language,source_url,locator
+at,2015,Substance use survey,15+,4014,,,,In person and online,Residents with a fixed address,Sufficient German to participate,https://jasmin.goeg.at/id/eprint/694/1/bev%C3%B6lkerungserhebung_substanzen_2015_forschungsbericht.pdf,Summary and section 2.1
+at,2020,Survey of addictive behaviours,15+,5963,,,3289,Online panel,Residents with a fixed address,Sufficient German to participate,https://jasmin.goeg.at/id/eprint/1881/1/Repr%C3%A4sentativerhebung%20zu%20Konsum-%20und%20Verhaltensweisen%20mit%20Suchtpotenzial%202020.pdf,Summary and chapter 2
+ch,2017,Swiss Health Survey,15+,22134,43769,51,,Telephone and written questionnaire,Private households,German / French / Italian,https://dam-api.bfs.admin.ch/hub/api/dam/assets/6426300/master,Section 15
+ch,2022,Swiss Health Survey,15+,21930,60651,36,,Telephone and written questionnaire,Private households,German / French / Italian,https://dam-api.bfs.admin.ch/hub/api/dam/assets/28625352/master,Section 13

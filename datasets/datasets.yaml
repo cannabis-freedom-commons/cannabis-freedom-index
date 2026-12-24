@@ -109,6 +109,43 @@
     - { label: the rankings, path: "#rankings" }
   also: and every country profile
 
+- id: survey_coverage
+  file: cannabis-survey-coverage.csv
+  name: Who takes part in cannabis surveys?
+  publisher: Gesundheit Österreich and the Swiss Federal Statistical Office
+  title: Austrian national substance use surveys and the Swiss Health Survey — methods and participation
+  url: https://ind.obsan.admin.ch/en/indicator/monam/cannabis-consumption-age-15-64
+  when: Austria 2015 and 2020, Switzerland 2017 and 2022
+  about: >-
+    How national surveys that ask about cannabis reached participants. Counts cover each
+    full survey. Only a subset may have answered a particular question or fallen within
+    the published age band for cannabis.
+  origin: >-
+    Transcribed on 24 December 2026 from the four national methods reports cited in the CSV.
+    Names and descriptions translated and shortened. Austrian 2020 participants count the
+    first wave. Repeat respondents are a subset. Its participation rate is left blank
+    because the summary and chapter 2 give different values. Only the Swiss rows give
+    the number drawn and the survey's reported participation percentage.
+  profile:
+    headline: "{participants} people in the full survey"
+    details: "{mode} · aged {ages} · {year}"
+    each: "{participants} in {year}"
+    years: [2015, 2017]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    participants: { column: participants, about: "People in the main survey, across all eligible ages" }
+    survey: { column: survey, type: text, about: "Short English name" }
+    ages: { column: ages, type: text, about: "Age range eligible for the full survey" }
+    sample_drawn: { column: sample_drawn, about: "Number of people sampled in Switzerland" }
+    participation_pct: { column: participation_pct, format: percent, about: "Proportion of the drawn sample taking part, as published" }
+    follow_up: { column: follow_up, about: "First-wave participants responding again in Austria in 2020" }
+    mode: { column: mode, type: text, about: "Data collection methods" }
+    residence: { column: residence, type: text, about: "Residential eligibility" }
+    language: { column: language, type: text, about: "Languages offered or language requirement" }
+    source_url: { column: source_url, type: text, about: "National methods report" }
+    locator: { column: locator, type: text, about: "Section in that report" }
+
 - id: youth_use
   file: unodc-cannabis-use-youth.csv
   original: unodc-wdr2026-1.4-prevalence-youth.xlsx
