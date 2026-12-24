@@ -10,7 +10,7 @@ dependency:
     answers for it internationally, including under the UN drug conventions.
 recreational: illegal
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Recreational possession remains criminal, with fines common in small cases and much harsher
   treatment for imports. Medical cannabis is available privately. Certain CBD preparations have a
@@ -211,7 +211,30 @@ context:
       prescribers.[@diversionreport]
     sources:
       - diversionreport
+  arrests:
+    text: >-
+      Most drug cases on the island are about possession.[@gpol25] Police recorded 63 drug
+      offences in 2025, of which 55 were for possession, five for involvement in supply, one
+      for involvement in production and two for growing cannabis.[@gpol25] In 2024 there
+      were 80, including 65 for possession.[@gpol24] Only cannabis growing is listed by
+      drug; the possession and supply figures cover all controlled drugs.[@gpol25] Cases
+      found at the border are counted separately and are not included.[@gpol25]
+    sources:
+      - gpol25
+      - gpol24
 sources:
+  gpol25:
+    title: >-
+      Guernsey Police — Annual Report 2025 (PDF)
+    url: https://www.guernsey.police.uk/CHttpHandler.ashx?id=200660&p=0
+    locator: >-
+      Recorded crime table, drug offences
+  gpol24:
+    title: >-
+      Guernsey Police — Annual Report 2024 (PDF)
+    url: https://www.guernsey.police.uk/CHttpHandler.ashx?id=192860&p=0
+    locator: >-
+      Recorded crime table, drug offences
   be19:
     title: Bailiwick Express — "It's just a little puff" (29 October 2019)
     url: https://www.bailiwickexpress.com/news-ge/its-just-little-puff/

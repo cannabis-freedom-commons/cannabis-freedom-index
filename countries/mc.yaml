@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 492
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Personal possession and use can bring six months to three years in prison or a fine. Group use,
   cultivation, supply and imports face higher statutory penalties; CBD retail products have also
@@ -240,7 +240,25 @@ context:
     sources:
       - order
     status: licensed
+  arrests:
+    text: >-
+      Police recorded 166 drug offences in 2024, up from 132 in 2023.[@mtbilan24] Possession
+      cases had already risen from 79 in 2022 to 118 in 2023.[@mh23] The figures cover all
+      drugs, and the published reports do not say how many cases were about cannabis or how
+      many ended in court.[@mtbilan24,mh23]
+    sources:
+      - mtbilan24
+      - mh23
 sources:
+  mtbilan24:
+    title: >-
+      Monaco Tribune — La Sûreté Publique de Monaco tire le bilan 2024 (January 2025)
+    url: https://www.monaco-tribune.com/2025/01/cambriolages-delinquance-vols-stupefiants-la-surete-publique-de-monaco-tire-le-bilan-2024-et-annonce-les-nouveaux-projets-pour-2025/
+  mh23:
+    title: >-
+      Monaco Hebdo — Sécurité routière : après les drames, le plan d'action (police figures
+      for 2022 and 2023)
+    url: https://monaco-hebdo.com/actualites/societe/securite-routiere-apres-les-drames-le-plan-daction/
   trafficpenal:
     title: Monaco Legimonaco — Penal Code, current consolidated text
     url: https://legimonaco.mc/code/code-penal

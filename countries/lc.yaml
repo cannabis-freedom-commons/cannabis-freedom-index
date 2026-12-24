@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 662
 recreational: legal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Adults have a 30 g possession exemption and may grow four plants per dwelling-house, subject
   to school-location restrictions. There is no legal market.
@@ -206,7 +206,30 @@ context:
       - traffic75
       - traffic106
       - traffic2026
+  arrests:
+    text: >-
+      Charges for possession were falling long before small amounts were decriminalised in
+      2021.[@star18] Police received 672 reports of unlawful cannabis possession in
+      2001.[@caricomcrime] They solved 415 such cases in 2007 and 326 in 2008.[@star18]
+      Between 2013 and 2017 the number ranged from 82 to 217 a year.[@star18] A solved case
+      could end in a charge or only a warning.[@star18] No count was found for the years
+      after 2021.
+    sources:
+      - star18
+      - caricomcrime
 sources:
+  star18:
+    title: >-
+      The Star, St Lucia — Cannabis to be decriminalized! (figures from the Central
+      Statistics Office, 2007 to 2017)
+    url: https://stluciastar.com/cannabis-to-be-decriminalized/
+  caricomcrime:
+    title: >-
+      CARICOM Secretariat — Crime statistics of member states, 2000 to latest year available
+      (PDF)
+    url: https://caricom.org/documents/13580-crime_tables_caricommsandam.pdf
+    locator: >-
+      Saint Lucia, table 3, 2001
   sch3:
     type: law
     title: Revised Laws of Saint Lucia (2023) — Drugs (Prevention of Misuse) Act, Schedule 3

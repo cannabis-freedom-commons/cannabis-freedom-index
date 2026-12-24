@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
       French prohibition applies: cannabis use, possession and growing are criminal offences, and the
       only patient route is the restricted national French medical framework. Herb is grown locally
@@ -155,7 +155,27 @@ context:
       in the rest of France.[@onisr]
     sources:
       - onisr
+  arrests:
+    text: >-
+      Police and gendarmes identified 2,342 people as suspected drug users in 2025, 10.2%
+      more than the year before.[@gpdel25] That is 6.1 per 1,000 residents, against 4.5 in
+      France as a whole.[@gpdel25] Recorded drug trafficking fell by 2.5%.[@gpdel25]
+      On-the-spot fines for offences of this kind rose by almost 18%, according to the
+      prefecture's review of the year.[@gppref25] The figures cover all drugs and do not
+      show how many cases were about cannabis.[@gpdel25]
+    sources:
+      - gpdel25
+      - gppref25
 sources:
+  gpdel25:
+    title: >-
+      Guadeloupe La 1ère — Homicides, violences, vols : ce que révèle le bilan 2025 de la
+      délinquance en Guadeloupe
+    url: https://la1ere.franceinfo.fr/guadeloupe/homicides-violences-vols-ce-que-revele-le-bilan-2025-de-la-delinquance-en-guadeloupe-1718659.html
+  gppref25:
+    title: >-
+      Guadeloupe La 1ère — Bilan de la délinquance 2025 en Guadeloupe
+    url: https://la1ere.franceinfo.fr/guadeloupe/grande-terre/pointe-pitre/bilan-de-la-delinquance-2025-en-guadeloupe-homicides-en-hausse-mais-ralentissement-global-confirme-1673772.html
   la1ere21:
     title: Guadeloupe la 1ère — Vers la production de cannabis thérapeutique en Guadeloupe (23 February 2021)
     url: https://la1ere.franceinfo.fr/guadeloupe/vers-la-production-de-cannabis-therapeutique-en-guadeloupe-941692.html

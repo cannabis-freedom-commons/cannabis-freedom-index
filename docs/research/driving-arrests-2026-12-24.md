@@ -18,8 +18,6 @@ Added 9 driving and 18 arrests sections. Counts from the UN table cover all drug
   were seen, in a court ruling and press material.
 - **DR Congo, Guinea-Bissau (arrests):** the UN table shows 9 to 31 people a year, too few to stand
   for the whole country.
-- **Liechtenstein, Monaco, Guernsey (arrests):** police reports exist but did not load, or the
-  newest count found was from 2022.
 
 ## To confirm later
 
@@ -45,3 +43,22 @@ Angola's penal-code penalty added.
   Djibouti. The penal codes of Burundi (2017), Djibouti and Gabon (2020 amendment) and the 1962
   Somali code were searched without finding a drug-driving article. Burundi's road code of 2012,
   Somaliland's Law 56/2013 and the road codes of the others could not be found online.
+
+## Third pass: remaining arrests
+
+Arrests sections added for Aruba, Burundi, Curaçao, Gabon, Guadeloupe, Guernsey, Guinea,
+Liechtenstein, Martinique, Monaco, Northern Cyprus, Saint Lucia, San Marino, St Kitts and Nevis,
+Sudan and the US Virgin Islands. Most count offences or suspects for all drugs, not arrests for
+cannabis.
+
+- **Left out, no national count found:** Antigua and Barbuda, British Virgin Islands, DR Congo,
+  Equatorial Guinea, Eritrea, Guinea-Bissau, Sint Maarten, South Sudan and Tuvalu. The British
+  Virgin Islands police stopped giving the press full figures; Sint Maarten publishes total arrests
+  without a drug count.
+- **Weakest of the new ones:** Burundi (single operations only), Guinea (one year of prosecutions
+  and one police campaign) and the US Virgin Islands (an estimate of convictions).
+- **Monaco:** the statistics office's yearbook for 2026 has newer drug figures (chapter 5), but its
+  site refused the download. The section uses the police figures for 2022–2024 from the press.
+- **St Kitts and Nevis:** the police publish quarterly PDFs; the third and fourth quarters of 2025
+  were not found.
+- **Curaçao:** the 2024 annual report was read through a newspaper report, not the original.

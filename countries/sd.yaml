@@ -182,7 +182,29 @@ context:
       limit.[@traffic10]
     sources:
       - traffic10
+  arrests:
+    text: >-
+      The anti-drug police registered 9,586 drug cases against 11,239 people in
+      2025.[@sudafax26,tagpress26] The figures cover all drugs and do not say how many cases
+      were about cannabis.[@sudafax26] They are also incomplete: since the war began, the
+      interior ministry's crime statistics cover only areas held by the army.[@stpt26]
+    sources:
+      - sudafax26
+      - tagpress26
+      - stpt26
 sources:
+  sudafax26:
+    title: >-
+      Sudafax — Anti-drug administration: 9,586 cases in 2025 (in Arabic, 6 May 2026)
+    url: https://sudafax.com/?p=557655
+  tagpress26:
+    title: >-
+      Tag Press — Annual criminal report on drug offences (in Arabic, 5 May 2026)
+    url: https://www.tagpress.net/?p=171456
+  stpt26:
+    title: >-
+      Sudan Transparency and Policy Tracker — Drugs in Wartime Sudan (March 2026, PDF)
+    url: https://sudantransparency.org/wp-content/uploads/2026/03/Sudan-Drugs-Paper-Final-5March2026.pdf
   traffic10:
     title: >-
       Sudan — Traffic Act 2010, Arabic text reproduced by mohamah.net

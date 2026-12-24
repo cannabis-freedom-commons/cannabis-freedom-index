@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 674
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Personal possession and use remain criminal, normally carrying six months to three years under the
   statutory scale, with a possible reduction for particularly minor personal cases. Medical
@@ -237,7 +237,27 @@ context:
       - l113english
       - licensing2023
     status: none
+  arrests:
+    text: >-
+      Most people caught with drugs are reported to the court without being locked
+      up.[@gend25,gend24] In 2025 the Gendarmerie reported 50 people this way and jailed six
+      before trial.[@gend25] In 2024 it reported 72 and arrested eight.[@gend24] In both
+      years it also helped social services carry out 40 supervised court
+      programmes.[@gend25,gend24] The figures cover all drugs and one police force only; no
+      matching count was found for the Civil Police.[@gend25]
+    sources:
+      - gend25
+      - gend24
 sources:
+  gend25:
+    title: >-
+      San Marino RTV — Resoconto delle attività del 2025 del Corpo della Gendarmeria
+    url: https://www.sanmarinortv.sm/news/comunicati-c9/resoconto-delle-attivita-del-2025-del-corpo-della-gendarmeria-della-repubblica-di-san-marino-a285355
+  gend24:
+    title: >-
+      San Marino RTV — Comunicato stampa del Comandante della Gendarmeria, operatività
+      nell'anno 2024
+    url: https://www.sanmarinortv.sm/news/comunicati-c9/comunicato-stampa-del-comandante-della-gendarmeria-della-repubblica-di-san-marino-relativa-all-operativita-del-corpo-nell-anno-2024-a269784
   l113english:
     title: San Marino Grand and General Council — Law 113/2021, official English translation
     url: https://www.consigliograndeegenerale.sm/on-line/documento17136319.html

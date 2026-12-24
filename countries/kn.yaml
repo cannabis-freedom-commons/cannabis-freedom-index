@@ -9,7 +9,7 @@ words:
     meaning: The attorney general's word at the medicinal authority's launch — the days of buying a bag of weed without knowing what is in it are over
     sources:
       - mca25
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   A 2019 ruling protects adults' private personal use and growing. Later laws set ticket and
   licence rules; 56 g is the statutory ticket threshold, not the court's privacy test.
@@ -258,6 +258,18 @@ context:
     sources:
       - traffic2020
       - traffic2025
+  arrests:
+    text: >-
+      Police recorded 45 drug offences on both islands in the first half of 2025, up from
+      eight in the same months of 2024.[@rscq1,rscq2] More than half of them, 28, were on
+      Nevis, the smaller island.[@rscq1,rscq2] In early 2026 the numbers stayed close to
+      that level, with 15 offences from January to March.[@rscq126] The count covers
+      possession, trafficking and importation of all drugs, and does not name
+      cannabis.[@rscq126]
+    sources:
+      - rscq1
+      - rscq2
+      - rscq126
 answers:
   carry:
     answer: limited
@@ -273,6 +285,21 @@ answers:
     answer: limited
     text: Licensed use in designated public places or authorised religious use; other public smoking carries an EC$500 ticket
 sources:
+  rscq1:
+    title: >-
+      Royal St Christopher and Nevis Police Force — Comparative statistics, January to March
+      2023–2025 (PDF)
+    url: http://www.police.kn/statistics/links/1746572806.pdf
+  rscq2:
+    title: >-
+      Royal St Christopher and Nevis Police Force — Comparative statistics, April to June
+      2023–2025 (PDF)
+    url: http://www.police.kn/statistics/links/1752416412.pdf
+  rscq126:
+    title: >-
+      Royal St Christopher and Nevis Police Force — Comparative statistics, January to March
+      2024–2026 (PDF)
+    url: http://www.police.kn/statistics/links/1781708463.pdf
   mca26:
     title: SKNIS — Medicinal Cannabis Authority launches Responsible Use Campaign (11 June 2026)
     url: https://sknis.gov.kn/2026/06/11/skn-medicinal-cannabis-authority-launches-responsible-use-campaign/

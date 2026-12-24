@@ -182,7 +182,27 @@ context:
       it leaves the testing method to the health minister.[@cp16]
     sources:
       - cp16
+  arrests:
+    text: >-
+      Authorities reported 63 people prosecuted for drug trafficking in 2022: 50 men and 13
+      women, one of them a minor.[@undrugcrimes] In two weeks of raids in and around Conakry
+      in summer 2025, police arrested 88 people for selling or using drugs, and seized
+      cannabis among other substances.[@ouragan25] Neither figure is for cannabis alone, and
+      no yearly number of arrests was found.[@undrugcrimes,ouragan25]
+    sources:
+      - undrugcrimes
+      - ouragan25
 sources:
+  undrugcrimes:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes
+      (datasets/unodc-wdr2026-10.1-drug-related-crimes.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
+  ouragan25:
+    title: >-
+      Guinee7 — Conakry : plus de 80 personnes interpellées dans le cadre de l'opération «
+      Ouragan » (11 August 2025)
+    url: https://www.guinee7.com/2025/08/11/conakry-plus-de-80-personnes-interpellees-dans-le-cadre-de-loperation-ouragan/
   cp16:
     title: Guinea — Penal Code promulgated on 26 October 2016, signed text held by UNODC
     url: https://www.unodc.org/cld/uploads/res/loi-n2016-059-an-portant-code-pnal_html/Code_penal_Guinee.pdf

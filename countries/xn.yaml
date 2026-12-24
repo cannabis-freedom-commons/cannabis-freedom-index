@@ -9,7 +9,7 @@ disputed:
 flag: 🏳️
 recreational: illegal
 medical: none
-updated: '2026-10-29'
+updated: '2026-12-24'
 summary: >-
   Cannabis possession and use remain criminal offences, but eligible people can accept supervised
   treatment before sentence. Successful completion avoids a sentence and a conviction entry. Growing
@@ -226,7 +226,26 @@ context:
       It covered the 2025–2026 study period and also asked about alcohol, tobacco and gambling.[@survey26]
       The findings were presented at an August 2026 scientific panel in Kyrenia.[@survey26]
     sources: [survey26]
+  arrests:
+    text: >-
+      Arrests have doubled since 2022.[@diy26] Police arrested 323 people for drug offences
+      that year, 508 in 2024 and 660 in 2025.[@diy26] Nicosia had the most cases in 2025,
+      with 187 of 438, followed by Kyrenia with 88.[@kg26] The figures cover all
+      drugs.[@diy26] Cannabis made up most of what police seized: 268 of 324 kg between
+      January 2020 and early June 2026.[@diy26]
+    sources:
+      - diy26
+      - kg26
 sources:
+  diy26:
+    title: >-
+      Diyalog — Üzen tablo (police figures for 2020 to 3 June 2026; 24 July 2026)
+    url: https://www.diyaloggazetesi.com/kibris/uzen-tablo-5-h120503.html
+  kg26:
+    title: >-
+      Kıbrıs — 778 mesele, bin 168 zanlı (police figures for 2024 and 2025; 24 February
+      2026)
+    url: https://kibrisgazetesi.com/778-mesele-bin-168-zanli/
   road22:
     title: Northern Cyprus — Road Safety Law 10/2022
     url: https://mevzuat.gov.ct.tr/Portals/48/10-2022%20Yol%20Guvenligi%20Yasas_1.pdf

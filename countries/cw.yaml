@@ -10,7 +10,7 @@ dependency:
     prosecution service is shared with Sint Maarten and the Caribbean Netherlands.
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis possession, use, growing and supply remain prohibited. Prosecutors’ guidance calls for
   confiscation and dismissal in the 0–25 g band, subject to exceptions, and a fine request in the
@@ -205,7 +205,28 @@ context:
     sources:
       - law
       - guide
+  arrests:
+    text: >-
+      Prosecutors registered about 96 people suspected of dealing in or possessing drugs in
+      2024, against 160 in 2023.[@ad24,omcw23] They warned that the real number for 2024 was
+      probably higher, because their computer system had not been adapted in time to the new
+      drug law.[@ad24] The figures cover all drugs and do not show how many cases were about
+      cannabis.[@omcw23]
+    sources:
+      - ad24
+      - omcw23
 sources:
+  ad24:
+    title: >-
+      Antilliaans Dagblad — OM: 2024 bewogen jaar (report on the prosecution service's
+      annual report for 2024)
+    url: https://antilliaansdagblad.com/nieuws-item/31526-om-2024-bewogen-jaar
+  omcw23:
+    title: >-
+      Openbaar Ministerie Curaçao — Jaarverslag 2023 (PDF)
+    url: https://cuatro.sim-cdn.nl/openbaarministerie/uploads/Jaarverslag%202023%20-%20PEA%20CUR%20-%20publicatie_0.pdf?cb=-QvI4uH9
+    locator: >-
+      Section on drugs and weapons, p. 8
   law:
     type: law
     title: Curaçao — Opiumlandsverordening 2024, Publicatieblad 2024 No. 74

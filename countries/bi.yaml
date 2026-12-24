@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 108
 recreational: illegal
 medical: none
-updated: "2026-10-21"
+updated: '2026-12-24'
 summary: >-
   Cannabis possession and use are crimes; judges can impose one to five years in prison, a fine, or
   both.
@@ -171,7 +171,27 @@ context:
     sources:
       - cp17
       - ml
+  arrests:
+    text: >-
+      Police publish the results of single operations, and no yearly number of arrests was
+      found. During a week-long regional operation in 2021 they arrested 38 people for
+      selling or using drugs and seized 205.8 kg of cannabis.[@usalama21] A similar
+      operation in October 2026 led to three arrests for trafficking and the seizure of
+      361.5 kg.[@usalama26] Such figures show what a few days of raids brought in, not how
+      many people are arrested in a normal year.[@usalama21,usalama26]
+    sources:
+      - usalama21
+      - usalama26
 sources:
+  usalama21:
+    title: >-
+      Agence Burundaise de Presse — L'opération USALAMA organisée pour démanteler les
+      réseaux des malfaiteurs (24 August 2021)
+    url: https://abpinfo.bi/2021/08/24/loperation-usalama-organisee-pour-demanteler-les-reseaux-des-malfaiteurs/
+  usalama26:
+    title: >-
+      Iwacu — Bujumbura-Burunga : Plus de 350 kg de cannabis saisis (24 October 2026)
+    url: https://www.iwacu-burundi.org/bujumbura-burunga-plus-de-350-kg-de-cannabis-saisis/
   cp17:
     type: law
     title: Burundi Official Bulletin — criminal code 2017

@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 438
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Personal possession, use and growing for one’s own consumption are criminal contraventions
   usually punishable by a fine. Cannabis-type narcotics at or above 1% THC are controlled;
@@ -246,7 +246,30 @@ context:
       keep records and let inspectors examine their stocks, premises and documentation.[@betmg]
     sources:
       - betmg
+  arrests:
+    text: >-
+      Most drug reports are about people's own use.[@lp25] Police recorded 582 drug offences
+      in 2025, 535 of them for own use, 36 for producing, buying or selling, and 11 for
+      smuggling.[@lp25] They involved 149 suspects, up from 97 in 2024.[@lp25] The numbers
+      swing widely: 762 offences in 2023, 404 in 2024.[@lp24] Police say this is because
+      such cases mostly come to light through their own checks.[@lp25] The figures cover all
+      drugs, not cannabis alone.[@lp25]
+    sources:
+      - lp25
+      - lp24
 sources:
+  lp25:
+    title: >-
+      Landespolizei Liechtenstein — Jahresbericht 2025 (PDF)
+    url: https://www.landespolizei.li/application/files/1217/9284/5425/Jahresbericht_2025_DEUTSCH_WEB.pdf
+    locator: >-
+      Betäubungsmitteldelikte, p. 27, and crime table, section 10
+  lp24:
+    title: >-
+      Landespolizei Liechtenstein — Jahresbericht 2024 (PDF)
+    url: https://www.landespolizei.li/download_file/7fef6ffe-6e03-4252-8694-b809c665bdf2/322
+    locator: >-
+      Crime table, section 10, with 2023 for comparison
   trafficvrv:
     title: Liechtenstein Lilex — Traffic Regulations, current consolidation (PDF)
     url: https://www.gesetze.li/konso/pdf/1978019000

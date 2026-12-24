@@ -9,7 +9,7 @@ dependency:
     their own legislature and laws. Federal drug law applies there as in the states.
 recreational: legal
 medical: limited
-updated: '2026-10-24'
+updated: '2026-12-24'
 summary: >-
   The Cannabis Use Act sets adult possession limits at two ounces. Qualified resident patients
   may grow six flowering and six immature plants. By September 2026 the first commercial grow
@@ -135,6 +135,15 @@ context:
     sources:
       - retailstatus
       - clarification
+  arrests:
+    text: >-
+      Convictions for possession alone were rare even before legalisation.[@signing] When
+      the governor pardoned them in January 2023, his office estimated that about 300 people
+      had been convicted of simple possession in the previous 20 years.[@signing] This is an
+      estimate and does not include people who were arrested but not convicted.[@signing] No
+      count of cannabis arrests in the territory was found.
+    sources:
+      - signing
 sources:
   act:
     type: law

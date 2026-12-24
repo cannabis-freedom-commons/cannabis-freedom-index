@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
       French prohibition applies: cannabis use, possession and growing are criminal offences, and the
       only patient route is the restricted national French medical framework. Herb, grown locally or
@@ -152,7 +152,23 @@ context:
       in the rest of France.[@onisr]
     sources:
       - onisr
+  arrests:
+    text: >-
+      The prefecture counted 2,204 drug offences in 2025, use and trafficking together,
+      40.5% more than in 2024.[@antmq25] The national statistics office for crime counted
+      442 people suspected of trafficking that year, or 1.23 per 1,000 residents, the
+      tenth-highest rate of any French department.[@antmq25] More checks and police
+      operations also push such numbers up, so the rise does not show that more people use
+      drugs.[@antmq25] The figures cover all drugs, not cannabis alone.[@antmq25]
+    sources:
+      - antmq25
 sources:
+  antmq25:
+    title: >-
+      Antilla — Violence et narcotrafic : la Martinique est-elle vraiment le territoire
+      français le plus touché ? (figures from the interior ministry's statistics service and
+      the prefecture)
+    url: https://antilla-martinique.com/violence-et-narcotrafic-la-martinique-est-elle-vraimentle-territoire-francais-le-plus-touche/
   escapad23:
     type: report
     title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025

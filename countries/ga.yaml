@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 266
 recreational: illegal
 medical: none
-updated: 2026-10-21
+updated: '2026-12-24'
 summary: >-
   Cannabis is prohibited. The 2020 Penal Code separates illicit use, carrying up to one year
   and a fine, from general possession and direct supply, which carry longer prison terms.
@@ -166,7 +166,27 @@ context:
       use and
       trafficking.[@gmt26]
     sources: [gmt26]
+  arrests:
+    text: >-
+      Most people arrested by the anti-drug office end up in jail while their case
+      continues.[@gr26] It arrested 895 people in 2025, sent 892 of them to prosecutors, and
+      670 were placed in detention.[@gr26,jdg26] The figures cover all drugs, but almost
+      everything seized was cannabis: about 973 of 975 kg.[@gr26] Arrests by ordinary police
+      stations are not shown separately for drugs.[@gr26]
+    sources:
+      - gr26
+      - jdg26
 sources:
+  gr26:
+    title: >-
+      Gabon Review — Plus de 2 000 personnes placées sous mandat de dépôt en 2025 (January
+      2026)
+    url: https://www.gabonreview.com/gabon-plus-de-2-000-personnes-placees-sous-mandat-de-depot-en-2025/
+  jdg26:
+    title: >-
+      Journal du Gabon — L'Office central anti-drogue saisit près de 973 kg de cannabis en
+      2025 (January 2026)
+    url: https://www.journaldugabon.com/gabon-loffice-central-anti-drogue-saisi-pres-de-973-kg-de-cannabis-en-2025/
   code20:
     title: Gabon — Law 006/2020 of 30 June 2020, official gazette text
     url: https://journal-officiel.ga/4704-006-2020-/

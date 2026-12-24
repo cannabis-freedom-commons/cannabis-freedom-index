@@ -10,7 +10,7 @@ dependency:
     not apply there.
 recreational: illegal
 medical: none
-updated: "2026-10-23"
+updated: '2026-12-24'
 summary: >-
   Cannabis possession remains an offence, but the revised 2025 prosecution instruction provides
   for surrender and dismissal in the 0–30 g band, with exceptions. Larger personal amounts can
@@ -181,7 +181,38 @@ context:
       circumstances.[@om25]
     sources:
       - om25
+  arrests:
+    text: >-
+      In 2025 prosecutors registered 196 soft-drug offences, the category that covers
+      cannabis.[@omaw25] That is about half the 397 of 2021.[@omaw25,omaw22] The count was
+      283 in 2024, so it has not fallen every year.[@omaw25,omaw23] The police drug unit
+      arrested 227 people in 2025 over all kinds of drugs, 47 of them later held on
+      suspicion of selling.[@omaw25] Small amounts are often dropped once the cannabis is
+      handed over, so an offence on file does not always mean a trial.[@om25]
+    sources:
+      - omaw25
+      - omaw23
+      - omaw22
+      - om25
 sources:
+  omaw25:
+    title: >-
+      Openbaar Ministerie Aruba — Jaarverslag 2025 (June 2026, PDF)
+    url: https://omaruba.com/content/2026/06/Jaarverslag-2025-Definitief-22-6-2026.pdf
+    locator: >-
+      Top 10 offences; table 12, drug offences 2024 and 2025; Unit Narcotica
+  omaw23:
+    title: >-
+      Openbaar Ministerie Aruba — Jaarverslag 2023
+    url: https://omaruba.com/jaarverslag-2023/
+    locator: >-
+      Table 11, drug offences 2022 and 2023
+  omaw22:
+    title: >-
+      Openbaar Ministerie Aruba — Jaarverslag 2022
+    url: https://omaruba.com/jaarverslag-2022/
+    locator: >-
+      Table 11, drug offences 2021 and 2022
   amendment:
     title: Aruba — Amendment to the Narcotic Drugs Ordinance, AB 2012 no. 51
     url: https://cuatro.sim-cdn.nl/arubaoverheid2858bd/uploads/ab2012no.51.pdf
