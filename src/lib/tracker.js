@@ -2,7 +2,8 @@
 // arrests, prosecutions and sentences (tracker.cannabisfreedom.fyi). Its reports are copied into
 // src/data/tracker.json by scripts/sync-tracker.mjs, for the Enforcement section of each profile and
 // for the redirects of history entries that moved there.
-import data from "../data/tracker.json";
+import data from "../data/tracker.json" with { type: "json" };
+import { stripCites } from "./cite.js";
 
 export const TRACKER = "https://tracker.cannabisfreedom.fyi";
 // the tracker's report types, with its labels and marker colours (src/lib/types.js there)
@@ -16,10 +17,11 @@ export const TRACKER_TYPES = {
   execution: { label: "Execution", color: "#f2f0e9" },
   death: { label: "Death", color: "#8f8d85" },
 };
-export const trackerReports = data.reports;
+// The tracker's summaries carry its own citation marks ([@1]), which number sources listed only there.
+export const trackerReports = data.reports.map((r) => ({ ...r, summary: stripCites(r.summary) }));
 export const trackerReportUrl = (r) => `${TRACKER}/report/${r.id}/`;
 export const trackerCountryUrl = (id) => `${TRACKER}/country/${id}/`;
 // a country's reports, newest first; a country includes its states' ("us" lists "us/ca")
-export const enforcementOf = (id) => data.reports.filter((r) => r.country === id || r.country.startsWith(`${id}/`));
+export const enforcementOf = (id) => trackerReports.filter((r) => r.country === id || r.country.startsWith(`${id}/`));
 // history entries that moved to the tracker: { id: the report's address there }
-export const movedToTracker = Object.fromEntries(data.reports.filter((r) => r.cfi_id).map((r) => [r.cfi_id, trackerReportUrl(r)]));
+export const movedToTracker = Object.fromEntries(trackerReports.filter((r) => r.cfi_id).map((r) => [r.cfi_id, trackerReportUrl(r)]));

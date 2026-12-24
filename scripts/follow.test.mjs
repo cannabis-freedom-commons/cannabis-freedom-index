@@ -4,6 +4,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { feedXml } from "../src/lib/feed.js";
 import { badgeSvg, badgeWidth } from "../src/lib/badge.js";
+import { trackerReports, enforcementOf } from "../src/lib/tracker.js";
 
 const entry = { id: "x-1", date: "2026-05", title: 'A "first" <law> & more', description: "It < that.", kind: { label: "Easing" }, source: ["Gazette & Co"] };
 const feed = (entries) => feedXml({ title: "Cannabis law in X", description: "d", root: "https://example.org/", self: "country/x/rss.xml", page: "country/x/", entries, dateTime: () => "2026-05-01T00:00:00Z" });
@@ -24,4 +25,12 @@ test("the score card escapes the name, shows the score and makes room for long n
   assert.match(svg, /Tolerant/);
   assert.doesNotMatch(svg, /& /);
   assert.ok(badgeWidth("Saint Vincent and the Grenadines") > badgeWidth("Chad"));
+});
+
+test("reports from the Enforcement Tracker carry no citation marks into the profiles", () => {
+  assert.ok(trackerReports.length > 0);
+  for (const r of trackerReports) assert.doesNotMatch(`${r.title} ${r.summary}`, /\[@/, r.id);
+  const japan = enforcementOf("jp");
+  assert.ok(japan.length > 0);
+  for (const r of japan) assert.doesNotMatch(r.summary, /\[@/, r.id);
 });
