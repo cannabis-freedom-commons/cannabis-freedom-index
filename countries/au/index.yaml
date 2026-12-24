@@ -186,6 +186,17 @@ segments:
     sources:
       - actpolice
 context:
+  genetics:
+    text: >-
+      Australia has one of the world's known cannabis seed collections, held in Queensland by
+      the hemp company Ecofibre with samples from many parts of Europe and Asia.[@welling16]
+      How much it holds had not been published in detail by 2016.[@welling16] Scientists who
+      measured a wide range of plants from a seed collection that year found a rare
+      cannabinoid in a single plant from East Asia, and argued that such collections need both
+      chemical and DNA tests to find what is in them.[@welling_chem]
+    sources:
+      - welling16
+      - welling_chem
   research:
     status: licensed
     text: >-
@@ -351,6 +362,16 @@ context:
     sources:
       - unodc_szr
 sources:
+  welling16:
+    type: journal
+    title: "Welling et al. — A belated green revolution for Cannabis: virtual genetic resources to fast-track cultivar development, Frontiers in Plant Science (2016)"
+    url: "https://www.frontiersin.org/articles/10.3389/fpls.2016.01113/full"
+    locator: "Table 2, germplasm collections"
+  welling_chem:
+    type: journal
+    title: "Welling et al. — Characterisation of cannabinoid composition in a diverse Cannabis sativa L. germplasm collection, Euphytica (2016)"
+    url: "https://doi.org/10.1007/s10681-015-1585-y"
+    locator: "Abstract"
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

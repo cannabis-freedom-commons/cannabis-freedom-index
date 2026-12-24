@@ -120,6 +120,18 @@ segments:
     sources:
       - btk
 context:
+  genetics:
+    text: >-
+      Until the 1860s only peasants grew hemp in Hungary; then Italian varieties came in for
+      industrial growing.[@bocsa94] Rudolf Fleischmann, who founded the research institute at
+      Kompolt in 1918, bred a hemp that replaced the Italian kinds across eastern and central
+      Europe.[@bocsa94] His successor Iván Bócsa developed it into Kompolti, and worked on
+      hemp for forty years.[@bocsa94] He also bred Panorama, an ornamental hemp, from a few
+      short, bushy plants that turned up among seed from Lebanon.[@bocsa94] A national hemp
+      collection is kept at Tápiószele.[@welling16]
+    sources:
+      - bocsa94
+      - welling16
   recreational:
     text: >-
       There is no legal recreational supply. Possessing or using a small amount — up to 6
@@ -258,6 +270,15 @@ context:
     sources:
       - euronews25
 sources:
+  bocsa94:
+    type: journal
+    title: "Journal of the International Hemp Association — Interview: Professor Dr. Iván Bócsa, the breeder of Kompolti hemp (1994)"
+    url: "https://druglibrary.drugsense.org/olsen/HEMP/IHA/iha01215.html"
+  welling16:
+    type: journal
+    title: "Welling et al. — A belated green revolution for Cannabis: virtual genetic resources to fast-track cultivar development, Frontiers in Plant Science (2016)"
+    url: "https://www.frontiersin.org/articles/10.3389/fpls.2016.01113/full"
+    locator: "Table 2, germplasm collections"
   de_cang:
     title: Bundesgesundheitsministerium — FAQ zum Cannabisgesetz (non-profit cultivation associations, since 2024)
     url: https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz

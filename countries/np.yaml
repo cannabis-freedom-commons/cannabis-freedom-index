@@ -171,6 +171,19 @@ segments:
       - wiki
       - ktm07
 context:
+  genetics:
+    text: >-
+      Nepal's old local cannabis has hardly been studied.[@baral26] A genetic study placed a
+      Nepali fibre plant with those of the Himalayas and southern China.[@balant24] Writing in
+      the Kathmandu Post in 2026, Amrit Baral warned that it is being lost in two ways: police
+      pull up wild plants, and growers bring in hybrids.[@baral26] The national gene bank
+      stores hundreds of local kinds of rice, wheat and other crops, but has never done so for
+      cannabis.[@baral26] In October and November 2026 an expedition through the Annapurna
+      region and the west recorded wild and half-wild plants up to five metres tall.[@annap26]
+    sources:
+      - baral26
+      - balant24
+      - annap26
   recreational:
     text: >-
       Illegal since 1976 but widely tolerated: the plant grows wild, enforcement is relaxed in
@@ -320,6 +333,17 @@ answers:
     label: Fine or prison
     text: "Up to three months in prison or a fine of up to 3,000 rupees for up to 50 g; enforcement is uneven"
 sources:
+  baral26:
+    title: "Kathmandu Post — Amrit Baral, Whatever Nepal decides on cannabis, it should first document its landraces (12 July 2026, opinion)"
+    url: "https://kathmandupost.com/columns/2026/07/12/whatever-nepal-decides-on-cannabis-it-should-first-document-its-landraces"
+  annap26:
+    title: "The Annapurna Express — International expedition documents Nepal’s vanishing heritage cannabis traditions (December 2026)"
+    url: "https://theannapurnaexpress.com/story/69733/"
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   courtRules:
     title: "The Kathmandu Post — Supreme Court orders government to regulate cannabis cultivation, 1 November 2026"
     url: "https://kathmandupost.com/national/2026/11/01/supreme-court-orders-government-to-regulate-cannabis-cultivation-for-medicinal-and-industrial-use"

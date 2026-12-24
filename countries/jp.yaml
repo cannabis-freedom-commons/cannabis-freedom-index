@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 392
 recreational: illegal
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Possession carries up to seven years, and since December 2024 use itself is a crime. The same
   reform allowed cannabis-derived medicines, though none has been approved yet; CBD is legal only
@@ -180,6 +180,17 @@ segments:
       - mhlw_cbd
       - mhlw_cbn
 context:
+  genetics:
+    text: >-
+      Most hemp grown in Japan is one variety, Tochigishiro, named after the prefecture north
+      of Tokyo where it was bred.[@tochiwiki] Work on it began in 1973 with seeds found in the
+      south of the country and ended around 1982.[@tochiwiki] Forensic scientists who tested
+      plants from three sites in Tochigi still found a little THC, and always far more
+      CBD.[@tochi20] Extracting the leaves with butane raised the THC to 6.6%, which they
+      called a possible health risk.[@tochi20]
+    sources:
+      - tochiwiki
+      - tochi20
   recreational:
     text: >-
       Adults have no legal way to buy cannabis for fun.[@narcotics] Possession and use carry up to
@@ -373,6 +384,14 @@ context_not_applicable:
       - cannabis
       - narcotics
 sources:
+  tochiwiki:
+    title: "Wikipedia — Tochigishiro"
+    url: "https://en.wikipedia.org/wiki/Tochigishiro"
+  tochi20:
+    type: journal
+    title: "Japanese Journal of Forensic Science and Technology 25(1) — cannabinoids in Tochigi-shiro and in butane hash oil made from it (2020)"
+    url: "https://www.jstage.jst.go.jp/article/jafst/25/1/25_763/_article/-char/en"
+    locator: "Abstract"
   cannabis:
     type: law
     title: >-

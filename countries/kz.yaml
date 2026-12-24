@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 398
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Unauthorized possession of even a small amount, without intent to sell, is a criminal offence
   under Article 296, with a fine, corrective work, community service or up to 40 days' arrest.
@@ -160,6 +160,13 @@ segments:
       - zakon
       - current279
 context:
+  genetics:
+    text: >-
+      Kazakhstan's plants belong to a northern family that runs from Europe through Russia to
+      western Mongolia, a genetic study of 94 plants found.[@balant24] That family is distinct
+      from the hashish plants of Afghanistan and Pakistan to the south.[@balant24]
+    sources:
+      - balant24
   recreational:
     text: >-
       Adults have no legal way to buy cannabis. Possession without intent to sell is criminal even
@@ -306,6 +313,11 @@ context:
       - hemp797
       - hhc26
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   amounts470:
     title: "Kazakhstan — Resolution 470 of 3 July 2019 on drug quantities, as amended in 2026"
     url: https://old.adilet.zan.kz/rus/docs/P1900000470

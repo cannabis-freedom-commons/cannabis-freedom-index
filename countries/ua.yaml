@@ -178,6 +178,18 @@ words:
   - { word: Канабіс, say: kanabis, lang: Ukrainian, meaning: "the medical law's loanword", sources: [dispensing2026] }
   - { word: Трава, say: trava, lang: Ukrainian, meaning: "literally grass; colloquial for a natural drug (cannabis)", sources: [wiktionary-trava] }
 context:
+  genetics:
+    text: >-
+      Ukraine keeps a national hemp collection at its Institute of Bast Crops.[@genesys_ua] A
+      2007 paper counted 425 samples from 27 countries, and an international seed database now
+      lists 495.[@vyrovets07,genesys_ua] Breeders there have used the collection since the
+      institute was founded, to raise fibre content and to breed out the drug
+      effect.[@vyrovets07] A 2021 study screened 210 hemp samples for rarer cannabinoids that
+      do not intoxicate, to choose parents for new varieties.[@mishchenko21]
+    sources:
+      - genesys_ua
+      - vyrovets07
+      - mishchenko21
   research:
     status: licensed
     text: >-
@@ -343,6 +355,20 @@ context:
       - hemptransition
       - narcotics
 sources:
+  genesys_ua:
+    title: "Genesys — Institute of Bast Crops (UKR015), genebank details"
+    url: "https://www.genesys-pgr.org/wiews/UKR015"
+    locator: "495 hemp accessions"
+  vyrovets07:
+    type: journal
+    title: "Modern hemp collection as an inexhaustible source of parental breeding material (Institute of Bast Crops, 2007; FAO AGRIS record)"
+    url: "https://agris.fao.org/search/en/records/6472500953aa8c896305e1bd"
+    locator: "Abstract"
+  mishchenko21:
+    type: journal
+    title: "Mishchenko, Kyrychenko and Laiko — Genotype screening of Cannabis sativa L. by minor cannabinoids, Plant Varieties Studying and Protection 17(3) (2021)"
+    url: "https://zenodo.org/records/5645050"
+    locator: "Abstract"
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

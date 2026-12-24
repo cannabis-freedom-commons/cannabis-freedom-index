@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 410
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Up to five years for use, enforced even for use abroad by citizens. Sale carries at least a year,
   import or export life or at least five years, and profit-making or habitual import can bring
@@ -124,6 +124,15 @@ segments:
     sources:
       - mfds
 context:
+  genetics:
+    text: >-
+      South Korea has bred its own low-THC hemp, Cheungsam, by crossing; it has the least THC
+      of the varieties grown in the country.[@cheungsam19] The seeds are used in traditional
+      medicine as a laxative, and a low-THC plant keeps them from being
+      contaminated.[@cheungsam19] Because other local hemp contains more THC, scientists
+      developed a DNA test in 2019 that tells Cheungsam apart from it.[@cheungsam19]
+    sources:
+      - cheungsam19
   recreational:
     text: >-
       All recreational use is prohibited, including edibles and vapes from abroad. Possession
@@ -270,6 +279,11 @@ context:
       - spo25
       - yakuza26
 sources:
+  cheungsam19:
+    type: journal
+    title: "DNA markers to discriminate Cannabis sativa L. ‘Cheungsam’ with low THC content from other South Korea cultivars (2019)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6535871/"
+    locator: "Abstract"
   spo25:
     title: "South Korea Supreme Prosecutors' Office — 2025 drug crime white paper (28 July 2026)"
     url: https://www.spo.go.kr/common/board/Download.do?bcIdx=1108709&cbIdx=1204&streFileNm=d4ddc65d-7970-4eea-a371-8a1659a393aa.pdf

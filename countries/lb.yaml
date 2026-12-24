@@ -162,6 +162,18 @@ segments:
       - idpc
       - beiruter26
 context:
+  genetics:
+    text: >-
+      Lebanon's hashish plants are related to those of Morocco, Turkey, Greece and Armenia, a
+      genetic study found.[@balant24] The Lebanese plant also shows signs of mixing, which
+      fits an older claim that growers brought in seed from India.[@balant24] The authors
+      think Morocco's hashish plants came from the Caucasus or the Levant, the region Lebanon
+      belongs to, and not from South Asia as others had proposed.[@balant24] A Hungarian
+      breeder made an ornamental hemp from a few short, bushy plants grown from Lebanese
+      seed.[@bocsa94]
+    sources:
+      - balant24
+      - bocsa94
   research:
     status: licensed
     text: >-
@@ -303,6 +315,15 @@ context:
       - hri26
       - jied
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
+  bocsa94:
+    type: journal
+    title: "Journal of the International Hemp Association — Interview: Professor Dr. Iván Bócsa, the breeder of Kompolti hemp (1994)"
+    url: "https://druglibrary.drugsense.org/olsen/HEMP/IHA/iha01215.html"
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

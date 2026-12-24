@@ -148,6 +148,16 @@ segments:
     sources:
       - moj15
 context:
+  genetics:
+    text: >-
+      Jamaica built its name in the 1950s, 60s and 70s on its own tall local ganja.[@afp19] In
+      the 1980s, during the American war on drugs, those plants were easy to spot and were
+      destroyed, and farmers turned to hybrids that were easier to hide.[@afp19] Machel
+      Emanuel, a biologist at the University of the West Indies in Kingston, has been growing
+      the old kind again.[@afp19] He found seed with Rastas in the countryside of Guadeloupe,
+      Trinidad and Dominica who had never stopped planting it.[@afp19]
+    sources:
+      - afp19
   recreational:
     text: >-
       Ganja is part of everyday Jamaican life, but there is still no legal recreational market.
@@ -338,6 +348,9 @@ context:
         - mh
 
 sources:
+  afp19:
+    title: "AFP via Phys.org — Jamaica: a scientist in search of lost ganja (June 2019)"
+    url: "https://phys.org/news/2019-06-jamaica-scientist-lost-ganja.html"
   dda:
     type: law
     title: Dangerous Drugs Act, section 7B (Ministry of Justice, Jamaica)

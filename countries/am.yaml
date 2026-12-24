@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 51
 recreational: decriminalised
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Small possession and use are administrative offences with heavy fines, raised sharply in May 2026;
   sale and larger-scale growing are criminal. Industrial hemp is licensed at 0.3% THC, while
@@ -172,6 +172,14 @@ segments:
       - hca
       - list1129
 context:
+  genetics:
+    text: >-
+      Cannabis grows wild in Armenia, and botanists of its Academy of Sciences took part in a
+      genetic study of the plant across Europe and Asia.[@balant24] The Armenian plants turned
+      out to be close to those of Turkey, Greece, Lebanon and Morocco, and further from those
+      of Russia and Kazakhstan.[@balant24]
+    sources:
+      - balant24
   recreational:
     text: >-
       Small possession and use are administrative offences with heavy fines; there is no legal way
@@ -309,6 +317,11 @@ context:
     sources:
       - balant25
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   admin:
     title: Armenia — Administrative Offences Code, Articles 44.1, 44.2 and 110.2 (ARLIS)
     url: https://arlis.am/hy/acts/230427

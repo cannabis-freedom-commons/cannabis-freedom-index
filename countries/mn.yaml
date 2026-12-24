@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 496
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Unauthorised acquisition or storage without a selling purpose can bring one to five years of
   travel restriction or imprisonment. Sale-related conduct carries two to eight years; organised
@@ -134,6 +134,14 @@ context_not_applicable:
     sources:
       - amnesty
 context:
+  genetics:
+    text: >-
+      Mongolia's wild cannabis belongs to two different families.[@balant24] In a genetic
+      study of 94 plants, those from the east of the country grouped with northern China, and
+      those from the west with Kazakhstan, Russia and Europe.[@balant24] Earlier studies of
+      the plant's family tree had left Mongolia's wild cannabis out.[@balant24]
+    sources:
+      - balant24
   recreational:
     text: >-
       There is no legal way to get cannabis. Unlawful preparation, storage, giving or acquisition
@@ -248,6 +256,11 @@ context:
       - l2002
       - xinhua24
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   l2002:
     title: >-
       Law on Control of Circulation of Narcotic Drugs and Psychotropic Substances, 2002, unofficial
