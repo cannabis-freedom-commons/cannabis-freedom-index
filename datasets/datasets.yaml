@@ -43,10 +43,12 @@
   url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   data_url: https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/1.2_prevalence_of_drug_use_in_the_general_population_national_data.xlsx
   data_label: table 1.2, spreadsheet
-  when: national surveys from 1995 to 2024
+  when: national figures from 1995 to 2024/25
   about: >-
     The share of people in the survey age band who used cannabis in the past year, from each country's most recent
-    national survey as reported to UNODC, and the number of people that share stands for today.
+    national figure in the UNODC table where available, and the number of people that share stands for today.
+    Some figures are estimates derived from other surveys. Check the method and adjustment
+    columns before comparing years.
     The count uses a population of the same age band as the survey. Most surveys ask people aged
     15 to 64; where a survey used another age band, the band is given with the figure. Every
     country and territory on the site has a row. Ages and survey years vary, and some surveys
@@ -69,7 +71,11 @@
     those ages and marked `users_approximate`. A survey with no recorded age, and a regional
     median, use the population aged 15 to 64 (SP.POP.1564.TO). Where that population is missing,
     the row has no user count. The sum of these country counts is not UNODC's separate estimate
-    of 256 million cannabis users worldwide in 2024.
+    of 256 million cannabis users worldwide in 2024. On 23 December 2026,
+    scripts/extract-unodc.py methods added columns for the same WDR rows from the archived
+    workbook. Percentages are rounded to two decimal places. Where several observations
+    end in the same year, the first for ages 15 to 64 takes priority, otherwise the first
+    listed. The extra columns stay empty for earlier figures and regional substitutes.
   profile:
     headline: "{prevalence} of the survey population"
     details: "ages {ages} · survey {period} · {users} people · {source}"
@@ -88,6 +94,14 @@
     population_band: { column: population_band, about: "Population the user count is applied to" }
     population_ages: { column: population_ages, type: text, about: "Age band of population_band" }
     users_approximate: { column: users_approximate, type: boolean, about: "The user count splits an age group, or assumes ages 15 to 64 because the survey age was not recorded" }
+    low: { column: low, format: percent, about: "UNODC low estimate where supplied. The meaning of the range varies by source." }
+    high: { column: high, format: percent, about: "UNODC high estimate where supplied" }
+    male: { column: male, format: percent, about: "Past-year prevalence among males in the stated ages" }
+    female: { column: female, format: percent, about: "Past-year prevalence among females in the stated ages" }
+    survey_source: { column: survey_source, type: text, about: "Source named by UNODC for the observation" }
+    method: { column: method, type: text, about: "UNODC method code, including HHS for household surveys and SS for school surveys. Blank means unspecified." }
+    adjustments: { column: adjustments, type: text, about: "Codes from the UNODC adjustment and notes column" }
+    survey_notes: { column: survey_notes, type: text, about: "UNODC specific notes, including fieldwork dates and exclusions" }
   pages:
     - { label: the map of users, path: map/users/ }
     - { label: the map of reported cannabis use, path: map/share-of-adults/ }

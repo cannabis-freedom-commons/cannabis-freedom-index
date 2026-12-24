@@ -2,6 +2,7 @@
 
   python3 scripts/extract-unodc.py offences
   python3 scripts/extract-unodc.py use
+  python3 scripts/extract-unodc.py methods
   python3 scripts/extract-unodc.py youth
   python3 scripts/extract-unodc.py seizures
 
@@ -30,6 +31,9 @@ use       table 1.2, sheet "Cannabis": past-year cannabis use, every survey for 
           Places the World Bank does not list keep the 15-to-64 population the file already had;
           a disputed territory takes its own total (datasets/population.csv) times the share
           aged 15 to 64 in the country it is part of.
+
+methods   Refresh only the eight survey detail columns in the use file from the local workbook.
+          Requires an exact match to the selected WDR observations. Also included in "use".
 
 youth     table 1.4, sheet "Cannabis": cannabis use among 15- and 16-year-olds, every survey
           with a past-year figure for each country (the first listed, where a year has two). Rows about one kind of cannabis
@@ -275,12 +279,13 @@ def band_population(counts, lo, hi):
     return int(round(total)), approximate
 
 
-def use():
+DETAILS = ["low", "high", "male", "female", "survey_source", "method", "adjustments", "survey_notes"]
+
+
+def use_observations(files, missed):
     rows = read_sheet("datasets/unodc-wdr2026-1.2-prevalence-national.xlsx", "Cannabis")
     head = rows[2]
     at = {h: i for i, h in enumerate(head)}
-    files = country_files()
-    missed = set()
     match = matcher(files, missed)
     # every survey per country, one per year (a period such as "2022/23" counts as its last year;
     # where a year has several, the one for ages 15 to 64 is kept); the latest is the headline
@@ -296,9 +301,41 @@ def use():
         if not cid:
             continue
         survey = {"prevalence": round(float(best), 2), "year": year, "period": period, "ages": r[at["Age"]].strip(), "unodc_name": name.strip()}
+        survey["details"] = [
+            round(float(r[at[key]]), 2) if r[at[key]].strip() else ""
+            for key in ("Low", "High", "Male", "Female")
+        ] + [r[at[key]].strip() for key in ("Source", "Method", "Adjustment/\n notes", "Specific notes")]
         known = history.setdefault(cid, {}).get(year)
         if not known or (survey["ages"] == "15-64" and known["ages"] != "15-64"):
             history[cid][year] = survey
+    return history
+
+
+def methods():
+    missed = set()
+    history = use_observations(country_files(), missed)
+    path = "datasets/unodc-cannabis-use.csv"
+    with open(path, encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        fields = [k for k in reader.fieldnames if k not in DETAILS]
+        lines = []
+        for r in reader:
+            detail = [""] * len(DETAILS)
+            if r["source"] == "wdr2026":
+                obs = history[r["country"]].pop(int(r["year"]))
+                if (any(obs[k] != r[k] for k in ("unodc_name", "period", "ages"))
+                        or obs["prevalence"] != float(r["prevalence"])):
+                    raise ValueError(f"Check survey for {r['country']} {r['period']}")
+                detail = obs["details"]
+            lines.append([r[k] for k in fields] + detail)
+    if any(history.values()) or missed:
+        raise ValueError("The survey selection changed. Review the workbook before rebuilding use.")
+    write(path, fields + DETAILS, lines)
+
+
+def use():
+    files, missed = country_files(), set()
+    history = use_observations(files, missed)
     surveys = {cid: by_year[max(by_year)] for cid, by_year in history.items()}
     # what the file had before: earlier figures, and a population for places the World Bank lacks
     # (the file has a row per survey: the latest one carries the users and population)
@@ -355,7 +392,7 @@ def use():
         for year in sorted(history.get(cid, {})):
             e = history[cid][year]
             if r["source"] == "wdr2026" and year < r["year"]:
-                lines.append([cid, files[cid][0], e["unodc_name"], e["prevalence"], year, e["period"], e["ages"], "", "", "wdr2026", "", "", "", "", "", ""])
+                lines.append([cid, files[cid][0], e["unodc_name"], e["prevalence"], year, e["period"], e["ages"], "", "", "wdr2026", "", "", "", "", "", "", *e["details"]])
         if not r["population_year"] and cid in groups:
             r["population_year"] = groups[cid][0]
         band, band_ages, approximate = headcount(cid, r, groups)
@@ -364,10 +401,10 @@ def use():
             omitted.append(f"{cid} ({r.get('ages') or r['source']})")
         lines.append([cid, files[cid][0], r.get("unodc_name", ""), r["prevalence"], r.get("year", ""), r.get("period", ""), r.get("ages", ""),
                       "true" if r["source"] == "estimate" else "", r.get("estimate_from", ""), r["source"], r["population_15_64"] or "", r["population_year"],
-                      band or "", band_ages, "true" if approximate else "", users])
+                      band or "", band_ages, "true" if approximate else "", users, *r.get("details", [""] * len(DETAILS))])
     write("datasets/unodc-cannabis-use.csv",
           ["country", "name", "unodc_name", "prevalence", "year", "period", "ages", "estimate", "estimate_from", "source",
-           "population_15_64", "population_year", "population_band", "population_ages", "users_approximate", "users"], lines)
+           "population_15_64", "population_year", "population_band", "population_ages", "users_approximate", "users", *DETAILS], lines)
     counts = {s: sum(1 for r in out.values() if r["source"] == s) for s in ("wdr2026", "earlier", "estimate")}
     print(f"{len(out)} countries, {len(lines)} rows written: {counts}")
     if omitted:
@@ -468,7 +505,7 @@ def seizures():
     return missed
 
 
-TASKS = {"offences": offences, "use": use, "youth": youth, "seizures": seizures}
+TASKS = {"offences": offences, "use": use, "methods": methods, "youth": youth, "seizures": seizures}
 if len(sys.argv) != 2 or sys.argv[1] not in TASKS:
     sys.exit(f"usage: python3 scripts/extract-unodc.py {'|'.join(TASKS)}")
 missed = TASKS[sys.argv[1]]()
