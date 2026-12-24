@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 894
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   The Cannabis Act of 2021 would license medicinal growing, but it has not come into force.
   Industrial hemp has been under licence since 3 January 2025. Possession without lawful
@@ -88,6 +88,18 @@ segments:
     sources:
       - hemp
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Zambia published 11 papers mentioning cannabis in 2025.[@openalex]
+      Research on hemp with no more than 0.3% THC can be licensed under the Industrial Hemp
+      Act, in force since January 2025.[@hemp,hemporder] A second law from 2021 would license
+      stronger cannabis for research too, but it has not come into force.[@act]
+    sources:
+      - openalex
+      - hemp
+      - hemporder
+      - act
   recreational:
     text: >-
       All recreational use is prohibited. Possession of up to 0.5 g of cannabis solids or 2.5 ml of
@@ -200,6 +212,9 @@ context:
     sources:
       - unodc_szr
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   dec24:
     title: "News Diggers! — DEC nabs 4,700 drug traffickers in 2024 (28 June 2025)"
     url: https://diggers.news/local/2025/06/28/dec-nabs-4700-drug-traffickers-in-2024/

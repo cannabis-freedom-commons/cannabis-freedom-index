@@ -78,6 +78,15 @@ segments:
       - jo22
       - wiki
 context:
+  research:
+    status: licensed
+    text: >-
+      A research licence is one of the licence types in the medicinal cannabis law, for
+      scientific work on developing medicinal cannabis.[@mci_act] The Medicinal Cannabis
+      Authority may back an application only when it is satisfied that the applicant is
+      qualified to do the research.[@mci_act]
+    sources:
+      - mci_act
   recreational:
     text: >-
       There is no legal recreational market. Since March 2020 two ounces or less brings at most

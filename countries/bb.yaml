@@ -112,6 +112,16 @@ segments:
     sources:
       - mci_act
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Barbados published 1 paper mentioning cannabis in 2025.[@openalex]
+      The medicinal cannabis law offers a Research and Development Licence for scientific work
+      that improves cannabis for medical, therapeutic or scientific use.[@mci_act] Whoever
+      gets one also receives a licence to import and export what the research needs.[@mci_act]
+    sources:
+      - openalex
+      - mci_act
   recreational:
     text: >-
       There is no legal recreational market. Since 2021 police may deal with 14 g or less by a
@@ -238,6 +248,9 @@ context:
     sources:
       - undrugcrimes
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   drugservice19:
     title: >-
       Barbados Drug Service, via Caribbean News Global — Regulation on the purchase and sale

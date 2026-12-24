@@ -27,5 +27,19 @@ Added 13 more: Belgium, Iran, Russia, Chile, Ukraine, Tunisia, Ecuador, Peru, Le
   Whether the Director of Health licenses cannabis research separately was not confirmed.
 - **Tunisia, Peru:** read in the Internet Archive; the live pages did not open.
 - **Greece, Romania, Bulgaria:** left out, as no research rule could be read in their laws.
-- **Next, by number of papers:** Italy, France, Ireland, Austria, Greece, Finland, Saudi Arabia, Romania,
-  Bangladesh, Kenya, Bulgaria, Lithuania, Ethiopia, Uganda, Nepal, Cyprus, Luxembourg.
+
+## Third batch, same day
+
+Added 9 more: Lesotho, Barbados, Saint Vincent and the Grenadines, Uganda, Zambia, Dominica, Cayman
+Islands, Panama (`licensed`) and the Philippines (`restricted`).
+
+- **Panama:** the licence is described by a law firm (Central Law), not read in the law itself.
+- **Philippines:** the law tells the Dangerous Drugs Board to write rules for research growers; the rules
+  themselves were not found.
+- **Left out, law read but no research rule found:** Kenya, Ethiopia (special permits only for
+  medicines and health services), Luxembourg, Cyprus, Nepal.
+- **Left out, sources did not open:** Lithuania, Costa Rica, Puerto Rico.
+- **Left out for other reasons:** Trinidad and Tobago (its research licence is in a law not yet in force)
+  and Paraguay (only press reports of its 2017 research programme were read).
+- **Next, by number of papers:** Italy, France, Ireland, Austria, Finland, Saudi Arabia, Bangladesh (files
+  being edited by others), then Senegal, Iraq, Uzbekistan, Palestine, Rwanda, Albania.

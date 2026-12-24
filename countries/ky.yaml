@@ -146,6 +146,13 @@ segments:
     sources:
       - law
 context:
+  research:
+    status: licensed
+    text: >-
+      The Chief Medical Officer can authorise a person in writing to import, produce, store
+      or supply controlled drugs for research, within the limits the permission sets.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       There is no lawful recreational supply. Possession, use, growing and supply remain

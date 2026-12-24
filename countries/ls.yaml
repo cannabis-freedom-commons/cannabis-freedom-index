@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 426
 recreational: illegal
 medical: none
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   First African country to license medical cannabis cultivation (2017), mostly for export. Personal
   use remains illegal although matekoane is widely grown. The 2008 Act has no standalone possession
@@ -115,6 +115,13 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 context:
+  research:
+    status: licensed
+    text: >-
+      The 2018 cannabis regulations have a separate licence for research, with clinical
+      trials and seed banks among the kinds an applicant can choose.[@reg2018]
+    sources:
+      - reg2018
   recreational:
     text: >-
       All recreational use is prohibited. The 2008 Act has no simple-possession offence; prosecutors

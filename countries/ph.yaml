@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 608
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Possession carries prison at any amount. Life imprisonment can apply from 300 g of marijuana or 5 g of resin, and applies from 500 g or 10 g respectively.
   Unauthorised importation carries life regardless of quantity; possession at gatherings or with at
@@ -140,6 +140,17 @@ context_not_applicable:
       passed; the Palace said on 20 October 2026 that the proposal needed study.[@pna_death]
     sources: [death, ra_primary, pna_death]
 context:
+  research:
+    status: restricted
+    text: >-
+      Researchers based in Philippines published 6 papers mentioning cannabis in
+      2025.[@openalex] The drug law punishes growing cannabis, but provides for medical
+      laboratories and research centres that grow it for experiments or to develop
+      medicines.[@ra] They must follow rules set by the Dangerous Drugs Board on growing,
+      handling and destroying the plants.[@ra]
+    sources:
+      - openalex
+      - ra
   recreational:
     text: >-
       All recreational use is prohibited at any amount: possession starts at over twelve years,
@@ -256,6 +267,9 @@ context:
       - pdea24
       - pdea25
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   ddb_personal:
     title: "Philippines Dangerous Drugs Board — Board Regulation No. 8, s. 2019, personal-use licence"
     url: https://ddb.gov.ph/images/Board_Regulation/2019/BOARD_REG_NO._8_S._2019.pdf

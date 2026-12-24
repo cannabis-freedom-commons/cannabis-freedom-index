@@ -119,6 +119,13 @@ segments:
       - caricom
       - caricom20
 context:
+  research:
+    status: licensed
+    text: >-
+      Under the drug regulations a minister can license someone to grow cannabis, and can
+      approve premises where it may be smoked for research.[@act1988]
+    sources:
+      - act1988
   recreational:
     text: >-
       Adults get cannabis from their own three home-grown plants: up to 28 g of cannabis or

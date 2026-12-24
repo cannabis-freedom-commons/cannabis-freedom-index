@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 591
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: Medical cannabis has a legal framework dating from 2021; licensed CBD sales began in 2026. Recreational cannabis remains illegal.
 scores:
   possession: 1
@@ -96,6 +96,15 @@ segments:
 words:
   - { word: Canyac, lang: Panamanian Spanish, meaning: "local name recorded in the 1935 Judicial Register", atlas: canyac, sources: [wikipa] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Panama published 1 paper mentioning cannabis in 2025.[@openalex]
+      The medical cannabis rules include a licence for scientific research, which only
+      companies and other legal entities can hold, for ten years at a time.[@cl]
+    sources:
+      - openalex
+      - cl
   recreational:
     text: >-
       There is no legal recreational supply. Small personal amounts are often met with a fine,
@@ -238,6 +247,9 @@ context:
     sources:
       - wikipa
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   cp_pa:
     type: law
     title: Panamá — Texto Único del Código Penal (Procuraduría General de la Nación, 2019)

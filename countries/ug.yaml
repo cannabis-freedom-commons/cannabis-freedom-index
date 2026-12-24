@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 800
 recreational: illegal
 medical: limited
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Possession carries up to twenty years with no lesser tier for personal use; a handful of
   licences exist for medical cultivation for export.
@@ -112,6 +112,16 @@ segments:
       - ugstd23
       - mmj26
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Uganda published 15 papers mentioning cannabis in 2025.[@openalex]
+      The drug law counts research by doctors, dentists, pharmacists and vets as a medical
+      purpose, for which they may hold narcotics.[@act23] Growing the plant takes a licence
+      from the health minister.[@act23]
+    sources:
+      - openalex
+      - act23
   recreational:
     text: >-
       Cannabis is manufactured within Uganda and smoking it (sada) is practised alongside
@@ -230,6 +240,14 @@ context:
       - ml
       - gaz24
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  act23:
+    type: law
+    title: "Uganda — Narcotic Drugs and Psychotropic Substances (Control) Act, 2023 (Parliament of Uganda)"
+    url: https://bills.parliament.ug/attachments/Narcotic%20Drugs%20and%20Psychotropic%20Substances%20(Control)%20Act,%202023.pdf
+    locator: "Definition of medical purpose; possession; section 11, licence to cultivate"
   trafficact:
     title: "ULII — Traffic and Road Safety Act 1998, consolidated through the 2020 amendment"
     url: https://ulii.org/en/akn/ug/act/1998/15/eng%402020-05-22
