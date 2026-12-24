@@ -9,7 +9,7 @@ const facts = getFacts();
 const groups = [
   ["scores", "From the scores", "Worked out from today's scores, so they change when the data does."],
   ["countries", "From the country profiles", "Rules that are odd, generous or harsh in one particular place."],
-  ["history", "From the history", "Moments from two centuries of cannabis law, oldest first."],
+  ["history", "From the history", "Curious moments in the story of cannabis and the law, oldest first."],
   ["culture", "From the culture", "Words, customs, faiths and people from the cultural atlas."],
 ].map(([id, name, sub]) => ({ id, name, sub, facts: facts.filter((f) => f.group === id) }));
 import FactText from "../components/FactText.astro";
