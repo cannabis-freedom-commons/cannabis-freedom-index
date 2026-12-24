@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 324
 recreational: illegal
 medical: none
-updated: 2026-10-21
+updated: '2026-12-24'
 summary: >-
   Cannabis possession and use are offences. The 2016 Penal Code gives small personal possession,
   purchase and growing a separate one-to-three-year range, a value-based fine, or both.
@@ -171,6 +171,17 @@ context:
       criminal offence, and the code permits permanent exclusion of convicted foreigners as an
       additional penalty for drug offences.[@cp16]
     sources: [cp16]
+  driving:
+    status: consumption
+    text: >-
+      Driving under the influence of a drug is a crime even when the driver shows no outward
+      sign of it.[@cp16] The penalty is one to five years in prison and a fine of one to
+      five million Guinean francs.[@cp16] Refusing a drug test is punished in the same
+      way.[@cp16] The penalties for killing or injuring someone by accident are heavier when
+      a blood test shows that the driver had used drugs.[@cp16] The code gives no THC limit;
+      it leaves the testing method to the health minister.[@cp16]
+    sources:
+      - cp16
 sources:
   cp16:
     title: Guinea — Penal Code promulgated on 26 October 2016, signed text held by UNODC

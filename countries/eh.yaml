@@ -9,7 +9,7 @@ disputed:
     unresolved, and most countries recognise neither side's sovereignty.
 recreational: illegal
 medical: limited
-updated: '2026-11-15'
+updated: '2026-12-24'
 summary: >-
   In the Moroccan-held part, Morocco's 1974 narcotics law applies: five to ten years for illicit
   possession, up to a year for use. The 2021 legal-cannabis law licenses growing only in the Rif.
@@ -123,7 +123,21 @@ context:
     sources:
       - mwn20
       - mwn22
+  driving:
+    status: impairment
+    text: >-
+      In the part held by Morocco the Moroccan road code is applied: driving under the
+      influence of narcotics carries six months to a year in prison, a fine of 5,000 to
+      10,000 dirhams, or either.[@road_code24] The court also suspends the licence for six
+      months to a year.[@road_code24] No THC limit was found.[@road_code24] Nothing reliable
+      was found on the area run by the Polisario Front.
+    sources:
+      - road_code24
 sources:
+  road_code24:
+    title: "Morocco General Secretariat of Government — Road Code 52-05, Arabic consolidation dated 10 July 2024"
+    url: https://www.sgg.gov.ma/Portals/1/textesconsolides/52_05.pdf
+    locator: "Articles 99, 183 and 213–215."
   wiki:
     title: Wikipedia — Western Sahara
     url: https://en.wikipedia.org/wiki/Western_Sahara

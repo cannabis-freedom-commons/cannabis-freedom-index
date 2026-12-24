@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 686
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Personal possession carries two months to one year in prison; trafficking ten to twenty years
   since 2007.
@@ -210,7 +210,24 @@ context:
       patch running from Côte d'Ivoire to Senegal.[@duvall19]
     sources:
       - duvall19
+  driving:
+    status: impairment
+    text: >-
+      Driving under the influence of drugs carries one to three years in prison and a fine
+      of 500,000 to five million CFA francs.[@route22] The same applies to someone who
+      accompanies a learner driver.[@route22] The penalties are doubled if an accident kills
+      or injures someone.[@route22] These are the same penalties as for drunk driving, but
+      the 2022 road code sets a limit only for alcohol and none for THC.[@route22]
+    sources:
+      - route22
 sources:
+  route22:
+    title: >-
+      Senegal — Code de la Route, Law 2022-04 of 15 April 2022, Journal officiel no. 7520
+      (PDF)
+    url: https://www.vie-publique.sn/docs/84c40147-2c79-43b5-9a51-056dabd8252e/JO-7520-du-27-avril-2022.pdf
+    locator: >-
+      Articles L.84 and L.104
   cdd97:
     title: Senegal — Code des drogues, Law 97-18 of 11 November 1997 (UNODC SHERLOC copy, arts 1–108 read; arts 109+ via the 2026 triage)
     url: https://sherloc.unodc.org/cld/uploads/res/document/code-des-drogues_html/CODE_DES_DROGUES_DU_11_NOVEMBRE_1997.pdf

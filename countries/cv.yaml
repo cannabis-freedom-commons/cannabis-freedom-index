@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 132
 recreational: illegal
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Small personal-use possession, cultivation and consumption are criminal but have a separate
   three-month-or-fine provision. Trafficking has heavier penalties. Scientific growing and
@@ -235,7 +235,34 @@ context:
       aggregate cannabis-arrest series is published.[@pj2022]
     sources:
       - pj2022
+  driving:
+    status: impairment
+    text: >-
+      Driving while unfit because of drugs is a crime if it puts people or valuable
+      property in danger.[@palopdrug] On a public road that carries one to four years in
+      prison, or less if the driver was only careless.[@palopdrug] The road code leaves
+      other cases of driving under the influence of drugs to a separate law, which was
+      not found.[@estrada07] Drivers judged dependent on drugs, or likely to abuse them,
+      can lose their licence.[@estrada07] Neither text gives a THC
+      limit.[@palopdrug,estrada07]
+    sources:
+      - palopdrug
+      - estrada07
 sources:
+  palopdrug:
+    title: >-
+      PACED — Quadro jurídico, 3rd edition: drug and crime laws of the Portuguese-speaking
+      African countries and Timor-Leste (PDF)
+    url: https://www.paced-paloptl.com/uploads/publicacoes_ficheiros/quadro-juridico3edicao.pdf
+    locator: >-
+      Penal Code of Cabo Verde, Article 303
+  estrada07:
+    title: >-
+      Cabo Verde — Código da Estrada, as amended by Decreto-Legislativo 1/2007, Boletim
+      Oficial of 11 May 2007 (PDF)
+    url: https://boe.incv.cv/Bulletins/Download/308
+    locator: >-
+      Article 80 and the rules on licence cancellation
   fcdo:
     title: "GOV.UK (FCDO) — Foreign travel advice: Cape Verde, safety and security"
     url: https://www.gov.uk/foreign-travel-advice/cape-verde/safety-and-security

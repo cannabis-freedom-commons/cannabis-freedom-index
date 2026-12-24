@@ -255,7 +255,23 @@ context:
       drugs and do not say how many cases were about cannabis.[@undrugcrimes]
     sources:
       - undrugcrimes
+  driving:
+    status: impairment
+    text: >-
+      Driving, or trying to drive, under the effect of a narcotic carries three months in
+      prison and a fine of 200,000 CFA francs.[@pc24] The court can also cancel the driving
+      licence.[@pc24] For a repeat offence it can confiscate the car if it belongs to the
+      driver.[@pc24] The penalties are doubled when someone is killed or injured.[@pc24] The
+      2024 penal code treats drugs like drunkenness and names no THC limit.[@pc24]
+    sources:
+      - pc24
 sources:
+  pc24:
+    title: >-
+      Mali — Code pénal, Law 2024-027 of 13 December 2024, Journal officiel (PDF)
+    url: https://sgg-mali.ml/codes/codepenal.pdf
+    locator: >-
+      Articles 551-2, 551-4 and 551-11
   undrugcrimes:
     title: >-
       UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 728
 recreational: illegal
 medical: none
-updated: "2026-10-25"
+updated: '2026-12-24'
 summary: >-
   Possession or use is up to five years, a fine, or both. Dealing is up to fourteen years, a fine,
   or both. The death or life sentence is written for a dangerous drug other than cannabis.
@@ -182,7 +182,34 @@ context:
     sources:
       - law
       - eye
+  driving:
+    status: impairment
+    text: >-
+      The offence is driving while so affected by a drug that one cannot control the vehicle
+      properly.[@traffic03,traffic12] It covers anyone in charge of a vehicle and carries up
+      to two years in prison, a fine or both.[@traffic03,traffic12] Under the Traffic Act of
+      2003 the driver also loses the licence for a year.[@traffic03] A bill of 2012 kept the
+      offence and let police demand coordination tests.[@traffic12] No proof was found that
+      the bill became law, so it is unclear which text the courts use. Neither sets a THC
+      limit.[@traffic03,traffic12]
+    sources:
+      - traffic03
+      - traffic12
 sources:
+  traffic03:
+    title: >-
+      South Sudan — Traffic Act 2003 (Laws of the New Sudan), copy in the WTO accession file
+      (PDF)
+    url: https://www.wto.org/english/thewto_e/acc_e/ssd_e/WTACCSSD6_LEG_42.pdf
+    locator: >-
+      Section 45
+  traffic12:
+    title: >-
+      South Sudan — Road Traffic and Safety Bill 2012, reviewed final draft, copy in the WTO
+      accession file (PDF)
+    url: https://www.wto.org/english/thewto_e/acc_e/ssd_e/WTACCSSD6_LEG_51.pdf
+    locator: >-
+      Section 88
   eye:
     title: Chany Ninrew, Eye Radio — Ten young men sentenced in Bor for possessing bhang (20 May 2022)
     url: https://eyeradio.org/10-young-men-sent-to-jail-in-bor-for-possessing-bhang/

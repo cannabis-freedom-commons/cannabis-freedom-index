@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 678
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis use, possession and personal growing are crimes. The Penal Code allows a fine instead
   of prison for a small personal quantity, and courts may excuse an occasional consumer. Giving
@@ -178,6 +178,16 @@ context:
       Personal growing falls under the three-day-quantity tiers, not a legal home-grow
       allowance, and other unauthorised cultivation falls under trafficking.[@code2021] The code
       does not separately address seed possession or commerce.
+    sources:
+      - code2021
+  driving:
+    status: impairment
+    text: >-
+      Driving while unfit because of drugs is a crime if it puts lives, health or valuable
+      property in danger.[@code2021] It carries up to three years in prison or a
+      fine.[@code2021] A separate offence that needs no danger covers only drivers with too
+      much alcohol in the blood, not drugs.[@code2021] The penal code gives no THC
+      limit.[@code2021] The road code, which may add fines or a driving ban, was not found.
     sources:
       - code2021
 sources:

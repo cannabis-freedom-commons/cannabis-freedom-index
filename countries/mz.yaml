@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 508
 recreational: illegal
 medical: none
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Use and personal possession carry up to two years plus a fine, with possible waivers for
   occasional users. More than three days' personal supply brings a one-year minimum.
@@ -227,7 +227,37 @@ context:
       cough](/culture/traditions/the-smokers-cough/).[@duvall19]
     sources:
       - duvall19
+  driving:
+    status: impairment
+    text: >-
+      Someone who cannot drive safely because of drugs faces up to a year in prison and a
+      fine.[@palopdrug] The road code also provides a fine and a driving ban of one year, or
+      two for repeat offences.[@codest] Neither rule gives a THC limit; the penal code sets
+      a figure only for alcohol.[@palopdrug] In June 2026 the government approved a plan to
+      rewrite the road code, with penalty points on the licence.[@lusa26]
+    sources:
+      - palopdrug
+      - codest
+      - lusa26
 sources:
+  palopdrug:
+    title: >-
+      PACED — Quadro jurídico, 3rd edition: drug and crime laws of the Portuguese-speaking
+      African countries and Timor-Leste (PDF)
+    url: https://www.paced-paloptl.com/uploads/publicacoes_ficheiros/quadro-juridico3edicao.pdf
+    locator: >-
+      Penal Code of Mozambique, Law 24/2019, Article 230
+  codest:
+    title: >-
+      CodEst — Mozambique road code, table of offences and penalties
+    url: https://codest.co.mz/transgressoes-e-multas.php
+    locator: >-
+      Entry for Article 81(10)
+  lusa26:
+    title: >-
+      Notícias ao Minuto / Lusa — Moçambique revê código de estrada e prevê carta por pontos
+      (16 June 2026)
+    url: https://www.noticiasaominuto.com/mundo/3006053/mocambique-reve-codigo-de-estrada-e-preve-carta-por-pontos
   maputo26:
     title: "Mocnotícias — Conferência antidrogas propõe regulamentação da cannabis em Moçambique, 21 October 2026"
     url: "https://mocnoticias.com/2026/10/21/conferencia-antidrogas-propoe-regulamentacao-da-cannabis-em-mocambique/"

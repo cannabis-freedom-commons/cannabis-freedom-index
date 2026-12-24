@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 854
 recreational: illegal
 medical: none
-updated: 2026-10-21
+updated: '2026-12-24'
 summary: >-
   Cannabis use is criminalised and drug users face jail. The 2018 Penal Code set shorter prison
   ranges for small personal possession and growing, alongside fines. Parliament adopted a further
@@ -190,7 +190,24 @@ context:
       kilogram equivalents, and countries count seizures differently, so the figures are
       not comparable across borders.[@unodc_szr]
     sources: [unodc_szr]
+  driving:
+    status: consumption
+    text: >-
+      Driving under the influence of a drug brings one to three years in prison and a fine
+      of 500,000 to five million CFA francs, even if the driver shows no outward
+      sign.[@code18] Refusing a drug test is punished in the same way.[@code18] If someone
+      is killed or hurt, the penalties are doubled.[@code18] No THC limit is given.[@code18]
+      Parliament adopted a new penal code in October 2026 that raises penalties for some
+      traffic offences.[@yafa26] Its text and start date were not found, so these are the
+      rules of the 2018 code.
+    sources:
+      - code18
+      - yafa26
 sources:
+  yafa26:
+    title: >-
+      Studio Yafa — Les principaux changements du nouveau Code pénal (26 October 2026)
+    url: https://www.studioyafa.bf/42487-burkina-faso-peine-de-mort-circulation-routiere-detournement-de-fonds-les-principaux-changements-du-nouveau-code-penal
   code99:
     title: Burkina Faso — Drug Code of 29 April 1999, complete text held by UNODC
     url: https://sherloc.unodc.org/cld/uploads/res/document/bfa/loi-17-99_html/loi_17-99.pdf

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 729
 recreational: death
 medical: limited
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Personal use and possession for use carry up to five years under the published narcotics statute.
   Unpaid supply carries at least ten years; aggravated trafficking can carry death. Current wartime
@@ -171,7 +171,24 @@ context:
       them.[@actfull]
     sources:
       - actfull
+  driving:
+    status: impairment
+    text: >-
+      Driving, or trying to drive, under the influence of a drug carries up to six months in
+      prison and a fine.[@traffic10] The court must add a further penalty: this can be more
+      prison time, another fine or up to 40 lashes, together with a warning on the licence,
+      a suspension or its permanent loss.[@traffic10] Police may arrest the driver without a
+      warrant.[@traffic10] The Traffic Act of 2010 names no drugs and gives no THC
+      limit.[@traffic10]
+    sources:
+      - traffic10
 sources:
+  traffic10:
+    title: >-
+      Sudan — Traffic Act 2010, Arabic text reproduced by mohamah.net
+    url: https://www.mohamah.net/law/?p=46221
+    locator: >-
+      Sections 59, 64 and 66
   dab16:
     title: Radio Dabanga — South Darfur farmers urged to grow rice instead of cannabis (23 November 2016)
     url: https://www.dabangasudan.org/en?p=179304

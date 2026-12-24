@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 232
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis remains prohibited. Eritrea’s published 2015 drug penalties were still awaiting
   enforcement in the government’s 2024 account and a 2025 UN report.
@@ -172,6 +172,19 @@ context:
       fines.[@travelCanada]
     sources:
       - travelCanada
+  driving:
+    status: unknown
+    text: >-
+      The rule that courts apply to drug-driving today was not found. The penal code
+      published in 2015 would punish driving while impaired by drugs with up to a month in
+      prison or a fine of 500 to 5,000 nakfa.[@pc2015] Bus and other public transport
+      drivers would face six to twelve months, as would anyone who does it again or hurts
+      someone.[@pc2015] The code leaves the amount of each drug to later
+      regulations.[@pc2015] It [is not yet in
+      force](/history/eritrea-new-code-awaits-enforcement-2024/).[@gov2024]
+    sources:
+      - pc2015
+      - gov2024
 sources:
   pc2015:
     title: Penal Code of the State of Eritrea, 2015 (FAOLEX copy)

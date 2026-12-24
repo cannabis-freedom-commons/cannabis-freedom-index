@@ -16,7 +16,6 @@ Added 9 driving and 18 arrests sections. Counts from the UN table cover all drug
   itself was not read.
 - **Puerto Rico, US Virgin Islands (driving):** the code texts did not load; only the alcohol rules
   were seen, in a court ruling and press material.
-- **Senegal, Rwanda (driving):** new codes of 2022 and 2026 replaced the ones that could be read.
 - **DR Congo, Guinea-Bissau (arrests):** the UN table shows 9 to 31 people a year, too few to stand
   for the whole country.
 - **Liechtenstein, Monaco, Guernsey (arrests):** police reports exist but did not load, or the
@@ -26,4 +25,23 @@ Added 9 driving and 18 arrests sections. Counts from the UN table cover all drug
 
 - El Salvador: the official text of the December 2024 reform of article 147-E.
 - British Virgin Islands: penalties in the Road Traffic (Amendment) Act 2025.
-- Angola: whether the 2008 road code has been replaced, and the criminal-code provision.
+- Angola: whether the 2008 road code has been replaced.
+
+## Second pass: Africa
+
+Driving sections added for Burkina Faso, Cabo Verde, Chad, Comoros, Eritrea, Guinea, Mali,
+Mozambique, Niger, Rwanda, São Tomé and Príncipe, Senegal, South Sudan, Sudan and Western Sahara;
+Angola's penal-code penalty added.
+
+- **Where the rule sits:** in French-speaking countries it is often in the drug or penal code, not
+  the road code. Look there first.
+- **Rwanda:** the 2026 road law has a testing power (article 10), but articles 37–40 name no
+  offence for a positive drug test. A ministerial order may fill this in.
+- **Burkina Faso:** the penal code adopted on 20 October 2026 will replace article 385-3; read its
+  text once it is published.
+- **Chad:** the text of the 2017 road code, and whether the suspension of October 2023 ended.
+- **South Sudan:** whether the 2012 bill was signed.
+- **Still without a section:** DR Congo, Somalia, Somaliland, Burundi, Gabon, Guinea-Bissau and
+  Djibouti. The penal codes of Burundi (2017), Djibouti and Gabon (2020 amendment) and the 1962
+  Somali code were searched without finding a drug-driving article. Burundi's road code of 2012,
+  Somaliland's Law 56/2013 and the road codes of the others could not be found online.

@@ -210,16 +210,25 @@ context:
     status: impairment
     text: >-
       Driving under the influence of narcotics is forbidden, and the driver counts as
-      influenced when a medical or expert report says so after an examination.[@estrada08]
-      Police may order a test when they see signs of drug use, and must do so after a crash
-      with deaths or serious injuries.[@estrada08] Cannabis is one of the four drug groups
-      the tests look for, and officers have a checklist of signs of its use.[@dp186] No THC
-      limit is set.[@estrada08,dp186] The road code treats the offence as very serious and
-      bans the driver for two to 24 months.[@estrada08]
+      influenced when a medical or expert report says so after an
+      examination.[@estrada08] Police may order a test when they see signs of drug use,
+      and must do so after a crash with deaths or serious injuries.[@estrada08] Cannabis
+      is one of the four drug groups the tests look for, and officers have a checklist
+      of signs of its use.[@dp186] No THC limit is set.[@estrada08,dp186] The road code
+      treats the offence as very serious and bans the driver for two to 24
+      months.[@estrada08] Under the penal code of 2020 it is also a crime, with up to a
+      year in prison or a fine.[@palopdrug]
     sources:
+      - palopdrug
       - estrada08
       - dp186
 sources:
+  palopdrug:
+    title: >-
+      PACED — Quadro jurídico, 3rd edition: drug and crime laws of the Portuguese-speaking
+      African countries and Timor-Leste (PDF)
+    url: https://www.paced-paloptl.com/uploads/publicacoes_ficheiros/quadro-juridico3edicao.pdf
+    locator: "Penal Code of Angola, Law 38/20, Article 306"
   estrada08:
     title: >-
       Angola — Código de Estrada, Decreto-Lei n.º 5/08, reproduced text (PDF)

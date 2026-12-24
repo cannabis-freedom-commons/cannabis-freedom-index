@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 646
 recreational: illegal
 medical: limited
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Cannabis sits in the highest drug category. Caught use or possession carries one to
   two years or community service; supply, transport, storage and production carry life
@@ -225,7 +225,26 @@ context:
       record.[@codere75]
     sources:
       - codere75
+  driving:
+    status: unknown
+    text: >-
+      Police can order any driver to take a test for narcotic drugs, and a driver who
+      disagrees with the result can ask for a second test at an accredited
+      laboratory.[@road26] This power is new: it came with the road traffic law of March
+      2026.[@road26] The law sets fines and prison terms for too much alcohol in the
+      blood and for refusing an alcohol test, but names no offence or penalty for a
+      positive drug test.[@road26] It also gives no THC limit.[@road26] It is therefore
+      unclear what a positive result means for the driver.
+    sources:
+      - road26
 sources:
+  road26:
+    title: >-
+      Rwanda — Law No. 014/2026 of 6 March 2026 governing road traffic, Official Gazette of
+      10 March 2026 (PDF)
+    url: https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Official_gazettes_2/____2026_Igazeti_ya_Leta/______WERURWE-March-Mars/OG_n___Special_of_10.03.2026__Ikoreshwa_ry_umuhanda.pdf
+    locator: >-
+      Articles 9, 10 and 37–40
   law19:
     title: Minijust Rwanda — consolidated penal code with 2019 drug amendments (PDF)
     url: https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Publications/Laws/Offences_and_penalties_in_general_2019.pdf

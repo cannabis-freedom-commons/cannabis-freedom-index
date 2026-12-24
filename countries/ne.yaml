@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 562
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis is a high-risk drug under the 1999 ordinance. Small personal possession and growing
   have shorter prison ranges, a fine, or both; a fine alone is expressly possible.
@@ -180,6 +180,17 @@ context:
       drugs.[@unodc_crimes26]
     sources:
       - unodc_crimes26
+  driving:
+    status: consumption
+    text: >-
+      A driver under the influence of an illegally used high-risk drug commits an offence
+      even without any outward sign.[@law] Cannabis belongs to that group.[@law] The drug
+      law sets the same penalties as for drunk driving, and also applies them to anyone who
+      refuses a drug test.[@law] If someone is killed or hurt, the usual penalties for that
+      are doubled.[@law] The law gives no THC limit, and the current amounts for drunk
+      driving were not found.[@law]
+    sources:
+      - law
 sources:
   law:
     title: UNODC SHERLOC — Niger, Ordonnance n° 99-42 relative à la lutte contre la drogue (PDF)

@@ -178,7 +178,35 @@ context:
       do not say how many cases were about cannabis.[@undrugcrimes]
     sources:
       - undrugcrimes
+  driving:
+    status: unknown
+    text: >-
+      The road code that took effect in September 2023 bans driving under the influence of
+      alcohol, narcotics or medicines.[@tinfo1,tinfo2] A month later the president suspended
+      that rule and several others for twelve months, to give the authorities time to
+      prepare.[@tinfo2] A later guide for drivers describes the ban as applying, with fines
+      of up to 65,000 CFA francs for the most serious traffic offences.[@hiron] The text of
+      the code was not found, so it is unclear what must be proved about cannabis.
+    sources:
+      - tinfo1
+      - tinfo2
+      - hiron
 sources:
+  tinfo1:
+    title: >-
+      Tchadinfos — Le nouveau code de la route adopté en 2017 entre en vigueur ce jour (29
+      September 2023)
+    url: https://tchadinfos.com/tchad-le-nouveau-code-de-la-route-adopte-en-2017-entre-en-vigueur-ce-jour/
+  tinfo2:
+    title: >-
+      Tchadinfos — Un décret suspend l'application de certaines dispositions du nouveau code
+      de la route pour 12 mois (26 October 2023)
+    url: https://tchadinfos.com/2023/10/26/tchad-un-decret-suspend-lapplication-de-certaines-dispositions-du-nouveau-code-de-la-route-pour-12-mois/
+  hiron:
+    title: >-
+      Studio Hirondelle Tchad — Cinq changements à connaître dans le nouveau code de la
+      route
+    url: https://hirondelle-tchad.org/code-route-onaser-tchad/
   undrugcrimes:
     title: >-
       UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes

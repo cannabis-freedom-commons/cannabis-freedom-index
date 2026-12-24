@@ -195,6 +195,17 @@ context:
       cover all drugs and do not say how many cases were about cannabis.[@undrugcrimes]
     sources:
       - undrugcrimes
+  driving:
+    status: impairment
+    text: >-
+      A driver found under the influence of a narcotic faces three months to a year in
+      prison and a fine of 50,000 to 500,000 Comorian francs.[@pc2020] The court must also
+      withdraw or cancel the licence, and can bar the driver from applying for a new one for
+      up to three years.[@pc2020] Another article of the same code covers driving "under the
+      effect of a narcotic" with one to three months, a fine or both, and does not explain
+      which one comes first.[@pc2020] Neither gives a THC limit.[@pc2020]
+    sources:
+      - pc2020
 sources:
   undrugcrimes:
     title: >-
