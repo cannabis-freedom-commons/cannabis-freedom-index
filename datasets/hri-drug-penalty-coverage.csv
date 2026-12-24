@@ -1,0 +1,38 @@
+country,place,year,category,law
+cn,China,2025,high,retained
+id,Indonesia,2025,high,retained
+ir,Iran,2025,high,retained
+kw,Kuwait,2025,high,retained
+kp,North Korea (DPRK),2025,high,retained
+sa,Saudi Arabia,2025,high,retained
+sg,Singapore,2025,high,retained
+vn,Vietnam,2025,high,retained
+bh,Bahrain,2025,low,retained
+bd,Bangladesh,2025,low,retained
+eg,Egypt,2025,low,retained
+iq,Iraq,2025,low,retained
+la,Lao PDR,2025,low,retained
+ly,Libya,2025,low,retained
+my,Malaysia,2025,low,retained
+pk,Pakistan,2025,low,removed_2023
+lk,Sri Lanka,2025,low,retained
+sd,Sudan,2025,low,retained
+th,Thailand,2025,low,retained
+ae,United Arab Emirates,2025,low,retained
+ye,Yemen,2025,low,retained
+dz,Algeria,2025,symbolic,retained
+bn,Brunei Darussalam,2025,symbolic,retained
+cu,Cuba,2025,symbolic,retained
+in,India,2025,symbolic,retained
+jo,Jordan,2025,symbolic,retained
+mv,Maldives,2025,symbolic,retained
+mr,Mauritania,2025,symbolic,retained
+mm,Myanmar,2025,symbolic,retained
+om,Oman,2025,symbolic,retained
+qa,Qatar,2025,symbolic,retained
+kr,South Korea,2025,symbolic,retained
+ss,South Sudan,2025,symbolic,retained
+tw,Taiwan,2025,symbolic,retained
+us,United States of America,2025,symbolic,retained
+gaza,State of Palestine (Gaza),2025,insufficient,retained
+sy,Syria,2025,insufficient,retained

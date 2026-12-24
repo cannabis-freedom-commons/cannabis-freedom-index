@@ -1,0 +1,7 @@
+country,year,comparison,threshold_ng_ml,specimen,rule,medicine,scope,source,additional_source
+ca,2026,ge,2,blood,At least 2 ng/mL in blood,unresolved,Lower federal offence within two hours of stopping subject to section 320.14(6),https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-148/section-1.html,https://laws-lois.justice.gc.ca/eng/acts/C-46/section-320.14.html
+cz,2026,ge,2,serum,At least 2 ng/mL in serum,unresolved,Deemed influence under regulation 41/2014 distinct from criminal unfitness,https://www.zakonyprolidi.cz/cs/2014-41,https://sbirka.nsoud.cz/sbirka/5718/
+de,2026,ge,3.5,serum,At least 3.5 ng/mL in serum,conditional,Administrative rule for experienced drivers aged 21 or over outside probation,https://www.gesetze-im-internet.de/stvg/__24a.html,https://www.gesetze-im-internet.de/stvg/__24c.html
+lu,2026,ge,1,serum,At least 1 ng/mL in serum,unresolved,General rule quoted by the health ministry,https://santesecu.public.lu/en/support/faq/cannabis.html,
+mt,2026,gt,2,blood,Above 2 ng/mL in blood,no_exemption,Ordinary private vehicle with THC alone after laboratory confirmation,https://legislation.mt/eli/act/2026/2/eng/pdf,https://legislation.mt/eli/sl/65.34/20260310/eng/pdf
+uy,2026,detected,,body,THC detected in the body,unresolved,Article 41 deems capacity affected on detection without specifying a concentration,https://impo.com.uy/bases/decretos-originales/120-2014/41,

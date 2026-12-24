@@ -1462,6 +1462,85 @@
   pages:
     - { label: its map, path: map/government-effectiveness/ }
     - { label: the Charts page, path: charts/#state-capacity }
+- id: thc_driving
+  file: thc-driving-rules.csv
+  name: THC rules for drivers
+  publisher: Cannabis Freedom Index, from national legislation and guidance
+  credit: CFI
+  title: THC detection and concentration rules in six countries
+  url: https://legislation.mt/eli/act/2026/2/eng/pdf
+  data_url: https://legislation.mt/eli/sl/65.34/20260310/eng/pdf
+  data_label: Malta's testing regulations
+  when: Reviewed 24 December 2026
+  about: >-
+    The rule for an experienced adult driving a private car, with THC alone and
+    no prescription. These six ranked profiles permit some adult use and have
+    a numerical rule or a detection rule. Separate offences for impairment can
+    apply. A roadside screening result and a laboratory finding serve different purposes.
+  origin: >-
+    Read from the sources linked in each row. A microgram per litre equals a
+    nanogram per millilitre. Keep the specimen named by the source. Never convert
+    blood to serum. The comparison codes ge and gt mean at least and strictly
+    above respectively. A blank threshold means the cited rule specifies detection
+    without a number. Unresolved medicine rules need a separate check.
+  profile:
+    headline: "{rule}"
+    details: "THC driving rule · {year} · {medicine}"
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    rule: { column: rule, type: text, about: "Trigger for the specified rule" }
+    comparison: { column: comparison, type: text, about: "ge, gt or detected" }
+    threshold_ng_ml: { column: threshold_ng_ml, about: "THC concentration in ng/mL of the named specimen" }
+    specimen: { column: specimen, type: text, about: "Blood, serum or detection in the body" }
+    medicine:
+      column: medicine
+      type: text
+      values: { conditional: "Prescribed use exception with conditions", no_exemption: "Prescription alone gives no exemption", unresolved: "Prescription rules unverified here" }
+    scope: { column: scope, type: text, about: "Conditions of the offence or evidentiary rule" }
+
+- id: drug_death_penalty
+  file: hri-drug-penalty-coverage.csv
+  original: [hri-drug-penalty-counts.csv, drug-penalty-cannabis-evidence.csv]
+  name: Death penalty for drug offences
+  publisher: Harm Reduction International
+  credit: HRI
+  title: The Death Penalty for Drug Offences, Global Overview 2025
+  url: https://hri.global/wp-content/uploads/2026/03/HRI-GO-Death-penalty-drugs-2025-FINAL.pdf
+  data_url: https://hri.global/flagship-research/death-penalty/the-death-penalty-for-drug-offences-global-overview-2025/
+  data_label: Report overview
+  when: 2025 classification with counts for 2024 and 2025
+  about: >-
+    HRI groups jurisdictions by death sentences and executions for all drug offences
+    over five years. High application means executions or at least ten sentences
+    per year under HRI's definition. Low application means sentences below that
+    criterion and no executions. Symbolic means neither in the period. Some places
+    lack sufficient data. A category alone cannot establish a cannabis case.
+  origin: >-
+    Extracted on 24 December 2026 with scripts/extract-hri.py from PDF pages 8,
+    12 and 13. The legend includes Pakistan because people remain on death row
+    after repeal. Gaza is kept separately from national profiles. The counts
+    file covers the high and low groups. A plus sign becomes minimum, a printed
+    number without it becomes reported, unknown is blank and omitted means no
+    column in that table. The separate evidence file transcribes cannabis
+    references from HRI and Human Rights Watch. Overlapping figures must not be added.
+  profile:
+    headline: "{category}"
+    details: "All drug offences · HRI {year} · {law}"
+  country: { column: country, by: id, unprofiled: [gaza] }
+  year: { column: year }
+  fields:
+    category:
+      column: category
+      type: text
+      about: "HRI five-year classification for all drug offences"
+      values: { high: "High application", low: "Low application", symbolic: "Symbolic application", insufficient: "Insufficient data" }
+    law:
+      column: law
+      type: text
+      about: "Whether HRI includes the jurisdiction among the 36 retaining the penalty"
+      values: { retained: "Death penalty retained for drug offences", removed_2023: "Abolished for drug offences in 2023" }
+
 - id: possession_fine_hours
   file: possession-fine-hours.csv
   name: Hours of pay for a possession fine

@@ -66,6 +66,7 @@ const GROUP_OF = {
   canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society",
   population_by_age: "Society", consumer_prices: "Society",
   malta_seizures: "Law", possession_fine_hours: "Law", canada_suspensions: "Law",
+  thc_driving: "Law", drug_death_penalty: "Law",
   uruguay_access: "Use",
   book_words: "Society", gallup_us: "Society", wikipedia_views: "Society", cannabis_parties: "Society",
 };
