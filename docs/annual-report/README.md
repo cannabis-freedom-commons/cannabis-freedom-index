@@ -14,6 +14,8 @@ should be able to see what changed.
 
 ## Where to pick up the work
 
+- [What does a THC test prove?](driving-and-sentences.md) checks six driving rules.
+  The second investigation separates possible death penalties from recorded outcomes.
 - [What does a possession ticket cost in time?](penalties.md) compares three notices
   in hours of minimum pay. The second part asks how many people still need to apply
   to clear a Canadian record when some records are sealed automatically.

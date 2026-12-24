@@ -1,0 +1,394 @@
+{
+  "D5": {
+    "legal": {
+      "AG": [
+        "impairment",
+        "4",
+        "Limited",
+        ""
+      ],
+      "CA": [
+        "limit",
+        "6",
+        "Legal",
+        "retail"
+      ],
+      "CZ": [
+        "limit",
+        "6",
+        "Legal",
+        ""
+      ],
+      "DE": [
+        "limit",
+        "5",
+        "Legal",
+        "association"
+      ],
+      "DM": [
+        "impairment",
+        "5",
+        "None verified",
+        ""
+      ],
+      "GD": [
+        "impairment",
+        "5",
+        "None verified",
+        ""
+      ],
+      "LC": [
+        "impairment",
+        "5",
+        "None verified",
+        ""
+      ],
+      "LU": [
+        "limit",
+        "4",
+        "Legal",
+        ""
+      ],
+      "MT": [
+        "limit",
+        "4",
+        "Legal",
+        "association"
+      ],
+      "TT": [
+        "impairment",
+        "5",
+        "Limited",
+        ""
+      ],
+      "UY": [
+        "zero",
+        "6",
+        "Legal",
+        "pharmacy or club"
+      ],
+      "ZA": [
+        "impairment",
+        "6",
+        "Limited",
+        ""
+      ]
+    },
+    "medical_labels_other": {
+      "Limited": 3,
+      "None verified": 3
+    },
+    "medical_labels_selected": {
+      "Legal": 6
+    },
+    "organised_source": [
+      "CA",
+      "DE",
+      "MT",
+      "UY"
+    ],
+    "other_legal": [
+      "AG",
+      "DM",
+      "GD",
+      "LC",
+      "TT",
+      "ZA"
+    ],
+    "ranked": 196,
+    "reform_and_traffic_dates": {
+      "DE": [
+        "2024-04-01",
+        "2024-08-22",
+        143
+      ],
+      "MT": [
+        "2021-12-18",
+        "2026-03-10",
+        1543
+      ]
+    },
+    "selected": [
+      "CA",
+      "CZ",
+      "DE",
+      "LU",
+      "MT",
+      "UY"
+    ],
+    "specimens": {
+      "blood": 2,
+      "body": 1,
+      "serum": 3
+    },
+    "trigger": {
+      "capacity": 1,
+      "consumption": 16,
+      "impairment": 114,
+      "limit": 13,
+      "missing": 7,
+      "unknown": 19,
+      "zero": 26
+    },
+    "two_ng_ml": {
+      "CA": [
+        "ge",
+        "blood"
+      ],
+      "CZ": [
+        "ge",
+        "serum"
+      ],
+      "MT": [
+        "gt",
+        "blood"
+      ]
+    }
+  },
+  "D6": {
+    "both": [
+      "AE",
+      "BD",
+      "BH",
+      "BN",
+      "CN",
+      "CU",
+      "DZ",
+      "EG",
+      "ID",
+      "IN",
+      "IQ",
+      "IR",
+      "JO",
+      "KW",
+      "LY",
+      "MM",
+      "MR",
+      "MV",
+      "MY",
+      "OM",
+      "QA",
+      "SA",
+      "SD",
+      "SG",
+      "SY",
+      "VN",
+      "YE"
+    ],
+    "cannabis_observations": [
+      {
+        "count": "101",
+        "country": "sa",
+        "drug_total": "240",
+        "measure": "executions",
+        "scope": "cannabis_related",
+        "share_percent": "",
+        "year": "2025"
+      },
+      {
+        "count": "98",
+        "country": "sa",
+        "drug_total": "240",
+        "measure": "executions",
+        "scope": "hashish_only",
+        "share_percent": "",
+        "year": "2025"
+      },
+      {
+        "count": "",
+        "country": "iq",
+        "drug_total": "40",
+        "measure": "death_sentences",
+        "scope": "cannabis_related",
+        "share_percent": "20",
+        "year": "2025"
+      }
+    ],
+    "death_marked_in_any_possession_tier": [
+      "AE",
+      "BD",
+      "IR"
+    ],
+    "hri_categories": {
+      "high": 8,
+      "insufficient": 2,
+      "low": 13,
+      "symbolic": 14
+    },
+    "label": 28,
+    "only_hri_retained": [
+      "KP",
+      "KR",
+      "LA",
+      "LK",
+      "SS",
+      "TH",
+      "TW",
+      "US"
+    ],
+    "only_index_label": [
+      "GY"
+    ],
+    "reported_counts": {
+      "2024": {
+        "executions": {
+          "positive": [
+            "ir",
+            "sa",
+            "sg"
+          ],
+          "states": {
+            "minimum": 1,
+            "omitted": 13,
+            "reported": 4,
+            "unknown": 3
+          },
+          "sum_of_printed_counts": 615
+        },
+        "on_death_row": {
+          "positive": [
+            "ae",
+            "bd",
+            "bh",
+            "id",
+            "iq",
+            "ir",
+            "kw",
+            "la",
+            "lk",
+            "ly",
+            "my",
+            "pk",
+            "sg",
+            "th",
+            "ye"
+          ],
+          "states": {
+            "minimum": 11,
+            "reported": 5,
+            "unknown": 5
+          },
+          "sum_of_printed_counts": 2309
+        },
+        "sentences": {
+          "positive": [
+            "bd",
+            "eg",
+            "id",
+            "iq",
+            "kw",
+            "la",
+            "lk",
+            "my",
+            "pk",
+            "sg",
+            "vn",
+            "ye"
+          ],
+          "states": {
+            "minimum": 9,
+            "reported": 7,
+            "unknown": 5
+          },
+          "sum_of_printed_counts": 382
+        }
+      },
+      "2025": {
+        "executions": {
+          "positive": [
+            "ir",
+            "kw",
+            "sa",
+            "sg"
+          ],
+          "states": {
+            "minimum": 1,
+            "omitted": 13,
+            "reported": 4,
+            "unknown": 3
+          },
+          "sum_of_printed_counts": 1212
+        },
+        "on_death_row": {
+          "positive": [
+            "ae",
+            "bd",
+            "bh",
+            "id",
+            "iq",
+            "ir",
+            "kw",
+            "la",
+            "lk",
+            "ly",
+            "my",
+            "pk",
+            "sd",
+            "sg",
+            "th",
+            "ye"
+          ],
+          "states": {
+            "minimum": 13,
+            "reported": 3,
+            "unknown": 5
+          },
+          "sum_of_printed_counts": 2345
+        },
+        "sentences": {
+          "positive": [
+            "bd",
+            "eg",
+            "id",
+            "iq",
+            "kw",
+            "la",
+            "lk",
+            "ly",
+            "my",
+            "sd",
+            "sg",
+            "vn",
+            "ye"
+          ],
+          "states": {
+            "minimum": 10,
+            "reported": 6,
+            "unknown": 5
+          },
+          "sum_of_printed_counts": 331
+        }
+      }
+    },
+    "retained_national": 35,
+    "section_without_label": [
+      "BF",
+      "KG",
+      "KP",
+      "KR",
+      "LK",
+      "MH",
+      "NG",
+      "PG",
+      "PS",
+      "TJ",
+      "TM",
+      "TW",
+      "UZ"
+    ],
+    "sections": 41,
+    "sg_execution_reports": [
+      "singapore-hangs-omar-bin-yacob-bamadhaj"
+    ],
+    "tracker_snapshot": "2026-10-29"
+  },
+  "sha256": {
+    "drug-penalty-cannabis-evidence.csv": "d95b31bcef473b80552950e5e10e33a2dfafe12240d0a8da2b2401dd34370d66",
+    "history.csv": "5bf1d0df572efdaeb2718022a168ff171da7fbfc24ed696317042235d4475650",
+    "hri-drug-penalty-counts.csv": "7836bb1eb9422e9be7442b845a7455d9fbad44c47159a52b237fddaefc8baaed",
+    "hri-drug-penalty-coverage.csv": "52c104f2fb78a61a13f39a9433830d6fef2fb6b9b141208fee700a6b64e20a5d",
+    "scores.csv": "a5a3418bfc1defbef35efd2eec27fb6f30617233b15f7ea97e0c52e46ff51e09",
+    "thc-driving-rules.csv": "cabf9015e11ac8045109b31cba784740eb58d9b3f7c7153ad08cbbfbc8513d9b",
+    "tracker.json": "9902666742a10073deab74d3df61be835ce071797edae2602ae06c2db52ec0d0"
+  }
+}
