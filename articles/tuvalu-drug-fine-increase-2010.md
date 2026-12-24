@@ -15,4 +15,4 @@ amounts.[@1]
 The later consolidated drug law pairs that fine with ten years'
 imprisonment where no other penalty is specified.[@2]
 
-Cannabis-specific minimum prison terms followed in 2025.[@3]
+Cannabis-specific [minimum prison terms followed in 2025](/history/tuvalu-drug-amendment-2025/).[@3]

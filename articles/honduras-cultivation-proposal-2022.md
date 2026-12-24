@@ -12,3 +12,5 @@ No bill was filed.[@1]
 
 Two deputies backed a debate, and a former deputy noted that a bill for
 terminally ill patients filed in October 2020 had not advanced.[@1]
+
+Growing remained a crime under the [criminal code of 2020](/history/honduras-penal-code-2020/).

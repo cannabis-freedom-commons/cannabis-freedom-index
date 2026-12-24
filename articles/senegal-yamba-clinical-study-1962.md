@@ -20,3 +20,6 @@ called yamba, was grown and smoked pretty much everywhere in Senegal.[@1]
 
 The study documents clinical cases of cannabis intoxication in the
 country.[@2]
+
+Cannabis fell under [French rules on poisonous substances from
+1926](/history/french-west-africa-poisonous-substances-1926-sn/).

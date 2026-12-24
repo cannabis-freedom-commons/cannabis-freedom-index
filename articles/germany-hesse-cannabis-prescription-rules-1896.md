@@ -47,3 +47,6 @@ Section 5 preserves a prescriber's power to prohibit repetition. Section 8 leave
 ## Historical scope
 
 The notification also regulates medicine containers and labels. Its direct evidence concerns pharmacy dispensing in the **Grand Duchy of Hesse**, with explicit cannabis entries and a commencement date. It does not establish actual enforcement frequency or the first-ever Hessian cannabis control. The superseded 1891 text has not been compared in this pass, so the external-use exception is documented without claiming that it was newly introduced in 1896.
+
+Across Germany, Indian hemp had been [sold only in
+pharmacies](/history/germany-medicines-ordinance-1890/).

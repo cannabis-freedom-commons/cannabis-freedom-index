@@ -50,3 +50,6 @@ The general notices also require formulas to identify the part used when a plant
 ## Limits of the finding
 
 These sources establish official recognition and standards for medicinal cannabis. They do not establish a new possession or cultivation offence, unrestricted retail access, or the first-ever Portuguese medicinal use. The predecessor codes have not been compared, and actual enforcement has not been reconstructed. No national score change is assigned.
+
+Fifty years later Portugal passed its [first law restricting narcotics imports and
+sales](/history/portugal-first-drug-law-1926/).

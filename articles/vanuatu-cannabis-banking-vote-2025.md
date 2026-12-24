@@ -20,6 +20,6 @@ The published bill proposed financial-intelligence checks on applicants'
 money and key people, a coordinator's office and a system of penalty
 notices.[@2]
 
-Agriculture Minister Ian Wilson said licences issued in 2023 had been held
+Agriculture Minister Ian Wilson said [licences issued in 2023](/history/vanuatu-export-cannabis-rules-signed-2023/) had been held
 up by banking problems; opposition MPs supported the changes while
 stressing security.[@1]

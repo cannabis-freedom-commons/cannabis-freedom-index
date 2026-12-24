@@ -6,7 +6,7 @@ sources:
     url: https://northafricapost.com/?p=48148
 ---
 
-On 21 January 2021 a judge in El Kef handed 30-year jail sentences to three
+On 21 January 2021 a judge in El Kef handed [30-year jail sentences](/history/tunisia-kef-30-year-sentences-2021/) to three
 young men for cannabis consumption in a public place — a sports stadium, a
 circumstance letting the judge add 20 years to the five for consumption and
 five for possession under Law 52.[@1]

@@ -15,3 +15,6 @@ accessible in the country.[@1]
 
 It used the evidence to discuss gaps in prevention, treatment and support for
 vulnerable children and former combatants.[@1]
+
+Congo had set up a [committee for prevention and drug treatment in
+1994](/history/congo-interministerial-drug-committee-1994/).

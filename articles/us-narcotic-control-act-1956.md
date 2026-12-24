@@ -31,4 +31,4 @@ The Act went furthest for heroin. An adult who sold or gave heroin to someone un
 
 ## Why the index moved
 
-The Boggs Act of 1951 had already introduced mandatory minimums, and the 1956 Act raised them and closed off probation and parole. The index lowers enforcement from 1 to 0 and the total from 9 to 7, the lowest point in the United States series. The other scores were already at the bottom for an illegal drug. The series turns upward in 1970, when the Controlled Substances Act replaced these provisions.
+The [Boggs Act of 1951](/history/us-boggs-act-1951/) had already introduced mandatory minimums, and the 1956 Act raised them and closed off probation and parole. The index lowers enforcement from 1 to 0 and the total from 9 to 7, the lowest point in the United States series. The other scores were already at the bottom for an illegal drug. The series turns upward in 1970, when the [Controlled Substances Act](/history/us-controlled-substances-act-1970/) replaced these provisions.

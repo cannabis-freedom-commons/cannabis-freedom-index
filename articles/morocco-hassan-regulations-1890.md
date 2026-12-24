@@ -51,3 +51,7 @@ The entry is also no longer marked checked. The sources have been read, but the 
 Evidence that cannabis cultivation has a long history in the Rif does not automatically establish that a particular set of villages held an enduring legal exemption. Nor does later tolerance prove the contents of a nineteenth-century order.
 
 This article therefore records an important claim in the history of [Morocco](/country/ma/) together with the evidence problem attached to it. It replaces the earlier confident narrative of a precisely dated licence system. No current country score is changed, and no continuous legal entitlement is inferred from a story whose documentary basis is disputed.
+
+Two years earlier the same sultan had [banned tobacco and
+kif](/history/morocco-hassan-kif-ban-1888/). Spain later [limited growing to the original Rif
+villages](/history/morocco-spanish-zone-decree-1935/).

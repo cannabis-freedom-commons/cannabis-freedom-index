@@ -55,3 +55,6 @@ Because this was a pending proposal, [Micronesia's](/country/fm/) score does not
 move. If enacted, its direct change would be a minimum financial penalty for one
 class of trafficking offences, not a change to personal cannabis possession or the
 one-ounce no-payment exception.
+
+Two years earlier a separate effort began to [replace the whole Trust Territory drug
+code](/history/micronesia-drug-code-modernization-2024/).

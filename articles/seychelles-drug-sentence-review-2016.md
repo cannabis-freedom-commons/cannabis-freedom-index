@@ -15,3 +15,6 @@ The tribunal could change a sentence while leaving the conviction intact,
 considering rehabilitation, the new sentencing range and the risk of
 reoffending — implementation of the sentence-review route in the 2016
 replacement law.[@1]
+
+The review followed a [new drug law that gave judges more
+discretion](/history/seychelles-misuse-of-drugs-2016/) two weeks earlier.

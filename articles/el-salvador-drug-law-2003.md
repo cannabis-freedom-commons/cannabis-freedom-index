@@ -12,6 +12,6 @@ more.[@2]
 
 Sowing or growing without authorisation drew five to fifteen years.[@2]
 
-Nine years later the Constitutional Chamber would read the possession bands a
-new way: possession for one's own use sits outside criminal punishment, and
+Nine years later the Constitutional Chamber would [read the possession bands a
+new way](/history/el-salvador-personal-use-possession-2012/): possession for one's own use sits outside criminal punishment, and
 the weight is one factor among others.[@1]

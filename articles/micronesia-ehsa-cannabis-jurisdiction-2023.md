@@ -13,3 +13,5 @@ grown cannabis.[@1]
 
 The order leaves that question open; it is neither a general cannabis
 acquittal nor a final nationwide sentencing rule.[@1]
+
+Pohnpei has had [its own drug law since 1991](/history/micronesia-pohnpei-drug-law-1991/).

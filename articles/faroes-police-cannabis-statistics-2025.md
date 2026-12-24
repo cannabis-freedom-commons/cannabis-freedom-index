@@ -13,3 +13,6 @@ drugs.[@1]
 The police state that small personal-use cases are prosecuted when
 discovered while organisers and larger middlemen are their strategic
 priority.[@1]
+
+Selling at youth events has carried [tougher sentences since
+2014](/history/faroes-drug-sentencing-amendment-2014/).

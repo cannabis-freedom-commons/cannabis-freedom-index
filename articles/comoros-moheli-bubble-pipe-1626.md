@@ -23,3 +23,7 @@ southeastern Africa rather than Southeast Asia.[@2]
 The pipe came before the ban by two and a half centuries: Cape Verde yields an
 even earlier coconut water pipe from 1672, and the calabash water-pipe
 tradition carries the form across the region to this day.[@2]
+
+Three and a half centuries later the islands briefly [legalised
+cannabis](/history/comoros-legalisation-1975/) and then [banned it
+again](/history/comoros-ban-restored-1978/).

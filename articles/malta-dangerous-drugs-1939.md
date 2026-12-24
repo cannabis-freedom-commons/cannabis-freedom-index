@@ -21,3 +21,7 @@ Growing later carried a mandatory prison sentence, even for a single plant.[@1] 
 ## What came next
 
 The ordinance stayed Malta's framework through decades of amendments, visible in the consolidation's long amendment list.[@2] Malta's current law is on [its profile](/country/mt/).
+
+Possession of small amounts [stopped being prosecuted as a crime in
+2015](/history/malta-depenalisation-2015/), and adults have been able to [grow and possess
+cannabis legally since 2021](/history/malta-legalisation-2021/).

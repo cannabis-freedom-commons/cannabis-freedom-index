@@ -15,3 +15,6 @@ movement's campaign against drugs.[@1]
 
 The order concerned rebel-administered territory; it does not establish the
 first nationwide restriction.[@1]
+
+The state itself had [limited marijuana imports and production to pharmacists and druggists in
+1919](/history/cuba-cannabis-drug-trade-controls-1919/).

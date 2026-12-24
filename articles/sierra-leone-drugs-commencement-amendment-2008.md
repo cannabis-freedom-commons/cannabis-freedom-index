@@ -13,7 +13,7 @@ sources:
 ---
 
 Sierra Leone passed a flagship drug law in 2008 and forgot to switch it on. The
-National Drugs Control Act created an enforcement agency and powers to destroy
+[National Drugs Control Act](/history/sierra-leone-drugs-control-act-2008/) created an enforcement agency and powers to destroy
 cannabis crops — but left its commencement date blank.[@2]
 
 The fix came on 18 September 2008, when the Amendment Act let the president bring the

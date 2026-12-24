@@ -34,3 +34,6 @@ França emphasises the film’s strategy of discussing prevention, treatment and
 The release gave those arguments a public occasion: a documentary could circulate an explanation of reform to people who might never attend a march or visit a cultivation forum. This was one part of the wider debate over whether drug use should primarily be answered through punishment or health and social policy.
 
 França’s interpretation describes the film’s place in that debate. A release date or box-office record cannot establish that the film changed a law or persuaded a particular share of the population. Its contribution was cultural and political, alongside the legal cases and legislative decisions recorded elsewhere in Brazil’s history.
+
+The same year Brazil's Supreme Court ruled that the drug law [cannot ban debate on
+legalisation](/history/brazil-stf-drug-law-march-ruling-2011/).

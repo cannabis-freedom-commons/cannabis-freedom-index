@@ -25,3 +25,6 @@ The episode is one of the coast's clearest records of a plant travelling with
 freed people: the United States Navy resettled several hundred "Congoes" near
 Monrovia in the 1820s and 1830s, and their descendants kept the pipe
 lit.[@1]
+
+Liberia made cannabis possession a crime in its [public health law of
+1976](/history/liberia-public-health-drug-controls-1976/).

@@ -9,7 +9,7 @@ sources:
     url: https://digitallibrary.un.org/record/1297583/files/e-nl-1953-52-e.pdf
 ---
 
-At the end of 1948 Seychelles updated its drug list for the post-war pharmacopeia — and Indian hemp came with it. Ordinance No. 35 of 1948, passed by the Legislative Council on 29 December and published in Gazette No. 3 of 10 January 1949, rewrote section 15 of the principal Dangerous Drugs Ordinance No. 26 of 1935.[@1]
+At the end of 1948 Seychelles updated its drug list for the post-war pharmacopeia — and Indian hemp came with it. Ordinance No. 35 of 1948, passed by the Legislative Council on 29 December and published in Gazette No. 3 of 10 January 1949, rewrote section 15 of the principal [Dangerous Drugs Ordinance No. 26 of 1935](/history/seychelles-dangerous-drugs-ordinance-1935/).[@1]
 
 ## Synthetics in, codeine exception out
 

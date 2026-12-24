@@ -56,3 +56,6 @@ treated licensed low-THC production as distinct from personal cannabis freedom,
 and the programme did not legalise possession, home growing, sharing, use or
 adult access to THC cannabis. It is recorded as implementation context for the
 country's medical and industrial framework.
+
+The [first two growing licences](/history/ghana-first-cultivation-licences-2026/) followed in July
+and [six more companies](/history/ghana-second-cannabis-licences-2026/) were licensed in December.

@@ -12,3 +12,6 @@ The figure covers all drugs, not cannabis alone.[@1]
 
 The police commissioner separately said in February 2026 that the drug
 problem was smaller than some feared and proposed wastewater testing.[@1]
+
+Two years earlier parliament had [debated the death penalty for drug
+offences](/history/tonga-death-penalty-debate-2024/).

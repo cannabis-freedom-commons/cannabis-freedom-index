@@ -20,3 +20,6 @@ mislabelled.[@1]
 Guinea's profile still carries the word: *diamba*, smoking tobacco, distinguished
 from tobacco in general — the 1891 dictionary's distinction surviving two prohibition
 regimes later.
+
+French rules on [poisonous substances](/history/french-west-africa-poisonous-substances-1926-gn/)
+reached the territory in 1926.

@@ -6,8 +6,8 @@ sources:
     url: https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/38-1/c17-e.pdf
 ---
 
-The Dominican Republic acceded to the United Nations Convention against
-Illicit Traffic in Narcotic Drugs and Psychotropic Substances of 1988 on
+The Dominican Republic acceded to the [United Nations Convention against
+Illicit Traffic in Narcotic Drugs and Psychotropic Substances of 1988](/history/un-trafficking-convention-1988/) on
 21 September 1993.[@1]
 
 Article 3 of the convention requires each party, subject to its

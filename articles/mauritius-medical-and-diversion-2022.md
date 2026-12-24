@@ -36,3 +36,7 @@ L'Express collected the objections in July 2026. The law sets no quantity that s
 ## Why the index moved
 
 Enforcement rises from 1 to 2: the law now contains a route away from prosecution for personal use, though it depends on a prosecutor's recommendation and no amount is guaranteed. Access rises from 0 to 1, for cannabis medicine approved one patient at a time. Possession and consumption stay at 1, since both remain offences, and cultivation and sharing stay at 0. The total moves from 6 to 9.
+
+The changes amended the [Dangerous Drugs Act](/history/mauritius-dangerous-drugs-act-2000/). In
+September 2026 the government received a [report on wider
+reform](/history/mauritius-cannabis-policy-report-2026/).

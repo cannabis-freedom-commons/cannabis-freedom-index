@@ -27,4 +27,4 @@ The details were fiscal. Traders registered with the Commissioner of Finance on 
 
 ## The tax machinery stays
 
-The order's framework outlived Roosevelt. In 1951 Harry Truman handed the president's Virgin Islands cannabis-tax powers — registration, special and transfer taxes, and medical-purpose exemptions — to the Secretary of the Interior, to be exercised in consultation with the Treasury.[@2] The tax-based control of the 1937 order thus passed intact into the territory's later drug law.[@2] The [territory page](/country/vi/) traces the road from tax stamps to the prison terms that followed.
+The order's framework outlived Roosevelt. In 1951 Harry Truman handed the president's Virgin Islands cannabis-tax powers — registration, special and transfer taxes, and medical-purpose exemptions — to the [Secretary of the Interior](/history/usvi-tax-administration-delegation-1951/), to be exercised in consultation with the Treasury.[@2] The tax-based control of the 1937 order thus passed intact into the territory's later drug law.[@2] The [territory page](/country/vi/) traces the road from tax stamps to the prison terms that followed.

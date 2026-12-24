@@ -18,3 +18,5 @@ The amendment also added a conspiracy offence: agreeing to commit or abet any
 offence under the Act carried the same punishment and forfeiture as the
 offence itself, even where the other party was outside the colony's
 courts.[@2]
+
+The law it amended dated from [1929](/history/bahamas-dangerous-drugs-1929/).

@@ -11,3 +11,5 @@ Kimberly Elarionoff was charged on 22 June 2026 with trafficking and
 reckless endangerment.[@1]
 
 The case was one of the first edibles prosecutions in Palau.[@1]
+
+A [tougher drug law](/history/palau-drug-law-2026/) had been signed the month before.

@@ -15,3 +15,6 @@ Cannabis was Schedule I, so its penalties rose; simple possession stayed
 criminal.[@1]
 
 The law took effect on 31 October 1991.[@2]
+
+Those penalties lost their hold on small amounts in 2018, when the islands [legalised adult use
+and home growing](/history/cnmi-cannabis-act-2018/).

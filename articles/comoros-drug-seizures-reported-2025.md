@@ -13,3 +13,6 @@ deaths had been recorded in the same period.[@1]
 The government described its response as combining security, health and
 social action; the World Health Organization called for prevention and
 better access to care.[@1]
+
+The penalties behind these cases come from the [penal code of
+2021](/history/comoros-penal-code-2021/).

@@ -13,3 +13,5 @@ The electoral tribunal had asked after a citizen sought to put the bill to a
 referendum.[@1]
 
 The bill could go forward only if Costa Rica left the conventions.[@1]
+
+[Medical cannabis and hemp](/history/costa-rica-medical-2022/) had been legal since 2022.

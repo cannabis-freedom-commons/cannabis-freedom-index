@@ -17,3 +17,7 @@ lives in the atlas's [tradition](/culture/traditions/the-smokers-cough/).[@1]
 
 What White called "bang" the coast still smokes as suruma and mbanje: the word changed,
 the horn became glass, the custom never left.
+
+A Portuguese friar had [described cannabis at the Zambezi in
+1609](/history/mozambique-dos-santos-bangue-porridge-1609/). The colony [brought the plant under
+control in 1914](/history/mozambique-portaria-2054-1914/).

@@ -12,4 +12,4 @@ The proposal followed the 2014 pharmaceutical law and 2019 hemp
 exemption.[@1]
 
 After public feedback questioned the narrow scope and regulatory cost, the
-government shifted towards a wider adult-use licensing plan in 2020.[@1]
+government shifted towards a [wider adult-use licensing plan](/history/bermuda-adult-use-licensing-plan-2020/) in 2020.[@1]

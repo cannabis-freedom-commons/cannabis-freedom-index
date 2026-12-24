@@ -23,3 +23,6 @@ That fear was not abstract. Krāslava farmers joked that if their hemp were good
 Farmers organised: growers from Aizkraukle, Limbaži and Krāslava met to plan processing, a mower that could harvest 500 hectares a season was bought, and the Krāslava flax factory weighed a first-processing line.[@1] The same region's hemp food — roasted seed ground into butter for rye bread — gave the fibre a culinary twin, traced in [hemp-seed butter](/culture/traditions/latvian-hemp-seed-butter/).[@1]
 
 The revival is the base layer under [Latvia's](/country/lv/) hemp rules today: outdoor industrial and garden hemp under Article 6(2), EU-listed seed, a below-0.3% standard.[@1]
+
+The legal ground had been laid by [new hemp-growing rules in
+2006](/history/latvia-hemp-cultivation-framework-2006/).

@@ -12,3 +12,6 @@ commercial activity and extensive tax and customs exemptions.[@1]
 
 The drug exclusion kept these substances outside the commercial privileges
 offered to zone businesses.[@1]
+
+Inside the country, use and supply are punished under the [penal code of
+1995](/history/djibouti-penal-code-1995/).

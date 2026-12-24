@@ -21,3 +21,6 @@ Eight centuries later the word has settled as mbanje and the custom never left: 
 same plant the kingdoms smoked is seized by the hundred kilograms on the Bulawayo
 Road, and the pipes of 1200 have their descendants in every charge of unlawful
 possession.
+
+By 1925 the colonial government classed the same plant as a [dangerous
+drug](/history/southern-rhodesia-dangerous-drug-listing-1925/).

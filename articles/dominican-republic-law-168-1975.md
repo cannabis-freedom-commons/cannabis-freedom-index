@@ -12,3 +12,6 @@ said it did not clearly classify drug offences or their penalties, and the
 new law repealed and replaced it.[@1]
 
 What Law 168 said about cannabis itself was not found.[@1]
+
+It was followed by [Law 50-88](/history/dominican-republic-law-50-88-1988/), the country's drug
+law since 1988.

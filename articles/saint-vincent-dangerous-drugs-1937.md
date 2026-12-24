@@ -15,3 +15,6 @@ or tincture of Indian hemp.[@1]
 
 Whether the 1937 text already named cannabis is unconfirmed here; the order,
 not the Ordinance, is what the file reproduces.[@1]
+
+Four decades later the island had begun to [grow cannabis
+commercially](/history/saint-vincent-commercial-cultivation-1970s/) despite the ban.

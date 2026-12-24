@@ -30,7 +30,7 @@ In his defence statement Fidelis read a letter to his late wife. "Only through c
 oil," it said, "can I see you smiling again."
 
 On 2 August the Sanggau district court found him guilty of planting, possessing and
-providing cannabis under the 2009 Narcotics Law.
+providing cannabis under the [2009 Narcotics Law](/history/indonesia-narcotics-law-2009/).
 
 | | Prison | Fine |
 |---|---|---|

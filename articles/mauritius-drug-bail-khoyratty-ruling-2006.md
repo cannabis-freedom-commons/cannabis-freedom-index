@@ -18,6 +18,6 @@ separation of powers — without the special deep-entrenchment procedure of a
 referendum and unanimous Assembly vote.[@1] Section 5(3A) of the Constitution
 and section 32 of the Dangerous Drugs Act fell with it.[@1]
 
-The ruling restored judicial consideration of bail rather than requiring release
+The ruling restored [judicial consideration of bail](/history/mauritius-drug-bail-nordally-ruling-1986/) rather than requiring release
 in every case — and it reached cannabis offences within the wider drug-case
 framework.[@1]

@@ -11,4 +11,4 @@ possessing it, with section 36 creating the offence and section 43(2)
 setting the penalty.[@1]
 
 It was Tonga's first cannabis ban and remained the framework until the
-Illicit Drugs Control Act 1988.[@1]
+[Illicit Drugs Control Act 1988](/history/tonga-illicit-drugs-control-act-1988/).[@1]

@@ -31,3 +31,6 @@ Marijuana barely appears in the sources for these decades. It surfaces at the en
 ## Why the index moved
 
 This is the first scored step in Chile's timeline: from 1936 Indian hemp could lawfully be sold only by a pharmacy on a doctor's prescription, and dealing outside that channel was a public health offence. Possession, cultivation, sharing and consumption each fall from 10 to 1, enforcement from 10 to 2 and access from 8 to 0. The total moves from 98 to 11.
+
+An earlier [pharmacy regulation of 1905](/history/chile-pharmacy-regulation-1905/) had already
+listed controlled substances.

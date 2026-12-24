@@ -30,7 +30,7 @@ Amendments in force from 12 December 2024 did three things.
 ## The other half
 
 The reform is usually described as a tightening, and for users it is. But it also ended
-a ban on medical use that was almost as old as the law. Epidiolex, a cannabidiol
+a ban on medical use that was almost as old as the law. [Epidiolex](/history/japan-cannabidiol-orphan-2024/), a cannabidiol
 medicine for severe childhood epilepsy approved in the United States in 2018 and in
 Europe in 2019, had been unavailable in Japan. There is now a route by which it and
 similar medicines can be authorised.

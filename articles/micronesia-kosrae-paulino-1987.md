@@ -14,3 +14,6 @@ offence.[@1]
 
 This suppression ruling does not establish a usual sentence or an exemption
 for a small home grow.[@1]
+
+The [territorial code of 1980](/history/micronesia-criminal-code-1980/) had set a fine of up to
+$50 for small amounts.

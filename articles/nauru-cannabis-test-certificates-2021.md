@@ -18,3 +18,6 @@ rules.[@1]
 
 A 2024 one-gram cannabis prosecution later relied on a police test using
 the KN reagent system.[@2]
+
+The certificates serve cases under the [Illicit Drugs Control Act of
+2004](/history/nauru-illicit-drugs-act-2004/).

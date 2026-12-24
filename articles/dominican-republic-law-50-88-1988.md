@@ -52,3 +52,6 @@ it.
 In the index, the 1988 law is recorded as a tightening within an already prohibited system. It
 does not introduce a new score step because the earlier restriction is still only estimated, but
 it explains the weight-based enforcement regime behind today's scores.
+
+It took over from [Law 168 of 1975](/history/dominican-republic-law-168-1975/) and was [tightened
+in 1990](/history/dominican-republic-law-35-90-1990/).

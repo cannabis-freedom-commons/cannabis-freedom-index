@@ -26,7 +26,7 @@ Cannabis had entered special regulation three years earlier. The kungörelse of 
 
 ## Why 1933, and why Geneva
 
-Coca leaves and cannabis had sat outside the Hague Convention's controls; a new Geneva convention in 1925 added them, and the 1930 kungörelse carried that extension into Swedish law.[@2] The 1933 sharpening kept the structure and raised the stakes: prison where aggravating circumstances existed, prescriber liability, and power for the Medical Board to issue rules on dispensing prescriptions written where the goods were plainly not meant for medical use.[@1,2]
+Coca leaves and cannabis had sat outside the Hague Convention's controls; a new [Geneva convention in 1925](/history/geneva-opium-convention-1925/) added them, and the [1930 kungörelse](/history/sweden-narcotics-decree-1930/) carried that extension into Swedish law.[@2] The 1933 sharpening kept the structure and raised the stakes: prison where aggravating circumstances existed, prescriber liability, and power for the Medical Board to issue rules on dispensing prescriptions written where the goods were plainly not meant for medical use.[@1,2]
 
 ## Fines to prison in three years
 

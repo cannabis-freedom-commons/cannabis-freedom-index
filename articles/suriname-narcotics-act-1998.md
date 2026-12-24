@@ -14,3 +14,5 @@ penalty tiers for different deliberate cannabis offences.[@1]
 
 The Act left commencement to a later presidential decision; it took effect
 on 20 January 1999.[@1]
+
+The act [took effect in January 1999](/history/suriname-drugs-act-commencement-1999/).

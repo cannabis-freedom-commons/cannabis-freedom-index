@@ -16,7 +16,7 @@ Signed at the Captains Regent's residence on 10 March 1988 and in force fifteen 
 
 ## Closing the 1956 gap
 
-The 1956 narcotics law had been built on the 1931 convention and did not name cannabis, though it pointed to other decrees that probably did. By 1988 the republic wrote its own answer: a decree table listing marijuana, hashish, THC, hashish oil and sinsemilla as the cannabis group, and a statute punishing the whole chain from production to simple holding.[@1]
+The [1956 narcotics law](/history/san-marino-law-no-7-1956/) had been built on the 1931 convention and did not name cannabis, though it pointed to other decrees that probably did. By 1988 the republic wrote its own answer: a decree table listing marijuana, hashish, THC, hashish oil and sinsemilla as the cannabis group, and a statute punishing the whole chain from production to simple holding.[@1]
 
 ## Procedure around the punishment
 
@@ -28,4 +28,4 @@ The law paired severity with exits. A minor offence for declared personal use co
 
 ## Nine years, then rewritten
 
-The 1988 additions stood until Law No. 139 of November 1997 repealed both the 1956 law and the 1988 one, re-enacting the same cannabis core with fuller procedure, alcohol provisions and an exemption for institute-recognised medical use.[@2] The 1988 statute is thus the hinge of modern Sammarinese drug law: the moment simple possession joined supply in the same statutory sentencing range. The [San Marino profile](/country/sm/) shows the regime that grew out of it.
+The 1988 additions stood until [Law No. 139 of November 1997](/history/san-marino-drugs-law-1997/) repealed both the 1956 law and the 1988 one, re-enacting the same cannabis core with fuller procedure, alcohol provisions and an exemption for institute-recognised medical use.[@2] The 1988 statute is thus the hinge of modern Sammarinese drug law: the moment simple possession joined supply in the same statutory sentencing range. The [San Marino profile](/country/sm/) shows the regime that grew out of it.

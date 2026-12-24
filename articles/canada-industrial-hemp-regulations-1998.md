@@ -23,3 +23,5 @@ It did not legalise recreational home-growing or create a general right to suppl
 
 The cited FAQ describes the earlier regulatory system. It supports this historical event and
 should not be used as a complete guide to present Canadian licensing rules.
+
+All growing had been [banned in 1938](/history/canada-cultivation-ban-1938/).

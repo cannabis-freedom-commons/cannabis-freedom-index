@@ -21,3 +21,6 @@ Section 3 strikes at the root: nobody may cultivate in the colony, possess, or s
 ## Twelve months and a constable's warrant
 
 The 1926 penalties are modest next to what followed: up to a two-hundred-pound fine or twelve months with or without hard labour on summary conviction, with forfeiture and court-ordered destruction in every case.[@1] Enforcement runs on magistrates' search warrants for suspect premises, with any constable empowered to arrest without warrant a suspect likely to abscond or whose name cannot be ascertained.[@1] Twelve years on, the 1938 ordinance would keep the structure and multiply the punishment. The [country page](/country/lc/) follows the law from this ordinance to decriminalisation.
+
+A [broader act of 1938](/history/saint-lucia-dangerous-drugs-1938/) took its place, and small
+amounts were [exempted from punishment in 2021](/history/saint-lucia-decriminalisation-2021/).

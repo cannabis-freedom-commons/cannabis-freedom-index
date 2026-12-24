@@ -40,3 +40,6 @@ The personal-import provisions used a schedule listing cannabis and cannabis res
 Implementation required health and social services. In its [2019 activity report](https://tracker.cannabisfreedom.fyi/report/northern-cyprus-treatment-support-2019/), the Social Services Department recorded regular interviews and psychosocial support for 98 people benefiting from supervised release. That was a count across drug users, without a cannabis breakdown.[@2]
 
 The [Northern Cyprus profile](/country/xn/) now records both the criminal offences and the treatment route introduced in 2016. Its practical benefit depended on eligibility, acceptance and completing the programme.[@1]
+
+Within a year a lawyer warned that the scheme [lacked staff and
+tests](/history/northern-cyprus-treatment-obstacles-2017/).

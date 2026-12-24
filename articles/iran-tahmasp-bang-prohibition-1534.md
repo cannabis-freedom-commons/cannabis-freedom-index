@@ -56,3 +56,6 @@ The qualification matters because a campaign described broadly as a ban on drugs
 Calmard cautions that Tahmasp’s memoir contains omissions, confused passages and exaggerations and should be compared with contemporary chronicles. A royal account of moral reform consequently needs scrutiny alongside its value as evidence of the ruler’s intentions.
 
 The sources establish an early Safavid prohibition involving cannabis. They do not, by themselves, measure compliance, establish a uniform cannabis sentencing tariff, or demonstrate continuous enforcement into modern times. This is a historical context event for [Iran](/country/ir/), without an inferred centuries-long score regime.
+
+Bang next appears in a national law in 1926, when Iran's [first modern penal
+law](/history/iran-penal-law-1926/) punished being intoxicated with it in public.

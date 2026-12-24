@@ -23,7 +23,7 @@ That last row mattered most. Because the laws treated every cannabis plant alike
 
 ## Eighty-four years
 
-The two laws remained Malawi's cannabis law until 2020. The first move came in June 2016, when the National Assembly passed a motion to explore cannabis as an alternative crop to tobacco, and industrial hemp trials followed at Chitedze Agricultural Research Station and other sites.
+The two laws remained Malawi's cannabis law [until 2020](/history/malawi-medical-industrial-2020/). The first move came in June 2016, when the National Assembly passed a motion to explore cannabis as an alternative crop to tobacco, and industrial hemp trials followed at Chitedze Agricultural Research Station and other sites.
 
 On 28 February 2020 the Assembly passed the Cannabis Regulation Bill. It regulates the cultivation, processing, storage, import, export, distribution and use of medical cannabis and industrial hemp, and creates a Cannabis Regulation Authority to license them. In the review's words it "clearly distinguishes between marijuana (which remains illegal), industrial hemp and medical cannabis". Uganda in 2015, South Africa in 2018 and Zambia in 2019 had passed comparable laws.
 

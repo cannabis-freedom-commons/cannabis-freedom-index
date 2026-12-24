@@ -15,3 +15,6 @@ purposes, and the hemp Act covers plants of not more than 0.3% THC.[@1,2]
 
 Neither Act was in force on the day it was published — framework first, force
 later.[@1,2]
+
+The [Industrial Hemp Act came into force in January
+2025](/history/zambia-industrial-hemp-commencement-2025/).

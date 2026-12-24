@@ -19,3 +19,7 @@ also failed.[@1]
 
 Two judges dissented on lifting the order, while agreeing that his appeal
 should be dismissed.[@1]
+
+The order had come from a [case brought by a son for his mother in May
+2019](/history/seychelles-volcere-medical-rules-2019/). In 2020 the government itself [allowed
+cannabidiol medicines](/history/seychelles-medical-2020/).

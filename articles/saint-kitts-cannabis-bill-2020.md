@@ -10,3 +10,5 @@ use of medicinal cannabis.[@1]
 
 It became the Cannabis Act, No. 8 of 2020, which a 2023 bill proposed to
 amend.[@1]
+
+The law was [activated in 2023](/history/saint-kitts-medical-act-activated-2023/).

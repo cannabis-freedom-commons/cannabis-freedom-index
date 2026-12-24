@@ -13,3 +13,6 @@ enough for a conviction.[@1]
 
 Home growing has been tolerated case by case ever since — no plant limit, no
 affirmative right.[@1]
+
+Prosecutors had been [told to reject simple possession cases since
+2010](/history/costa-rica-prosecutors-circular-2010/).

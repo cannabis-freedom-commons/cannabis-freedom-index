@@ -9,7 +9,7 @@ sources:
     url: https://sherloc.unodc.org/cld/uploads/res/document/decretal-law-no-4-of-1973-on-controlling-the-use-and-circulation-of-narcotic-substances-and-preparations_html/Decretal_Law_No_4_of_1973_on_Controlling_the_Use_and_Circulation_of_Narcotic_Substances_and_Preparations.pdf
 ---
 
-In March 1973 Bahrain replaced its 1959 drug ordinance with a sterner code. Decree-Law No. 4 of 1973 on controlling narcotic substances and preparations, signed by Isa ben Salman Al Khalifa, cancelled the 1959 ordinance and took effect on publication in the Official Gazette on 8 March — with cannabis (Indian hemp) and cannabis resin named in its schedule.[@1]
+In March 1973 Bahrain replaced its 1959 drug ordinance with a sterner code. Decree-Law No. 4 of 1973 on controlling narcotic substances and preparations, signed by Isa ben Salman Al Khalifa, cancelled the [1959 ordinance](/history/bahrain-control-of-dangerous-drugs-1959/) and took effect on publication in the Official Gazette on 8 March — with cannabis (Indian hemp) and cannabis resin named in its schedule.[@1]
 
 ## Ten years for supply
 

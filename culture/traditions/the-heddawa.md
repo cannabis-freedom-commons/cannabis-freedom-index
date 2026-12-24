@@ -3,6 +3,7 @@ title: The Heddawa Brotherhood
 summary: Followers of the Moroccan holy man Sidi Heddi made kif part of a life of devotion, wandering and voluntary poverty. Their history connects religious dissent with the rise of cannabis cultivation in the Rif.
 also: [Ḥeddawa, Heddaoua, Heddaua, Sidi Heddi, buhala]
 countries: [ma]
+history: [morocco-hassan-kif-ban-1888]
 related: [language/kif, traditions/kif-and-the-sebsi]
 image:
   src: ../../src/assets/culture/heddawa-smoking-room-published-1955.jpg
@@ -50,7 +51,7 @@ Those accounts do not make cannabis a defining practice of Moroccan Islam as a w
 
 The Heddawa preferred kif from Ketama. Duvall describes their relationship with growers through accounts of cultivation and donations to the monastery. Cannabis could be a gift to a religious institution as well as a commodity sold in town.
 
-That relationship helps explain the crop's regional value. Religious acceptance among some marabouts gave farmers one constituency for their harvest, while secular consumption expanded more widely during the nineteenth century. Duvall does not reduce every Rif farmer or smoker to membership in the brotherhood.
+That relationship helps explain the crop's regional value. Religious acceptance among some marabouts gave farmers one constituency for their harvest, while secular consumption expanded more widely during the nineteenth century, until Sultan Hassan I [banned tobacco and kif](/history/morocco-hassan-kif-ban-1888/) in 1888. Duvall does not reduce every Rif farmer or smoker to membership in the brotherhood.
 
 The material was also different from the export resin that later made Morocco internationally famous. [Kif](/culture/language/kif/) commonly meant herbal cannabis prepared for smoking. Treating all older references as accounts of modern pressed hashish erases changes in preparation and trade.
 

@@ -47,3 +47,7 @@ O'Shaughnessy spoke before a crowded meeting of the Royal Medico-Botanical Socie
 London.[@2] Over the following decades British doctors tried cannabis for period pains, in labour,
 for migraine and in asylums — the beginning of a medical career for the drug in Britain that ran
 from these 1843 pages to the specialist prescriptions of [today](/country/gb/).[@2]
+
+The remedy had come from Calcutta, where a doctor [tested it on patients in
+1839](/history/india-oshaughnessy-cannabis-tincture-1839/). By 1890 the royal physician called it
+[one of the most valuable medicines](/history/uk-royal-physician-indian-hemp-1890/).

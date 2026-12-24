@@ -8,7 +8,7 @@ sources:
 
 Governor Augustus Jaspert said a BVI cannabis licensing authority required
 preparatory work and an agreement with the UK Home Office before the
-licensing bill could receive assent.[@1]
+[licensing bill](/history/bvi-cannabis-licensing-bill-2020/) could receive assent.[@1]
 
 The UK Foreign Secretary also requested the separate record-clearing bill
 for further consideration, citing trafficking and security concerns.[@1]

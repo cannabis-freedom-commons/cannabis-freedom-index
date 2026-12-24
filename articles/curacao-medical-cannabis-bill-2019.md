@@ -11,9 +11,9 @@ sources:
 By September 2019, a bill sent to Curaçao's Parliament proposed a Medicinal
 Cannabis Curaçao Office to work with growers and sellers.[@1]
 
-The Advisory Council's earlier review described a system in which licensed
+The [Advisory Council's earlier review](/history/curacao-medical-cannabis-advice-2019/) described a system in which licensed
 growers would sell their cannabis plants exclusively to the proposed
 bureau.[@2]
 
-In April 2023, opposition lawmakers were still pressing for approval after
+In April 2023, [opposition lawmakers were still pressing](/history/curacao-medical-cannabis-opposition-2023/) for approval after
 two parliamentary discussions.[@3]

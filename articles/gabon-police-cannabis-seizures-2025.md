@@ -12,3 +12,6 @@ Seizures rose from 433 kg in 2024 to 975 kg in 2025, and the anti-drug
 office OCLAD took part in operations accounting for nearly a tonne.[@1]
 
 He presented the rise as a sign of growing use and trafficking.[@1]
+
+The penalties for use, possession and supply date from
+[2019](/history/gabon-drug-penalties-rewritten-2019/).

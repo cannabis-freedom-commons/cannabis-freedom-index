@@ -15,3 +15,7 @@ summarily, with forfeiture, and the burden of proving any licence or
 exception lay on the accused.[@1]
 
 Commencement awaited a proclamation.[@1]
+
+It took the place of the [Dangerous Drugs Act of
+1936](/history/barbados-dangerous-drugs-act-1936/) and lasted until a [new act in 1990 set up to
+twenty years for growing](/history/barbados-drug-abuse-act-1990/).

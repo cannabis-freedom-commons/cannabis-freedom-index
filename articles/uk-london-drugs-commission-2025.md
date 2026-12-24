@@ -37,3 +37,6 @@ Alongside legal reform, its recommendations addressed services for problematic u
 The [publication announcement](https://www.london.gov.uk/sites/default/files/2025-05/LDC%20Press%20Release.pdf) presented forty-two recommendations for debate and action. Neither the commission nor the mayor could enact the proposed national statutory changes simply by endorsing the report.
 
 The event belongs in [Britain's history](/country/gb/) as an intervention in the policy debate. It supplied an argued alternative to existing possession law, without itself changing what an individual could lawfully possess or what a business could sell.
+
+The government [turned the proposal down](/history/uk-commission-recommendations-rejected-2026/)
+in September 2026.

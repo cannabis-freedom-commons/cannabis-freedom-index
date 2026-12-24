@@ -18,14 +18,14 @@ committed before the decree existed, drawing condemnation at home and abroad.[@1
 
 The decree was aimed at hard drugs, not cannabis: until 1984 little was known in Nigeria
 about trafficking in anything except locally produced cannabis, Indian hemp.[@1] But the
-same year's amendments to the Indian Hemp Decree raised cannabis penalties too — the 1984
-amendment set imprisonment of at least 21 years for planting or cultivating, and at least
+same year's amendments to the Indian Hemp Decree raised cannabis penalties too — the [1984
+amendment](/history/nigeria-indian-hemp-prison-amendment-1984/) set imprisonment of at least 21 years for planting or cultivating, and at least
 four years without a fine option for smoking or knowingly possessing.[@3]
 
 The death penalty did not hold. It was used sparingly, aimed at cocaine, and removed the
 next year; in July 1986 the regime abolished the death sentence under Decree 20 for drug
 trafficking and illegal ship bunkering, commuting the machinery of the decree into long
-prison terms.[@2] In 1989 Decree 48 created the NDLEA, the drug agency that enforces the
+prison terms.[@2] In 1989 [Decree 48](/history/nigeria-ndlea-decree-1989/) created the NDLEA, the drug agency that enforces the
 long sentences to this day.[@4]
 
 Cannabis kept spreading regardless. Use became popular among young Nigerians between 1980

@@ -4,7 +4,7 @@ sources:
     url: https://micsem.org/micronesian-counselo/marijuana-in-chuuk/
 ---
 
-A 1985 field study traced cannabis in Chuuk to a foreigner who brought it
+A [1985 field study](/history/micronesia-chuuk-study-1985/) traced cannabis in Chuuk to a foreigner who brought it
 to Nama Island at the end of the 1960s, with a second introduction of seeds
 from Saipan in 1973.[@1]
 

@@ -29,3 +29,7 @@ The conflict did not end all violence. On 24 June 2015 a member of the RENEA cou
 ## Why the index did not move
 
 The raid was a major enforcement event, not a change in national law. Unlicensed cultivation and supply were offences before and after the operation. It therefore remains a contextual entry in the history of [Albania](/country/al/): no segment score moves, but the event shows how forcefully the existing prohibition was imposed at its most famous production centre.
+
+Two years earlier the country had [seized 21 tonnes of cannabis in twelve
+months](/history/albania-record-seizures-2012/); in 2023 it adopted [a law for licensed growing
+for export](/history/albania-medical-2023/).

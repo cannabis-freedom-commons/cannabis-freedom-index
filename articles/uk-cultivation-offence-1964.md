@@ -19,7 +19,7 @@ Both are made offences "against the principal Act", the Dangerous Drugs Act 1951
 
 ## Written for the Single Convention
 
-The rest of the Act rearranges the 1951 law around the Single Convention on Narcotic Drugs, signed in New York on 30 March 1961. A new schedule replaces the old list of controlled drugs, and the older treaties named in the 1951 Act are to be read as references to the new one.
+The rest of the Act rearranges the 1951 law around the [Single Convention on Narcotic Drugs](/history/un-single-convention-1961/), signed in New York on 30 March 1961. A new schedule replaces the old list of controlled drugs, and the older treaties named in the 1951 Act are to be read as references to the new one.
 
 The definitions come from the Convention as well. "Cannabis" means "the flowering or fruiting tops of any plant of the genus cannabis from which the resin has not been extracted", and cannabis resin means the separated resin, crude or purified. Extracts and tinctures of cannabis are listed separately in the schedule. The cultivation offence is wider than the definition: it covers any plant of the genus, whether or not it has flowered.
 

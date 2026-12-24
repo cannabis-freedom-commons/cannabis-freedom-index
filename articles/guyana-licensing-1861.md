@@ -68,3 +68,7 @@ fee, penalty or exact commencement day is inferred from them.
 The event records a restriction on access to the cannabis trade. Its importance
 lies in that early requirement for permission, while the legal scope supported
 by the examined source remains narrower than a blanket ban.
+
+In 1913 the colony moved imported cannabis into [bonded
+warehouses](/history/guyana-indian-hemp-ordinance-1913/), and in 1937 it passed its [Dangerous
+Drugs Ordinance](/history/british-guiana-dangerous-drugs-ordinance-1937/).

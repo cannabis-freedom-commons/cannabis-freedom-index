@@ -58,3 +58,7 @@ It is sold through Instagram and delivered to the door.
 In the index the 1959 decree took [Iran](/country/ir/) from an unregulated state to
 prohibition. The score reflects the law, which still provides for flogging, and not
 the tolerance described above, which rests on a single study.
+
+Earlier laws had punished use in public: [the penal law of 1926](/history/iran-penal-law-1926/)
+covered public intoxication with bang, and a [law of
+1949](/history/iran-bang-public-use-penalty-1949/) raised the penalty.

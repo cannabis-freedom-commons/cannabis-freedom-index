@@ -13,6 +13,6 @@ Swazi courts: personal-use amounts normally mean a fine for a first offender,
 wholesale suppliers face at or near the maximum even the first time, and even
 a social supplier handing out joints may earn a non-custodial sentence.[@1]
 
-The bands came with a history lesson: the 1976 order had raised the maximum
+The bands came with a history lesson: the [1976 order](/history/swaziland-penalty-increase-1976/) had raised the maximum
 for unlawful dagga possession from E500 and three years, showing the
 legislature regarded the trade with growing seriousness.[@1]

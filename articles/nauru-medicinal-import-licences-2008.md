@@ -16,4 +16,4 @@ Travellers could carry lawfully prescribed drugs for up to one month of
 treatment.[@1]
 
 This continued the earlier medicinal import-licensing approach, which had
-expressly covered Indian-hemp preparations in 1952.[@2]
+expressly covered [Indian-hemp preparations in 1952](/history/nauru-dangerous-drugs-ordinance-1952/).[@2]

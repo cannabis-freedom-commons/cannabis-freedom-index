@@ -22,5 +22,5 @@ grown, not bought; it was smoked in water-pipes, not eaten; and its use was gove
 age, sex and status — a married woman's abstinence, a warrior's bar. The Swahili word the
 survey records, bhang, survives today as [bangi](/culture/language/bangi/).
 
-Prohibition followed within years of the survey: the commissioner asked for a ban in 1908
+Prohibition followed within years of the survey: the commissioner [asked for a ban in 1908](/history/kenya-commissioner-asks-for-ban-1908/)
 and Kenya banned the plant in 1914, criminalising customs Hobley had found unremarkable.

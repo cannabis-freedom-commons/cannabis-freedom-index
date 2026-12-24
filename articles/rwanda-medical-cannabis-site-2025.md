@@ -15,3 +15,5 @@ billion francs allocated for 2024/2025.[@1]
 The licensed producer's planned launch had already been delayed, as the
 country worked to develop cannabis-oil production aimed mainly at
 export.[@1]
+
+Rwanda had [licensed medical cannabis in 2021](/history/rwanda-medical-2021/).

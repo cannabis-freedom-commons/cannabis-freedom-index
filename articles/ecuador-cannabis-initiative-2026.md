@@ -55,3 +55,7 @@ Admission of the initiative did not change [Ecuador's](/country/ec/) scores.
 Growing for personal use and regulated adult sales were still proposals, and the
 supporters first had to complete the signature-and-verification stage before a
 formal legislative debate.
+
+It came to an Assembly that had [rewritten the personal-use rule a year
+earlier](/history/ecuador-solidarity-law-2025/), after the [table of permitted amounts was
+repealed in 2023](/history/ecuador-threshold-table-repealed-2023/).

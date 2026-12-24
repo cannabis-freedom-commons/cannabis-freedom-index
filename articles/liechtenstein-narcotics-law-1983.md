@@ -31,3 +31,7 @@ The law was not written on a blank page. Article 1 says that imports, exports an
 ## Why the index moved
 
 The index dates Liechtenstein's prohibition to this law because it is the first national statute it has read that names cannabis and sets penalties for growing, selling, possessing and using it. All six scores fall at this point. Enforcement lands at 3 rather than lower because the 1983 text treats personal use as a minor offence that a court may leave unpunished, and lets courts put treatment in place of prison.
+
+Later changes [widened treatment instead of
+punishment](/history/liechtenstein-treatment-deferral-1989/) and [exempted registered hemp
+varieties](/history/liechtenstein-hemp-varieties-2004/).

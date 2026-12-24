@@ -39,3 +39,6 @@ Professional transport has an additional employment rule. Article 80 requires re
 Article 188 repeals the earlier Law 01-14 while preserving its implementing texts until new regulations are published. Article 187 distinguishes the offences chapter from other chapters whose application may require regulations.
 
 The [Algeria profile](/country/dz/) now cites the 2026 code for drug driving. Older article numbers and sanctions should be checked against the replacement text, while operational testing details remain a separate research gap.
+
+A year earlier Algeria had [restored the death penalty for some drug offences and raised maximum
+sentences](/history/algeria-law-25-03-2025/).

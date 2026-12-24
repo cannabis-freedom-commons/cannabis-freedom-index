@@ -14,7 +14,7 @@ Sudan's published narcotics statute separates personal consumption from supply a
 That distinction matters: describing the country solely through capital trafficking penalties
 conceals both the personal-use prison term and the law's limited treatment provision.
 
-The Act's heading gives 9 August 1994. Article 2 repeals the Hashish and Opium Act 1924, and
+The Act's heading gives 9 August 1994. Article 2 repeals the [Hashish and Opium Act 1924](/history/sudan-ban-1924/), and
 article 3 defines hashish to include cannabis plants and their parts. The UNODC-hosted Arabic
 text is a later consolidation: article 18 refers to a 2009 medicines law. Its catalogue attachment
 is labelled 1996, which should not be mistaken for a separate enactment date or a guarantee that

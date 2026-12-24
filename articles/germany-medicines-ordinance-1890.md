@@ -46,3 +46,6 @@ The source used here is Wikisource's transcription of the original *Reichsgesetz
 The pharmacy-only rule does not itself establish that every covered sale required a doctor's prescription. Prescription and repeat-dispensing requirements must be verified in the separate provisions governing those matters. Nor does this text create a general prohibition on possessing, using or cultivating cannabis.
 
 The event remains unscored historical context. Its date correction changes the recorded chronology without inventing a new national score allocation.
+
+The rule went back to [1872](/history/germany-pharmacy-only-1872/) and lasted until cannabis was
+[added to the Opium Law in 1929](/history/germany-opium-law-1929/).

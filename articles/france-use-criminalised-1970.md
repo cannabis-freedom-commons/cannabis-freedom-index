@@ -29,3 +29,8 @@ Its health provisions placed users under the supervision of the health authority
 ## What moved in the index
 
 For [France](/country/fr/), the expansion from social use to all use lowered possession from 2 to 1, enforcement from 3 to 2 and consumption from 2 to 1. Cultivation and sharing remained at 1, while legal access remained 0. The movement reflects a broader use offence and the possibility of prison, tempered by the law's treatment alternative.
+
+France's [first drug law, of 1916](/history/france-first-drug-law-1916/), had left private use
+alone. In 1999 prosecutors were [told to keep users out of
+prison](/history/france-guigou-circular-1999/), and since 2020 police can close a case with an
+[on-the-spot fine](/history/france-fixed-fine-2020/).

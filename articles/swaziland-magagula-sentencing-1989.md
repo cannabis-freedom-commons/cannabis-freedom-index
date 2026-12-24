@@ -9,7 +9,7 @@ football pitches; officers counted 9,705 plants, and there may have been
 more.[@1]
 
 The magistrate gave her four years in prison.[@1] On appeal the High Court
-applied the Phiri sentencing bands: as a cultivating partner expecting a share
+applied the [Phiri sentencing bands](/history/swaziland-phiri-sentencing-1986/): as a cultivating partner expecting a share
 of the proceeds she faced serious punishment, but only one day's proved
 participation cut the term to two years, with one year suspended.[@1]
 

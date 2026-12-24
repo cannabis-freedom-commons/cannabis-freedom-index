@@ -37,3 +37,6 @@ The entry also attributes a seed emulsion to Dutch practice. That is evidence of
 The source here is the EEBO–Text Creation Partnership transcription of a 1652 copy printed by Peter Cole, with the hemp entry spanning printed pages 63–64. Later editions and modern compilations can have different pagination and wording.
 
 The publication is recorded as an event in the history of [Britain](/country/gb/). It documents a particular printed account, without claiming that Culpeper discovered medicinal cannabis, that his remedies were newly invented, or that their appearance in a book changed the law.
+
+Hemp was then a common field crop: [Elizabeth I had ordered landowners to grow
+it](/history/england-hemp-mandate-1563/) ninety years earlier.

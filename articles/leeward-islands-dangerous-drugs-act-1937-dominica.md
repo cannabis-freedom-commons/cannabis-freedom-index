@@ -10,3 +10,5 @@ the island belonged to that federal colony.[@1]
 
 The filing does not reproduce the law itself, so its exact treatment of
 cannabis is not confirmed here.[@1]
+
+Dominica passed its [own modern drug act in 1988](/history/dominica-drugs-prevention-act-1988/).

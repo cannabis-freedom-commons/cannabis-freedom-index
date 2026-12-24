@@ -39,3 +39,6 @@ The original database description said that the Act did not restrict the drug. T
 The FDA also cautions against reading later advertising rules into the original statute. It records that the Supreme Court in 1911 rejected the government's interpretation that the law covered false therapeutic claims; a 1912 amendment addressed that gap, with difficulties proving fraudulent intent.
 
 This entry replaces a Wikipedia-only account with the original statute and the regulator's historical explanation. It makes no claim that this was the first federal measure ever to affect cannabis. It is retained as unscored context in the [United States](/country/us/) chronology because the broader historical score allocation has not been reconstructed here.
+
+Local rules went further: New York City [restricted cannabis to prescription in
+1914](/history/us-new-york-city-cannabis-code-1914/).

@@ -15,3 +15,6 @@ land or land-use rights.[@1]
 
 The code replaced the older Social Defence Code and took effect on 1
 November 1979.[@1]
+
+The maximum for simple possession was [cut to two years in
+1988](/history/cuba-possession-sentence-cut-1988/).

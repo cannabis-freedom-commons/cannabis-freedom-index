@@ -31,3 +31,6 @@ Belgrade's salons gathered "men and women with strange passions" on Kralja Aleks
 Skopje had its own scene: Indian hemp grew in the walled gardens of once-rich aghas and beys, Thessaloniki supplied hashish, and the prized local derivative was asrar, charas resin smoked in pipes passed hand to hand or in hookahs, often over strong black coffee in the midday bazaar break.[@2] When police raided the dealer Ja'far Ismailović's flat in 1934 and found motionless young men smoking kief, the court gave the veteran seller a suspended sentence plus costs — enjoyment itself was not punishable, and having served the time in custody he walked out free.[@2] Treated addiction barely registered: Kovin hospital admitted one drug-addiction case against 1,800 patients between 1924 and 1934.[@2]
 
 The code thus criminalised supply into a culture it could hardly see: a hemp-growing peasantry that did not abuse its crop, salon circles the police had long left alone, and courts that sent users home.[@2,1] Its six-month ceiling stayed the law until later Yugoslav drug laws replaced it, and the 1930 commencement remains the base layer under [Serbia's](/country/rs/) scores.[@1]
+
+In 1950 a federal law [banned growing Indian
+hemp](/history/yugoslavia-narcotic-drugs-act-1950-rs/).

@@ -33,3 +33,6 @@ The wider narcotics law still says cultivation and production of narcotic plants
 ## What moved in the index
 
 The event raises Azerbaijan’s personal-cultivation segment from **0 to 2**: a small grow is prohibited but handled administratively, while larger cultivation remains criminal. The country’s overall position remains highly restrictive because even the administrative offence can lead to detention and there is no lawful recreational supply. See the current [Azerbaijan profile](/country/az/).
+
+The [administrative code of 2016](/history/azerbaijan-administrative-code-2016/) kept small-scale
+growing outside criminal law.

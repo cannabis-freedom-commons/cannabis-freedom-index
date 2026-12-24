@@ -26,3 +26,6 @@ Nor did the decree itself show that a medicine was stocked or available to patie
 Parrella's contemporaneous overview describes the change broadly as approval of therapeutic
 cannabis. The original wording supports the narrower description used here. The history date
 records commencement, separately from signature and publication.
+
+Patients got wider access only with the [medical experiment of
+2021](/history/france-medical-experiment-2021/).

@@ -53,3 +53,6 @@ The journal adds on page 281 that substantially corresponding ordinances had bee
 The American Medical Association's **1914** report reproduces Bromidia advertising and labels referring to cannabis indica. It also questions how much cannabis remained in the finished medicine and discusses changes in the way its composition was declared. That later evidence helps explain the product's cannabis association, but cannot prove identical content in every bottle sold in Germany in 1907.
 
 The regulation itself names Bromidia without stating its ingredients or attributing the restriction specifically to cannabis. The entry therefore records branded-medicine controls, with the composition uncertainty stated, and leaves Germany's existing historical score allocations unchanged.
+
+Cannabis itself had been [sold only in pharmacies since
+1872](/history/germany-pharmacy-only-1872/).

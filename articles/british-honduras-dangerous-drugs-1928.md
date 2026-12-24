@@ -21,7 +21,7 @@ The ordinance gathered the opium and dangerous-drugs law into one text: defined 
 
 ## Ganja in the 1950s
 
-By the 1950s the banned plant was everywhere anyway.[@2] Growing, selling and using ganja kept increasing despite penal action, the colonial report admitted, and the penalties were stiff.[@2] Police stepped up suppression in 1954 and courts handed down heavy prison sentences, yet convictions climbed from seven in 1950 to twenty-three in 1954, with vendors targeting youths.[@2]
+By the 1950s the banned plant was everywhere anyway.[@2] Growing, selling and using ganja kept increasing despite penal action, the colonial report admitted, and the penalties were stiff.[@2] Police stepped up suppression in 1954 and courts handed down heavy prison sentences, yet [convictions climbed](/history/belize-ganja-convictions-rise-1954/) from seven in 1950 to twenty-three in 1954, with vendors targeting youths.[@2]
 
 ## Exporter, then eradication
 

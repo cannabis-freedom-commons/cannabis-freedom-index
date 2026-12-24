@@ -21,3 +21,6 @@ The refusal drew the line the code keeps: no THC threshold, no licence, no fibre
 exemption — all forms, including CBD and hemp, count as illicit.[@2] The outcry ended
 the only proposed legal grow, leaving Shashemene's unlicensed gardens as the country's
 real cannabis sector.
+
+Growing without a permit is a crime under the [criminal code of
+2005](/history/ethiopia-criminal-code-2005/).

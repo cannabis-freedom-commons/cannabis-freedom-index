@@ -14,7 +14,7 @@ sources:
     locator: Current 5 g and 500 g limits; AHOJ-G criteria still in force
 ---
 
-For twenty years the Dutch number was thirty. Since the 1976 revision of the Opium Act, possession
+For twenty years the Dutch number was thirty. Since the [1976 revision of the Opium Act](/history/netherlands-toleration-1976/), possession
 of up to 30 grams was a misdemeanour the prosecution service left alone, and coffeeshops sold in
 whatever quantities the market would bear.[@1] Then, in the mid-1990s, the government decided the
 shops had grown too many, too big and too visible — and cut the number to five.[@1][@2]

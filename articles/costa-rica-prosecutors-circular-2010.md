@@ -12,3 +12,7 @@ destroy the confiscated drugs.[@1]
 
 Users stopped being prosecuted two years before any statute said
 so.[@1]
+
+The circular applied a law that had already [replaced fines for public use with voluntary
+treatment](/history/costa-rica-law-8204-2001/). In 2018 the Supreme Court also [let a home
+grower's acquittal stand](/history/costa-rica-home-growing-ruling-2016/).

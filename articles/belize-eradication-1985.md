@@ -15,3 +15,6 @@ and American help, and discovered marijuana was destroyed immediately by
 air or by hand.[@1,2]
 
 By 1994 production was negligible.[@1]
+
+Eradication did not end the crop: police were still [destroying more than 100,000 plants in ten
+months in 2014](/history/belize-eradication-2014/).

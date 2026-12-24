@@ -18,3 +18,6 @@ areas.[@2]
 
 The government made the application forms available in April 2026 and
 waived the fees until the end of that year.[@1]
+
+It followed the court ruling that led to [decriminalisation in
+2019](/history/saint-kitts-decriminalisation-2019/).

@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 882
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Possession, use and supply carry up to 14 years; a 2017 recommendation to regulate medicinal use
   was not adopted. There is no medical, hemp or CBD exemption.
@@ -97,6 +97,10 @@ context:
       under Class B, and cultivation or seed possession carries the same maximum.[@ag2023]
       Sentences are lower in practice: 250 marijuana cigarettes brought 21 months, and 61 plants
       plus 2,876 seeds brought two years and ten months.[@lrc17]
+      Indian hemp has been controlled [since 1930](/history/samoa-dangerous-drugs-order-1930/),
+      but simple possession only brought [a
+      fine](/history/samoa-dangerous-drugs-regulations-1955/) until the [Narcotics Act of
+      1967](/history/samoa-narcotics-act-1967/).
     sources:
       - ag2023
       - lrc17

@@ -51,3 +51,6 @@ The book also contains hypotheses about ancient diffusion, linguistic origins an
 The conference was a scholarly gathering, not a legislature, court or treaty meeting. No legal change follows from its occurrence alone.
 
 Its contribution to cannabis history lies in the records it assembled. The atlas now uses individual chapters, with printed page references, to distinguish directly observed practices from reported beliefs and later interpretation. Local copies can support further research without making the book itself part of the published website.
+
+The 1975 volume also holds Vera Rubin's chapter on the ["ganja vision" of Jamaican
+smokers](/history/jamaica-ganja-vision-study-1975/).

@@ -11,3 +11,6 @@ percent of local demand; the rest came from other Caribbean islands,
 predominantly Jamaica and Saint Vincent, and from the United States, while a
 significant portion was shipped from South America, including Colombia and
 Venezuela.[@1,2]
+
+In December 2026 parliament backed [licences for growers and an
+amnesty](/history/saint-lucia-cannabis-bills-passed-2026/).

@@ -27,7 +27,7 @@ Doctors must report treatment data to the health office during the first years, 
 
 ## Growing under licence
 
-Swissmedic took on the role of national cannabis agency required by the 1961 Single Convention. A grower needs an operating permit, with protection against theft, and then a separate permit for each crop. That second permit lasts at most twelve months, names one buyer, and requires a written contract under which the buyer takes the entire harvest.
+Swissmedic took on the role of national cannabis agency required by the [1961 Single Convention](/history/un-single-convention-1961/). A grower needs an operating permit, with protection against theft, and then a separate permit for each crop. That second permit lasts at most twelve months, names one buyer, and requires a written contract under which the buyer takes the entire harvest.
 
 ## Why the index moved
 

@@ -14,3 +14,6 @@ drugs.[@1]
 
 Updating drug laws and coordinating prevention work were among its stated
 priorities.[@1]
+
+New penalties came in 2025, with [minimum prison terms for
+cannabis](/history/tuvalu-drug-amendment-2025/).

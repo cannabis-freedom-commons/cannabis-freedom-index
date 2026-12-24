@@ -2115,6 +2115,24 @@
     - title: Okie MMJ Doctor — 3 New Oklahoma Marijuana Laws Take Effect November 1, 2026
       url: https://okiemmjdoctor.com/new-oklahoma-marijuana-laws-november-2026/
 
+- id: faroes-drug-rules-takeover-2026
+  date: "2026-10-30"
+  category: other
+  country: fo
+  title: The Faroe Islands vote to take over drug rules from Denmark
+  description: >-
+    The Faroese parliament adopted two laws, published on 30 October 2026, that give the islands their
+    own power over controlled drugs from 1 January 2027.[@1] Until then a Danish decision to control a
+    substance needed extra legal steps before it counted in the Faroes, and the government wanted to
+    react faster to new substances.[@1] The rules in force, including those on cannabis, stay the same
+    until Faroese authorities change them.[@1]
+  checked: true
+  related: [faroes-controlled-drug-regulations-2026]
+  sources:
+    - type: web
+      title: Nordic Alcohol and Drug Policy Network — Faroe Islands to take over drug regulation from Denmark in January (25 November 2026)
+      url: https://nordicalcohol.org/post/faroe-islands-to-take-over-drug-regulation-from-denmark-in-january
+
 - id: sri-lanka-cannabis-manufacture-2026
   date: "2026-10-30"
   category: tightening
@@ -4713,6 +4731,27 @@
       year: 1999
       locator: Adopted 21 December 1999; operative 1 July 2000; replaced 1 January 2018
       url: https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=6157
+
+- id: brunei-dangerous-drugs-enactment-1956
+  date: "1956"
+  category: ban
+  tags: [colonial, trade, sentencing]
+  country: bn
+  title: Brunei makes unauthorised possession of Indian hemp a crime
+  description: >-
+    Importing, exporting or possessing Indian hemp without the British Resident's permission could
+    bring up to five years in prison and a $10,000 fine.[@1] Cannabis resin was treated like prepared
+    opium and banned outright, including its use.[@1] The law let the Sultan in Council regulate
+    growing and selling hemp.[@1] It stood until the [Misuse of Drugs
+    Act](/history/brunei-misuse-of-drugs-1978/) took over.
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [brunei-misuse-of-drugs-1978]
+  sources:
+    - type: law
+      title: "United Nations — Brunei: Dangerous Drugs Enactment, 1956 (No. 14 of 1956), E/NL.1957/132"
+      url: https://digitallibrary.un.org/record/1297805/files/e-nl-1957-132-e.pdf
+      locator: "Sections 1 and 4–10"
 
 - id: kenya-colonial-sentencing-divide-1956
   date: '1956'
@@ -14338,6 +14377,27 @@
     - title: "Hespress — Usage licite du cannabis: le Maroc reçoit ses premières graines (28 April 2023)"
       url: https://fr.hespress.com/311963-usage-licite-du-cannabis-le-maroc-recoit-ses-premieres-graines.html
 
+- id: finland-legalisation-initiative-2023
+  date: "2023-04-20"
+  category: debate
+  tags: [referendum]
+  country: fi
+  title: Finnish petition to legalise cannabis reaches parliament's threshold
+  description: >-
+    A citizens' initiative to legalise using, possessing, growing, making and selling cannabis, with
+    age limits, reached the 50,000 signatures that send a proposal to parliament.[@1] It had started
+    six months earlier and crossed the line on 20 April, the day cannabis supporters
+    celebrate.[@1] It went further than [the 2019
+    initiative](/history/finland-citizens-initiative-2019/), which only asked to end the
+    punishment of use. Parliament [rejected it in
+    2026](/history/finland-legalisation-initiative-rejected-2026/).
+  checked: true
+  related: [finland-citizens-initiative-2019, finland-legalisation-initiative-rejected-2026]
+  sources:
+    - type: web
+      title: Yle News — Citizens' initiative to legalise cannabis heads to Finnish Parliament after 4/20 peak (20 April 2023)
+      url: https://yle.fi/a/74-20028062
+
 - id: saint-kitts-medical-act-activated-2023
   date: "2023-04-20"
   category: medical
@@ -17241,6 +17301,27 @@
     - title: Law Society Gazette — Access to medicinal cannabis now allowed under Irish law
       url: https://lawsociety.ie/gazette/top-stories/2019/06-june/access-to-medicinal-cannabis-now-allowed-under-irish-law
 
+- id: sweden-cbd-oil-ruling-2019
+  date: "2019-06-18"
+  category: tightening
+  tags: [court, cbd]
+  country: se
+  title: Sweden's Supreme Court rules that CBD oil containing THC is a narcotic
+  description: >-
+    CBD oil that contains THC counts as a narcotic in Sweden even when it is made from legal hemp, the
+    Supreme Court ruled on 18 June 2019.[@1] The case concerned a man with nerve damage who had bought
+    five bottles, 25 millilitres in all, online for his pain; two lower courts had acquitted
+    him.[@1] The court treated the oil as a preparation under the UN psychotropics convention and
+    sent the case back for the remaining questions.[@1] Appeal courts had disagreed on such oils until
+    then.[@1]
+  unscored: "Settles the status of CBD oils; ordinary cannabis was already fully illegal."
+  checked: true
+  related: [sweden-hemp-field-ruling-2007, sweden-hemp-allowed-2005]
+  sources:
+    - type: law
+      title: Supreme Court of Sweden — NJA 2019 s. 531, CBD-oljan, 18 June 2019 (B 177-19)
+      url: https://lagen.nu/dom/nja/2019s531
+
 - id: china-jirzankal-study-2019
   date: "2019-06-13"
   category: culture
@@ -17426,6 +17507,28 @@
   related:
     - cyprus-medical-oil-2017
     - cyprus-imported-medical-oils-2021
+
+- id: who-cannabis-review-2019
+  date: "2019-01-24"
+  category: international
+  title: The WHO advises the UN to loosen its strictest controls on cannabis
+  description: >-
+    After its first full review of cannabis since the drug treaties were written, the World Health
+    Organization asked the UN to take cannabis and its resin out of Schedule IV, the list for the
+    drugs seen as most dangerous.[@1,2] It also proposed that preparations of mainly CBD with no more
+    than 0.2 percent THC should fall outside international control.[@1] In December 2020 the UN
+    commission [accepted the first recommendation](/history/un-cannabis-rescheduled-2020/) and turned
+    down the others.[@3]
+  checked: true
+  related: [un-cannabis-rescheduled-2020]
+  sources:
+    - type: report
+      title: World Health Organization — Letter to the UN Secretary-General on cannabis and cannabis-related substances (24 January 2019)
+      url: https://cdn.who.int/media/docs/default-source/controlled-substances/unsg-letter-ecdd41-recommendations-cannabis-24jan19.pdf
+    - title: World Health Organization — Expert Committee on Drug Dependence meets to review cannabis and other substances (16 November 2018)
+      url: https://www.who.int/news/item/16-11-2018-Expert-Committee-on-Drug-Dependence-meets-to-review-cannabis-and-other-substances
+    - title: World Health Organization — UN Commission on Narcotic Drugs reclassifies cannabis to recognize its therapeutic uses (4 December 2020)
+      url: https://www.who.int/news/item/04-12-2020-un-commission-on-narcotic-drugs-reclassifies-cannabis-to-recognize-its-therapeutic-uses
 
 - id: antigua-cannabis-act-2018
   date: "2019-01-22"
@@ -24297,6 +24400,27 @@
       url: https://www.pic.commerce.mg/sites/default/files/2023-08/Loi%2097-039.pdf
       locator: Articles 8, 95–99, 140–141 and 148–149; promulgation on 4 November, official publication listed as 1 December 1997
 
+- id: ecuador-cannabis-growing-ban-1960
+  date: "1960-08-20"
+  category: tightening
+  tags: [sentencing]
+  country: ec
+  title: Ecuador's narcotics act punishes growing cannabis with four to eight years
+  description: >-
+    The act banned sowing, growing and processing Indian hemp in all its varieties, except for
+    scientific work with official permission.[@1] Breaking the ban brought four to eight years in
+    prison and a fine of 1,000 to 50,000 sucres.[@1] Owners of places where hashish was smoked faced
+    the same penalties, and people who reported them were entitled to half of the fine.[@1] The act
+    brought together decrees of 1957 and 1959.[@1]
+  unscored: "The estimate already assumes a ban; the penalties before this act are not known."
+  checked: true
+  related: [ecuador-drug-law-1970]
+  sources:
+    - type: law
+      title: "United Nations — Ecuador: Act relating to traffic in raw materials for narcotics, narcotic drugs and preparations, E/NL.1965/4–6"
+      url: https://digitallibrary.un.org/record/1296517
+      locator: "Official Register, 20 August 1960, Supplement 1202; articles 5, 6, 34 and 40; note on the codification"
+
 - id: madagascar-rongony-penalties-raised-1960
   date: "1960-07-28"
   category: tightening
@@ -26993,6 +27117,27 @@
       locator: "pp. 69–70, figures 3.6–3.7"
       url: https://www.dukeupress.edu/the-african-roots-of-marijuana
 
+- id: turks-and-caicos-supply-intent-offence-1980
+  date: "1980-08-11"
+  category: tightening
+  tags: [sentencing, trafficking]
+  country: tc
+  title: Turks and Caicos creates an offence of possessing drugs to supply
+  description: >-
+    An amendment signed on 11 August 1980 made holding a controlled drug with intent to supply it a
+    separate offence, with up to 18 months in prison before a magistrate and up to 14 years in the
+    Supreme Court.[@1] It also raised maximum fines to $50,000 and demanded sureties of at least that much for
+    bail, except from resident islanders and people charged with no more than four ounces of
+    cannabis.[@1] It was to start on a day
+    set by the Governor.[@1]
+  unscored: "Raises penalties for supply; personal possession, growing and use were already crimes."
+  checked: true
+  related: [turks-and-caicos-control-of-drugs-ordinance-1976]
+  sources:
+    - type: law
+      title: "United Nations — Turks and Caicos Islands: Control of Drugs (Amendment) Ordinance, 1980 (No. 9 of 1980), E/NL.1981/34–35"
+      url: https://digitallibrary.un.org/record/86286
+
 - id: philippines-marijuana-seeds-1980
   date: "1980-08-08"
   category: ban
@@ -27235,7 +27380,7 @@
 
 - id: brunei-misuse-of-drugs-1978
   date: "1978-07-01"
-  category: ban
+  category: tightening
   country: bn
   title: Brunei's Misuse of Drugs Act takes effect
   description: >-
@@ -27244,7 +27389,7 @@
     of controlled drugs offences, and section 8 specifically criminalised cultivating any plant of
     the genus cannabis.[@1] In the 2001 consolidation communicated to the UN, cannabis and cannabis
     resin sit in Part II of the First Schedule, the Class B list.[@1]
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
+  before: { possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0 }
   checked: true
   sources:
     - type: law
@@ -28733,9 +28878,7 @@
   description: >-
     The Abuse of Dependence-producing Substances Act applied in the territory South Africa then
     ruled. Namibia kept it as its drug law at independence in 1990.
-  unscored: >-
-    The 1971 Act is the prohibition behind today's floor scores (profile summary and possession
-    text); the estimate retains the first drop.
+  unscored: "Cannabis was already fully banned in the territory by the laws of 1912 and 1929."
   checked: true
   sources:
     - title: Wikipedia — Cannabis in Namibia
@@ -28935,12 +29078,13 @@
   country: ec
   title: Ecuador sends drug users to hospital, not prison, under its 1970 drug law
   description: >-
-    Ecuador's first drug law, the 1970 Law on Control and Supervision of Narcotics
-    Trafficking, treated users as patients: anyone found under the influence went straight
-    to hospital for a dependency assessment, and those found dependent stayed in a medical
-    facility until they completed rehabilitation.[@1] Enforcement aimed highest at growing
-    plants for processing and at precursor chemicals, with pharmacies supervised and little
-    attention to informal trafficking.[@1] The law was reformed in 1972 and 1974.[@1]
+    The 1970 Law on Control and Supervision of Narcotics Trafficking treated users as patients:
+    anyone found under the influence went straight to hospital for a dependency assessment, and
+    those found dependent stayed in a medical facility until they completed
+    rehabilitation.[@1] Enforcement aimed highest at growing plants for processing and at precursor
+    chemicals, with pharmacies supervised and little attention to informal
+    trafficking.[@1] An [earlier act](/history/ecuador-cannabis-growing-ban-1960/) had already set
+    prison for growing cannabis. The law was reformed in 1972 and 1974.[@1]
   checked: true
   sources:
     - type: report
@@ -29013,21 +29157,6 @@
   sources:
     - title: Journal de Monaco — Loi n° 890 du 1er juillet 1970 sur les stupéfiants
       url: https://journaldemonaco.gouv.mc/content/download/65201/1519637/file/JO_1970_J_5884.pdf
-
-- id: ecuador-narcotics-law-1970
-  date: "1970"
-  category: other
-  country: ec
-  title: Ecuador's 1970 narcotics law treats users as patients
-  description: >-
-    The Ley de Control y Fiscalización del Tráfico de Estupefacientes ordered that anyone found
-    under the influence of illicit drugs be taken to a hospital and, if dependent, kept in medical
-    care until rehabilitated. Its penalties centred on growing plants that yield controlled
-    substances and on pharmacy controls.
-  checked: true
-  sources:
-    - title: Sandra G. Edwards — Una breve historia de la legislación ecuatoriana de drogas y su impacto sobre la población penal en el país (TNI/WOLA)
-      url: https://ungassondrugs.org/images/stories/documents/Sistemas_sobrecargados/Completos/sistemas%20sobrecargados%20-%20completo%20ecuador.pdf
 
 - id: us-egeberg-recommendation-1970
   date: "1970"
@@ -29478,20 +29607,25 @@
 
 - id: samoa-narcotics-act-1967
   date: "1967"
-  category: ban
+  category: tightening
   country: ws
-  title: Samoa passes the Narcotics Act
+  title: Samoa bans growing cannabis and raises possession to seven years in prison
   description: >-
-    The Act, modelled on New Zealand's 1965 law, prohibited growing cannabis or holding its seed,
-    and possessing, using and supplying it. The three drug classes, with cannabis in Class B,
-    were added in 2009.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
+    The Narcotics Act banned growing any cannabis plant or holding its seed for planting, and set up
+    to seven years in prison for possessing or supplying narcotics and up to 14 years for supplying
+    anyone under 21.[@1] Under the [1955 regulations](/history/samoa-dangerous-drugs-regulations-1955/)
+    simple possession had been punished with a fine. The Act was modelled on New Zealand's 1965
+    law; the three drug classes, with cannabis in Class B, were added in 2009.[@2]
+  before: { possession: 2, cultivation: 2, enforcement: 3, sharing: 1, consumption: 2, access: 0 }
   checked: true
+  related: [samoa-dangerous-drugs-regulations-1955]
   sources:
+    - type: law
+      title: "United Nations — Western Samoa: Narcotics Act 1967 (No. 3 of 1967), E/NL.1969/11–12"
+      url: https://digitallibrary.un.org/record/1297979
+      locator: "Sections 2, 6 and 18"
     - title: "Samoa Law Reform Commission — Review of the Narcotics Act 1967 (Drugs Reform), Final Report 21/17, December 2017 (PDF)"
       url: https://samoalawreform.gov.ws/wp-content/uploads/2023/10/Final-Report-Eng-21.pdf
-    - title: Wikipedia — Cannabis in Samoa
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Samoa
 
 - id: australia-narcotic-drugs-act-1967
   date: "1967"
@@ -29726,27 +29860,6 @@
       url: https://onlinelibrary.wiley.com/doi/10.1111/j.1360-0443.2007.01795.x
     - title: Journal of Cannabis Research — The father of cannabis research, Q&A with Raphael Mechoulam (30 January 2020)
       url: https://blogs.biomedcentral.com/on-health/2020/01/30/jcr-interview-with-raphael-mechoulam/
-
-- id: bolivia-narcotics-act-1962
-  date: "1962-01-10"
-  category: tightening
-  country: bo
-  title: Bolivia sets a penalty ladder for narcotic drugs including cannabis
-  description: >-
-    Bolivia's Narcotic Drugs Act of 10 January 1962 named cannabis and its galenical
-    preparations among the narcotic drugs; it was published in the Gaceta Oficial on
-    7 February and communicated to the United Nations under the 1931 convention.[@1]
-    Unauthorised preparation, trade or supply drew three to twelve years plus a fine, and
-    possession without proof of lawful origin drew three to five years, rising for officials,
-    gangs, supply to minors, illness or death.[@1]
-  unscored: >-
-    Comprehensive penalty ladder inside the estimated prohibition, assumed in place by
-    1950; the pre-1962 bands are unknown, so no movement is established.
-  checked: true
-  sources:
-    - title: "United Nations — Bolivia: Narcotic Drugs Act of 10 January 1962 (E/NL.1962/11)"
-      url: https://digitallibrary.un.org/nanna/record/1296276/files/e-nl-1962-11-e.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1
-      locator: "Gaceta Oficial 7 February 1962; article 1(f) cannabis and galenical preparations; articles 2-4 penalties; articles 5-7 aggravations"
 
 - id: bahamas-indian-hemp-definition-1962
   date: "1962-05-23"
@@ -32182,6 +32295,24 @@
       locator: Articles 1–3 and statement of reasons; signed 16 December, effective on publication
       url: https://iraqld.msla.iq/legislations/showlegislation?lawbookid=24405
 
+- id: honduras-cannabis-medical-ban-1970
+  date: "1970-08-21"
+  category: tightening
+  country: hn
+  title: Honduras bans cannabis even for medicine and science
+  description: >-
+    Regulations published on 21 August 1970 banned growing, producing, distributing and using cannabis
+    and its resin, even for medical or scientific purposes.[@1] Heroin and two other opioids were the
+    only narcotics treated as strictly, while drugs such as morphine stayed available under
+    control.[@1]
+  unscored: "The estimate already assumes a ban; the rules before 1970 are not known."
+  checked: true
+  sources:
+    - type: law
+      title: "United Nations — Honduras: Reglamento para el control de drogas heroicas y estupefacientes, E/NL.1971/23"
+      url: https://digitallibrary.un.org/record/1296771
+      locator: "La Gaceta No. 20.156, 21 August 1970; the rule on prohibited narcotics"
+
 - id: iraq-military-drug-penalties-1970
   date: "1970-08-09"
   category: death
@@ -34323,6 +34454,27 @@
       isbn: "1891385062"
       locator: "chapter 3, pp. 56, 61–62"
 
+- id: namibia-dagga-dependence-law-1929
+  date: "1929-01-04"
+  category: tightening
+  tags: [colonial, trade]
+  country: na
+  title: South West Africa puts dagga under South Africa's habit-forming drug law
+  description: >-
+    South Africa extended its 1928 medical and pharmacy law to South West Africa, the territory it
+    governed under a League of Nations mandate.[@1] The law listed the whole dagga plant, or any part of
+    it, as a habit-forming drug, and banned using or possessing it, dealing in pipes for smoking it,
+    and keeping or visiting a place where it was smoked.[@1] It replaced the hemp ordinance the German
+    governor had issued in 1912.[@1]
+  unscored: "Growing, trading and smoking hemp were already banned by the 1912 ordinance."
+  checked: true
+  related: [namibia-german-hemp-ban-1912]
+  sources:
+    - type: law
+      title: Official Gazette Extraordinary of South West Africa, No. 301, 4 January 1929 — Proclamation 3 of 1929
+      url: http://www.lac.org.na/laws/1929/og301.pdf
+      locator: "Section 69; Fifth Schedule, “Dagga, intsangu, or Indian hemp”; schedule of laws repealed"
+
 - id: mexico-federal-penal-code-1929
   date: "1929"
   category: tightening
@@ -35428,6 +35580,25 @@
     - title: "United Nations — Laws and regulations communicated on narcotic drugs: French West Africa, E/NL.1953/57"
       url: https://documents.un.org/api/symbol/access?s=E/NL.1953/57&l=en&t=pdf
 
+- id: southern-rhodesia-dangerous-drug-listing-1925
+  date: "1925"
+  category: other
+  tags: [colonial]
+  country: zw
+  title: Southern Rhodesia tells the League of Nations that hemp is a dangerous drug
+  description: >-
+    Answering a League of Nations survey, Southern Rhodesia reported that Indian hemp was classed as a
+    dangerous drug there and enclosed its regulations.[@1] South Africa had asked the League to treat
+    hemp as a habit-forming drug, and governments were invited to describe their own rules.[@1] The
+    enclosed regulations are not reproduced in the League's paper, so their date and penalties remain
+    unknown.[@1]
+  checked: true
+  sources:
+    - type: report
+      title: League of Nations, Advisory Committee on Traffic in Opium — Indian hemp, O.C. 291 (17 August 1925)
+      url: https://digitallibrary.un.org/record/1297014/files/unodc0019e.pdf
+      locator: "Replies of governments: British Colonies, Southern Rhodesia"
+
 - id: la-first-restriction-estimate
   date: '1925'
   category: ban
@@ -35630,40 +35801,6 @@
       url: https://www.unodc.org/pdf/india/bnca/bnca.pdf
       locator: "1988 notification and first drug-control mandate."
 
-- id: cu-first-restriction-estimate
-  date: "1919"
-  category: ban
-  country: cu
-  title: Cuba first restricts cannabis
-  description: >-
-    A historical study identifies marijuana among the drugs regulated by Cuba's 1919 law,
-    with licensed import and production and criminal penalties extending to possession.[@1]
-    The full sequence from those controls to later prohibition remains provisional here;
-    a UN survey published in 1951 reported that keeping and consuming hemp was prohibited
-    throughout the American states by 1950.[@2] A 1949 survey independently dated the habit's
-    arrival on the island to about thirty years earlier, matching the law's moment.[@3]
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
-  window: [1919, 1950]
-  sources:
-    - type: chapter
-      title: ¿Elementos indeseables y antisanitarios? Entre la criminalización científico-sanitaria y la persecución policial de la inmigración china durante el desarrollo de la política inmigratoria en Cuba (1902–1935)
-      authors: [Dayron Oliva Hernández]
-      editors: [Jorge Alberto Trujillo Bretón, Daniel Fessler]
-      container: 'El rescate de la memoria: Historias de transgresión, marginación y justicia en América Latina, siglos XIX y XX'
-      publisher: Universidad de Guadalajara
-      year: 2021
-      isbn: 978-607-571-388-5
-      locator: Printed pp. 346–348 and 363; the cannabis listing is on p. 347, citing the 1919 law-and-regulations booklet. Original commencement clause not read.
-    - title: J. Bouquet — Cannabis (concluded), UN Bulletin on Narcotics, 1951, issue 1
-      url: https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1951-01-01_1_page005.html
-    - type: book
-      title: 'Marihuana in Latin America: The Threat it Constitutes'
-      authors: [Pablo Osvaldo Wolff]
-      publisher: Linacre Press
-      year: 1949
-      locator: 'pp. 36–38'
-
 - id: do-first-restriction-estimate
   date: "1925"
   category: ban
@@ -35703,20 +35840,27 @@
     - title: Wikipedia — International Opium Convention
       url: https://en.wikipedia.org/wiki/International_Opium_Convention
 
-- id: gd-first-restriction-estimate
-  date: "1925"
+- id: grenada-dangerous-drugs-ordinance-1937
+  date: "1937-03-01"
   category: ban
+  tags: [colonial, trade, sentencing]
   country: gd
-  title: Grenada first restricts cannabis
+  title: Grenada bans growing, selling and possessing Indian hemp
   description: >-
-    No first law is recorded here for Grenada. Its first restrictions on cannabis are assumed to
-    date from between the 1925 Geneva convention, which put Indian hemp under international control,
-    and the 1961 Single Convention, which required a ban on non-medical use.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
+    Grenada's Dangerous Drugs Ordinance made it an offence to grow, produce, sell or possess Indian
+    hemp, and to import or export it.[@1] The definition covered the growing plant as well as the
+    drug.[@1] In the version sent to the United Nations, a Supreme Court conviction could bring up to
+    ten years in prison and a fine of up to $960; a magistrate could give six months and
+    $240.[@1] Indian labourers had [brought ganja to the
+    island](/history/grenada-indian-ganja-introduction-1857/) eighty years earlier.
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [grenada-indian-ganja-introduction-1857]
   sources:
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: "United Nations — Grenada: Dangerous Drugs Ordinance, Cap. 87 (No. 30 of 1936), E/NL.1973/33–35"
+      url: https://digitallibrary.un.org/record/1296760/files/e-nl-1973-33-35-e.pdf
+      locator: "Date line 1 March 1937; provisions on Indian hemp; section 23, penalties"
 
 - id: hn-first-restriction-estimate
   date: "1925"
@@ -35737,24 +35881,25 @@
     - title: Wikipedia — International Opium Convention
       url: https://en.wikipedia.org/wiki/International_Opium_Convention
 
-- id: ht-first-restriction-estimate
-  date: "1925"
+- id: haiti-indian-hemp-pharmacy-law-1923
+  date: "1923-07-16"
   category: ban
+  tags: [trade, sentencing]
   country: ht
-  title: Haiti first restricts cannabis
+  title: Haiti limits Indian hemp to pharmacists, doctors, dentists and vets
   description: >-
-    No first law is recorded here for Haiti. Its first restrictions on cannabis are assumed to
-    date from after the 1925 Geneva convention, which put Indian hemp under international
-    control. They were in place by 1950: a United Nations survey published in January 1951
-    states that all the American states prohibited the keeping and consumption of hemp.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
-  window: [1925, 1950]
+    A law of 16 July 1923 barred anyone except pharmacists, practising doctors, dentists and vets from
+    holding, selling or handing over Indian hemp without the Interior Department's
+    permission.[@1] Pharmacists needed a prescription to supply it.[@1] Breaking the law cost a fine
+    of $20 to $100 or eight days to six months in prison, and both for a repeat offence.[@1] Hemp stood
+    in the same list as cocaine, opium, morphine and heroin.[@1]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
   sources:
-    - title: J. Bouquet — Cannabis (concluded), UN Bulletin on Narcotics, 1951, issue 1
-      url: https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1951-01-01_1_page005.html
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: Haiti — Bulletin des lois et actes, 1923
+      url: https://docs.haitidocs.org/hti-bulletin-lois-actes-1923.pdf
+      locator: "Printed pp. 227–235; articles 3, 4 and 30"
 
 - id: jo-first-restriction-estimate
   date: "1925"
@@ -38748,21 +38893,26 @@
     - title: Chris S. Duvall — The African Roots of Marijuana (Duke University Press, 2019)
       url: https://www.jstor.org/stable/j.ctv11hpqx7
 
-- id: cm-first-restriction-estimate
-  date: "1900"
+- id: french-cameroon-hemp-ban-1917
+  date: "1917-03-14"
   category: ban
+  tags: [colonial, sentencing]
   country: cm
-  title: Cameroon first restricts cannabis
+  title: French Cameroon punishes growing, selling and using hemp
   description: >-
-    No first law is recorded here for Cameroon. Historians of cannabis in Africa find that most
-    colonial governments had banned it by 1920, so its first restriction is assumed to fall between
-    1900 and 1920.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
-  window: [1900, 1920]
+    An order of 14 March 1917 set 15 days in prison and a 100-franc fine for growing, selling or using
+    hemp.[@1] It was one of a list of special offences that applied only to Africans, issued early in
+    the French occupation of the former German colony.[@1] In August 1917 a second order raised the
+    penalty to three months and 1,000 francs and also covered exchanging hemp or giving it
+    away.[@1] The administration later told the League of Nations that nobody had been convicted under
+    the second order and that only a few hemp plants had been found, in the east.[@1]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
   sources:
-    - title: Chris S. Duvall — The African Roots of Marijuana (Duke University Press, 2019)
-      url: https://www.jstor.org/stable/j.ctv11hpqx7
+    - type: report
+      title: League of Nations, Advisory Committee on Traffic in Opium — Indian hemp, O.C. 291 (17 August 1925)
+      url: https://digitallibrary.un.org/record/1297014/files/unodc0019e.pdf
+      locator: "Extracts on the French Cameroons, 1922 (C.P.M. 45 and C.P.M. 122)"
 
 - id: cv-first-restriction-estimate
   date: "1900"
@@ -38934,21 +39084,25 @@
     - title: Chris S. Duvall — The African Roots of Marijuana (Duke University Press, 2019)
       url: https://www.jstor.org/stable/j.ctv11hpqx7
 
-- id: na-first-restriction-estimate
-  date: "1900"
+- id: namibia-german-hemp-ban-1912
+  date: "1912-05-25"
   category: ban
+  tags: [colonial, trade]
   country: na
-  title: Namibia first restricts cannabis
+  title: German South West Africa bans growing, trading and smoking hemp
   description: >-
-    No first law is recorded here for Namibia. Historians of cannabis in Africa find that most
-    colonial governments had banned it by 1920, so its first restriction is assumed to fall between
-    1900 and 1920.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
-  window: [1900, 1920]
+    An ordinance of the German colonial governor dated 25 May 1912 dealt with importing, growing,
+    trading and smoking hemp, the plant known locally as dagga.[@1] It stayed on the books after South
+    Africa took the territory from Germany, until a South African drug law replaced it in January
+    1929.[@1] The text of the 1912 ordinance and its penalties were not found; the later law names it
+    in the list of laws it repealed.[@1]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
   sources:
-    - title: Chris S. Duvall — The African Roots of Marijuana (Duke University Press, 2019)
-      url: https://www.jstor.org/stable/j.ctv11hpqx7
+    - type: law
+      title: Official Gazette Extraordinary of South West Africa, No. 301, 4 January 1929 — Proclamation 3 of 1929
+      url: http://www.lac.org.na/laws/1929/og301.pdf
+      locator: "Schedule of laws repealed: ordinance of the Imperial Governor of German South West Africa, 25 May 1912"
 
 - id: rw-first-restriction-estimate
   date: "1900"
@@ -46142,6 +46296,28 @@
     - title: "International Drug Policy Consortium and West Africa Commission on Drugs (Maria-Goretti Ane, Jamie Bridge) — Drug laws in West Africa, annex of country profiles, November 2017 (PDF)"
       url: https://cdn.sanity.io/files/6u5teakk/production/559d15d25cdb6c043b435899a1926f1abcb7f8f6.pdf?dl=
 
+- id: south-vietnam-cannabis-prison-1972
+  date: "1972-08-12"
+  category: tightening
+  tags: [sentencing]
+  country: vn
+  title: South Vietnam punishes cannabis use with one to five years in prison
+  description: >-
+    A decree-law signed by President Nguyen Van Thieu on 12 August 1972 set one to five years in prison
+    and a fine of 5,000 to 100,000 piastres for using cannabis without a medical reason.[@1] It also
+    punished growing, holding, transporting and trading any part of the plant, with forced labour for
+    members of organised groups.[@1] It applied in South Vietnam only, which had started its
+    [crackdown on cannabis growing in 1968](/history/vietnam-ban-1968/) under pressure from US
+    commanders.
+  unscored: "South Vietnam only; the present scores follow the law of today's Vietnam."
+  checked: true
+  related: [vietnam-ban-1968, vietnam-eradication-1969]
+  sources:
+    - type: law
+      title: "UNODC SHERLOC — Viet Nam: Decree-Law 008-TT/SLU of 12 August 1972, E/NL.1976/44 (French)"
+      url: https://sherloc.unodc.org/cld/uploads/res/document/vnm/dec-0008_html/viet-1976-44.pdf
+      locator: "Articles 3 and 4; Table B"
+
 - id: mali-special-procedure-order-1972
   date: "1972-06-13"
   category: other
@@ -48139,6 +48315,26 @@
     - title: "United Nations — Survey of the cannabis situation in Mozambique, E/CN.7/286/Add.10 (1957)"
       url: https://documents.un.org/api/symbol/access?s=E/CN.7/286/Add.10&l=en&t=pdf
 
+- id: samoa-dangerous-drugs-regulations-1955
+  date: "1955-04"
+  category: other
+  tags: [colonial, trade, sentencing]
+  country: ws
+  title: Samoa sets fines for holding Indian hemp and prison for dealing in it
+  description: >-
+    New regulations made it an offence to have Indian hemp, its resin or its extracts without a
+    prescription or licence.[@1] Dealing, importing or exporting carried up to two years in prison and
+    a £500 fine, while simple possession fell under the general penalty of a fine of up to
+    £100.[@1] They replaced the [1930 order](/history/samoa-dangerous-drugs-order-1930/) and lasted
+    until the [Narcotics Act of 1967](/history/samoa-narcotics-act-1967/).
+  checked: true
+  related: [samoa-dangerous-drugs-order-1930, samoa-narcotics-act-1967]
+  sources:
+    - type: law
+      title: "United Nations — Western Samoa: Samoa Dangerous Drugs Regulations 1955, E/NL.1956/81"
+      url: https://digitallibrary.un.org/record/1297977/files/e-nl-1956-81-e.pdf
+      locator: "Regulations 12, 47, 60, 61, 66 and 71; First Schedule, item 10"
+
 - id: northern-rhodesia-un-survey-1955
   date: "1955-03-30"
   category: culture
@@ -48969,6 +49165,24 @@
   sources:
     - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961, as amended by the 1972 Protocol: status of participants"
       url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en
+
+- id: andorra-public-use-offence-1990
+  date: "1990-09-01"
+  category: other
+  tags: [sentencing]
+  country: ad
+  title: Andorra punishes using cannabis in a group or in public with prison
+  description: >-
+    Andorra's new criminal code set up to six months in prison for using cannabis in a group, in public
+    or in a public place.[@1] The rule named cannabis and put drugs of similar toxicity beside it. It
+    applied from 1 September 1990 until the [2005 criminal
+    code](/history/andorra-criminal-code-2005/) replaced it.[@1]
+  checked: true
+  related: [andorra-criminal-code-2005]
+  sources:
+    - type: law
+      title: Butlletí Oficial del Principat d'Andorra — Criminal Code of 11 July 1990, article 297
+      url: https://bopa.mca.ad/en/decret/1990-07-11/es-publica-codi-penal/art-297?data=2003-01-08
 
 - id: bhutan-1988-convention-1990
   date: "1990-08-27"
@@ -50891,6 +51105,27 @@
   sources:
     - title: "United Nations Treaty Collection — United Nations Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, 1988: status of participants"
       url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-19&chapter=6&clang=_en
+
+- id: sweden-hemp-field-ruling-2007
+  date: "2007-04-03"
+  category: easing
+  tags: [court, hemp]
+  country: se
+  title: Sweden's Supreme Court rules that licensed hemp taken from a field is no drug
+  description: >-
+    A man took about 1.6 kilograms of hemp from a licensed grower's field and tried to dry and smoke
+    it, but the Supreme Court found that holding it was not a drug offence.[@1] The plants were Finola,
+    a variety eligible for EU farm support, and Swedish law had exempted such hemp since
+    2003.[@1] The exemption followed [the EU court's ruling on Swedish
+    hemp](/history/sweden-hemp-allowed-2005/), and prosecutors argued in vain that it protected
+    only the farmers.[@1]
+  unscored: "Covers EU-approved industrial hemp only; other cannabis stayed fully illegal."
+  checked: true
+  related: [sweden-hemp-allowed-2005, sweden-cbd-oil-ruling-2019]
+  sources:
+    - type: law
+      title: Supreme Court of Sweden — NJA 2007 s. 219, Industrihampan, 3 April 2007 (B 414-07)
+      url: https://lagen.nu/dom/nja/2007s219
 
 - id: north-korea-single-convention-2007
   date: "2007-03-19"
@@ -54262,6 +54497,24 @@
     - title: "United Nations Treaty Collection — International Opium Convention, Geneva 1925, as amended by the Protocol of 11 December 1946: status of participants"
       url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-5&chapter=6&clang=_en
 
+- id: cape-verde-cannabis-medicines-ban-1958
+  date: "1958-04-19"
+  category: ban
+  tags: [colonial, patients, trade]
+  country: cv
+  title: Cape Verde bans cannabis medicines and orders pharmacies to hand them in
+  description: >-
+    An order of 19 April 1958 banned importing, selling and consuming cannabis, and repealed the rules
+    that had allowed its medical use.[@1] Pharmacies had 30 days to hand over their stock so that it
+    could be made unusable, and breaking the order cost 1,000 to 5,000 escudos.[@1] Portugal's
+    overseas ministry had asked for the change a month earlier.[@1]
+  unscored: "Ends medical supply; the estimate already assumes earlier limits on other use."
+  checked: true
+  sources:
+    - type: law
+      title: "United Nations — Cape Verde: Legislative Order No. 1376 of 19 April 1958, E/NL.1959/79"
+      url: https://digitallibrary.un.org/record/1296351
+
 - id: ghana-opium-convention-1958
   date: "1958-04-07"
   category: international
@@ -56710,6 +56963,25 @@
   sources:
     - title: "United Nations Treaty Collection — Protocol amending the Single Convention on Narcotic Drugs, 1961 (Geneva, 25 March 1972): status of participants"
       url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-17&chapter=6&clang=_en
+
+- id: rwanda-us-cable-1977
+  date: "1977-03-28"
+  category: other
+  country: rw
+  title: US diplomats report that Rwanda's cannabis ban is loosely enforced
+  description: >-
+    The US embassy in Kigali reported that a colonial ordinance of 22 January 1903 still governed
+    cannabis in Rwanda, for personal use and trafficking alike.[@1] It banned growing, transporting,
+    selling and consuming cannabis, with a fine of $11 to $110, 15 days to one year in prison, or
+    both.[@1] The embassy understood that the law was not strictly enforced and that cannabis was not
+    seen as a serious problem.[@1] Washington had asked for the information for hearings in Congress
+    on decriminalising marijuana; a similar report covers [Burundi](/history/burundi-us-report-1977/).
+  checked: true
+  related: [burundi-us-report-1977, rwanda-penal-code-1977]
+  sources:
+    - type: report
+      title: US Embassy Kigali — Congressional hearings on decriminalization of marihuana, cable 1977KIGALI00344 (28 March 1977)
+      url: https://ia600607.us.archive.org/14/items/StateDeptcable1977-67631/State%20Dept%20cable%201977-67631.pdf
 
 - id: spain-single-convention-protocol-1977
   date: "1977-01-04"
@@ -62724,12 +62996,12 @@
   country: gi
   title: Gibraltar first restricts cannabis
   description: >-
-    Britain brought cannabis under its dangerous drugs law in 1928. By 1951 Gibraltar's Dangerous
-    Drugs Ordinance made possessing Indian hemp an offence; when the ordinance first covered it is
-    not recorded here.
+    Britain brought cannabis under its dangerous drugs law in 1928. By 1947 Gibraltar's Dangerous
+    Drugs Ordinance [already covered Indian hemp](/history/gibraltar-hemp-preparations-order-1947/);
+    when it first did so is not recorded here.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
-  window: [1928, 1951]
+  window: [1928, 1947]
   sources:
     - title: "United Nations — Laws and regulations communicated on narcotic drugs: Gibraltar, E/NL.1952/2-3"
       url: https://digitallibrary.un.org/record/1296725/files/e-nl-1952-02-03-e.pdf
@@ -62775,12 +63047,12 @@
   country: mo
   title: Macau first restricts cannabis
   description: >-
-    No first law on cannabis is recorded here for Macau. Portugal's 1962 decree gathered Macau's
-    existing rules on narcotics into one law, so its first restriction is assumed to fall between
-    the 1925 Geneva convention and 1962.
+    No first law on cannabis is recorded here for Macau. A [narcotics list of
+    1961](/history/macau-cannabis-schedule-1961/) named cannabis and replaced one from 1957, so the
+    first restriction is assumed to fall between the 1925 Geneva convention and 1961.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
-  window: [1925, 1962]
+  window: [1925, 1961]
   sources:
     - title: Diário da República — Decreto n.º 44763 (1962)
       url: https://diariodarepublica.pt/dr/detalhe/decreto/44763-1962-155605
@@ -62859,12 +63131,12 @@
   country: fo
   title: The Faroe Islands first restricts cannabis
   description: >-
-    No first law on cannabis is recorded here for the Faroe Islands. Denmark's Euphoriant Substances
-    Act of 1955 is the law applied there, so the first restriction is assumed to fall between 1955
-    and 1979.
+    Denmark's Euphoriant Substances Act of 1955 is the law applied in the Faroe Islands, and [an order
+    of December 1956](/history/faroes-euphoriant-substances-order-1956/) set the detailed rules
+    there. The first restriction is assumed to fall between the two.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
-  window: [1955, 1979]
+  window: [1955, 1956]
   sources:
     - title: Wikipedia — Cannabis in Denmark
       url: https://en.wikipedia.org/wiki/Cannabis_in_Denmark
@@ -62920,20 +63192,24 @@
     - title: Chris S. Duvall — The African Roots of Marijuana (Duke University Press, 2019)
       url: https://www.jstor.org/stable/j.ctv11hpqx7
 
-- id: im-first-restriction-estimate
-  date: "1925"
+- id: isle-of-man-indian-hemp-regulations-1928
+  date: "1928-09-25"
   category: ban
+  tags: [trade]
   country: im
-  title: The Isle of Man first restricts cannabis
+  title: Isle of Man puts Indian hemp under the rules for raw opium
   description: >-
-    No first law is recorded here for the Isle of Man. Its first restrictions on cannabis are
-    assumed to date from between the 1925 Geneva convention, which put Indian hemp under
-    international control, and the 1961 Single Convention, which required a ban on non-medical use.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
+    From 25 September 1928 the island's raw-opium regulations applied to Indian hemp and coca leaves
+    too, and suppliers had to keep a separate register for hemp.[@1] The Lieutenant-Governor issued the
+    order under the island's own pharmacy and dangerous drugs acts, three days before [Britain's
+    controls on cannabis](/history/uk-ban-1928/) took effect.[@1]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [uk-ban-1928, isle-of-man-cannabis-prescription-controls-1930]
   sources:
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: Tynwald — Coca Leaves and Indian Hemp Regulations 1928, Government Circular 1215
+      url: https://tynwald.org.im/spfile?file=/links/tls/GC/19201929/1928-GC-1215.PDF
 
 - id: gg-first-restriction-estimate
   date: "1925"
@@ -62972,20 +63248,49 @@
     - title: Wikipedia — International Opium Convention
       url: https://en.wikipedia.org/wiki/International_Opium_Convention
 
-- id: ky-first-restriction-estimate
-  date: "1925"
+- id: turks-and-caicos-jamaican-ganja-law-1948
+  date: "1948-04-15"
   category: ban
-  country: ky
-  title: The Cayman Islands first restricts cannabis
+  tags: [colonial, sentencing]
+  country: tc
+  title: Jamaica's ganja law applies in the Turks and Caicos Islands
   description: >-
-    No first law is recorded here for the Cayman Islands. Its first restrictions on cannabis are
-    assumed to date from between the 1925 Geneva convention, which put Indian hemp under
-    international control, and the 1961 Single Convention, which required a ban on non-medical use.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
+    Jamaica's Dangerous Drugs Law, as issued in April 1948, applied in the Turks and Caicos Islands,
+    then a dependency of Jamaica.[@1] It banned importing, growing, selling, possessing and smoking
+    ganja.[@1] A court had to imprison anyone convicted of growing, possessing or selling: up to 12
+    months with hard labour for a first offence and up to two years for a repeat.[@1] The islands kept
+    it until they got [their own drug law in
+    1976](/history/turks-and-caicos-control-of-drugs-ordinance-1976/).
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [turks-and-caicos-control-of-drugs-ordinance-1976, cayman-jamaican-ganja-law-1948]
   sources:
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: "United Nations — Jamaica: Dangerous Drugs Law, Cap. 90, E/NL.1973/56"
+      url: https://digitallibrary.un.org/record/1297019/files/e-nl-1973-56-e.pdf
+      locator: "Sections 6–7, penalties for ganja, section 27 and Second Schedule (application to the Dependencies)"
+
+- id: cayman-jamaican-ganja-law-1948
+  date: "1948-04-15"
+  category: ban
+  tags: [colonial, sentencing]
+  country: ky
+  title: Jamaica's ganja law applies in the Cayman Islands
+  description: >-
+    Jamaica's Dangerous Drugs Law, as issued in April 1948, applied in the Cayman Islands, then a
+    dependency of Jamaica.[@1] It banned importing, growing, selling, possessing and smoking ganja, and
+    even owning a pipe for it.[@1] A court had to imprison anyone convicted of growing, possessing or
+    selling: up to 12 months with hard labour for a first offence and up to two years for a
+    repeat.[@1] Cayman replaced it with [its own drug law in
+    1973](/history/cayman-modern-drug-law-1973/).
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [cayman-modern-drug-law-1973, turks-and-caicos-jamaican-ganja-law-1948]
+  sources:
+    - type: law
+      title: "United Nations — Jamaica: Dangerous Drugs Law, Cap. 90, E/NL.1973/56"
+      url: https://digitallibrary.un.org/record/1297019/files/e-nl-1973-56-e.pdf
+      locator: "Sections 6–7, penalties for ganja, section 27 and Second Schedule (application to the Dependencies)"
 
 - id: guam-ucsa-1972
   date: "1972"
@@ -65278,27 +65583,30 @@
 
 - id: bolivia-narcotics-law-1962
   date: "1962-01-10"
-  category: other
-  tags:
-    - sentencing
-    - treatment
-    - trafficking
+  category: tightening
+  tags: [sentencing, treatment, trafficking]
   country: bo
   title: Bolivia punishes unlawful cannabis possession with three to five years
   description: >-
-    People holding narcotics without being able to justify their lawful origin faced three to five
-    years in prison under a law explicitly covering Indian hemp and its preparations. Unlawful
-    manufacture, trade or supply carried three to ten years plus a fine, while misuse led to
-    compulsory admission to a health or welfare institution. The law combined prison sentences with
-    medical supervision; compulsory treatment also appeared in the later 1988 drug law.
+    People holding narcotics without being able to show their lawful origin faced three to five years
+    in prison under a law that named Indian hemp and its preparations.[@1,2] Unlawful manufacture,
+    trade or supply carried at least three years plus a fine; the maximum is ten years in one
+    published text and twelve in another.[@1,2] Penalties rose for officials, gangs, supply to minors
+    and cases ending in illness or death.[@2] People who used narcotics were committed to a health or
+    welfare institution until cured, a rule the [1988 drug law](/history/bolivia-law-1008-1988/)
+    kept.[@1,2]
+  unscored: "The estimate already assumes a ban, and the penalties before 1962 are not known."
   checked: true
-  related:
-    - bolivia-law-1008-1988
+  related: [bolivia-law-1008-1988, bolivia-cannabis-growing-ban-1973]
   sources:
     - type: law
-      title: Bolivia — Law 171 of 10 January 1962, reproduced by Justia
+      title: "Bolivia — Law 171 of 10 January 1962, reproduced by Justia"
       url: https://docs.bolivia.justia.com/nacionales/leyes/ley-171-1960-1964.pdf
-      locator: Articles 1–12, 14–15 and 20; promulgation formula, 10 January 1962
+      locator: "Articles 1–12, 14–15 and 20; promulgation formula, 10 January 1962"
+    - type: law
+      title: "United Nations — Bolivia: Narcotic Drugs Act of 10 January 1962 (E/NL.1962/11)"
+      url: https://digitallibrary.un.org/nanna/record/1296276/files/e-nl-1962-11-e.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1
+      locator: "Gaceta Oficial 7 February 1962; article 1(f) cannabis and galenical preparations; articles 2–7 and 11"
 
 - id: bolivia-personal-use-assessment-1988
   date: "1988-12-28"
@@ -68301,6 +68609,26 @@
   related:
     - bvi-modern-drug-law-1988
     - bvi-possession-rewrite-1995
+
+- id: bolivia-cannabis-growing-ban-1973
+  date: "1973-12-20"
+  category: tightening
+  country: bo
+  title: Bolivia bans growing cannabis but exempts coca
+  description: >-
+    A decree-law of 20 December 1973 banned sowing, growing and harvesting cannabis and opium poppies
+    throughout the country, while coca farming kept its own legal regime.[@1] It defined marihuana as
+    every part of the plant, seeds included.[@1] The military government of Hugo Banzer said the
+    country had no legal order for controlled drugs, although an [act of
+    1962](/history/bolivia-narcotics-law-1962/) already punished cannabis possession and supply.[@1]
+  unscored: "Possession and supply were already crimes, and the estimate assumes a ban."
+  checked: true
+  related: [bolivia-narcotics-law-1962, bolivia-law-1008-1988]
+  sources:
+    - type: law
+      title: "United Nations — Bolivia: Ley Nacional de Control de Sustancias Peligrosas, Decree-Law 11245, E/NL.1975/10–11"
+      url: https://digitallibrary.un.org/record/1296282/files/e-nl-1975-10-11-s.pdf
+      locator: "Preamble; articles 18 and 27"
 
 - id: cayman-modern-drug-law-1973
   date: "1973-12-12"
@@ -73373,18 +73701,20 @@
       locator: Article 236(b), simple cannabis possession; six months to two years, 200–500 quotas, or both.
 
 - id: cuba-cannabis-drug-trade-controls-1919
-  date: "1919"
-  category: other
+  date: "1919-07-25"
+  category: ban
   tags: [trade, sentencing]
   country: cu
   title: Cuba restricts cannabis import and production to the licensed drug trade
   description: >-
-    Cuba's drug law of 25 July 1919 regulated marijuana alongside opium and morphine,
-    reserving authorised import and production to recognised pharmacists and druggists,
-    according to historian Dayron Oliva Hernández.[@1] His account describes a broad drug-
-    trafficking definition extending to simple possession, with prison and fines, and places
-    enforcement within the racialised campaign against Chinese immigrants associated with
-    opium.[@1]
+    Cuba's drug law of 25 July 1919 regulated marijuana alongside opium and morphine and left
+    importing and producing it to recognised pharmacists and druggists, according to historian Dayron
+    Oliva Hernández.[@1] Its broad definition of trafficking extended to simple possession, with prison
+    and fines, and it was enforced within a racialised campaign against Chinese immigrants associated
+    with opium.[@1] A later survey dated the arrival of marijuana smoking on the island to about the
+    same time.[@2] By 1950 a UN study counted Cuba among the American states where keeping and
+    consuming hemp was prohibited.[@3]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
   checked: true
   related:
     - cuba-rebel-territory-cannabis-ban-1958
@@ -73399,6 +73729,14 @@
       year: 2021
       isbn: 978-607-571-388-5
       locator: Printed pp. 346–348 and 363; the cannabis listing is on p. 347, citing the 1919 law-and-regulations booklet. Original commencement clause not read.
+    - type: book
+      title: "Marihuana in Latin America: The Threat it Constitutes"
+      authors: [Pablo Osvaldo Wolff]
+      publisher: Linacre Press
+      year: 1949
+      locator: "pp. 36–38"
+    - title: "J. Bouquet — Cannabis (concluded), UN Bulletin on Narcotics, 1951, issue 1"
+      url: https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1951-01-01_1_page005.html
 
 - id: venezuela-cannabis-prison-code-1964
   date: "1964"
@@ -76939,6 +77277,25 @@
       url: https://meganorm.ru/mega_doc/dop1/62/ukaz_prezidiuma_vs_sssr_ot_21_06_1961_o_dalneyshem/0/ukaz_prezidiuma_vs_sssr_ot_22_06_1987_N_7226-XI_o_vnesenii.html
       locator: "Amended Article 6 (administrative penalty for first-time small-quantity possession; repeat up to two years) and Article 10 (use without a doctor's prescription)."
 
+- id: macau-cannabis-schedule-1961
+  date: "1961-03-18"
+  category: other
+  tags: [colonial]
+  country: mo
+  title: Macau's narcotics list names cannabis tops, resin and extracts
+  description: >-
+    A new list of narcotics published on 18 March 1961 named the flowering tops of cannabis, its resin,
+    and extracts and tinctures made from it.[@1] It replaced a list issued in 1957, whose contents are
+    not recorded in the source.[@1] The next year Portugal folded Macau's rules into [one narcotics
+    decree](/history/macau-colonial-drug-controls-1962/).
+  checked: true
+  related: [macau-colonial-drug-controls-1962]
+  sources:
+    - type: law
+      title: "United Nations — Macau: Legislative Order No. 1488 of 18 March 1961, E/NL.1962/59–61"
+      url: https://digitallibrary.un.org/record/1297121/files/e-nl-1962-59-61-e.pdf
+      locator: "Article 1 and Schedule C, “Cannabis (Indian Hemp)”"
+
 - id: azerbaijan-ssr-criminal-code-1961
   date: "1961-03-01"
   category: other
@@ -77168,6 +77525,25 @@
       publisher: Stanford University Press
       year: 2020
       locator: "Chapter 5."
+
+- id: portuguese-guinea-cannabis-ban-1948
+  date: "1948-07-07"
+  category: ban
+  tags: [colonial, trade]
+  country: gw
+  title: Portuguese Guinea bans growing, selling and using cannabis
+  description: >-
+    An order of 7 July 1948 strictly prohibited importing, growing, selling and consuming cannabis in
+    the colony that is now Guinea-Bissau.[@1] Other narcotics could still be imported for medical or
+    scientific use by licensed establishments.[@1] The ban sat in a wider set of rules on pharmacies
+    and poisons.[@1]
+  unscored: "The clearest colonial ban found; whether earlier rules existed is not known, so the estimate stays."
+  checked: true
+  sources:
+    - type: law
+      title: "United Nations — Portuguese Guinea: Order 1:422 of 7 July 1948, E/NL.1958/31"
+      url: https://digitallibrary.un.org/record/1297404
+      locator: "Article 49"
 
 - id: israel-law-administration-1948
   date: "1948-05-19"
@@ -78765,6 +79141,46 @@
       url: https://www.loc.gov/item/95017237/
       locator: "Pages 291–293; first anti-narcotics laws in November 1989; January 1990 US memorandum."
 
+- id: cambodia-indochina-narcotics-schedule-1949
+  date: "1949-07-26"
+  category: tightening
+  tags: [colonial, trade]
+  country: kh
+  title: Indochina lists cannabis extracts and resin as narcotics in Cambodia
+  description: >-
+    A French decree of 26 July 1949 put hemp tincture, extract and resin on the narcotics list for
+    Indochina, which included Cambodia.[@1] The herb itself was not on the list.[@1] The French High
+    Commissioner put the decree into force in Indochina with an order of 22 August 1949.[@1] The
+    herb only became [illegal in Cambodia in 1996](/history/cambodia-ban-1996/).
+  unscored: "A colonial scheduling change for extracts and resin only."
+  checked: true
+  related: [laos-indochina-narcotics-schedule-1949, vietnam-indochina-narcotics-schedule-1949, cambodia-ban-1996]
+  sources:
+    - type: law
+      title: "United Nations — E/NL.1950/111-114, Indochina narcotics legislation (29 December 1950)"
+      url: https://digitallibrary.un.org/record/1629404/files/E_NL-1950_111-114-EN.pdf
+      locator: "Decree No. 49-1011 of 26 July 1949, Article 3, Schedule B; Order No. 234-3783 of 22 August 1949"
+
+- id: vietnam-indochina-narcotics-schedule-1949
+  date: "1949-07-26"
+  category: tightening
+  tags: [colonial, trade]
+  country: vn
+  title: Indochina lists cannabis extracts and resin as narcotics in Vietnam
+  description: >-
+    A French decree of 26 July 1949 put hemp tincture, extract and resin on the narcotics list for
+    Indochina, which included Vietnam.[@1] The herb itself was not on the list.[@1] The French High
+    Commissioner put the decree into force in Indochina with an order of 22 August 1949.[@1] A
+    [Vietnamese order of 1954](/history/vietnam-indian-hemp-order-1954/) went further and covered use.
+  unscored: "A colonial scheduling change for extracts and resin only."
+  checked: true
+  related: [laos-indochina-narcotics-schedule-1949, cambodia-indochina-narcotics-schedule-1949, vietnam-indian-hemp-order-1954]
+  sources:
+    - type: law
+      title: "United Nations — E/NL.1950/111-114, Indochina narcotics legislation (29 December 1950)"
+      url: https://digitallibrary.un.org/record/1629404/files/E_NL-1950_111-114-EN.pdf
+      locator: "Decree No. 49-1011 of 26 July 1949, Article 3, Schedule B; Order No. 234-3783 of 22 August 1949"
+
 - id: laos-indochina-narcotics-schedule-1949
   date: "1949-07-26"
   category: tightening
@@ -79230,6 +79646,24 @@
     - title: "US Public Law 238 (8 August 1953), 67 Stat. 500"
       url: https://www.govinfo.gov/content/pkg/STATUTE-67/pdf/STATUTE-67-Pg500.pdf
       locator: "Extension of narcotics provisions to the Trust Territory."
+
+- id: gibraltar-hemp-preparations-order-1947
+  date: "1947-07-23"
+  category: other
+  tags: [colonial, trade]
+  country: gi
+  title: Gibraltar extends its drug controls to more hemp preparations
+  description: >-
+    An order of 23 July 1947 placed preparations made from hemp extract or tincture under the
+    Dangerous Drugs Ordinance, unless they could only be used on the skin.[@1] The ordinance already
+    treated Indian hemp itself as a drug that could cause harm if misused.[@1] [Possession rules
+    followed in 1951](/history/gibraltar-cannabis-possession-rules-1951/).
+  checked: true
+  related: [gibraltar-cannabis-possession-rules-1951]
+  sources:
+    - type: law
+      title: "United Nations — Gibraltar: Order of 23 July 1947 under the Dangerous Drugs Ordinance, E/NL.1947/16"
+      url: https://digitallibrary.un.org/record/1296723/files/e-nl-1947-16-e.pdf
 
 - id: palau-trusteeship-agreement-1947
   date: "1947-07-18"
@@ -81814,6 +82248,31 @@
     - title: 國史館臺灣文獻館 — 1930年鴉片政策之風波
       url: https://www.th.gov.tw/Epaper_Content/238/5586/
       locator: 一、國際聯盟來台調查鴉片；二、日治時期鴉片的管理
+
+- id: samoa-dangerous-drugs-order-1930
+  date: "1930-07-03"
+  category: ban
+  tags: [colonial, trade]
+  country: ws
+  title: Samoa brings Indian hemp under dangerous-drug controls
+  description: >-
+    The Samoa Dangerous Drugs Order, published on 3 July 1930 while New Zealand governed the islands,
+    controlled Indian hemp and exempted only plasters and other skin preparations that contained a
+    trace of it.[@1] New Zealand had introduced [its own controls in
+    1928](/history/new-zealand-dangerous-drugs-commencement-1928/). The order stayed in force until
+    new regulations replaced it in 1955.[@2]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [new-zealand-dangerous-drugs-commencement-1928, samoa-dangerous-drugs-regulations-1955]
+  sources:
+    - type: law
+      title: "United Nations — Western Samoa: Samoa Dangerous Drugs Amendment Order, 1947, E/NL.1948/19"
+      url: https://digitallibrary.un.org/record/1297545
+      locator: "Clause 7, amending the exemptions in the Second Schedule to the 1930 Order"
+    - type: law
+      title: "United Nations — Western Samoa: Samoa Dangerous Drugs Regulations 1955, E/NL.1956/81"
+      url: https://digitallibrary.un.org/record/1297977/files/e-nl-1956-81-e.pdf
+      locator: "Regulation 71, revoking the 1930 Order"
 
 - id: taiwan-opium-league-visit-1930
   date: "1930-03-01"

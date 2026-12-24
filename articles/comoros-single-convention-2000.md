@@ -8,12 +8,12 @@ sources:
     url: https://treaties.un.org/doc/Treaties/1964/12/19641213%2002-14%20AM/Ch_VI_15.pdf
 ---
 
-The Comoros acceded to the Single Convention on Narcotic Drugs of 1961 as
-amended by the 1972 Protocol on 1 March 2000.[@1]
+The Comoros acceded to the [Single Convention on Narcotic Drugs of 1961](/history/un-single-convention-1961/) as
+amended by the [1972 Protocol](/history/un-single-convention-protocol-1972/) on 1 March 2000.[@1]
 
 The convention lists cannabis and cannabis resin among its controlled
 drugs and obliges its parties to limit their production, trade, possession
 and use to medical and scientific purposes.[@3]
 
-On the same day it acceded to the United Nations Convention against
-Illicit Traffic in Narcotic Drugs and Psychotropic Substances of 1988.[@2]
+On the same day it acceded to the [United Nations Convention against
+Illicit Traffic in Narcotic Drugs and Psychotropic Substances of 1988](/history/un-trafficking-convention-1988/).[@2]

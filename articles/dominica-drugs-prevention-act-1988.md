@@ -13,3 +13,7 @@ it.[@1]
 
 School-premises possession carried a rebuttable trafficking presumption,
 with the burden on the accused.[@1]
+
+The island's earlier drug law was the [Leeward Islands act of
+1937](/history/leeward-islands-dangerous-drugs-act-1937-dominica/). In 2020 [possession and home
+growing became legal](/history/dominica-decriminalisation-2020/).

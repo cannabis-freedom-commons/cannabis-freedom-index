@@ -17,3 +17,6 @@ ten to twenty years under Articles 1 and 2.[@1]
 A regional review of 2017 noted that the sentences were mandatory and
 that the law offered no alternative to prison, though a judge could order
 a convicted user to undergo detoxification.[@2]
+
+In 2022 a new law began to [treat drug use as a health
+matter](/history/ivory-coast-drug-law-2022/).

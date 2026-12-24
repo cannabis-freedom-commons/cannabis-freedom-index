@@ -36,6 +36,12 @@ Police figures given to the Commission show that the most common drug offence in
 
 The Commission called the penalties "highly disproportionate": up to fourteen years for possessing cannabis, against three months or a $500 fine in New Zealand. It still recommended keeping them. Its reasoning was that the court "in practice does not strictly apply them" and has discretion to choose a suitable sentence case by case.
 
-## Why the index moved
+## What came before
 
-The index treats 1967 as the start of prohibition in independent Samoa, so all six scores fall here from their unrestricted starting values. Possession, growing, supply and use each became an offence under a single Act, with no amount set aside for personal use and no lawful source outside a ministry licence.
+Cannabis was not free in Samoa before 1967. An [order of
+1930](/history/samoa-dangerous-drugs-order-1930/), issued under New Zealand rule, had put Indian hemp
+under dangerous-drug controls, and [regulations of
+1955](/history/samoa-dangerous-drugs-regulations-1955/) fined people who held it without a
+prescription and set up to two years in prison for dealing. The 1967 Act went further: it banned the
+living plant and its seed, named use as an offence, and raised the maximum for possession and dealing
+to seven years. The index therefore moves only a little in 1967; the larger drop comes in 1930.

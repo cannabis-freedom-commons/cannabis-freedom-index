@@ -11,3 +11,6 @@ grams of marijuana and to expunge their records.[@1]
 The attorney general was asked to draft it.[@1]
 
 Whether the bill has passed was not confirmed.[@1]
+
+The convictions date from before [2018, when 15 grams and four plants became
+legal](/history/antigua-decriminalisation-2018/).

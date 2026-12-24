@@ -16,4 +16,4 @@ had been activated and described concern that some were being held for
 speculation.[@1]
 
 Later in 2022 the medicines regulator began accepting applications for
-hemp-based CBD products as complementary medicines.[@2]
+[hemp-based CBD products](/history/zimbabwe-cbd-medicine-applications-2022/) as complementary medicines.[@2]

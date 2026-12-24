@@ -15,3 +15,6 @@ prosecutor or judge.[@1]
 The amendment updated the 2001 law's enforcement machinery; international
 trafficking cases could be transferred to the office at the specialised
 prosecutor's request.[@1]
+
+Four years later the state itself [authorised a hemp-growing project for medical
+exports](/history/mali-hemp-authorisation-2017/).

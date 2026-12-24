@@ -38,7 +38,7 @@ court-supervised treatment has reporting requirements under article 23. These ar
 
 The law was published on 12 July 1993, with commencement specified thirty days after publication.
 On 29 November it was republished because the earlier printing had been incomplete and inaccurate.
-For example, the corrected article 9 uses a seven-day quantity test for its user-trafficker rule,
+For example, the [corrected article 9](/history/cabo-verde-drug-law-correction-1993/) uses a seven-day quantity test for its user-trafficker rule,
 where the July printing used five. That rule is distinct from article 20.
 
 The earlier Decree-Law 92/92 supplies a controlled-drug licensing framework, including scientific

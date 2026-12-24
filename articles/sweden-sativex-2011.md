@@ -17,4 +17,4 @@ The Medical Products Agency authorised the spray for moderate to severe MS spast
 
 The approval changed nothing for other cannabis medicines. Anything beyond the approved prescription products still requires the patient's doctor to apply for an individual licence from the Medical Products Agency, rarely granted.[@1] Domestic cultivation for medical use stayed prohibited.[@1]
 
-In a zero-tolerance system — where use itself has been a crime since 1988 and police can compel a drug test on suspicion — Sativex carved the single lawful channel: a pharmacy product for a defined set of patients.[@1] It remains the base layer under [Sweden's](/country/se/) limited medical access.
+In a zero-tolerance system — where use itself has been [a crime since 1988](/history/sweden-use-criminalised-1988/) and police can compel a drug test on suspicion — Sativex carved the single lawful channel: a pharmacy product for a defined set of patients.[@1] It remains the base layer under [Sweden's](/country/se/) limited medical access.

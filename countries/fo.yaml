@@ -10,7 +10,7 @@ dependency:
     applies in the islands, and Denmark answers for them internationally.
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Recreational possession and growing remain offences, including small personal quantities.
   Doctors have been able to prescribe medical cannabis through a trial scheme since April 2019.
@@ -126,6 +126,9 @@ context:
       carries a fine or up to two years in prison.[@law] The [June 2026
       regulations](/history/faroes-controlled-drug-regulations-2026/) preserve medical and
       scientific routes and a separate permitted commercial hemp crop.[@current]
+      From 1 January 2027 the islands [decide on their own drug
+      rules](/history/faroes-drug-rules-takeover-2026/) instead of Denmark; the existing rules
+      stay until changed.
     sources:
       - current
       - police

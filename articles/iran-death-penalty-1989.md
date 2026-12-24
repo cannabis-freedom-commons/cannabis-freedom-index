@@ -32,4 +32,4 @@ In 1989 the Revolutionary Guard reported seizing 38 tonnes of drugs and arrestin
 
 ## What survived
 
-Amendments in 1997 and 2010 added offences and lowered some thresholds. In 2017 parliament raised the capital threshold for natural drugs such as cannabis from five to fifty kilograms and required an aggravating factor before a death sentence. Yet drug executions rose to 795 in 2025, 48.5% of all executions recorded that year. The five-kilogram line has moved, but the law built around it in 1988 remains in force.
+Amendments in 1997 and 2010 added offences and lowered some thresholds. In 2017 parliament [raised the capital threshold](/history/iran-death-threshold-raised-2017/) for natural drugs such as cannabis from five to fifty kilograms and required an aggravating factor before a death sentence. Yet drug executions rose to 795 in 2025, 48.5% of all executions recorded that year. The five-kilogram line has moved, but the law built around it in 1988 remains in force.

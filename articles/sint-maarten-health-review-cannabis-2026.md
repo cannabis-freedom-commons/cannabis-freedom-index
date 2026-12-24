@@ -13,3 +13,6 @@ residents alongside possible economic benefits.[@1]
 
 He called for a comprehensive review of advantages and disadvantages before
 decisions on legislation.[@1]
+
+Two months earlier the prime minister had [warned against rushing cannabis
+sales](/history/sint-maarten-pm-cannabis-caution-2026/).

@@ -52,3 +52,6 @@ with later amendments and representative sentencing still requiring verification
 In the index, 1993 does not move a score because the country's first prohibition remains an
 estimated earlier event. The article documents the later national framework without assigning an
 unsupported score immediately before it.
+
+The [law of 1976](/history/guinea-bissau-narcotics-law-1976/) it replaced was itself preceded by a
+[Portuguese ban of 1948](/history/portuguese-guinea-cannabis-ban-1948/).

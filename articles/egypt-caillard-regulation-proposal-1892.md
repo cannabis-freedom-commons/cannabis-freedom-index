@@ -10,3 +10,6 @@ to stamp out.[@1]
 
 A law modelled on India's, to register, license and tax its manufacture,
 sale and import, was drafted but never put into effect.[@1]
+
+Twenty years later [Lord Kitchener made the same
+argument](/history/egypt-kitchener-hashish-report-1914/).

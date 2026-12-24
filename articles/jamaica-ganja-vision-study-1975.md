@@ -13,7 +13,7 @@ sources:
     locator: pp. 257–266, especially pp. 260–265
 ---
 
-In *Cannabis and Culture* (1975), anthropologist Vera Rubin examined Jamaican accounts of a “ganja vision”: a small dancing person sometimes recalled from an early cannabis-smoking experience. Her question concerned the social meaning of those accounts, rather than whether cannabis invariably produced a particular image.
+In *[Cannabis and Culture](/history/cross-cultural-cannabis-conference-1973/)* (1975), anthropologist Vera Rubin examined Jamaican accounts of a “ganja vision”: a small dancing person sometimes recalled from an early cannabis-smoking experience. Her question concerned the social meaning of those accounts, rather than whether cannabis invariably produced a particular image.
 
 The chapter grew from a multidisciplinary research programme involving the Research Institute for the Study of Man and the University of the West Indies. It placed reported experience within working-class relationships, expectations and the distinction between becoming a smoker and deciding against it.
 

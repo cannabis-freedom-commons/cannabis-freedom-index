@@ -12,7 +12,7 @@ sources:
     url: https://digitalcollections.crl.edu/record/827721
 ---
 
-Saint Lucia's cannabis ban got teeth in 1938. Twelve years after Ordinance No. 16 of 1926 first controlled Indian hemp — banning its cultivation, possession, sale, import and export at a maximum of twelve months — Ordinance No. 20 of 1938, published in the 1957 revised ordinances as Chapter 55 and in force from 1 May 1939, put a far harsher dangerous-drugs code in place, and its Part IV is headed simply "Indian Hemp".[@1,2]
+Saint Lucia's cannabis ban got teeth in 1938. Twelve years after [Ordinance No. 16 of 1926](/history/saint-lucia-dangerous-drugs-1926/) first controlled Indian hemp — banning its cultivation, possession, sale, import and export at a maximum of twelve months — Ordinance No. 20 of 1938, published in the 1957 revised ordinances as Chapter 55 and in force from 1 May 1939, put a far harsher dangerous-drugs code in place, and its Part IV is headed simply "Indian Hemp".[@1,2]
 
 ## A botanical definition
 

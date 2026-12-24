@@ -16,6 +16,6 @@ with a medical framing that later codes kept — courts could steer dependent us
 toward treatment, a route the 2018 code still offers and Mainline still finds rarely
 used.
 
-The 1994 penalties preceded the 1996 Penal Code and the more detailed drug code adopted
-in 1999, which distinguished small personal growing from ordinary production and set
+The 1994 penalties preceded the 1996 Penal Code and the more detailed [drug code adopted
+in 1999](/history/burkina-faso-drug-code-1999/), which distinguished small personal growing from ordinary production and set
 the minimum-fine architecture judges still work within.[@1]

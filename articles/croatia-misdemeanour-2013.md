@@ -32,4 +32,4 @@ The category change mattered more than the money. A misdemeanour is handled as a
 
 ## The line that held
 
-Every later attempt to move further has failed. Legalisation bills, including one proposing nine plants per adult, were tabled without success, and the government rejected the latest after a debate in November 2022.[@1] Medical cannabis has been nominally legal since 2015, yet pharmacies ran out in 2018 and a 2025 market survey found no medicine on sale.[@4] The 2013 compromise — a fine instead of a file — remains [Croatia's](/country/hr/) cannabis law.
+Every later attempt to move further has failed. Legalisation bills, including one proposing nine plants per adult, were tabled without success, and the government rejected the latest after a [debate in November 2022](/history/croatia-hemp-bill-debate-2022/).[@1] Medical cannabis has been nominally legal since 2015, yet pharmacies ran out in 2018 and a [2025 market survey](/history/croatia-medical-market-2025/) found no medicine on sale.[@4] The 2013 compromise — a fine instead of a file — remains [Croatia's](/country/hr/) cannabis law.

@@ -12,3 +12,5 @@ Growing, producing and international trafficking of high-risk drugs carry
 ten to twenty years of forced labour and a fine of three times the value
 of the drugs seized; giving or offering drugs to a person for personal use
 carries five to ten years.[@1,2]
+
+It changed the [Drug Code of 1997](/history/senegal-code-des-drogues-1997/).

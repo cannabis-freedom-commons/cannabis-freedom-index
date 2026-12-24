@@ -18,10 +18,10 @@ The High Court, recording the change a decade later, read it as a statement of i
 
 ## Bands, not just ceilings
 
-The same 1986 judgment turned the new ceiling into working practice. Reviewing a E300 fine for 14.85 kg of dagga, the Chief Justice replaced it with three years in prison and laid down bands: personal-use amounts normally mean a fine for a first offender, while wholesale suppliers cultivating or holding for widespread distribution face at or near the maximum even the first time.[@1] Couriers and retailers face substantial custodial sentences; the isolated or social supplier may still escape with a non-custodial one.[@1]
+The same 1986 judgment turned the new ceiling into working practice. Reviewing a E300 fine for 14.85 kg of dagga, the Chief Justice replaced it with three years in prison and [laid down bands](/history/swaziland-phiri-sentencing-1986/): personal-use amounts normally mean a fine for a first offender, while wholesale suppliers cultivating or holding for widespread distribution face at or near the maximum even the first time.[@1] Couriers and retailers face substantial custodial sentences; the isolated or social supplier may still escape with a non-custodial one.[@1]
 
 The judgment also shows why ceilings mattered on the ground. Dagga sold for fifty cents a 10-gram packet and E400 a sack; Phiri's 14.85 kg haul was worth E700, more across the South African border.[@1] The Chief Justice accepted that even schoolchildren were smoking, yet warned courts not to go soft just because a rural family lived off the crop: cultivation remained a crime Parliament regarded as a social evil.[@1]
 
 ## The ceiling held
 
-Three years later the High Court applied those bands to a grower caught uprooting plants in a 9,705-plant field, cutting four years to two with one suspended.[@2] The 1976 maxima are still the law cited for dagga sentences today — the five-year figure in the current [Eswatini profile](/country/sz/) traces straight back to this order. The later medical-cannabis bills would amend the same 1922 Act rather than replace it.
+Three years later the High Court [applied those bands to a grower](/history/swaziland-magagula-sentencing-1989/) caught uprooting plants in a 9,705-plant field, cutting four years to two with one suspended.[@2] The 1976 maxima are still the law cited for dagga sentences today — the five-year figure in the current [Eswatini profile](/country/sz/) traces straight back to this order. The later medical-cannabis bills would amend the same 1922 Act rather than replace it.

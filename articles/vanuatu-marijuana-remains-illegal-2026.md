@@ -15,6 +15,6 @@ and hemp activity required strict licensing, secure management and export,
 with no local sales.[@1]
 
 His comments followed public confusion in late 2025; he said the government
-had changed legislation to help approved firms obtain bank accounts.[@1]
+had [changed legislation](/history/vanuatu-cannabis-banking-vote-2025/) to help approved firms obtain bank accounts.[@1]
 
-The export industry followed the licensing law and February 2023 rules.[@1]
+The export industry followed the licensing law and [February 2023 rules](/history/vanuatu-export-cannabis-rules-signed-2023/).[@1]

@@ -10,3 +10,6 @@ new drugs in 1951.[@1]
 
 The filing does not reproduce the law itself, so its exact treatment of
 cannabis is not confirmed here.[@1]
+
+Antigua and Barbuda [legalised 15 grams and four plants in
+2018](/history/antigua-decriminalisation-2018/).

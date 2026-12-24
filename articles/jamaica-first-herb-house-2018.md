@@ -35,5 +35,5 @@ The road since has been hard. Legal herb houses sold at roughly five to ten time
 price, traditional growers mostly stayed outside the licensed system, and Kaya accumulated
 losses reported at US$8.8 million before merging with the ganja marketing platform NUGL in
 April 2022.[@4,5] By the mid-2020s dozens of cultivators and retailers held licences, but the legal
-sector still covered only a fraction of the island's ganja — a tension the 2026 fee-free
-routes for small growers were designed to address.
+sector still covered only a fraction of the island's ganja — a tension the [2026 fee-free
+routes for small growers](/history/jamaica-small-grower-routes-2026/) were designed to address.

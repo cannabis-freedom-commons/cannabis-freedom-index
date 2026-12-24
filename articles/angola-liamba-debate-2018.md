@@ -22,3 +22,6 @@ Nothing moved. No bill was tabled, no debate scheduled, and the law reads as it 
 Angola keeps the arrangement Livingstone found a century and a half earlier: prohibition on
 paper, diamba in the market — now joined by police operations that destroy two-hectare
 fields in Lunda-Norte and dismantle 52-tonne farms in Humpata.[@2,3]
+
+The law they were arguing about dates from [1999, when personal-use penalties were cut and
+trafficking terms raised](/history/angola-drug-law-1999/).

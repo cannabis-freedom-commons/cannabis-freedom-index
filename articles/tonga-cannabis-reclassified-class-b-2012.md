@@ -10,3 +10,5 @@ years to T$50,000 or seven years; under 28 g carried T$5,000 or one
 year.[@1]
 
 The change took effect on 27 November 2012.[@1]
+
+The sentence it cut had been [raised in 2003](/history/tonga-illicit-drugs-control-act-2003/).

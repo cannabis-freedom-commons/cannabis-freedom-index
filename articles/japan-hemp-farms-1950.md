@@ -26,7 +26,7 @@ In 1950, two years after Japan's Cannabis Control Act, about 25,000 farms still 
 
 ## A law that regulated, not erased
 
-The 1948 Act banned possession and made growing subject to a licence, but it left the licensed trade alive.[@1] In the months before it passed, Emperor Hirohito visited hemp farms in Tochigi prefecture. Junichi Takayasu, who runs Japan's cannabis museum, keeps a 1947 photograph of the visit and says the emperor came to assure growers that they and their livelihood would be protected.[@2]
+The 1948 Act banned possession and made growing subject to a licence, but it left the licensed trade alive.[@1] In the months before it passed, Emperor Hirohito visited hemp farms in Tochigi prefecture. Junichi Takayasu, who runs Japan's cannabis museum, keeps a 1947 photograph of the visit and says [the emperor came to assure growers](/history/japan-hirohito-hemp-assurance-1947/) that they and their livelihood would be protected.[@2]
 
 The reassurance was not empty. Licensed farmers continued to grow hemp for rope, nets, cloth, paper and food.[@2] Hemp seed stayed in *shichimi*, the seven-spice blend, and hemp fibre stayed in the ropes at Shinto shrines.[@2]
 
@@ -38,7 +38,7 @@ The collapse came later, as artificial fibres took the textile market and the co
 
 ## What was left
 
-By 2015 Japan grew hemp on 7.6 hectares, and by March 2017 only 30 people held growing permits.[@3] The 2019 farm count was 35 growers on 9 hectares, about 90% of it in Tochigi.[@4] Tottori prefecture banned hemp production altogether in 2016 after the president of a licensed hemp company and two employees were arrested on cannabis possession charges.[@3]
+By 2015 Japan grew hemp on 7.6 hectares, and by March 2017 only 30 people held growing permits.[@3] The 2019 farm count was 35 growers on 9 hectares, about 90% of it in Tochigi.[@4] Tottori prefecture [banned hemp production altogether](/history/japan-tottori-hemp-ban-2016/) in 2016 after the president of a licensed hemp company and two employees were arrested on cannabis possession charges.[@3]
 
 The law still draws a careful line. "Cannabis" excludes the plant's seed and mature stalk, which is why hemp seed can be sold for food and why shrine ropes can be hemp.[@5] Since March 2025 a Type 1 grower must use seed from plants with no more than 0.3% delta-9 THC, and must treat seed before passing it on.[@5]
 

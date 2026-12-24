@@ -22,3 +22,6 @@ case, a community of 17- to 20-year-olds led by a Frenchwoman artist, briefly
 hospitalised all together then sent home under surveillance while still smoking
 daily.[@1] Benoist stresses that cannabis is completely overshadowed on the
 island by the far worse problem of alcoholism.[@1]
+
+Fifty years later the island's drug survey found home-grown [zamal losing
+ground](/history/reunion-ofdt-trend-2021-2022/).

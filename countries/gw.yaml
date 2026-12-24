@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 624
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   The 1993 decree-law criminalises use and small personal possession or cultivation, with different
   custody bands for high-risk plants, cannabis oil and other cannabis derivatives. Its youth waiver
@@ -126,6 +126,8 @@ context:
       custody bands, and supply carries up to twelve years.[@dl2b93] The youth waiver
       needs minority, no repeat offence and a solemn undertaking together, so it is no
       general first-offender exemption.[@dl2b93]
+      Growing, selling and using cannabis were already banned [under Portuguese rule in
+      1948](/history/portuguese-guinea-cannabis-ban-1948/).
     sources:
       - dl2b93
   medical:

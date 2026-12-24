@@ -18,7 +18,7 @@ Saudi Arabia's prohibition is nearly as old as the kingdom. In 1934 the founding
 | 2009 | Statute of the National Committee for Narcotics Control approved |
 | 2010 | Implementing regulations issued |
 
-The 1955 resolution is the first point at which the source describes penalties, and it lists four groups: smugglers, those who help them, dealers and users. Use was punishable from the start of the written record.
+The [1955 resolution](/history/saudi-arabia-penalties-1955/) is the first point at which the source describes penalties, and it lists four groups: smugglers, those who help them, dealers and users. Use was punishable from the start of the written record.
 
 ## What the current law adds
 

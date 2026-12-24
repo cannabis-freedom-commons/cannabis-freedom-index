@@ -34,5 +34,5 @@ None of it operates. With no proclamation date, no licences have issued, no disp
 opened, and the only lawful source of cannabis in the country remains an adult's own four
 home-grown plants.[@3] Every element of the system — the Authority, the licences, the
 religious-use route — exists in law but not in fact, leaving Trinidad and Tobago with
-decriminalised possession and home growing beside a licensing Act that has never been turned
+[decriminalised possession and home growing](/history/trinidad-decriminalisation-2019/) beside a licensing Act that has never been turned
 on.

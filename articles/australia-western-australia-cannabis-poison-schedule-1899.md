@@ -51,3 +51,6 @@ Section 36 preserved exceptions concerning compounded medicines, prescriptions, 
 Section 33 supplied penalties for unlawful poison sales and breaches of keeping or sale requirements: up to **£100** or **twelve months’ imprisonment**, with or without hard labour. The precise offence and applicable exception remained important.
 
 This was regulation within the colony of Western Australia. The sources do not establish a nationwide cannabis ban, a general offence of possessing cannabis, or the frequency with which these provisions were enforced.
+
+Wider limits followed in [1926, when Australia restricted cannabis imports to medicine and
+research](/history/australia-ban-1926/).

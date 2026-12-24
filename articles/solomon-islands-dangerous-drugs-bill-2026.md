@@ -47,7 +47,8 @@ was when choosing a sentence.
 The Bills and Legislation Committee heard from both Iomea and Kelesi. The proposal
 was expected to be finalised and tabled in Parliament, while the committee's
 hearing was due to continue the following week. It remained before Parliament on
-28 October 2026 and had not become law.
+28 October 2026 and had not become law. The law in force is still the
+[Dangerous Drugs Act of 1941](/history/solomon-islands-dangerous-drugs-act-1941/).
 
 ## In the index
 

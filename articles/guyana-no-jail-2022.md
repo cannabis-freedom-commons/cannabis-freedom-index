@@ -33,3 +33,6 @@ The government's release gives the aims as fewer repeat offenders, less crowded 
 ## Why the index moved
 
 Three scores rise. Possession goes from 1 to 2: up to 30 grams is still an offence that ends in court, but the court can no longer send the person to prison. Enforcement goes from 1 to 3, because a law that had treated 15 grams as trafficking now answers twice that amount with counselling or community work. Consumption goes from 1 to 2. Growing and sharing are unchanged, and there is no lawful supply. The total moves from 9 to 17.
+
+The country's attorney general had [backed non-custodial sentences in
+2015](/history/guyana-ag-meets-rastas-2015/).

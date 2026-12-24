@@ -32,3 +32,6 @@ The resolution keeps the plant out of the country. A manufacturer must import it
 ## Why the index moved
 
 Access rose from 0 to 1 and the total from 14 to 15. RDC 327 opened pharmacy sale, on prescription, to cannabis products that have not gone through full registration as medicines. The step is small because the route is narrow: a last-resort medicine, nearly free of THC, made from imported material. Cultivation stays at 1 and the rules for people who use cannabis did not change.
+
+The path to pharmacies began in 2015, when Brazil [moved cannabidiol from prohibition to special
+control](/history/brazil-cbd-controlled-substance-2015/).

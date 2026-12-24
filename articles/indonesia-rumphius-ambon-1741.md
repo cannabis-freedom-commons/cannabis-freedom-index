@@ -36,3 +36,7 @@ The Hituese Moors begged the male root from his own garden to chew against virul
 Then came the quarrel. Garcia da Orta and Cristóvão da Costa held that lust-inducing *bangue* could not be true *Cannabis*, since Dioscorides taught that hemp extinguishes lust.[@2] Rumphius answered drily: *Ginji* is Indian hemp all right — but the lust comes not from the plant, rather from the commotion of the senses and above all the amber and musk mixed into it.[@2]
 
 From Ambon gardens to kings' exhilaration, the chapter shows a complete drug culture a century before prohibition reached the archipelago — whose later colonial history continues on [Indonesia's page](/country/id/).[@1]
+
+In 1918 a government study still [found no cannabis problem in the
+colony](/history/indonesia-boorsma-study-1918/); [Aceh banned the plant in
+1924](/history/aceh-cannabis-ban-1924/).

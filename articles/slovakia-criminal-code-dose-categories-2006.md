@@ -22,6 +22,6 @@ The scheme lasted eighteen years. Courts worked with "usual single doses" — an
 
 ## Grams replace doses
 
-In August 2024 Act 40/2024 split the old drug offence into four and replaced usual doses with fixed amounts.[@2] Possessing cannabis in a negligible amount, up to 2 g (or up to 200 mg of THC above 2 g), now carries up to one year; growing up to two plants for one's own use carries up to six months, with larger tiers above.[@2] The milder text applied immediately, including to earlier acts.[@2]
+In August 2024 [Act 40/2024](/history/slovakia-penal-reform-2024/) split the old drug offence into four and replaced usual doses with fixed amounts.[@2] Possessing cannabis in a negligible amount, up to 2 g (or up to 200 mg of THC above 2 g), now carries up to one year; growing up to two plants for one's own use carries up to six months, with larger tiers above.[@2] The milder text applied immediately, including to earlier acts.[@2]
 
 The reform cut the threatened sentences but kept the structure: even the negligible band remains a criminal offence, with courts able to withhold punishment while ordering treatment.[@2] From doses to grams, [Slovakia](/country/sk/) still counts cannabis in a courtroom.

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 116
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Cannabis is controlled under the 2012 drug law. Unlawful possession carries prison terms; the law
   retains limited discretion for customary consumption and cultivation and provides both voluntary
@@ -229,6 +229,9 @@ context:
       No legal recreational supply exists, though 'happy pizza' restaurants and street sellers
       operate openly in some cities, tolerated rather than licensed. Unlawful possession carries two
       to five years in prison.[@cann,law]
+      French rule had put [cannabis extracts and
+      resin](/history/cambodia-indochina-narcotics-schedule-1949/) on the narcotics list in 1949,
+      but not the herb.
     sources:
       - cann
       - law

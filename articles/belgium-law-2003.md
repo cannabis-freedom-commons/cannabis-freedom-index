@@ -24,10 +24,10 @@ The accompanying prosecution guideline of 16 May gave the rule numbers: up to 3 
 
 ## The court that unpicked it
 
-The compromise did not survive the Court of Arbitration. In judgment 158/2004 the court annulled the reporting exception, finding its criteria — nuisance, problematic use — too vague to delimit police discretion.[@2] Rather than criminalising more, the government answered with a new ministerial directive in February 2005 that treated up to 3 grams and one plant as the lowest prosecution priority nationwide.[@3]
+The compromise did not survive the Court of Arbitration. In judgment 158/2004 the court [annulled the reporting exception](/history/belgium-cannabis-registration-annulment-2004/), finding its criteria — nuisance, problematic use — too vague to delimit police discretion.[@2] Rather than criminalising more, the government answered with a new ministerial directive in February 2005 that treated up to 3 grams and one plant as the lowest prosecution priority nationwide.[@3]
 
 ## What the procedure looks like
 
-The 2005 directive standardised the station-house routine: a simplified report, a fine in the low hundreds of euros for a first case, and no prosecutor unless the holder exceeded the user amount, caused a nuisance, or triggered an aggravating circumstance — repeated possession within a year, use around minors, or dealing.[@3] The full offence still carries three months to a year and fines up to 800,000 euros for those cases.[@3]
+The [2005 directive](/history/belgium-three-grams-2005/) standardised the station-house routine: a simplified report, a fine in the low hundreds of euros for a first case, and no prosecutor unless the holder exceeded the user amount, caused a nuisance, or triggered an aggravating circumstance — repeated possession within a year, use around minors, or dealing.[@3] The full offence still carries three months to a year and fines up to 800,000 euros for those cases.[@3]
 
 The 2003 lines still define [Belgium's](/country/be/) cannabis law: a fine of about 120 to 200 euros for a first low-priority case, rising to 208 to 400 for a second, and eight days to a month inside for a repeat — while prosecutors may still bring charges, with reasons, even below the lines.[@3]

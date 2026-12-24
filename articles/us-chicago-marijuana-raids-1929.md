@@ -53,3 +53,5 @@ subdue him. Harry Anslinger seized on the report. In the mid-1930s the Federal B
 Chicago, Elizabeth Bass, became one of its most effective campaigners. She told women's clubs and the
 temperance movement that "dope parties" were common on the North Side and that high school pupils were
 supplied from South Chicago's "Mexican colony".
+
+New Orleans had seen a [similar round-up in 1926](/history/us-new-orleans-roundup-1926/).

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 96
 recreational: death
 medical: none
-updated: "2026-10-29"
+updated: '2026-12-24'
 summary: >-
   Severe penalties include prison and, for specified trafficking offences, caning or a mandatory
   death sentence. Death sentences are imposed but no execution is known since 1957. Simple
@@ -242,6 +242,8 @@ context:
       All recreational use is prohibited: consumption itself is an offence proved by urine test,
       cultivation starts at three years, and trafficking over 500 g carries a mandatory death
       sentence that is imposed but not carried out.[@mda,hoc]
+      Possessing cannabis without permission has been a crime at least [since
+      1956](/history/brunei-dangerous-drugs-enactment-1956/).
     sources:
       - mda
       - hoc

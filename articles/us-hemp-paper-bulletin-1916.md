@@ -15,7 +15,7 @@ sources:
     locator: "Chapter 4, Paper Making; split_010.htm"
 ---
 
-Jack Herer made USDA Bulletin 404 part of his argument for hemp's industrial revival.
+[Jack Herer](/history/us-emperor-wears-no-clothes-1985/) made USDA Bulletin 404 part of his argument for hemp's industrial revival.
 The original study supports a narrower conclusion: hemp hurds could make usable printing
 paper, with practical obstacles still to solve.
 

@@ -26,3 +26,7 @@ of three times the value seized.[@2]
 Nearly three decades on, the 1997 text still governs: no licensed production, no
 medical route, and a transit trade the law was written before — seizures rose from 82
 kg in 2006 to 2,444 kg in 2021.
+
+A decade earlier Benin had set [narcotics penalties with a treatment route for
+users](/history/benin-narcotics-penalties-treatment-law-1987/); in 2018 it wrote [prison terms for
+cannabis into its penal code](/history/benin-penal-code-drug-offences-2018/).

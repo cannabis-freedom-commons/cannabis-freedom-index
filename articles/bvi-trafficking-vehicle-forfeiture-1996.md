@@ -11,3 +11,6 @@ and the court found it was used, or intended for use, in the offence.[@1]
 The rule also incorporated procedures for owners to seek restoration.[@1]
 
 It extended the drug law's existing property-forfeiture rules.[@1]
+
+A year earlier the territory had [rewritten its possession rules and presumed supply above 50
+grams](/history/bvi-possession-rewrite-1995/).

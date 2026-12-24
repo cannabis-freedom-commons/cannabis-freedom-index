@@ -28,8 +28,8 @@ Both questions asked whether Slovenia should allow the activity on its territory
 
 ## The medical answer became law first
 
-The 2024 vote for medical cannabis led to the Medical and Scientific Cannabis Act of 2025, under which any physician may prescribe cannabis on professional judgment.[@3] The bill that followed the personal-use vote took longer: the Cannabis for Limited Personal Use Act was notified to the European Commission as a draft on 30 July 2025.[@2]
+The 2024 vote for medical cannabis led to the Medical and Scientific Cannabis Act of 2025, under which any physician may prescribe cannabis on professional judgment.[@3] The bill that followed the personal-use vote took longer: the Cannabis for Limited Personal Use Act was [notified to the European Commission](/history/slovenia-personal-use-eu-opinion-2025/) as a draft on 30 July 2025.[@2]
 
 ## What the vote did not do
 
-A consultative referendum advises; it does not enact. Personal possession stayed a non-criminal misdemeanour with a fine, growing stayed prosecutable as production, and the draft four-plants-per-adult rule stayed a draft.[@1,2] Even Ljubljana's [Metelkova](/culture/traditions/metelkova/) autonomous zone, whose politics the 2024 vote belongs to, gained no separate drug law from the result.[@1] The referendum remains the base layer under [Slovenia's](/country/si/) current scores: a public instruction its parliament is still carrying out.
+A consultative referendum advises; it does not enact. Personal possession stayed a non-criminal misdemeanour with a fine, growing stayed prosecutable as production, and the draft four-plants-per-adult rule stayed a draft.[@1,2] Even Ljubljana's [Metelkova](/culture/traditions/metelkova/) [autonomous zone](/history/slovenia-metelkova-occupation-1993/), whose politics the 2024 vote belongs to, gained no separate drug law from the result.[@1] The referendum remains the base layer under [Slovenia's](/country/si/) current scores: a public instruction its parliament is still carrying out.

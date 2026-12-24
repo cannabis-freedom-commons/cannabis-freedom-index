@@ -23,3 +23,6 @@ reached the Portuguese Atlantic soon after.[@1]
 
 The pipe outlasted the route: the calabash water-pipe tradition carries the
 form across the region to this day.[@1]
+
+Nearly three centuries later the colony [banned cannabis medicines and emptied its pharmacies of
+them](/history/cape-verde-cannabis-medicines-ban-1958/).

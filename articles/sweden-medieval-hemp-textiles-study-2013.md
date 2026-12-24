@@ -39,3 +39,6 @@ That distinction matters when connecting agriculture to craft. A seed assemblage
 The history entry is dated 18 October 2013, when the study was published. The objects belong to much earlier periods. Placing the research at its publication date avoids inventing a single year in which Scandinavian people began weaving hemp.
 
 Recorded under [Sweden](/country/se/), the event also includes Norwegian evidence. It concerns craft, material identification and the recovery of overlooked cannabis history; it does not imply intoxicating use by the people who made or preserved the textiles.
+
+Hemp growing had been [banned in Sweden in 1970](/history/sweden-hemp-ban-1970/) and returned
+after a [European court ruling in 2003](/history/sweden-hemp-allowed-2005/).

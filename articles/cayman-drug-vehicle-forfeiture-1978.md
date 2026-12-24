@@ -16,3 +16,6 @@ introduced an ownership-restoration process with conditions including an
 innocent-owner route or a payment linked to the vessel's value.[@1]
 
 The official legislation history dates the change to 4 July 1978.[@2]
+
+A year earlier Cayman had [raised the maximum for possession to seven
+years](/history/cayman-cannabis-penalties-1977/).

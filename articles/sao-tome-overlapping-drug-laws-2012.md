@@ -19,5 +19,5 @@ same offences with partly different rules.[@1] A later judicial training manual
 argued that criminal penalties should follow the code, while the separate law
 continued to govern matters such as special procedures.[@1]
 
-The overlap endures in practice: courts apply the code's three-day-quantity
-tiers and trafficking bands, with the 2012 law behind the procedures.[@1]
+The overlap endures in practice: courts apply the code's [three-day-quantity
+tiers](/history/sao-tome-penal-code-2012/) and trafficking bands, with the 2012 law behind the procedures.[@1]

@@ -4,8 +4,8 @@ sources:
     url: https://www.namibian.com.na/high-court-rejects-bid-to-declare-cannabis-possession-law-unconstitutional/
 ---
 
-Juvani Swartbooi, sentenced to 12 months for dealing in 2021, asked the
-Windhoek High Court to strike down the rule that holding more than 115 g of
+Juvani Swartbooi, sentenced to 12 months for dealing in 2021, [asked the
+Windhoek High Court](/history/namibia-constitutional-challenge-2021/) to strike down the rule that holding more than 115 g of
 dagga presumes dealing unless the contrary is proved.[@1]
 
 Deputy Judge President Hannelie Prinsloo dismissed the application: dealing

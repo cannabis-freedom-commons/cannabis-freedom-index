@@ -36,7 +36,7 @@ The original scan places the notice on printed page **312**, the tenth page of t
 
 ## Pharmaceutical permission and fiscal rules
 
-A separate **1905** newspaper report had already distinguished domestic hemp-cigarette manufacture and sale from controlled imports. It said that domestic trade was not prohibited by the monopoly rules, while imports required fiscal permission and payment of specified classes of charges.
+A separate **1905** [newspaper report](/history/austria-hemp-cigarette-monopoly-clarification-1905/) had already distinguished domestic hemp-cigarette manufacture and sale from controlled imports. It said that domestic trade was not prohibited by the monopoly rules, while imports required fiscal permission and payment of specified classes of charges.
 
 That report and the 1907 notice concern different regulatory questions. Fiscal treatment alone does not establish pharmaceutical authorization, while this named-product authorization does not show that import controls disappeared.
 

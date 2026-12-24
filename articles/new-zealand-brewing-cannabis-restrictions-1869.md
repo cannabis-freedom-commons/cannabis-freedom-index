@@ -38,3 +38,6 @@ Section 134 also imposed a **£50** penalty for knowingly selling or disposing o
 The gazetted text is direct evidence of cannabis-specific trade restrictions effective in 1869. It does not establish a general prohibition on cannabis possession by everyone, or a ban on every medicinal use. The exceptions and the identity of the regulated traders are essential to understanding its reach.
 
 The source does not show how frequently cannabis was used in brewing or whether these particular provisions produced prosecutions. Those questions require separate enforcement evidence. The entry records the commencement of the documented rules, rather than assuming that the statute’s 1868 title supplies their operative date.
+
+Controls on cannabis as a drug came with the [Dangerous Drugs Act of
+1927](/history/new-zealand-dangerous-drugs-1927/).

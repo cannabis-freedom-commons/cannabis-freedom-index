@@ -31,3 +31,6 @@ An occupier or manager who permitted premises to be used for unlawful cultivatio
 The code also allowed named medical, pharmaceutical, laboratory and state professionals to handle specified drugs where necessary for their work. That exception sat alongside the offences and their purposes.[@1]
 
 The [South Sudan profile](/country/ss/) uses these distinctions to explain possession, personal growing and supply separately. The code provides several possible responses to a personal-use case: prison, a fine and, when the court’s findings support it, treatment.[@1]
+
+Cannabis had been illegal in the south since the [Sudanese hashish law of
+1924](/history/south-sudan-ban-1924/).

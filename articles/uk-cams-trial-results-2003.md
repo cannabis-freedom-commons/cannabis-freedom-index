@@ -34,3 +34,7 @@ simple claim that the trial proved efficacy or showed no benefit at all.
 We checked the author-university abstract and the book passage, not the complete trial
 paper. This is research context for the [United Kingdom](/country/gb/), with no change
 to legal permissions.
+
+Five years earlier the [House of Lords had recommended prescription
+access](/history/uk-lords-therapeutic-cannabis-inquiry-1997/). Patients got it [in
+2018](/history/uk-medical-cannabis-2018/).

@@ -15,3 +15,7 @@ banks.[@1]
 
 The bill was to be amended so that it could become law only after a
 referendum.[@1]
+
+Possession of up to 10 grams has been [decriminalised since
+2017](/history/belize-decriminalisation-2017/), and in 2025 the island of Caye Caulker [voted
+against a regulated industry](/history/belize-caye-caulker-referendum-2025/).

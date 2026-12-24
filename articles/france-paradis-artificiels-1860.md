@@ -53,3 +53,6 @@ Reading it through its own text preserves its ambivalence. Baudelaire understood
 Baudelaire had already set out a related argument in his 1851 essay *Wine and Hashish*, collected in Maurice Stang’s translation in *Hashish, Wine, Opium*. In section 6 he favours wine as a companion to work and sociability, while portraying hashish as an escape that weakens the will to act. Section 7 endorses the musical theorist Barbereau’s preference for imagination exercised through willpower rather than intoxication.
 
 This earlier essay helps explain why the 1860 title should not be read as a simple celebration of drugs. The comparison expresses Baudelaire’s moral and aesthetic hierarchy; its claims about the health effects of either substance are nineteenth-century assertions, not present-day medical findings. The translated collection also includes works by Théophile Gautier, whose voice should be distinguished from Baudelaire’s.
+
+The [Club of the Hashish-Eaters](/history/france-club-des-hashischins-1844/) had been founded in
+Paris in 1844.

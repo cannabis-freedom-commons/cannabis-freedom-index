@@ -14,5 +14,5 @@ tonnes.[@1] Nyusi asked not for a bill but for thinking: studies first, position
 later.
 
 Whether the studies come will decide if Mozambique joins the continent's slow
-reconsideration or keeps the arrangement White found at Delagoa Bay in 1798:
+reconsideration or keeps the arrangement White found at [Delagoa Bay in 1798](/history/mozambique-delagoa-bay-bang-1798/):
 smoke first, law later.

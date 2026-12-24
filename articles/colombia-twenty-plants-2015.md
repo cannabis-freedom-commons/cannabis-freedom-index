@@ -23,9 +23,9 @@ counterpart for growers of the twenty grams a person may carry.
 
 ## Where the rule came from
 
-Colombian courts had been moving this way for two decades. In 1994 the Constitutional
-Court held that possessing drugs in amounts for personal use was lawful. The government
-confirmed a figure of 20 grams for cannabis in 2012. What the 2015 ruling added was
+Colombian courts had been moving this way for two decades. In 1994 [the Constitutional
+Court held](/history/colombia-personal-dose-1994/) that possessing drugs in amounts for personal use was lawful. The government
+confirmed a figure of [20 grams for cannabis in 2012](/history/colombia-twenty-grams-confirmed-2012/). What the 2015 ruling added was
 the source: until then a user could lawfully hold cannabis but had no lawful way of
 producing it.
 

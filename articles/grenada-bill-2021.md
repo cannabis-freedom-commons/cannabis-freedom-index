@@ -14,3 +14,5 @@ It died when Parliament was dissolved before the June 2022 election.[@1]
 
 Five years later the 2026 Act passed with lower plant counts, a higher age
 and a higher possession limit.[@2]
+
+Grenada [legalised possession and home growing in 2026](/history/grenada-decriminalisation-2026/).

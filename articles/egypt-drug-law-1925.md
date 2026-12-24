@@ -14,3 +14,6 @@ possession of heroin, cocaine, raw opium and their derivatives.[@1]
 
 The Anglo-Egyptian authorities stiffened drug penalties and imprisoned
 thousands.[@1]
+
+Hashish had been [banned since 1879](/history/egypt-import-ban-1879/). The next full rewrite was
+the [narcotics law of 1960](/history/egypt-law-182-1960/).

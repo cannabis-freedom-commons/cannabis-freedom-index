@@ -41,3 +41,6 @@ Those omissions define the limits of this account. A prohibition on public sale 
 An imperial memoir supplies evidence that the ruler claimed to have issued a command. Assessing implementation would require additional administrative records or independent observations of markets after the order.
 
 The event therefore appears in the history of [India](/country/in/) as Mughal context. It does not establish uninterrupted prohibition across the territories of the later Indian state, or justify a continuous score change extending from 1609 to the present.
+
+Under British rule officials took the opposite view: in 1798 Bengal's Board [recommended a tax
+instead of a ban](/history/india-bhang-tax-1798/).

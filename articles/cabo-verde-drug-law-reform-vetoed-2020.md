@@ -5,7 +5,7 @@ sources:
 ---
 
 On 20 February 2020 Cabo Verde's president vetoed parliament's authorisation
-to rewrite the 1993 drug law.[@1]
+to rewrite the [1993 drug law](/history/cabo-verde-drug-law-1993/).[@1]
 
 Parliament had authorised the government to draft a new drug law that included
 suspended sentences with compulsory treatment.[@1] President Jorge Carlos Fonseca

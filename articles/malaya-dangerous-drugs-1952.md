@@ -27,3 +27,5 @@ Three later additions set the Act apart. Section 37 presumes that a person found
 ## Why the index moved
 
 The 1952 ordinance did not make cannabis illegal in Malaya, since earlier colonial laws had already done that, so five of the six scores stay where they were. The index lowers enforcement from 2 to 1 at this point: cannabis now sat in one consolidated statute with opium, licensed by the Minister and punished by the courts, and every later tightening, from the trafficking presumption to caning and the death penalty, was written into this text.
+
+Malaysia made death [mandatory for trafficking in 1983](/history/malaysia-mandatory-death-1983/).

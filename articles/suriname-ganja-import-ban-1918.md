@@ -9,7 +9,7 @@ sources:
     year: 1917
 ---
 
-The 1908 ordinance set 1 March 1918 as the end of ganja imports.[@1]
+The [1908 ordinance](/history/suriname-opium-law-1908/) set 1 March 1918 as the end of ganja imports.[@1]
 
 The contemporary encyclopedia also described a ban on cannabis cultivation
 and possession from that date, with pharmacy rules preserved.[@1]

@@ -47,3 +47,5 @@ A historical supply rule can precede a broader drug-control framework without co
 The database uses the ordinance date given by Hoflund, 7 January 1876. It does not claim an independently verified commencement clause, cannabis-specific penalty or complete list of authorized suppliers. Those questions require the original text.
 
 This event adds an early restriction to the history of [Sweden](/country/se/). It remains unscored context: the narrow supply finding does not justify applying the country’s later prohibition scores to the entire intervening period. The article records what has been established and leaves the missing legal detail explicit.
+
+Possession without permission became punishable in [1930](/history/sweden-narcotics-decree-1930/).

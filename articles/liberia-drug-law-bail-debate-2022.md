@@ -14,5 +14,5 @@ prosecution.[@1] The West Africa Drug Policy Network, which worked on the
 amendment with Representative Thomas Goshua and the drug agency, urged a
 compromise protecting people who use drugs.[@1]
 
-The argument previewed the 2023 overhaul: trafficking became non-bailable, while
+The argument previewed the [2023 overhaul](/history/liberia-non-bailable-2023/): trafficking became non-bailable, while
 other possession kept cash bail worth twice the bond.[@1]

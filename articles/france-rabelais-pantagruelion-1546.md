@@ -45,3 +45,6 @@ A literary narrator, a medical writer and a traveller do not supply the same kin
 Pantagruelion gives cannabis history an example of hemp as a material worth celebrating in its own right. The subject is connected to the older meaning of [hemp](/culture/language/hemp/), encompassing rope, cloth and useful fibre.
 
 Its appearance in 1546 is a literary publication, not a change in French cannabis law. No score change follows from it.
+
+Three centuries later another circle of French writers met around the drug form of the plant at
+the [Club of the Hashish-Eaters](/history/france-club-des-hashischins-1844/).

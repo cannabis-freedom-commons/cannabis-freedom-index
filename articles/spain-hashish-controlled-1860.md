@@ -41,3 +41,6 @@ These provisions should be read together without assuming every cannabis product
 ## What this establishes
 
 The original gazette establishes an express hashish classification and concrete commercial safeguards. It does not establish a general offence of possessing cannabis, an across-the-board cultivation ban, or how frequently officials enforced the rules. The previous database claim that the measure was weakly enforced has therefore been removed: the ordinance itself cannot substantiate that conclusion.
+
+In 1928 the state [took over the trade in Indian hemp](/history/spain-first-restrictions-1929/)
+and began to fine illicit holding.

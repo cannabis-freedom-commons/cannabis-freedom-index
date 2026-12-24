@@ -5,8 +5,8 @@ sources:
 ---
 
 The French drug observatory's September 2026 report on 2025 found
-home-grown zamal at about €10 a roll of roughly 10 g with quality still
-declining, while imported skunk at €10 a gram was supplanting it and
+home-grown zamal at about €10 a roll of roughly 10 g with [quality still
+declining](/history/reunion-ofdt-trend-2021-2022/), while imported skunk at €10 a gram was supplanting it and
 imported resin sold at about €20 a gram.[@1]
 
 Customs and police tightened air and sea controls under the prefect's

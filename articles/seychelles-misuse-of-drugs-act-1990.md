@@ -8,5 +8,5 @@ sources:
 The legislature enacted the Misuse of Drugs Act, which would later govern
 cannabis possession and trafficking cases.[@1]
 
-It came into operation on 1 July 1995, five years after enactment, as the
+It [came into operation on 1 July 1995](/history/seychelles-misuse-of-drugs-commencement-1995/), five years after enactment, as the
 Supreme Court explained in its 2000 Francois judgment.[@1]

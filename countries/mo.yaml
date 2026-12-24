@@ -9,7 +9,7 @@ dependency:
     Portuguese law. Its drug law, Law 17/2009, is separate from mainland China's.
 recreational: illegal
 medical: limited
-updated: '2026-10-24'
+updated: '2026-12-24'
 summary: >-
   Cannabis use, personal possession and home growing carry three months to a year in prison or a
   fine. Larger personal stocks can trigger production or trafficking penalties, including a
@@ -135,6 +135,8 @@ context:
       There is no legal way to get cannabis. Personal acquisition or possession brings three
       months to one year or a fine of 60–240 day-rates; above five daily reference quantities
       (1 g per day for herbal cannabis) production or trafficking rules apply.[@law]
+      Cannabis was named in [Macau's narcotics list of
+      1961](/history/macau-cannabis-schedule-1961/).
     sources:
       - law
   production:

@@ -9,7 +9,7 @@ sources:
     url: https://sherloc.unodc.org/cld/uploads/res/document/penal-code_html/PENAL_CODE_ERITREA.pdf
 ---
 
-Eritrea told the UN children's-rights committee that its 2015 Penal Code
+Eritrea told the UN children's-rights committee that its [2015 Penal Code](/history/eritrea-penal-code-2015/)
 was not yet enforced and identified the Transitional Penal Code as the
 working law.[@1]
 

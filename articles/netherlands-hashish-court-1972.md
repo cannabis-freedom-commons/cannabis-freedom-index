@@ -26,3 +26,7 @@ trade. We record the interpretation as enforcement context for the
 [Netherlands](/country/nl/). The chapter does not reproduce the judgment or give a case
 number, so this account is attributed to Snelders rather than presented as a separately
 verified judicial holding. It does not establish the start of the national prohibition.
+
+Cannabis had been the country's [main drug offence since
+1967](/history/netherlands-cannabis-offences-surge-1967/); four years after the ruling the
+Netherlands [began to tolerate small amounts](/history/netherlands-toleration-1976/).

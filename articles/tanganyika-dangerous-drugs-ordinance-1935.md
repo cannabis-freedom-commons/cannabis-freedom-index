@@ -24,3 +24,7 @@ Cannabis gets Part IV to itself. Section 7 bars importing or exporting any resin
 ## Ten years in the High Court
 
 The penalty clause bites: up to twenty thousand shillings or ten years with or without hard labour in the High Court, up to five thousand shillings or twelve months in a subordinate court of the first class, with forfeiture of everything involved and court-ordered destruction in every case.[@1] The [country page](/country/tz/) follows the law from this consolidation to the present Act.
+
+Growing, holding and using cannabis had been [banned since
+1926](/history/tanganyika-noxious-plants-ban-1926/). Tanzania [replaced the colonial drug laws in
+1996](/history/tanzania-illicit-traffic-act-1995/).

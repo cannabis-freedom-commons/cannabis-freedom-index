@@ -42,7 +42,7 @@ Reporting only the summary maximum conceals the higher route. Reporting the unit
 without checking the applicable conversion also risks giving a false cash tariff. Neither
 maximum establishes the sentence normally imposed for a small personal amount.
 
-The endnotes identify the Penalties Miscellaneous Amendments Act 2009 as amending sections
+The endnotes identify the [Penalties Miscellaneous Amendments Act 2009](/history/solomon-islands-drug-penalty-units-2009/) as amending sections
 35 and 39 from 1 October 2009. They do not, on their own, establish the size of a cash increase
 compared with the previous version.
 
@@ -55,6 +55,6 @@ permission to cultivate cannabis or evidence of a functioning patient supply ser
 
 The government catalogue lists the reprint, incorporating amendments through 1 October 2009,
 as current. Parliament's committee subsequently called for submissions on Bill 9 of 2025,
-with a deadline and announced inquiry start of 17 February 2026. The proposal is retained as
+with a deadline and announced inquiry start of 17 February 2026. The [proposal](/history/solomon-islands-dangerous-drugs-bill-2026/) is retained as
 a debate event: it remained before Parliament on 28 October 2026, and its text would raise
 only the general assessor-court maximum in section 39(2)(a), not create new cannabis offences.

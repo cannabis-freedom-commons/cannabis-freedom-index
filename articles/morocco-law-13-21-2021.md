@@ -8,7 +8,7 @@ sources:
     url: https://h24info.ma/maroc/usage-legal-du-cannabis-au-maroc-six-nouvelles-decisions-entrees-en-vigueur/
 ---
 
-On 14 July 2021 King Mohammed VI signed, at Fès, the dahir promulgating Law 13-21 "on the licit uses of cannabis". It appeared in the French edition of the Bulletin officiel on 5 August 2021. Morocco did not repeal its prohibition: the law opens with the word "notwithstanding" and then names the three texts it carves an exception from — the 1922 dahir on poisonous substances, the dahir of 24 April 1954 "prohibiting kif hemp", and the 1974 law on drug addiction.
+On 14 July 2021 King Mohammed VI signed, at Fès, the dahir promulgating Law 13-21 "on the licit uses of cannabis". It appeared in the French edition of the Bulletin officiel on 5 August 2021. Morocco did not repeal its prohibition: the law opens with the word "notwithstanding" and then names the three texts it carves an exception from — the 1922 dahir on poisonous substances, the [dahir of 24 April 1954](/history/morocco-spanish-zone-dahir-1954/) "prohibiting kif hemp", and the [1974 law on drug addiction](/history/morocco-narcotics-law-1974/).
 
 ## What can be authorised
 

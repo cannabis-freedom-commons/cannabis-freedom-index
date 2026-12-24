@@ -22,3 +22,5 @@ The Attorney General's registry records the Act's commencement on 2 October 2026
 Seeds, once the one part of the plant the definition left alone, are now fully inside the
 prohibition — a tightening that touches growers first, since every plant starts as a
 seed.
+
+It began as a [bill in September 2026](/history/tanzania-seed-possession-bill-2026/).

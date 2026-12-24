@@ -16,3 +16,6 @@ Its scope matters: this is cosmetics guidance. It does not independently establi
 position of every food, seed or medicine containing a cannabis-related ingredient, nor does it
 announce a general cannabis patient programme. The history entry records a regulatory clarification
 rather than a newly established blanket ban on every use of CBD.
+
+Controlled substances have been under a [licensing framework since
+1992](/history/cabo-verde-licit-drug-market-1992/).

@@ -11,3 +11,5 @@ manufacture and research.[@1]
 It passed first reading in the House of Delegates after a campaign by the
 Belau Cannabis Society; President Surangel Whipps Jr. voiced
 reservations.[@1]
+
+Five years later Palau instead [toughened its drug law](/history/palau-drug-law-2026/).

@@ -16,3 +16,6 @@ harm-reduction programmes under health ministry protocols.[@1]
 
 Penalties for distributors (3 to 10 years), traffickers (5 to 20 years) and
 financiers (30 years) would stay as they are.[@1]
+
+The bill would change [Law 50-88](/history/dominican-republic-law-50-88-1988/), in force since
+1988.

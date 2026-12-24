@@ -12,3 +12,7 @@ Governor Alejandro García Padilla visited one of the businesses and reported
 A later court judgment independently records The Family Dispensary beginning
 sales to authorised patients on that date, before a dispute over its local use
 permit.[@1]
+
+The programme began with a [governor's executive order in
+2015](/history/puerto-rico-medical-executive-order-2015/) and gained [a law of its own in
+2017](/history/puerto-rico-medical-cannabis-law-2017/).

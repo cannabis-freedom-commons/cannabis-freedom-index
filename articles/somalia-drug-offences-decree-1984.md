@@ -18,3 +18,7 @@ penalties.[@1]
 The 1984 text still anchors the profile's supply and premises offences four decades
 later — a statutory baseline from a state that no longer exists in the same form, cited
 because nothing has verifiably replaced it.
+
+Possession and trade without permission had been [punishable since
+1970](/history/somalia-narcotics-law-1970/). A month after the decree it was [turned into a
+statute](/history/somalia-drug-offences-conversion-1984/).

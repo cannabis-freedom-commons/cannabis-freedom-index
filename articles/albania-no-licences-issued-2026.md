@@ -20,7 +20,7 @@ Nearly three years after Albania legalised growing cannabis for medical and indu
 
 ## A cautious law, slowly applied
 
-The July 2023 law created a National Cannabis Control Agency and opened licensed cultivation and processing for medical and industrial use, with products destined for export.[@2] It took the government around a year just to approve the zones where cultivation would be allowed.[@1]
+[The July 2023 law](/history/albania-medical-2023/) created a National Cannabis Control Agency and opened licensed cultivation and processing for medical and industrial use, with products destined for export.[@2] It took the government around a year just to approve the zones where cultivation would be allowed.[@1]
 
 Albania's restraint was deliberate and regional. North Macedonia's earlier licensing boom had collapsed into scandal: media investigations linked licences to people with criminal records in Serbia and Albania, and 26 companies lost their licences between 2021 and 2024.[@1] Tirana watched and waited.[@1]
 

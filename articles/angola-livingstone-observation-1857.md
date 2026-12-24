@@ -19,6 +19,6 @@ calabash — earliest documented in Angola in 1832 — carried the custom across
 region.[@1]
 
 Livingstone's note fixes the pattern that still defines Angolan cannabis: formally
-forbidden, practically everywhere. A 2009 UN drugs report called cannabis the most common
-illicit drug in the country, grown in almost every province — the open market of Luanda,
+forbidden, practically everywhere. A 2009 UN drugs report called cannabis the [most common
+illicit drug in the country](/history/angola-cannabis-widespread-2010/), grown in almost every province — the open market of Luanda,
 moved to the shadows but never closed.[@2]

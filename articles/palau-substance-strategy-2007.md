@@ -10,3 +10,5 @@ penalties.[@1]
 
 The plan was a policy document, not a change in the criminal law; the
 citation tier for two ounces or less remains.[@1]
+
+The penalties it criticised had been [set in 1997](/history/palau-drug-penalties-1997/).

@@ -29,3 +29,6 @@ The order did not touch cannabis directly: its schedule lists only amidone (with
 ## Reported through London
 
 The text reached the United Nations from the British government under article 21 of the 1931 Limitation Convention as amended by the 1946 protocol, with the Secretary-General circulating it to members and parties in 1949.[@1] One boundary stays: the filing reproduces the 1948 order, not the 1925–1932 Laws, so the exact cannabis provisions of the principal text remain unconfirmed here.[@1] The [country page](/country/cy/) continues the story from this colonial framework.
+
+The colony [consolidated its cannabis controls in
+1956](/history/cyprus-dangerous-drugs-law-1956/).

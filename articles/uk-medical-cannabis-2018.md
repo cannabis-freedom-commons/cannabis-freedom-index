@@ -31,3 +31,6 @@ The memorandum explains the limits by "the very high levels of unlawful recreati
 ## Why the index moved
 
 Only access changed, by one point, and the total moved from 14 to 15. Before November 2018 the sole lawful cannabis medicine was Sativex, licensed in 2010 and rescheduled in 2013. Afterwards a specialist could prescribe a wider range, including the plant itself in a form that is not smoked. Possession, growing and supply outside a prescription stayed Class B offences, so no other score moved.
+
+A year later the medicines watchdog for England [approved two cannabis-based
+medicines](/history/uk-nice-cannabis-guidelines-2019/).

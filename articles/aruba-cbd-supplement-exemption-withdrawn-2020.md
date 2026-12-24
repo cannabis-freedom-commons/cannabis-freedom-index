@@ -6,7 +6,7 @@ sources:
     url: https://www.iva.aw/importa-productonan-cu-cbd
 ---
 
-A separate exception had covered specified supplements, foods and external-use
+A [separate exception](/history/aruba-cbd-medicine-2019/) had covered specified supplements, foods and external-use
 products — and in January 2020 it was withdrawn.[@1]
 
 The withdrawal left the medicinal import route as the only CBD channel:

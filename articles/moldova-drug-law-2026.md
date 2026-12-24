@@ -54,3 +54,6 @@ The replacement law did not move [Moldova's](/country/md/) six scores. Personal
 psychoactive cannabis cultivation remained prohibited, while the newly detailed
 route concerns authorised low-THC hemp. The entry records the legal framework and
 its effective date rather than an expansion of personal access.
+
+Small-scale possession and use had been [administrative offences since
+2009](/history/moldova-administrative-offence-2008/).

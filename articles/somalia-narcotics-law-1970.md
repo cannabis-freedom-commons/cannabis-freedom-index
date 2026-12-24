@@ -20,7 +20,7 @@ contains twenty articles and a record-keeping schedule. Reading it alongside the
 offences decree gives a firmer historical basis than a general reference to a penal code.
 
 Law 46 is dated 3 March 1970 and was published on 22 August. Its article 3 authorises the Health
-Secretary to establish the controlled-substance list. Decree 227, dated 26 September and
+Secretary to establish the controlled-substance list. [Decree 227](/history/somalia-cannabis-schedule-1970/), dated 26 September and
 published on 29 October, expressly lists Cannabis, with Hashish as a synonym, and Indian Hemp.
 These dates identify verified controls; they do not establish Somalia's first cannabis ban.
 The earlier restriction in the index remains an estimate.
@@ -54,7 +54,7 @@ were used.
 
 ## The later 1984 decree
 
-Decree-Law 5 of 18 May 1984 prescribes ten years and a 50,000-shilling fine for unlawful drug
+[Decree-Law 5 of 18 May 1984](/history/somalia-drug-offences-decree-1984/) prescribes ten years and a 50,000-shilling fine for unlawful drug
 manufacture, production, import, dealing or supply to another person. Article 2 prescribes five
 years for allowing a public or private place to be used for consumption, and three years for
 entering such a place to consume. These are specific premises-related offences; the wording

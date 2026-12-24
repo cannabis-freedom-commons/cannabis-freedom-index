@@ -13,7 +13,7 @@ case, but it stopped well short of establishing legal retail sales.
 
 ## From repeated rulings to a general declaration
 
-Between 2015 and 2019, the court's First Chamber ruled five times that the blanket
+Between 2015 and 2019, the court's [First Chamber ruled five times](/history/mexico-smart-ruling-2015/) that the blanket
 prohibition disproportionately restricted the right to free development of the
 personality. The court contrasted that serious interference with the prohibition's
 limited protection of health and public order.

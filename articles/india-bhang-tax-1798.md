@@ -18,7 +18,7 @@ On 29 May 1798, Bengal’s Board advised the Governor-General in Council against
 
 ## The document behind the date
 
-The Indian Hemp Drugs Commission reproduced the conclusion in paragraph 556 of its 1894 report. It identified Board letter No. 22 and supplied its date. The inquiry considered several intoxicants, including ganja, bhang and charas, alongside substances such as opium, tobacco and toddy.
+The [Indian Hemp Drugs Commission](/history/india-hemp-drugs-commission-1894/) reproduced the conclusion in paragraph 556 of its 1894 report. It identified Board letter No. 22 and supplied its date. The inquiry considered several intoxicants, including ganja, bhang and charas, alongside substances such as opium, tobacco and toddy.
 
 The original 1798 letter has not been independently inspected here. The account rests on its reproduction by the later official commission, with the distinction between the two documents retained in the citation.
 

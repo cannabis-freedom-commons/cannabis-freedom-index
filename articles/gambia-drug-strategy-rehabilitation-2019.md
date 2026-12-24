@@ -11,8 +11,8 @@ burdensome fines, prison sentences and limited rehabilitation — and called for
 alternatives for young and first-time offenders.[@1]
 
 The plan asked for rehabilitation facilities, counselling, skills training and
-alternatives such as community service, plus a review of the drug laws after the 2014
-first-offender reform.[@1] It diagnosed a system dominated by punishment with little
+alternatives such as community service, plus a review of the drug laws after the [2014
+first-offender reform](/history/gambia-first-offenders-2014/).[@1] It diagnosed a system dominated by punishment with little
 help during and after imprisonment.[@1]
 
 The strategy sits inside the profile as the honest counterweight to its own penalty

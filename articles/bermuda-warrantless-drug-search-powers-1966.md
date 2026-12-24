@@ -16,5 +16,5 @@ carrying them, without a warrant.[@1]
 
 Officers had to justify the reasonableness of their conduct.[@1]
 
-A later inquiry into the 1968 disturbances said the law was being
+A [later inquiry](/history/bermuda-wooding-search-criticism-1969/) into the 1968 disturbances said the law was being
 interpreted too widely in marijuana policing.[@2]

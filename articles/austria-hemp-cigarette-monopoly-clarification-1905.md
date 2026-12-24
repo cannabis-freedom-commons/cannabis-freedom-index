@@ -33,3 +33,8 @@ This creates a clear distinction between domestic trade and import access. The a
 The report establishes a fiscal distinction, not the complete pharmaceutical law governing every cigarette or ingredient. It does not say that a fiscal permission displaced health controls, prescription requirements or restrictions on a named foreign manufacturer's product.
 
 The entry is therefore unscored context in the [Austrian](/country/at/) chronology. Its narrow wording preserves the useful finding: early regulation could treat locally made hemp cigarettes and imported products differently, without settling every question about their medicinal supply or personal use.
+
+The import ban it referred to had been [in place since
+1882](/history/austria-grimault-cigarettes-import-ban-1882/). Two years later one Austrian brand
+was [approved for sale on
+prescription](/history/austria-trnkoczy-hemp-cigarettes-pharmacy-approval-1907/).

@@ -33,4 +33,4 @@ Article 10 lets specialists in neurology, oncology, anaesthetics, psychiatry and
 
 ## Why the index moved
 
-The total rose from 9 to 21, the largest step in Malta's series before legalisation in 2021. Possession rose from 1 to 3, because up to 3.5 grams became a fixed penalty of at most €100 with no criminal court involved, and consumption from 1 to 2. Cultivation rose from 0, the score for a mandatory prison term, to 1, since a single plant could now end in probation. Enforcement rose from 2 to 4.
+The total rose from 9 to 21, the largest step in Malta's series before [legalisation in 2021](/history/malta-legalisation-2021/). Possession rose from 1 to 3, because up to 3.5 grams became a fixed penalty of at most €100 with no criminal court involved, and consumption from 1 to 2. Cultivation rose from 0, the score for a mandatory prison term, to 1, since a single plant could now end in probation. Enforcement rose from 2 to 4.

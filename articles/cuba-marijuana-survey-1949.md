@@ -20,3 +20,6 @@ documented account.[@1]
 
 The cheap cigarette form, easy to hide, put it within reach of people with
 slight means.[@1]
+
+Possession had been punishable [since the drug law of
+1919](/history/cuba-cannabis-drug-trade-controls-1919/).

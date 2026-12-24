@@ -39,3 +39,5 @@ The original date of the Karlsruhe council's warning is not given. This record t
 The reproduced text does not order a sales ban, prohibit importation, introduce a possession offence or specify a cannabis penalty. It demonstrates official scrutiny of a cannabis-labelled commercial medicine and its advertising. It cannot establish those additional legal restrictions.
 
 The event remains unscored context in Germany's history. Separate reports of a Hamburg prohibition require their own evidence and should not be inferred from the Karlsruhe warning or the Darmstadt republication.
+
+Indian hemp had been [reserved for pharmacies since 1872](/history/germany-pharmacy-only-1872/).

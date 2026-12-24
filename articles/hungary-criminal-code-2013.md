@@ -21,7 +21,7 @@ On 1 July 2013 Hungary's new Criminal Code made consumption itself a crime again
 
 ## A decade of widening and narrowing
 
-Hungary had let small-quantity offenders enter treatment instead of prosecution since 1993.[@1] The 1999 tightening restricted that route; a new government reopened it to all users in 2003, requiring six months of treatment or counselling.[@1] In 2004 the Constitutional Court ordered several diversion exemptions annulled — including joint-consumption cases — while retaining the core exemption for small-quantity possession and cultivation with six consecutive months of treatment.[@3]
+Hungary had let small-quantity offenders enter treatment instead of prosecution since 1993.[@1] The 1999 tightening restricted that route; a new government [reopened it to all users in 2003](/history/hungary-diversion-widened-2003/), requiring six months of treatment or counselling.[@1] In 2004 the [Constitutional Court ordered](/history/hungary-diversion-constitutional-ruling-2004/) several diversion exemptions annulled — including joint-consumption cases — while retaining the core exemption for small-quantity possession and cultivation with six consecutive months of treatment.[@3]
 
 ## The 2013 reversal
 

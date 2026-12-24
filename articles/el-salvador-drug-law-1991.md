@@ -9,5 +9,5 @@ possession and trafficking.[@1]
 
 Possession brought three to six years in prison, growing five to ten.[@1]
 
-The 2003 law replaced it: the term for less than two grams fell to one to
+The [2003 law](/history/el-salvador-drug-law-2003/) replaced it: the term for less than two grams fell to one to
 three years, while the one for growing rose to five to fifteen.[@1]

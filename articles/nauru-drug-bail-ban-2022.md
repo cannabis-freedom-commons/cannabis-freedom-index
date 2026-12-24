@@ -19,3 +19,6 @@ covered bail while appealing a conviction.[@1,2]
 
 In a later one-gram cannabis case, the court ordered the defendants
 released from remand after imposing fines and community service.[@3]
+
+Two years later Nauru [made prison mandatory for cannabis
+possession](/history/nauru-drug-penalties-raised-2024/).

@@ -16,6 +16,6 @@ household.[@1,2]
 It also asked whether old minor convictions should be cleared, arguing that
 criminal records can limit people's economic opportunities.[@2]
 
-The review followed the 2025 referendum and invited comments by 1 September
-2026; in October the premier expected the final report and supporting
+The review followed the [2025 referendum](/history/cayman-decriminalisation-referendum-2025/) and invited comments by 1 September
+2026; in October the premier [expected the final report](/history/cayman-cannabis-reform-timetable-2026/) and supporting
 legislation in November or December.[@1,3]

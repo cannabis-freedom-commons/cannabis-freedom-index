@@ -9,3 +9,5 @@ sources:
 A 2011 report noted large-scale cannabis cultivation in Dominica for both
 trafficking and local use, estimating 85 hectares (210 acres) of cannabis
 cultivated each year.[@1,2]
+
+Home growing became [legal in 2020](/history/dominica-decriminalisation-2020/).

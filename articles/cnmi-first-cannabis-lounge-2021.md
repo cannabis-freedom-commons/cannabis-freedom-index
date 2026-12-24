@@ -13,5 +13,5 @@ licence in July.[@1,2]
 Customers could bring their own cannabis or buy it at the adjoining shop,
 while staff checked identification at the entrance.[@1]
 
-The venue extended the 2018 legalisation beyond home use after the first
+The venue extended the [2018 legalisation](/history/cnmi-cannabis-act-2018/) beyond home use after the first
 retail shop opened that summer.[@1]

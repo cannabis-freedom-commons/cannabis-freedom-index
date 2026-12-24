@@ -45,3 +45,6 @@ Stojan's archival study places the measure within the medicinal-cigarette trade.
 That context supports a careful reading of the regulation's named-product boundary. The newspaper notice and the regional concession have not been independently retrieved in this pass, so they remain attributed to the study. They do not supply a verified date for a new authorization: the study also finds advertisements for Trnkóczy's cigarettes in **1881**, before the import ban.
 
 This event is attached to Austria as a historical imperial measure. Agreement with the Hungarian government is expressly recorded, but the entry does not reconstruct separate implementation throughout every territory of the dual monarchy. It carries no invented national score change.
+
+Austrian-made hemp cigarettes stayed on sale, as [an official clarification of
+1905](/history/austria-hemp-cigarette-monopoly-clarification-1905/) spelled out.

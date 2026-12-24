@@ -49,3 +49,6 @@ A separate clause preserved the right of medical practitioners, chemists, druggi
 The memorandum characterizes importation and sale as a state monopoly from February 1892. That describes the administration’s arrangement; it does not erase the text’s specific permissions, exceptions and distinctions between activities.
 
 Recorded under [India](/country/in/), this was a rule of the princely state of Baroda. It adds evidence of nineteenth-century cannabis regulation without implying a single law for all Indian territories. The event is unscored regional context, with its particular institutional and geographical scope retained.
+
+A year later Britain agreed to an [inquiry into hemp drugs across
+India](/history/india-hemp-drugs-commission-appointed-1893/).

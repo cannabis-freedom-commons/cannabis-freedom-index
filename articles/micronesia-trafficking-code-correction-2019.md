@@ -10,3 +10,6 @@ that the 2014 annotated code had omitted.[@1]
 It added import and export to section 1141 and created a
 fifteen-year/$15,000 tier for large amounts of heroin, cocaine, LSD or
 crystal meth; marijuana remained in the five-year/$5,000 tier.[@1]
+
+A [bill of 2026](/history/micronesia-trafficking-fine-bill-2026/) would add minimum fines for
+trafficking.

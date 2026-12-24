@@ -13,3 +13,6 @@ nonmedical use, and required a progress report within three months.[@1]
 
 Regulations and licensing followed before dispensaries began serving patients
 in December 2016.[@1]
+
+The [first dispensaries](/history/puerto-rico-first-medical-dispensaries-2016/) began serving
+patients at the end of 2016.

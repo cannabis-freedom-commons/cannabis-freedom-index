@@ -14,3 +14,6 @@ some activities proceeded through the public-health programme.[@1]
 
 In 2026 the government again emphasised prevention and customs
 controls.[@2]
+
+Ten years later the government again [put customs controls and prevention
+first](/history/greenland-hash-prevention-response-2026/).

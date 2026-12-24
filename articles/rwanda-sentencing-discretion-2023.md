@@ -13,6 +13,6 @@ sentence, fines to a quarter of the statutory minimum, and community-service
 sentences could be suspended.[@1]
 
 For cannabis the change softened the edges without moving the ban: use and
-possession kept their one-to-two-year band with community service as the express
+possession kept their [one-to-two-year band](/history/rwanda-possession-clause-2019/) with community service as the express
 alternative, and Category I supply kept its life sentence on paper — now with a
 judge able to cut it to fifteen years.[@1]

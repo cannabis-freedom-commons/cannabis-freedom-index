@@ -17,3 +17,7 @@ development and protect health and young people.[@2]
 
 Parliament later announced a continuation of the meeting after the March
 hearing was adjourned.[@3]
+
+The government had set up a [committee to prepare legalisation in
+2024](/history/sint-maarten-cannabis-committee-2024/); in August 2026 the prime minister [warned
+against rushing](/history/sint-maarten-pm-cannabis-caution-2026/).

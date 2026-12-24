@@ -20,8 +20,8 @@ cannabis prohibition in France.
 ## War and the "boche poisons"
 
 The law amended an older one, of 19 July 1845, which had regulated the sale of poisons. By the 1900s
-doctors were alarmed by morphine and cocaine sold freely by druggists, and the Hague Opium Convention of
-1912 obliged signatories to control these drugs. The war made the case urgent. Earlier wars had left demobilised soldiers dependent on opiates, and the
+doctors were alarmed by morphine and cocaine sold freely by druggists, and the [Hague Opium Convention of
+1912](/history/hague-opium-convention-1912/) obliged signatories to control these drugs. The war made the case urgent. Earlier wars had left demobilised soldiers dependent on opiates, and the
 historian of pharmacy François Chast writes that the slaughter of the Marne and Verdun sealed the fate of
 the legislation. The bill's
 rapporteur in the Senate, Dominique Delahaye, called cocaine, morphine and heroin one of the most
@@ -54,5 +54,5 @@ pharmacists with traffickers.
 ## What followed
 
 A law of 13 July 1922 and a decree-law of 29 July 1939 hardened the system. Until 1970, using a drug
-in private stayed outside the law; the law of 31 December 1970 made using any illegal drug an offence.
+in private stayed outside the law; the [law of 31 December 1970](/history/france-use-criminalised-1970/) made using any illegal drug an offence.
 [France](/country/fr/) still bans recreational cannabis.

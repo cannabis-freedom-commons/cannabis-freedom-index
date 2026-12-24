@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 716
 recreational: illegal
 medical: none
-updated: 2026-10-27
+updated: '2026-12-24'
 summary: >-
   Recreational cannabis remains criminalised. The criminal code provides a fine, up to five years in
   prison, or both for unlawful possession, use or personal cultivation. Medical production and industrial
@@ -111,6 +111,8 @@ context:
       established.[@code] Dealing carries up to fifteen years; the aggravated tier excludes
       cannabis.[@code] Enforcement bites: prosecutors reported an effective four-year term for 19.49
       kg in July 2026.[@npa2026]
+      Hemp was classed as a [dangerous drug by
+      1925](/history/southern-rhodesia-dangerous-drug-listing-1925/).
     sources:
       - code
       - npa2026

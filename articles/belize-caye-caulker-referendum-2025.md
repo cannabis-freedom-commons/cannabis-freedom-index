@@ -12,3 +12,6 @@ A majority said no.[@1]
 
 Supporters had pointed to money for schools, health care and tourism jobs;
 the 'Hope Not Dope' campaign opposed it.[@1]
+
+A national law to legalise the trade had already been [put on hold in
+2022](/history/belize-legalisation-bill-shelved-2022/).

@@ -24,7 +24,7 @@ take.[@1,2]
 
 ## Why the old law was not enough
 
-The 2020 Act had legalised only medicinal and industrial cannabis, and the hemp it
+The [2020 Act](/history/malawi-medical-industrial-2020/) had legalised only medicinal and industrial cannabis, and the hemp it
 envisaged disappointed. A Mchinji cooperative leader told VOA his industrial hemp took
 a long time to find any buyer, with imported seed expensive, while high-THC cannabis
 had buyers on the ground.[@2] Tobacco, meanwhile, still supplied about 13% of GDP and

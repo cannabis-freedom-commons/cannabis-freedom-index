@@ -11,3 +11,6 @@ Hemp products may contain up to 1.0% THC.[@1]
 
 The first medical marijuana licence had gone to Azul Wellness in May
 2023.[@1]
+
+The permits come from the [2022 law that legalised hemp and medical
+cannabis](/history/costa-rica-medical-2022/).

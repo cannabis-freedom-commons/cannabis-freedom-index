@@ -27,9 +27,9 @@ Sections 2 and 3 also prohibit manufacturing prohibited drugs in any form. The a
 
 ## What followed
 
-The law did not deter. By 1996 police recorded 241 cases of substance abuse. In 2002 the authorities reported that drug offences had become "the most frequent one faced by the Maldivian criminal courts", after a 200% increase. A rehabilitation centre opened in 1997 on a small island, taking people sentenced by a court to treatment.
+The law did not deter. By 1996 police recorded 241 cases of substance abuse. In 2002 the authorities reported that drug offences had become "the most frequent one faced by the Maldivian criminal courts", after a 200% increase. A [rehabilitation centre opened in 1997](/history/maldives-nncb-1997/) on a small island, taking people sentenced by a court to treatment.
 
-The direction has not changed since. Amendments that took effect on 7 March 2026 allow prosecutors to seek the death penalty for trafficking or importing more than 350 grams of cannabis, the same weight that started the law in 1977, if the Supreme Court bench is unanimous. Until then the maximum was life imprisonment, defined as 25 years.
+The direction has not changed since. [Amendments that took effect on 7 March 2026](/history/maldives-third-amendment-commencement-2026/) allow prosecutors to seek the death penalty for trafficking or importing more than 350 grams of cannabis, the same weight that started the law in 1977, if the Supreme Court bench is unanimous. Until then the maximum was life imprisonment, defined as 25 years.
 
 ## Why the index moved
 

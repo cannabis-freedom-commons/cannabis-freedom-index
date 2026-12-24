@@ -45,3 +45,6 @@ The same memorandum proposed assistance against both opium and cannabis cultivat
 Ambassador Robert McBride’s year-end letter to Rogers described the damage to bilateral relations. He reported that talks held in Mexico City on 27–30 October established a joint working group on narcotics, marijuana and dangerous drugs. The group worked through November and much of December on recommendations for further cooperation.
 
 McBride believed relations were improving but expected resentment over Intercept to persist. His account documents diplomatic repair and plans for enforcement. It does not establish that border searches permanently reduced the supply of cannabis or that every later eradication measure followed directly from this one operation.
+
+Smugglers kept finding new ways across the border: in 2011 they [fired cannabis over it with a
+catapult](/history/mexico-border-catapult-2011/).

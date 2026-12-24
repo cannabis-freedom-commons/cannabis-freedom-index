@@ -46,3 +46,6 @@ This independently published contemporary list corroborates the product restrict
 ## Limits of the finding
 
 Neither list establishes a general Russian offence of possessing cannabis, cultivating hemp, or supplying every cannabis medicine domestically. Nor does the 1878 entry name a manufacturer. The finding is consequently retained as a product-import restriction documented by contemporary reports, with no invented nationwide score change.
+
+Sowing Indian hemp without permission became a [crime in Soviet Russia in
+1934](/history/russia-indian-hemp-criminal-code-1934/).

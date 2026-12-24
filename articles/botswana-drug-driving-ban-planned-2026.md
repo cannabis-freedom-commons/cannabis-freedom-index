@@ -13,3 +13,6 @@ That is the announcement's characterisation, not an accurate statement that
 drug driving was lawful: published section 46(2) already prohibits driving
 while unfit through drugs, with penalties under section 46(4).[@1] No
 commencement date or enacted replacement was established.[@1]
+
+Two months earlier Botswana had [stopped jailing people for 60 grams or
+less](/history/botswana-low-level-possession-amendment-2025/).

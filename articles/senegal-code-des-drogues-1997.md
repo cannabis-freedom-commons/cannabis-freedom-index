@@ -11,3 +11,7 @@ revised by Law 2007-31 of 27 December 2007.[@1]
 
 The code carries cannabis personal possession and cultivation in Article
 109, with two months to one year and possible exemption.[@2]
+
+Trafficking penalties had been [strengthened in
+1987](/history/senegal-trafficking-amendment-adopted-1987/) and were [raised again in
+2007](/history/senegal-trafficking-law-2007/).

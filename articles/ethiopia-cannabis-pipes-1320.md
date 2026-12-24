@@ -38,3 +38,6 @@ The result is a historical chemical argument, not a modern direct measurement of
 The chapter does not identify the smokers, establish a religious ceremony or prove how cannabis reached the region. Van der Merwe proposed an Arabic connection as probable, while explicitly acknowledging that the route and timing were unknown.
 
 The find belongs to the material history of cannabis in [Ethiopia](/country/et/). It does not establish continuity with any modern religious community or explain the country’s later drug laws.
+
+The first modern limits came six centuries later, when a [law of
+1942](/history/ethiopia-cannabis-sales-controls-1942/) kept cannabis to a licensed medical trade.

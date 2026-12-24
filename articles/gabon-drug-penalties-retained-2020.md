@@ -16,3 +16,6 @@ treatment.[@1]
 The law replaced the previous code outright, so the tiers moved articles but not
 substance: use stayed short, possession stayed long, and the treatment door
 stayed open.[@1]
+
+The penalties themselves had been [rewritten in
+2019](/history/gabon-drug-penalties-rewritten-2019/).

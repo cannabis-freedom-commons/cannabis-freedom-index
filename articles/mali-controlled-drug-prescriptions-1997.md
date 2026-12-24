@@ -17,3 +17,6 @@ while imports needed a special ministerial certificate.[@1]
 
 These handling rules operated under the earlier criminal drug law and its
 scheduled list of narcotics.[@1,2]
+
+Outside medicine, a [law of 1983](/history/mali-law-83-14-1983/) set long forced-labour sentences
+for drug use and production.

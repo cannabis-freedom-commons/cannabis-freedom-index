@@ -3,6 +3,7 @@ title: Hash Bash
 summary: Every spring since 1972, a crowd has gathered on the University of Michigan's campus to smoke in public and call for legal cannabis.
 also: [Ann Arbor, John Sinclair]
 countries: [us]
+history: [us-sinclair-sentence-1969, us-john-sinclair-freedom-rally-1971, us-sinclair-conviction-reversed-1972, us-ann-arbor-five-dollar-fine-1972]
 image:
   src: ../../src/assets/culture/apr-7-07-hashbash.jpg
   alt: A crowd on a university square around a speaker and a large model of a cannabis leaf on a pole
@@ -24,17 +25,17 @@ Hash Bash is a gathering held every spring on the campus of the University of Mi
 
 ## Ten years for two joints
 
-[John Sinclair](https://en.wikipedia.org/wiki/John_Sinclair_(poet)) was a poet, the manager of the Detroit rock band MC5 and a founder of the White Panther Party. In 1969 he was sentenced to nine and a half to ten years in prison after giving two joints to an undercover narcotics officer.
+[John Sinclair](https://en.wikipedia.org/wiki/John_Sinclair_(poet)) was a poet, the manager of the Detroit rock band MC5 and a founder of the White Panther Party. In 1969 he was [sentenced](/history/us-sinclair-sentence-1969/) to nine and a half to ten years in prison after giving two joints to an undercover narcotics officer.
 
-The sentence made him a cause. In December 1971 fifteen thousand people filled Ann Arbor's Crisler Arena for the John Sinclair Freedom Rally. John Lennon and Yoko Ono performed, with Stevie Wonder, Phil Ochs and Bob Seger; Allen Ginsberg read; Bobby Seale and Jerry Rubin spoke.
+The sentence made him a cause. In December 1971 fifteen thousand people filled Ann Arbor's Crisler Arena for the [John Sinclair Freedom Rally](/history/us-john-sinclair-freedom-rally-1971/). John Lennon and Yoko Ono performed, with Stevie Wonder, Phil Ochs and Bob Seger; Allen Ginsberg read; Bobby Seale and Jerry Rubin spoke.
 
-Three days later Sinclair was released, having served twenty-nine months. On 9 March 1972 the Michigan Supreme Court declared the state's marijuana law unconstitutional.
+Three days later Sinclair was released, having served twenty-nine months. On 9 March 1972 the Michigan Supreme Court [threw out his conviction](/history/us-sinclair-conviction-reversed-1972/) and declared the state's marijuana law unconstitutional.
 
 ## The first of April
 
 On 1 April people gathered on the campus in response to the ruling. That was the first Hash Bash. The second, in 1973, drew about 3,000, among them a state representative, Perry Bullard, who favoured legalisation.
 
-The city went along. Ann Arbor's council passed a lenient ordinance in 1972, and in 1974 the voters made possession of a small amount a civil infraction. For decades the penalty in the city was a 30-dollar fine and 25 dollars in costs.
+The city went along. Ann Arbor's council passed [a lenient ordinance](/history/us-ann-arbor-five-dollar-fine-1972/) in 1972, and in 1974 the voters made possession of a small amount a civil infraction. For decades the penalty in the city was a 30-dollar fine and 25 dollars in costs.
 
 There was a catch that shaped the event. The campus is state property, and on it the much harsher state law applied. The police nonetheless tolerated open smoking at Hash Bash year after year, and the crowd smoked as a deliberate act of civil disobedience.
 

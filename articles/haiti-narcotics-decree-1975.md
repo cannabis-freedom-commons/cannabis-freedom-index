@@ -12,3 +12,7 @@ It was amended by laws of 1979 and 1980, partly repealed by a law of 7 June
 place.[@1]
 
 Its text was not read; it is known from the 2001 law's preamble.[@1]
+
+Indian hemp had been [limited to pharmacists and doctors since
+1923](/history/haiti-indian-hemp-pharmacy-law-1923/). The [drug law of
+2001](/history/haiti-drug-law-2001/) came next.

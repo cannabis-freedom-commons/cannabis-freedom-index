@@ -26,4 +26,4 @@ Section 4 bans cultivating the opium poppy or Indian hemp without the Governor's
 
 ## A year, fifteen hundred shillings, eight cases
 
-Conviction without a specific penalty draws up to a year in prison, a fine of up to fifteen hundred shillings, or both.[@2] The ban was not paper: the colony's 1952 report to the United Nations records eight hemp cases that year, with 1.75 kilograms seized and fines imposed, distinguishing the cannabis ban from licensed trade in other drugs and the registered-user opium supply.[@1] The [country page](/country/ye/) continues the story on both sides of unification.
+Conviction without a specific penalty draws up to a year in prison, a fine of up to fifteen hundred shillings, or both.[@2] The ban was not paper: the colony's [1952 report](/history/yemen-aden-cannabis-fines-1952/) to the United Nations records eight hemp cases that year, with 1.75 kilograms seized and fines imposed, distinguishing the cannabis ban from licensed trade in other drugs and the registered-user opium supply.[@1] The [country page](/country/ye/) continues the story on both sides of unification.

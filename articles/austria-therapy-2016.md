@@ -24,7 +24,7 @@ Section 13 now tells authorities what to do when the only suspicion is an offenc
 - The criminal police report to the health authority and send the prosecutor a short transfer report.
 - The health authority has the person assessed by a doctor experienced in drug problems. If a health measure is needed, such as medical monitoring, treatment, counselling or psychotherapy, it works to have the person accept one.
 
-On receiving the transfer report the prosecutor withdraws from the prosecution at once, unless something needs clearing up (section 35(9)). The case comes back to life only if, within a year, the health authority reports that the person refused the assessment or the measure, or if the person asks for it (section 38(1a)).
+On receiving the transfer report the prosecutor withdraws from the prosecution at once, unless something needs clearing up (section 35(9)). The case comes back to life only if, within a year, the health authority reports that the person refused the assessment or the measure, or if the person asks for it ([section 38](/history/austria-narcotics-act-1998/)(1a)).
 
 ## What the Act already did
 

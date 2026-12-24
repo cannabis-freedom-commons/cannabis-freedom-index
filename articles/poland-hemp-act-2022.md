@@ -14,7 +14,7 @@ sources:
     locator: First cultivation permit (December 2023); supply still imported; 2025 patient and volume figures
 ---
 
-When Poland legalised medical cannabis in 2017, every gram had to be imported — from Germany,
+When Poland [legalised medical cannabis in 2017](/history/poland-medical-2017/), every gram had to be imported — from Germany,
 Canada, the Netherlands. Five years later parliament voted to let Poland grow its own, but only
 just: the amendment of 24 March 2022, in force on 7 May, allowed cultivation of non-fibre
 cannabis solely by research institutes supervised by the agriculture minister, each plant tracked,

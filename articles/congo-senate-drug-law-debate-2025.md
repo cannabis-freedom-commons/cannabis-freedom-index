@@ -13,4 +13,4 @@ more than twenty years after Congo approved accession to the UN drug
 conventions, and the country had lacked a matching legal framework ever
 since.[@1]
 
-President Denis Sassou-N'Guesso signed the new drug law in August.[@1]
+President Denis Sassou-N'Guesso signed the [new drug law](/history/congo-drug-law-2025/) in August.[@1]

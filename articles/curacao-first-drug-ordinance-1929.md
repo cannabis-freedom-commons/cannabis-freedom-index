@@ -15,3 +15,5 @@ As the 1960 Opium Ordinance's own notes record, it replaced the 1929 text
 
 The 1960 replacement was signed on 28 March 1960 and took effect on 1 June
 1964 under a decree of 29 April 1964.[@2]
+
+A [replacement opium law](/history/curacao-replacement-opium-law-1964/) took over in 1964.

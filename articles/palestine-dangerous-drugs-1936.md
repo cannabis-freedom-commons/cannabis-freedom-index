@@ -11,7 +11,7 @@ sources:
     locator: "Chapter 2 (1928/1932/1936 amendments, OAC trafficker penalties, transit clause, dead-letter enforcement); Chapter 3 (Article 14 premises/pipes offence, hashish cafés, lower-class users)"
 ---
 
-In 1936 the British gave Palestine its toughest hashish law yet — on paper. The Dangerous Drugs Ordinance of that year, the latest version of the 1925 law, folded in the Opium Advisory Committee's recommendations: higher penalties for traffickers, a transit offence stated more plainly than ever, and, for the first time, a direct assault on the places where hashish was smoked.[@1]
+In 1936 the British gave Palestine its toughest hashish law yet — on paper. The Dangerous Drugs Ordinance of that year, the latest version of the [1925 law](/history/palestine-mandate-ordinance-1925/), folded in the Opium Advisory Committee's recommendations: higher penalties for traffickers, a transit offence stated more plainly than ever, and, for the first time, a direct assault on the places where hashish was smoked.[@1]
 
 ## Article 14: the cafés
 

@@ -15,3 +15,7 @@ destruction of seized substances on top.[@1]
 
 The naming lasted: where the 2020 code speaks only of narcotics, the 1995 text
 still shows what the law meant — hashish and Indian hemp, by name.[@1]
+
+Cannabis had been [banned again since 1978](/history/comoros-ban-restored-1978/), after a [short
+legal period that began in 1975](/history/comoros-legalisation-1975/). A [new code in
+2021](/history/comoros-penal-code-2021/) replaced this one.

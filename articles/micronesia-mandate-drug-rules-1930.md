@@ -13,3 +13,6 @@ The rules named opium, morphine and cocaine, not cannabis.[@1]
 
 They are the state of the law in 1930, not proof that no local rule touched
 cannabis.[@1]
+
+Cannabis came under control in the islands with the [Trust Territory drug law of
+1974](/history/micronesia-controlled-substances-act-1974/) at the latest.

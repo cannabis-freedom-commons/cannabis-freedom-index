@@ -19,3 +19,7 @@ practitioners or pharmacists.[@1]
 
 Cannabis and resin remained listed drugs, with cultivation prohibited
 outside the later licensed industry route.[@1,2]
+
+The islands had been under a [dangerous-drugs regulation since
+1939](/history/new-hebrides-dangerous-drugs-1939/). Licensed [medical cannabis and
+hemp](/history/vanuatu-hemp-cannabis-act-2021/) followed in 2022.

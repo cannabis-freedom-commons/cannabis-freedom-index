@@ -10,10 +10,10 @@ sources:
 
 Later summaries place a cultivation prohibition in 1884, but the Indian
 Hemp Drugs Commission's 1894 account already describes cultivation as
-prohibited in March 1879.[@1]
+[prohibited in March 1879](/history/egypt-import-ban-1879/).[@1]
 
-It identifies March 1884 with a different measure: export sale of
-confiscated hashish to fund enforcement rewards.[@1]
+It identifies March 1884 with a different measure: [export sale of
+confiscated hashish](/history/egypt-seized-hashish-export-sales-1884/) to fund enforcement rewards.[@1]
 
 The original instrument behind the separate 1884 cultivation claim has not
 been established; this retained record is unresolved, not a verified first

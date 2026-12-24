@@ -15,5 +15,5 @@ scheduled drugs, including any non-external-use preparation made from extract
 or tincture of Indian hemp.[@1]
 
 Whether the 1936 text already named cannabis is unconfirmed here; the order,
-not the Act, is what the file reproduces.[@1] The 1973 Narcotic Drugs Act
+not the Act, is what the file reproduces.[@1] The [1973 Narcotic Drugs Act](/history/barbados-narcotic-drugs-act-1973/)
 would later expressly repeal the 1936 law.[@1]

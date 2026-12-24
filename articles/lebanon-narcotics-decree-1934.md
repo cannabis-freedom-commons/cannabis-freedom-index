@@ -15,7 +15,7 @@ In the early 1930s Lebanon was shipping fifty to sixty tons of Egypt-bound hashi
 
 ## How the Beqaa became Egypt's supplier
 
-Lebanese growing began as an experiment around 1907; as Greece bowed to pressure and curtailed its own cannabis, cultivation in Lebanon "increased enormously".[@1] Peasants grew on orders from the big notables who owned the land — ministers, deputies, powerful republicans — and the French, frank about peasant livelihoods, let it be.[@1] When destruction was ordered, landlords balked: in the Beqaa's Baalbek district proprietors refused to destroy their crops and barred peasants from entering land to cut the hemp.[@1]
+Lebanese growing began as an [experiment around 1907](/history/lebanon-hashish-growing-begins-1907/); as Greece bowed to pressure and curtailed its own cannabis, cultivation in Lebanon "increased enormously".[@1] Peasants grew on orders from the big notables who owned the land — ministers, deputies, powerful republicans — and the French, frank about peasant livelihoods, let it be.[@1] When destruction was ordered, [landlords balked](/history/lebanon-landowners-resist-destruction-1929/): in the Beqaa's Baalbek district proprietors refused to destroy their crops and barred peasants from entering land to cut the hemp.[@1]
 
 ## Shaming Paris
 

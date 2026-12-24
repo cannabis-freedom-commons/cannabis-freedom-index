@@ -28,3 +28,6 @@ not amount to ending military penalties. The study also concerned a small group 
 soldiers, not the population of Panama. We record it on the [US timeline](/country/us/)
 as a debate in US-administered territory, without inferring a national legal change in
 Panama or a change in adult US scores.
+
+An earlier [Canal Zone committee](/history/panama-canal-zone-committee-1926/) had looked at the
+same question in the 1920s.

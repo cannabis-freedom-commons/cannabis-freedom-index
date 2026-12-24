@@ -7,3 +7,5 @@ sources:
 A campaign was ordered to confiscate and destroy cannabis across Egypt.[@1]
 
 Two years later a new law made growing and importing it illegal.[@1]
+
+Two years later Egypt [prohibited importing and growing hashish](/history/egypt-import-ban-1879/).

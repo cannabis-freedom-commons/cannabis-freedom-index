@@ -11,6 +11,6 @@ high" before committing it.[@1]
 The anecdote, preserved through Benoist's chapter, is the earliest dated
 individual cannabis-use report located for the island.[@1]
 
-Amale belongs with jamala and zamal in the island's Malagasy-rooted word
-family — one of the coast's oldest named smokes, attached to its oldest dated
+Amale belongs with jamala and zamal in the island's [Malagasy-rooted word
+family](/history/reunion-zamal-malagasy-roots-1729/) — one of the coast's oldest named smokes, attached to its oldest dated
 police blotter.[@1]

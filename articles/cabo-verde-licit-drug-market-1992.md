@@ -13,3 +13,6 @@ controlled medicines and prescriptions.[@1]
 
 The date records publication, not proof of an operating cannabis patient
 service.[@1]
+
+The criminal side followed a year later with the [drug-offences law of
+1993](/history/cabo-verde-drug-law-1993/).

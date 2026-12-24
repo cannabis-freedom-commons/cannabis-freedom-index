@@ -19,3 +19,5 @@ users, as the target.[@1]
 
 This date is parliamentary adoption; the government catalogue identifies
 the resulting Law 87-12 as dated 24 February 1987.[@2]
+
+Ten years later the rules were gathered in a [Drug Code](/history/senegal-code-des-drogues-1997/).

@@ -13,3 +13,6 @@ strong focus on young people, prevention and treatment.[@1]
 
 The health department commissioned the work after a parliamentary proposal
 seeking a balanced assessment.[@1]
+
+In 2026 the government chose to [put customs controls and prevention
+first](/history/greenland-hash-prevention-response-2026/).

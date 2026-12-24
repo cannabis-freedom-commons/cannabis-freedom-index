@@ -14,3 +14,6 @@ It was reintroduced as C.B. 24-41 on 11 August 2025.[@2]
 
 It was a modernization bill, not legalisation, and did not appear in the
 public-laws tables by October 2026.[@1,2]
+
+The code to be replaced goes back to the [Trust Territory law of
+1974](/history/micronesia-controlled-substances-act-1974/).

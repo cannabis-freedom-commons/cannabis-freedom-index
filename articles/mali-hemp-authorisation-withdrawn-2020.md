@@ -4,7 +4,7 @@ sources:
     url: https://www.maliweb.net/societe/culture-du-chanvre-industriel-au-mali-les-precisions-du-directeur-general-de-locs-2875623.html
 ---
 
-Mali withdrew the industrial-hemp authorisation granted in 2017 for a
+Mali withdrew the [industrial-hemp authorisation granted in 2017](/history/mali-hemp-authorisation-2017/) for a
 supervised production project.[@1]
 
 Central drug office director Adama Tounkara said the producers had sought

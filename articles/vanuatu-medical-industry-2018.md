@@ -13,8 +13,8 @@ sources:
 ---
 
 Vanuatu's cabinet backed a policy direction proposing medical-cannabis and
-hemp production for overseas markets, with legislation still to
-follow.[@1]
+hemp production for overseas markets, with [legislation still to
+follow](/history/vanuatu-hemp-cannabis-act-2021/).[@1]
 
 Agriculture Director Antoine Ravo saw agricultural potential, while
 farmer-network representative Lavinia Kaumaitotoya warned about diversion

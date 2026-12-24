@@ -9,3 +9,7 @@ ounces or less, the one-year tier above two ounces and the eight-year
 trafficking tier.[@1]
 
 Those tiers still define Palau's cannabis penalties.[@1]
+
+Ten years later the national drug strategy called the marijuana penalties [too
+lenient](/history/palau-substance-strategy-2007/), and in 2026 Palau [toughened the
+law](/history/palau-drug-law-2026/).

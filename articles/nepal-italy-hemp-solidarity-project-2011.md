@@ -25,3 +25,6 @@ This entry records a reported trade and cultural-preservation initiative. No ind
 of participants, export volumes, earnings or later outcomes was obtained. The project did not,
 on the evidence reviewed, establish a change in Nepal's cannabis law. Its history entry therefore
 moves no freedom score.
+
+In 2025 Nepali researchers [estimated what a national hemp economy could
+earn](/history/nepal-hemp-potential-study-2025/).

@@ -5,7 +5,9 @@ sources:
 ---
 
 In 1971 South Africa's Abuse of Dependence-producing Substances Act applied in
-the territory it then ruled as South West Africa.[@1]
+the territory it then ruled as South West Africa.[@1] Cannabis had been illegal there since a
+[German colonial ordinance of 1912](/history/namibia-german-hemp-ban-1912/), and a [South African
+law of 1929](/history/namibia-dagga-dependence-law-1929/) had banned possessing and using dagga.
 
 Namibia kept the Act as its drug law at independence in 1990 — which is why the
 country's cannabis prohibition still runs through a Pretoria statute that calls

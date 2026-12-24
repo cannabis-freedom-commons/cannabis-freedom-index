@@ -64,3 +64,5 @@ part of collected fines also supports treatment.
 The positive-test rule tightened how illegal use can establish possession, but it
 did not cross a scoring threshold in Palau's already criminalised system.
 [Palau's](/country/pw/) score therefore does not move.
+
+The earlier penalties had been [set in 1997](/history/palau-drug-penalties-1997/).

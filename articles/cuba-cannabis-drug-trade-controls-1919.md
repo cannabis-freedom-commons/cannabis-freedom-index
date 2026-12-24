@@ -35,6 +35,8 @@ sources:
     publisher: Linacre Press
     year: 1949
     locator: 'pp. 36–38'
+  - title: J. Bouquet — Cannabis (concluded), UN Bulletin on Narcotics, 1951, issue 1
+    url: https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1951-01-01_1_page005.html
 ---
 
 Cuba's drug law of 25 July 1919 regulated marijuana alongside opium and morphine, according to historian Dayron Oliva Hernández. Authorised import and production were reserved to recognised pharmacists and druggists. His account describes a system in which drug possession could also fall within the punishable definition of trafficking.[@1]
@@ -59,9 +61,13 @@ His examples of police operations concern opium. The specialised narcotics burea
 
 ## A 1949 survey traced the supply to Mexico
 
-Three decades later, Pablo Osvaldo Wolff's 1949 survey reported that marijuana had reached Cuba some thirty years earlier with Portuguese sailors, and that the island's supply still came mostly from Mexico while home growing increased as wartime shipping shrank.[@4] Cuba's police had already put the problem on record at the First Pan American Congress of Forensic Medicine and Criminology in Havana in September 1946.[@4] The cheap cigarette form, easy to hide, put it within reach of people with slight means.[@4]
+Three decades later, Pablo Osvaldo Wolff's 1949 survey reported that marijuana had reached Cuba some thirty years earlier with Portuguese sailors, and that the island's supply still came mostly from Mexico while home growing increased as wartime shipping shrank.[@4] Cuba's police had already put the problem on record at the First Pan American Congress of Forensic Medicine and Criminology in Havana in September 1946.[@4] The cheap cigarette form, easy to hide, put it within reach of people with slight means.[@4] The survey is told in full in [its own
+entry](/history/cuba-marijuana-survey-1949/), and hemp as a crop had been [tried on the island in
+1793](/history/cuba-hemp-trial-1793/).
 
 ## Later governments kept punishing cannabis
+
+By 1950 keeping and consuming hemp was prohibited throughout the American states, according to a United Nations survey published in January 1951.[@5]
 
 The revolutionary movement also adopted cannabis restrictions. Cuba's official prevention programme records a [1958 order in rebel-administered territory](/history/cuba-rebel-territory-cannabis-ban-1958/) punishing harvesting, trafficking, carrying, keeping or smoking marijuana.[@2]
 

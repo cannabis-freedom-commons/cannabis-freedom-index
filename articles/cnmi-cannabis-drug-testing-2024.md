@@ -9,3 +9,5 @@ CNMI government jobs, with exceptions for federally funded and
 safety-sensitive positions.[@1]
 
 It did not legalise on-duty use or change the possession limits.[@1]
+
+Adult use had been [legal since 2018](/history/cnmi-cannabis-act-2018/).

@@ -12,7 +12,7 @@ sources:
     url: https://faolex.fao.org/docs/pdf/eth208821.pdf
 ---
 
-Ethiopia replaced its 1999 drug law with a wider health law requiring
+Ethiopia replaced its [1999 drug law](/history/ethiopia-drug-control-law-1999/) with a wider health law requiring
 special permits for importing, manufacturing, distributing, storing or
 possessing narcotic drugs.[@1]
 

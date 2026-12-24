@@ -10,3 +10,6 @@ the island but mostly consumed locally.[@1]
 
 Dominican authorities had seized 741 kg of cannabis and eradicated 48,855
 plants in 1994.[@1]
+
+A later estimate put Dominica's own crop at [85 hectares a
+year](/history/dominica-cultivation-estimate-2011/).

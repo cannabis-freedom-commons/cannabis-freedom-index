@@ -9,3 +9,6 @@ sources:
 The first Indian indentured workers arrived in Grenada on 1 May 1857 to work
 the plantations and brought cannabis with them, calling it ganja and
 preparing bhang to relax after work.[@1,2]
+
+Eighty years later the island [made growing, selling and possessing it a
+crime](/history/grenada-dangerous-drugs-ordinance-1937/).

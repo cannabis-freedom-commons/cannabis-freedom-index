@@ -40,3 +40,7 @@ The preamble to Decree-Law 2-B/93 identifies the 1976 law as its predecessor, an
 expressly repeals it. The later decree supplies a separate personal-consumption provision and
 expressly lists cannabis and resin in Table I. Its penalties must be read directly rather than
 carried over from the repealed law.
+
+Under Portuguese rule growing, selling and using cannabis had been [banned in
+1948](/history/portuguese-guinea-cannabis-ban-1948/). A [new drug
+law](/history/guinea-bissau-drug-law-1993/) replaced the 1976 text in 1993.

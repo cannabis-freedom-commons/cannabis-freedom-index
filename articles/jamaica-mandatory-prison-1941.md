@@ -18,7 +18,7 @@ In 1941 Jamaica made prison compulsory for ganja. An amendment to the Dangerous 
 
 ## From £100 to mandatory time
 
-The 1941 law capped a thirty-year escalation. In 1913 the Legislative Council, pressed by evangelical churches alarmed at East Indian labourers' ganja smoking, had banned cultivation, possession and use — a ratification of the previous year's Hague Opium Convention — at a £100 fine or twelve months with or without hard labour.[@1] The Depression years then hardened attitudes worldwide, and Jamaica's approach, blind to the customs of communities like the Rastafarians and Maroons who rejected European values and embraced ganja, turned openly hostile to them.[@1]
+The 1941 law capped a thirty-year escalation. In 1913 the Legislative Council, pressed by evangelical churches alarmed at East Indian labourers' ganja smoking, had [banned cultivation, possession and use](/history/jamaica-ganja-law-1913/) — a ratification of the previous year's Hague Opium Convention — at a £100 fine or twelve months with or without hard labour.[@1] The Depression years then hardened attitudes worldwide, and Jamaica's approach, blind to the customs of communities like the Rastafarians and Maroons who rejected European values and embraced ganja, turned openly hostile to them.[@1]
 
 ## Aimed at the lower strata
 

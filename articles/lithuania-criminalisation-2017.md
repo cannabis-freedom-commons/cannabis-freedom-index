@@ -27,7 +27,7 @@ That classification mattered more after a second change. Amendments to the penal
 
 Judge A. Cininas opposed the amendments in public: "Such laws are destroying people's lives." His complaint was that punishment did not distinguish between dealing and handing something on.
 
-A Liberal member of parliament, A. Armonaitė, tabled amendments to grade the penalties and to decriminalise possession and sharing among friends, replacing them with warnings and administrative fines. The health minister supported that approach. R. Karbauskis, chairman of the Farmers and Greens Union, did not: politicians, he said, should hold to zero tolerance. Several hundred people demonstrated outside parliament in 2016 and 2017 for legalisation.
+A Liberal member of parliament, A. Armonaitė, [tabled amendments](/history/lithuania-reform-bill-armonaite-2017/) to grade the penalties and to decriminalise possession and sharing among friends, replacing them with warnings and administrative fines. The health minister supported that approach. R. Karbauskis, chairman of the Farmers and Greens Union, did not: politicians, he said, should hold to zero tolerance. Several hundred people [demonstrated outside parliament](/history/lithuania-april-20-event-2016/) in 2016 and 2017 for legalisation.
 
 ## Why the index moved
 

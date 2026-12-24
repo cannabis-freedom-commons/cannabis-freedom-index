@@ -16,3 +16,7 @@ elitist.[@1] Marijuana and CBD remain illegal.[@1]
 In February the second licence went to a company linked to a Swedish hemp firm,
 and the finance minister said trials would begin at the agricultural
 university.[@1]
+
+The rules came a month after the [Cannabis Act](/history/botswana-cannabis-act-2025/) took effect;
+in July the government [set aside Dibete Farm for commercial
+hemp](/history/botswana-commercial-hemp-rollout-2026/).

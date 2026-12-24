@@ -12,3 +12,6 @@ of school premises was prohibited, including off-site playing
 fields.[@1]
 
 These rules followed the September possession exemption.[@1]
+
+Three months earlier small-scale possession had been [exempted from
+punishment](/history/saint-lucia-decriminalisation-2021/).

@@ -55,3 +55,6 @@ cultivation from 1 to 2, enforcement from 2 to 3, and consumption from 1 to 2.
 Sharing stayed at 1 and access at 1: no legal supply system was created, and the
 conduct remained unlawful even though personal use no longer brought criminal
 liability.
+
+Brazil had already [ended prison for users in 2006](/history/brazil-no-prison-for-users-2006/),
+but possession stayed a crime until this ruling.

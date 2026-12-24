@@ -8,7 +8,7 @@ sources:
     url: https://digitalcollections.crl.edu/record/710837
 ---
 
-Nyasaland — today's Malawi — banned Indian hemp in 1932, four years before its better-known Noxious Weeds Act. Ordinance No. 7 of 1932, assented by Acting Governor K. L. Hall on 15 June 1932, promised "further and better provision" for controlling opium and other dangerous drugs in the protectorate, and hemp is named in it from the definitions up.[@1]
+Nyasaland — today's Malawi — banned Indian hemp in 1932, four years before its better-known [Noxious Weeds Act](/history/nyasaland-noxious-weeds-1936/). Ordinance No. 7 of 1932, assented by Acting Governor K. L. Hall on 15 June 1932, promised "further and better provision" for controlling opium and other dangerous drugs in the protectorate, and hemp is named in it from the definitions up.[@1]
 
 ## Hemp in the definitions
 

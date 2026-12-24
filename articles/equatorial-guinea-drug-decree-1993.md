@@ -38,9 +38,9 @@ publication in national information media; the reviewed copy does not establish 
 date. The history entry therefore identifies the signing event explicitly.
 
 The decree repealed article 433 of the then-applicable Penal Code. A later UN report states that
-Equatorial Guinea's new Penal Code entered into force on 10 December 2022. Its relationship to the 1993
+Equatorial Guinea's [new Penal Code](/history/equatorial-guinea-penal-code-2022/) entered into force on 10 December 2022. Its relationship to the 1993
 drug provisions still needs a verified, complete legislative comparison. The historical fine and
 prison category should not be represented as a confirmed 2026 tariff.
 
-A newspaper account of open cannabis smoking in 2000 remains historical reporting. It cannot
+A newspaper account of [open cannabis smoking in 2000](/history/equatorial-guinea-open-use-2000/) remains historical reporting. It cannot
 establish present enforcement, current arrest rates or permission to possess cannabis.

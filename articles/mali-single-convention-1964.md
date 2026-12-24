@@ -6,7 +6,7 @@ sources:
     url: https://treaties.un.org/doc/Treaties/1964/12/19641213%2002-14%20AM/Ch_VI_15.pdf
 ---
 
-Mali acceded to the Single Convention on Narcotic Drugs of 1961 on 15
+Mali acceded to the [Single Convention on Narcotic Drugs of 1961](/history/un-single-convention-1961/) on 15
 December 1964.[@1]
 
 The convention lists cannabis and cannabis resin among its controlled

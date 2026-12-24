@@ -35,3 +35,6 @@ The wording finally matched the governors' ambitions. Where the 1916 and 1918 te
 ## What came next
 
 The decree stayed Chad's recorded starting point: the index still traces the country's cannabis prohibition to August 1926, with no earlier ban and no later repeal on record.[@2] The same decree anchors the histories of the Central African Republic, Congo and Gabon, which inherited it from the same federation.[@2] It remains the base layer under [Chad's](/country/td/) modern cannabis scores. More than seventy years later the plant was still beyond the state's reach in places: a 2000 study reported several hectares of cannabis on the islands of Lake Chad that the local police had no means to go and destroy.[@3]
+
+After independence Chad [banned use and growing in 1966, with an exception for
+research](/history/chad-cannabis-research-exception-1966/).

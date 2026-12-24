@@ -13,5 +13,5 @@ Many MPs now supported wider access but argued that the health minister
 could add products to the medicines list without a new law.[@1]
 
 Minister Sirið Stenberg offered to discuss that route with the social
-affairs committee; official medical guidance dates the trial scheme's
-start to April 2019.[@1,2]
+affairs committee; official medical guidance dates the [trial scheme's
+start](/history/faroes-medical-cannabis-trial-2019/) to April 2019.[@1,2]

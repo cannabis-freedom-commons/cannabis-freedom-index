@@ -16,7 +16,7 @@ Norway's drug reform arrived in instalments, and the last one has not switched o
 forbidden, but the fine will no longer land on the criminal record, dependent users are to get
 help instead of punishment, and under-18s caught with drugs for personal use must attend a
 municipal advisory meeting rather than pay up.[@1] Police may still test for drug use, but only
-where needed to clear up a case.[@1] The April proposal it grew from had kept small-amount use
+where needed to clear up a case.[@1] The [April proposal](/history/norway-reform-proposal-2025/) it grew from had kept small-amount use
 punishable by fine or up to six months, while sparing adults with serious drug problems, sending
 young people to a drug advisory unit, and giving police testing powers.[@2] As of August 2026 no commencement date had been set, so the
 old rules still applied — though the new code was expected during 2026.[@1]
@@ -31,7 +31,7 @@ about drug use alone, and the number of Norwegians punished for use fell sharply
 
 ## The court that drew the line
 
-Then came the judgments. In April 2022 the Supreme Court concluded that people dependent on drugs
+Then came the judgments. In April 2022 the [Supreme Court concluded](/history/norway-supreme-court-2022/) that people dependent on drugs
 should not risk punishment for keeping small amounts for personal use, noting that the
 parliamentary parties agreed on this even though they had failed to legislate it.[@1] The
 Attorney General converted the rulings into police guidelines the next month.[@1] The statute book

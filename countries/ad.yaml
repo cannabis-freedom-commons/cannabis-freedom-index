@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 20
 recreational: illegal
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Possessing or growing cannabis for personal use is a minor offence under the Criminal Code,
   punished with a short arrest and a fine of €500–1,200. No medical programme.
@@ -213,6 +213,8 @@ context:
       mandatory fines followed the [2020 penalty increase](/history/andorra-cannabis-fines-raised-2020/) and carried over into the 2026 code.[@criminal2026,criminal2005] The [July
       2025 CBD ruling](/history/andorra-cbd-ruling-2025/) also covers low-THC flower sold as
       CBD.[@cbdjudgment]
+      From 1990 to 2005 using cannabis [in a group or in
+      public](/history/andorra-public-use-offence-1990/) could bring up to six months in prison.
     sources:
       - criminal2026
       - criminal2005

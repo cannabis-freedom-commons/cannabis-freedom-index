@@ -26,3 +26,6 @@ Section 7 gave prosecutors and courts a way out: punishment can be waived for mi
 The 2a offence carries its own procedural track. The drug-use offence can be dealt with by a summary fine, and the Police Board's tables set predictable day-fine bands — ordinarily 10 day-fines for hash or marijuana up to 10 grams.[@2] That made small cannabis cases routine paperwork instead of court cases, while keeping them convictions: the fine lands in police registers and can affect security clearances, some professions and a driving licence.
 
 Critics note the box did not shrink the system so much as streamline it — more fines, fewer dropped cases. Supporters note it spared users the two-year shadow of the ordinary offence. The 2001 compromise still defines [Finland's](/country/fi/) cannabis law: use is a crime, but a small, standardised one.
+
+On the same day a law kept the [police power to order bodily
+examinations](/history/finland-drug-use-search-powers-2001/) for the new offence.

@@ -9,3 +9,6 @@ National Illicit Drugs Policy, which was approved by 2020.[@1]
 
 The policy sat alongside the Drug Enforcement Taskforce launched in April
 2018 and the Illicit Drugs Steering Committee set up in July 2018.[@1]
+
+The next year parliament [amended the drug law against
+methamphetamine](/history/tonga-illicit-drugs-amendment-2020/).

@@ -11,3 +11,6 @@ passed.[@1]
 A dispensary is where the 2019 Act stops being licensing paperwork and starts
 being a counter a patient can walk up to; the scored step sits with
 2019.[@1]
+
+Barbados had [legalised medical and sacramental cannabis in
+2019](/history/barbados-medical-2019/).

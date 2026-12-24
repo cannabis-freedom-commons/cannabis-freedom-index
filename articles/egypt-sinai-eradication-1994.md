@@ -6,3 +6,6 @@ sources:
 
 Eradication in the Sinai peninsula destroyed 7 million cannabis plants and
 10.3 million opium poppies in a single year.[@1]
+
+The campaign came five years after Egypt [rebuilt its drug penalties around the death
+sentence](/history/egypt-law-122-1989/).

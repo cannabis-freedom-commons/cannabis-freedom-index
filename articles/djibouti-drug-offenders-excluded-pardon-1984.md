@@ -13,3 +13,6 @@ months or less.[@1] The decree was immediately enforceable.[@1]
 
 Its drug exclusion cited the French 1970 law, showing the older legislation
 still used as a reference nearly a decade after independence.[@1]
+
+The [penal code of 1995](/history/djibouti-penal-code-1995/) later set separate penalties for use
+and supply.

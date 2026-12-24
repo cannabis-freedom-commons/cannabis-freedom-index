@@ -15,7 +15,7 @@ On 23 January 2013 Italy stopped treating medical cannabis as a contradiction. A
 
 ## The six-year run-up
 
-Italy had recognised therapeutic cannabis since 2007, when the Turco decree of 18 April put THC, dronabinol and nabilone into the table of substances with therapeutic activity.[@2] That decree corrected a coarse error of the 2006 Fini-Giovanardi law, which had placed those substances among drugs with no recognised therapeutic use.[@2] Prescribing stayed narrow, however: doctors could recommend cannabis-derived medicine, but significant quantities were not prescribed until years later.[@1]
+Italy had recognised therapeutic cannabis since 2007, when the [Turco decree](/history/italy-cannabinoid-medicines-decree-2007/) of 18 April put THC, dronabinol and nabilone into the table of substances with therapeutic activity.[@2] That decree corrected a coarse error of the 2006 Fini-Giovanardi law, which had placed those substances among drugs with no recognised therapeutic use.[@2] Prescribing stayed narrow, however: doctors could recommend cannabis-derived medicine, but significant quantities were not prescribed until years later.[@1]
 
 ## What the 2013 decree did
 

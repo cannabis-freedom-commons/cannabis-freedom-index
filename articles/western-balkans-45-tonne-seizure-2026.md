@@ -35,3 +35,7 @@ The government [withdrew six cultivation approvals on 24 February](https://track
 On [10 March](https://tracker.cannabisfreedom.fyi/report/north-macedonia-cannabis-licences-revoked-march-2026/), the government announced six more licence withdrawals following commission inspections and failures to meet legal conditions.[@5] The later announcement concerned another set of licensing decisions; it did not describe a blanket closure of the medical sector.[@5]
 
 The [North Macedonia profile](/country/mk/) places these events in the account of licensed production and enforcement.[@1,3,4,5] The seized quantities, criminal allegations and licence withdrawals describe different stages of that oversight process and should be read with their dates and scope attached.[@1,3,4,5]
+
+It followed a run of cases around North Macedonia's licensed growers, with [seizures in
+2023](/history/north-macedonia-licensed-growers-seizures-2023/) and [arrests in
+2024](/history/north-macedonia-chibuk-operation-2024/).

@@ -11,8 +11,8 @@ sources:
     year: 2005
 ---
 
-Prohibition turned Sierra Leonean sailors into traffickers. Once colonial bans started
-in 1926, British officers complained that seamen brought cannabis to ports from Gambia
+Prohibition turned Sierra Leonean sailors into traffickers. Once [colonial bans started
+in 1926](/history/sierra-leone-dangerous-drugs-ordinance-1926/), British officers complained that seamen brought cannabis to ports from Gambia
 to Ghana — and by 1933 the sailors were smuggling diamba to ports from Senegal to
 Nigeria and beyond.[@1]
 

@@ -4,8 +4,8 @@ sources:
     url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-17&chapter=6&clang=_en
 ---
 
-Senegal ratified the Protocol amending the Single Convention on Narcotic
-Drugs on 25 March 1974.[@1]
+Senegal ratified the Protocol amending the [Single Convention on Narcotic
+Drugs](/history/un-single-convention-1961/) on 25 March 1974.[@1]
 
 The Protocol, adopted in Geneva on 25 March 1972 and in force from 8
 August 1975, strengthened the international control board and, among other

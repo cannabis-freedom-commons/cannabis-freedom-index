@@ -33,3 +33,7 @@ This distinction matters. East Asian communities had cultivated cannabis for see
 ## Why the index did not move
 
 The study was published in 2019, but its subject is ancient cultural practice, not a modern law. It adds deep historical context to [China](/country/cn/) without changing any of the country's six freedom scores.
+
+Older plants had been found at Yanghai, where a [2,700-year-old grave held psychoactive
+cannabis](/history/china-yanghai-cannabis-study-2008/), and in Turpan, where a man was [buried
+under a shroud of thirteen plants](/history/china-jiayi-cannabis-shroud-2016/).

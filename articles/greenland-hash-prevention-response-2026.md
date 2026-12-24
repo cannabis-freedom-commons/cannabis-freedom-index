@@ -13,3 +13,7 @@ since 2016.[@1]
 
 Its response linked action to children and families and the national
 public-health strategy.[@1]
+
+A [review in 2024](/history/greenland-legalisation-report-2024/) had compared prohibition with
+decriminalisation and legal sales, and a [joint action
+plan](/history/greenland-hash-action-plan-proposal-2016/) had been proposed in 2016.

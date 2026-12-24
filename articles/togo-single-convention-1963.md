@@ -6,6 +6,6 @@ sources:
     url: https://treaties.un.org/doc/Treaties/1961/03/19610330%2008-59%20AM/Ch_XXX_1p.pdf
 ---
 
-Togo acceded to the Single Convention on Narcotic Drugs of 1961 on 6 May 1963.[@1]
+Togo acceded to the [Single Convention on Narcotic Drugs of 1961](/history/un-single-convention-1961/) on 6 May 1963.[@1]
 
 The convention lists cannabis and cannabis resin among its controlled drugs.[@2] It obliges its parties to limit the production, trade, possession and use of those drugs to medical and scientific purposes.[@2]

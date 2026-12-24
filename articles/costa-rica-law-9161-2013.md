@@ -10,3 +10,6 @@ proportionality and the situation of women into account; in March 2012 some
 
 The same month President Laura Chinchilla pardoned seven women imprisoned
 for trafficking.[@1]
+
+It amended the drug law under which Costa Rica had [replaced fines for public use with voluntary
+treatment](/history/costa-rica-law-8204-2001/).

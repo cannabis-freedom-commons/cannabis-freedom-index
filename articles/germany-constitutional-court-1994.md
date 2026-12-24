@@ -29,3 +29,7 @@ That distinction matters: the decision established a constitutional principle fo
 ## What moved in the index
 
 The ruling raised [Germany's](/country/de/) possession score from 1 to 2 and enforcement from 3 to 4, reflecting routine discontinuance for qualifying small personal-use cases. Cultivation and sharing stayed at 1, consumption stayed at 3 and access stayed at 0. The modest movement records restrained enforcement inside a prohibition, not legalisation.
+
+Prosecutors had gained the power to [drop small cases in
+1992](/history/germany-section-31a-1992/). In 2004 the court [refused to look at the ban
+again](/history/germany-cannabis-law-referral-rejected-2004/).

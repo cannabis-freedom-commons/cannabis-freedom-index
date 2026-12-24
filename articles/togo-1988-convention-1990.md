@@ -6,6 +6,6 @@ sources:
     url: https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/38-1/c17-e.pdf
 ---
 
-Togo ratified the United Nations Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances of 1988 on 1 August 1990.[@1]
+Togo ratified the [United Nations Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances of 1988](/history/un-trafficking-convention-1988/) on 1 August 1990.[@1]
 
 Article 3 of the convention requires each party, subject to its constitutional principles, to make the possession, purchase and cultivation of drugs for personal consumption a criminal offence.[@2]

@@ -24,6 +24,6 @@ While users would get more room, dealers would get less. The ministry wants to d
 
 ## What it would change
 
-For cannabis, the proposal touches the core of the current split. Today a small quantity means a misdemeanour fine or detention, while a large quantity — enough to intoxicate ten people — carries one to ten years.[@1] Moving the line from 10 to 30 doses decides which side many cases fall on.[@1]
+For cannabis, the proposal touches the core of the current split. Today a small quantity means a [misdemeanour fine or detention](/history/estonia-misdemeanour-2002/), while a large quantity — enough to intoxicate ten people — carries one to ten years.[@1] Moving the line from 10 to 30 doses decides which side many cases fall on.[@1]
 
 The proposal is still a proposal. If adopted, it would be the first threshold change since the current scheme settled — and it is traced in [Estonia's](/country/ee/) history as the moment the minister said the old line no longer measured what users actually hold.

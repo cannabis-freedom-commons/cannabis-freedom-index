@@ -33,3 +33,5 @@ The articles quoted here speak of narcotics in general and do not name cannabis.
 ## Why the index moved
 
 Every score that was still above zero falls to zero. Possession, cultivation, sharing and consumption each go from 1 to 0, because the least serious act in the chapter, holding or using, now carries at least ten years. Enforcement goes from 1 to 0 for the same reason. The total moves from 9 to 0.
+
+The [code of 1995](/history/comoros-penal-code-1995/) had still named hashish and Indian hemp.

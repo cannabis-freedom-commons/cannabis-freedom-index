@@ -14,3 +14,6 @@ to scrutiny by international drug control bodies.[@1]
 It is a rare drug-policy moment: the believers asking the state not to
 legalise their rite — because the right, they said, was already
 theirs.[@1]
+
+A day later parliament [legalised a medical cannabis
+industry](/history/saint-vincent-medical-2018/).

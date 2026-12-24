@@ -29,3 +29,7 @@ Nothing in the reform authorised cultivation, shops or another lawful source. It
 ## What moved in the index
 
 For [Mexico](/country/mx/), the reform raised possession from 1 to 2, enforcement from 2 to 3 and consumption from 1 to 2. Cultivation and sharing remained at 1, and access remained 0. The limited gains reflect protection from prosecution at or below five grams, not legal possession or a regulated supply system.
+
+A [reform of 1994](/history/mexico-penal-code-reform-1994/) had already spared personal amounts
+from prosecution. In 2022 the Supreme Court [questioned the 5-gram
+limit](/history/mexico-five-gram-ruling-2022/).

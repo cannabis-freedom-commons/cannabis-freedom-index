@@ -12,3 +12,6 @@ other decisions and imprisonment.[@1]
 
 Certificate disclosure limits are separate from the retention of the
 underlying record.[@1]
+
+Sentences for selling drugs at youth events had been [toughened in
+2014](/history/faroes-drug-sentencing-amendment-2014/).

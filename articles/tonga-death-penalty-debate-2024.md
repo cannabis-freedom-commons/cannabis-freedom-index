@@ -11,3 +11,6 @@ The 2021 amendment's death-penalty provisions had already been withdrawn
 before passage.[@1]
 
 No cannabis penalty changed.[@1]
+
+In 2020 parliament had already [amended the drug law against
+methamphetamine](/history/tonga-illicit-drugs-amendment-2020/).

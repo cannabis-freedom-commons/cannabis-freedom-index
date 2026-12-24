@@ -28,7 +28,7 @@ Across the Mediterranean, Greece became Egypt's main supplier.[@2] Then Greek po
 
 ## The Balkans farmed for Egypt for a decade
 
-Through the 1920s, Bulgarian, Romanian and Yugoslav farmers grew hashish for the Egyptian market.[@1,2] A 1951 United Nations survey reconstructed the sequence from League records: traffickers introduced resin cultivation to Bulgaria in 1919–1920 and Bulgaria prohibited it in 1925; Romania prohibited cultivation in 1926; Yugoslavia took up growing around 1927 and prohibited it in 1932; Albania followed the same pattern.[@1]
+Through the 1920s, Bulgarian, Romanian and Yugoslav farmers grew hashish for the Egyptian market.[@1,2] A [1951 United Nations survey](/history/un-bouquet-world-survey-1951/) reconstructed the sequence from League records: traffickers introduced resin cultivation to Bulgaria in 1919–1920 and Bulgaria prohibited it in 1925; Romania prohibited cultivation in 1926; Yugoslavia took up growing around 1927 and prohibited it in 1932; Albania followed the same pattern.[@1]
 
 Turkey played the swing role: it had always grown hashish, intensified production when the Greek supply dried up, and then passed its own 1933 law prohibiting cultivation, holding, use and trade.[@1] Greece itself had to legislate twice — the 1920 cultivation ban, then a more drastic 1932 law ordering hidden resin stocks destroyed.[@1]
 

@@ -14,3 +14,6 @@ demand.[@1] It followed recommendations from a 1999 youth conference.[@1]
 Health, education, justice, police and gendarmerie representatives were brought
 together, with a secretariat charged with collecting and publishing
 drug-policy information.[@1]
+
+It followed the [penal code of 1995](/history/djibouti-penal-code-1995/), which had set separate
+penalties for use and supply.

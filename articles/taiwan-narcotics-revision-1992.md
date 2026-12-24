@@ -17,7 +17,7 @@ In July 1992, Taiwan stopped fighting drugs as a war and started treating them a
 
 ## Treatment exits widen
 
-The harshest edges of the old code softened. Addicts who came forward before discovery could enter treatment at designated centres instead of facing charges, and even non-addict users who surrendered earned reduced or remitted punishment.[@1] The change built on a smaller 1973 fix, which had reopened voluntary treatment after the original one-month self-report window lapsed.[@1,3] Use itself stayed punishable — one to three years for cannabis smoke — and possession six months to two years, but the path around those penalties grew wider.[@1]
+The harshest edges of the old code softened. Addicts who came forward before discovery could enter treatment at designated centres instead of facing charges, and even non-addict users who surrendered earned reduced or remitted punishment.[@1] The change built on a [smaller 1973 fix](/history/taiwan-voluntary-treatment-1973/), which had reopened voluntary treatment after the original one-month self-report window lapsed.[@1,3] Use itself stayed punishable — one to three years for cannabis smoke — and possession six months to two years, but the path around those penalties grew wider.[@1]
 
 ## Fewer mandatory deaths
 

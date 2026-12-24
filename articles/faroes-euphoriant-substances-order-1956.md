@@ -10,3 +10,6 @@ controls.[@1]
 
 The law carried forward controls from an older opium statute; later
 amendments in 1969, 1988 and 2014 changed the scheme.[@1]
+
+Seventy years later the islands' parliament voted to [take over drug rules from
+Denmark](/history/faroes-drug-rules-takeover-2026/).

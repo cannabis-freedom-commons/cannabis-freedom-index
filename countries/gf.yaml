@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
       French prohibition applies: cannabis use, possession and growing are criminal offences, and the
       only patient route is the restricted national French medical framework. Herb grown locally and
@@ -74,6 +74,7 @@ segments:
       process.[@csp,sp_use] [France has punished any drug use with up to a year in prison since
       1970.](/history/france-use-criminalised-1970/) [Ordinary use moved into an on-the-spot fine in
       2020.](/history/france-fixed-fine-2020/)
+      [The fine rose to €500 in August 2026.](/history/france-fixed-fine-2026/)
     sources:
       - csp
       - sp_use

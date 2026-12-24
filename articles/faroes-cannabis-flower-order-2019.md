@@ -12,5 +12,5 @@ Dutch supplier after a doctor requested them.[@1]
 Existing cannabis drops were already prescribed to 61 patients, but this
 order concerned flower.[@1]
 
-The order followed the April 2019 opening of the medical trial scheme,
+The order followed the April 2019 opening of the [medical trial scheme](/history/faroes-medical-cannabis-trial-2019/),
 which the Chief Medical Officer later confirmed.[@2]

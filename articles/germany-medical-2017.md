@@ -12,7 +12,7 @@ On 19 January 2017 the Bundestag adopted the government's bill amending narcotic
 
 ## From permits to prescriptions
 
-Before the law, cannabis could be used as a medicine in Germany only under an exception permit from the Federal Institute for Drugs and Medical Devices, and patients generally paid for it themselves. According to the Institute about 1,000 patients held such a permit.
+Before the law, cannabis could be used as a medicine in Germany only under an [exception permit](/history/germany-medical-cannabis-permit-ruling-2005/) from the Federal Institute for Drugs and Medical Devices, and patients generally paid for it themselves. According to the Institute about 1,000 patients held such a permit.
 
 The law replaced the permit with an ordinary prescription. Dried cannabis flowers and extracts of controlled quality can be dispensed in pharmacies, and insured patients gained a claim to dronabinol or nabilone as well. The statutory health insurers pay.
 

@@ -14,3 +14,6 @@ across the island's French border.[@1]
 
 He left options ranging from continued prohibition to medical or broader
 regulated models open.[@1]
+
+In October the health minister [asked for regional
+advice](/history/sint-maarten-health-review-cannabis-2026/) before any reform.

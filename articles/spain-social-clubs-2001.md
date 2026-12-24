@@ -30,7 +30,7 @@ Regional and municipal attempts to regulate associations did not remove the nati
 
 The Bilbao association Ebers had 290 members, a gardener and a system for preparing and distributing cannabis against members’ consumption forecasts. Its rules forbade reselling cannabis and leaving the premises while smoking. Those safeguards did not prevent prosecution.[@3]
 
-The Supreme Court’s 2015 judgment treated organised, continuing distribution to a membership open to new entrants as exceeding the shared-consumption exception. The Constitutional Court later annulled the convictions because the defendants had not been heard on a decisive question about their awareness of unlawfulness. That procedural decision did not create a national club licence.[@3]
+The Supreme Court’s [2015 judgment](/history/spain-supreme-court-clubs-2015/) treated organised, continuing distribution to a membership open to new entrants as exceeding the shared-consumption exception. The Constitutional Court later annulled the convictions because the defendants had not been heard on a decisive question about their awareness of unlawfulness. That procedural decision did not create a national club licence.[@3]
 
 ## A model spread without a settled supply right
 

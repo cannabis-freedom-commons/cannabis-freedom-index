@@ -18,6 +18,6 @@ and 377 people were arrested for drug-related offences.[@1] The sheet, built on 
 and civil-society interviews, also notes the scarcity of specialised public-health
 centres and the commonness of prison sentences on top of missing care.[@1]
 
-The law keeps moving without fixing this: parliament adopted a replacement Penal Code on
+The law keeps moving without fixing this: parliament adopted a [replacement Penal Code](/history/burkina-faso-penal-code-2026/) on
 20 October 2026 whose drug articles have not been reviewed, leaving the treatment gap
 exactly where Mainline found it.

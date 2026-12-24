@@ -20,6 +20,6 @@ The bill went further than a tariff change. Earmarking fine revenue for preventi
 
 ## What the Senate did
 
-The proposal drew negative evaluations from all reviewing committees and the Senate rejected it.[@2] The 1,000–3,000 lei fines never entered the statute book, and possession of any amount stayed criminal under Law 143/2000.[@2]
+The proposal drew negative evaluations from all reviewing committees and the Senate [rejected](/history/romania-3-grams-rejected-2023/) it.[@2] The 1,000–3,000 lei fines never entered the statute book, and possession of any amount stayed criminal under Law 143/2000.[@2]
 
 The idea did not die with the vote. The "3grame" initiative became the reference point for every later decriminalisation argument in Romania.[@1] The 2023 proposal is traced in [Romania's](/country/ro/) history as the first parliamentary attempt to draw a misdemeanour line under cannabis possession.

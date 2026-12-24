@@ -45,3 +45,6 @@ printing of the recommendations.
 The original commentary pages are preserved in the US Sentencing Commission's 1993
 hearing archive. This entry records debate on the [US timeline](/country/us/) and
 moves no score.
+
+California voters [narrowly rejected legalisation in
+2010](/history/us-california-proposition-19-2010/).

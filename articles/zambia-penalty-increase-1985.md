@@ -11,3 +11,6 @@ penalties.[@1]
 
 It did not change the prohibition or create a medical route — a penalty
 increase within the existing ban.[@1]
+
+A [new controlled-substances law](/history/zambia-controlled-substances-act-2026/) took effect in
+2026.

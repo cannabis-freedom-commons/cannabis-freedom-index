@@ -35,3 +35,6 @@ Then the famous detail. Like Sindh's jungle bhang, this variety "contracting the
 The cough entered the language. Nyamwezi kept specific terms for aspects of cannabis use, including the hemp-smoker's cough — evidence, as Duvall notes, of long familiarity.[@1] A Belgian traveller corroborated the evening smoking thirty years later, in 1890.[@1]
 
 From the *iwanza* to the cough that advertised it, Burton's evening captures cannabis fully woven into Nyamwezi social life — a thread that runs through [Tanzania's later history](/country/tz/).[@1]
+
+Colonial rule ended the open habit on paper: [growing, holding and using cannabis were banned in
+1926](/history/tanganyika-noxious-plants-ban-1926/).

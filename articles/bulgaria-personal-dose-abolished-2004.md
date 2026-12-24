@@ -22,6 +22,6 @@ The repeal made Bulgarian law among the harshest in Europe — and it stuck. Ord
 
 ## The march that followed
 
-Fourteen years later, protesters still marched against the 2004 logic. The 2018 "Freedom for Weed" procession demanded decriminalisation of small-quantity possession and cultivation for personal needs.[@1] The Liberation Society argued the criminalising law did not work: in fifteen years, the number of Bulgarians who had tried marijuana had grown five times.[@1]
+Fourteen years later, protesters still marched against the 2004 logic. The 2018 ["Freedom for Weed" procession](/history/bulgaria-freedom-for-weed-2018/) demanded decriminalisation of small-quantity possession and cultivation for personal needs.[@1] The Liberation Society argued the criminalising law did not work: in fifteen years, the number of Bulgarians who had tried marijuana had grown five times.[@1]
 
 The march did not restore the dose. But it named the repeal's legacy precisely — a law that treats every user like a dealer, and a user count that kept climbing regardless.[@1] The repeal is traced in [Bulgaria's](/country/bg/) history as the moment the personal dose disappeared.

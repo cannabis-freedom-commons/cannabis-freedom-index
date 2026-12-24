@@ -64,3 +64,6 @@ in the nineteenth-century medical history of cannabis.
 The index records the 1839 paper as context. It moved no score for
 [India](/country/in/) because it documented and promoted medical use rather
 than changing the law governing possession, cultivation or access.
+
+Within a few years [British doctors had taken up the
+remedy](/history/uk-doctors-take-up-indian-hemp-1843/).

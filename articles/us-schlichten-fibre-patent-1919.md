@@ -31,3 +31,6 @@ its claims, not a completed industrial transformation.
 
 This is industrial context on the [US timeline](/country/us/), with no personal-freedom
 score change.
+
+Three years earlier the agriculture department had published its [trials of paper made from hemp
+hurds](/history/us-hemp-paper-bulletin-1916/).

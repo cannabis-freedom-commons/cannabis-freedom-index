@@ -46,3 +46,6 @@ Duvall's criticism challenges a selective history of invention. African technolo
 That historical argument does not establish direct copying by the American inventors. Nor does it decide the legal validity of particular patent claims. It identifies an earlier documented design that deserves a place in the comparison.
 
 The 1980 grant is therefore a useful reference point in the material culture of cannabis, alongside evidence from Angola. It was a technical patent, not a measure legalising cannabis or recognising a right to consume it.
+
+Older still are [clay pipe bowls from the Zimbabwe kingdoms](/history/zimbabwe-pipe-bowls-1200/),
+dated to around 1200.

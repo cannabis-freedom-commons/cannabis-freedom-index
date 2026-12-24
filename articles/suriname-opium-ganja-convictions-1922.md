@@ -16,3 +16,5 @@ It reported no detected cannabis-cultivation offences that year.[@1]
 
 The figures combine the two drugs and do not give a cannabis-only
 sentencing rate.[@1]
+
+Ganja imports had been [banned since March 1918](/history/suriname-ganja-import-ban-1918/).

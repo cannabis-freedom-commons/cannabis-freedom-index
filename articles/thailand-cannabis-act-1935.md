@@ -67,3 +67,5 @@ with written permission available for museum preservation.
 The [Thai timeline](/country/th/) records the gazette publication. The statute
 supports an account of staged restrictions and exceptions, rather than an
 assumption that every cannabis practice ended on 5 May 1935.
+
+The [Narcotics Act of 1979](/history/thailand-narcotics-act-1979/) later took over.

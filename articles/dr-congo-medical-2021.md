@@ -6,14 +6,14 @@ sources:
     url: https://www.droitcongolais.info/files/811.11.22-Arrete-du-24-novembre-2022_Stupefiants-a-des-fins-medicales.pdf
 ---
 
-The 2018 health law promised medical cannabis under conditions the minister would set; the
+The [2018 health law](/history/dr-congo-public-health-medical-exception-2018/) promised medical cannabis under conditions the minister would set; the
 order of 27 February 2021 set them. Growing and producing narcotics for medical and
 scientific purposes needed a five-year authorisation, reserved to Congolese organisations
 operating at industrial scale.[@1]
 
 The order drew a hard line around the plant: medical varieties had to contain no more than
 0.2% THC with high CBD content, and every non-medical purpose stayed prohibited.[@1] The
-shape proved durable — the revised order of 24 November 2022 kept the industrial-scale
+shape proved durable — the [revised order of 24 November 2022](/history/dr-congo-cannabis-licensing-order-2022/) kept the industrial-scale
 authorisations, the THC ceiling and the ban on prescribing or dispensing narcotics in
 kind.[@2]
 

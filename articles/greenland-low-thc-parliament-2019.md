@@ -16,5 +16,5 @@ cannabis products and oils containing no more than 0.2% THC.[@1]
 The decisions sought access comparable with Denmark’s 2018 change, which
 did not automatically apply in Greenland.[@1,2]
 
-A local law and an authorised-import exception followed in January
+A [local law and an authorised-import exception](/history/greenland-local-drug-law-2023/) followed in January
 2023.[@3,4]

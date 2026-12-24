@@ -14,7 +14,7 @@ Switzerland did not legalise cannabis in 2023. It began selling it lawfully to a
 
 ## The legal basis
 
-Since 15 May 2021 an amendment to the Narcotics Act has allowed scientific pilot trials with the controlled sale of cannabis for adult non-medical use. The provision is limited to ten years, and each trial is limited to a place and a period. The purpose is to gather evidence on the advantages and drawbacks of controlled access before parliament decides on a permanent rule. Medical use on prescription is outside the trials.
+Since 15 May 2021 an [amendment to the Narcotics Act](/history/switzerland-pilot-law-2021/) has allowed scientific pilot trials with the controlled sale of cannabis for adult non-medical use. The provision is limited to ten years, and each trial is limited to a place and a period. The purpose is to gather evidence on the advantages and drawbacks of controlled access before parliament decides on a permanent rule. Medical use on prescription is outside the trials.
 
 For participants the difference from everyday law is concrete. They can lawfully buy products whose quality is controlled, from staff trained to explain the risks. The supply chain is monitored from seed to sale, and advertising is banned completely.
 

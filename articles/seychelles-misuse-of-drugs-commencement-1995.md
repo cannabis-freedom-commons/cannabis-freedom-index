@@ -4,7 +4,7 @@ sources:
     url: https://sheriahub.com/cases/sc/caselaw/r-v-francois-co-34-of-1998-2000-scsc-11-26-july-2000
 ---
 
-The Misuse of Drugs Act took effect five years after its enactment: the
+The [Misuse of Drugs Act](/history/seychelles-misuse-of-drugs-act-1990/) took effect five years after its enactment: the
 Supreme Court later identified 1 July 1995 as the commencement date.[@1]
 
 That date mattered in R v Francois, a 2000 trial over 166.4 g of resin in

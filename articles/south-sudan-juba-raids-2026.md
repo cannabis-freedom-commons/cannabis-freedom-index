@@ -14,5 +14,5 @@ force of the law.[@1] The raid fits the enforcement pattern the profile records:
 Bor bhang case ended with prison terms and SSP 50,000 fines, and the Penal Code's five-
 and fourteen-year tiers stand behind every seizure.
 
-A century after the 1924 hashish law first banned the plant across the south, the
+A century after the [1924 hashish law](/history/south-sudan-ban-1924/) first banned the plant across the south, the
 market it prohibited is still policed raid by raid in the capital's markets.
