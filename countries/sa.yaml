@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 682
 recreational: death
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Prison for possession and use; long terms or death for trafficking. Discretionary flogging ended
   in 2020, but drug executions resumed in 2022 and continued in hashish cases through 2026.
@@ -148,7 +148,9 @@ context:
       for distribution, although a court may reduce the sentence to at least 15 years in
       prison.[@law] Executions for drug offences resumed in 2022, and [ten Ethiopians were executed
       in hashish cases](/history/saudi-arabia-ethiopian-hashish-executions-2026/) in June and July
-      2026.[@amnesty,hrw] They [continued to the end of the
+      2026.[@amnesty,hrw] [Thirteen more people, ten Ethiopians and three
+      Somalis](/history/saudi-arabia-hashish-executions-april-august-2026/), were executed for
+      smuggling hashish between April and August.[@hrwapr26,ajelsom26] They [continued to the end of the
       year](/history/saudi-arabia-ethiopian-hashish-executions-oct-dec-2026/): three more Ethiopians
       were put to death for smuggling hashish on 7 October and another three on 12
       December.[@ajel26,ksawats26]
@@ -156,6 +158,8 @@ context:
       - law
       - amnesty
       - hrw
+      - hrwapr26
+      - ajelsom26
       - ajel26
       - ksawats26
   production:
@@ -322,6 +326,12 @@ sources:
     title: Amnesty International — Saudi Arabia resumes executions for drug-related offences
     url: >-
       https://www.amnesty.org/en/latest/news/2022/12/saudi-arabia-jordanian-man-at-imminent-risk-of-execution-amid-spike-in-beheadings-for-drug-related-offences/
+  hrwapr26:
+    title: "Human Rights Watch — Saudi Arabia: Halt Imminent Executions of Ethiopian Migrants (28 April 2026)"
+    url: https://www.hrw.org/news/2026/04/28/saudi-arabia-halt-imminent-executions-of-ethiopian-migrants
+  ajelsom26:
+    title: Ajel News — Three Somalis executed in Najran for smuggling hashish (28 June 2026)
+    url: https://ajel.sa/local/zojpx9iuh
   hrw:
     title: Human Rights Watch — Saudi Arabia, new executions of Ethiopian migrants
     url: https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants

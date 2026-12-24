@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 380
 recreational: decriminalised
 medical: legal
-updated: 2026-10-28
+updated: '2026-12-24'
 summary: >-
   Personal possession brings administrative sanctions such as licence suspension. Courts have
   tolerated minimal home growing. Medical cannabis is legal since 2013; a 2025 decree banned the
@@ -187,8 +187,11 @@ context:
       18 ended with the goods returned.[@hemp] Flower production is not licensed — only
       the military pharmaceutical plant grows medical cannabis under state
       control.[@hemp]
+      HHC, a semi-synthetic cannabinoid, has been [a banned drug since August
+      2023](/history/italy-hhc-banned-2023/).[@hhc23]
     sources:
       - hemp
+      - hhc23
   arrests:
     text: >-
       The EU drugs agency's statistical bulletin records 37,963 cannabis-related drug law
@@ -247,6 +250,10 @@ context:
       - clubs
       - rasta
 sources:
+  hhc23:
+    title: "Italy — Health Ministry decree of 13 July 2023 adding HHC, HHC acetate and HHC-P to Table I (23A04164)"
+    url: https://www.gazzettaufficiale.it/eli/id/2023/07/25/23A04164/sg
+    locator: "Gazzetta Ufficiale No. 172 of 25 July 2023; in force on the fifteenth day after publication"
   ilpost26:
     title: Il Post — La criminalizzazione della cannabis light non regge alla prova dei tribunali (24 July 2026)
     url: https://www.ilpost.it/2026/07/24/criminalizzazione-cannabis-light-tribunali/

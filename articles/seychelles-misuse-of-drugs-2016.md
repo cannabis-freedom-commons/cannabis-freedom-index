@@ -3,6 +3,10 @@ model: gpt-6
 written: '2026-10-21'
 sources:
   - type: law
+    title: Seychelles — Misuse of Drugs Act, 2016 (Act 5 of 2016), Official Gazette scan
+    url: https://web.archive.org/web/20251225061551/https://seylii.org/akn/sc/act/2016/5/eng@2016-04-20/source.pdf
+    locator: Sections 41, 42 and 47; Second Schedule
+  - type: law
     title: Seychelles Official Gazette — Misuse of Drugs Act 2016 (Commencement) Notice, S.I. 34 of 2016
     url: https://seylii.org/akn/sc/act/si/2016/34/eng%402016-05-30/source
     locator: Complete indexed notice, 30 May 2016; commencement 1 June 2016
@@ -25,6 +29,10 @@ Seychelles changed how courts could punish cannabis offences when its replacemen
 Home Affairs Minister Charles Bastienne presented the replacement to parliament against a background of growing drug dependence and imprisonment. He described the increase in people serving drug sentences as worrying and unsustainable, even as detoxification services and programmes expanded.
 
 Parliament approved the bill unanimously. Its stated aims combined stronger action against trafficking with treatment, education, rehabilitation and a return to ordinary life for people dependent on drugs. It replaced the [1990 drug law](/history/seychelles-misuse-of-drugs-act-1990/).
+
+## Small amounts could end with a caution
+
+Possession stayed a crime, with a maximum of ten years in prison and a fine of 200,000 rupees. But police could now give a written caution instead of prosecuting someone whose cannabis was for personal use. The law named 10 grams or three plants as a guide. A caution left no criminal record, and courts were told to use prison for possession only when no other sentence was appropriate.
 
 ## A judge could consider the person before the court
 

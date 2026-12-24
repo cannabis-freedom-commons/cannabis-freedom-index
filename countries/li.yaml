@@ -233,10 +233,13 @@ context:
       legally available.[@youth] Other product rules still matter: the food authority treats
       hemp extracts and cannabinoids such as CBD as novel foods requiring approval before use in
       foods.[@food]
+      HHC, a semi-synthetic cannabinoid, has been [a banned narcotic since April
+      2023](/history/liechtenstein-hhc-banned-2023/).[@hhc23]
     sources:
       - betmg
       - youth
       - food
+      - hhc23
   research:
     status: licensed
     text: >-
@@ -268,6 +271,10 @@ context:
       - ocindex25
       - lp25
 sources:
+  hhc23:
+    title: "Liechtenstein — Ordinance of 25 April 2023 amending the Narcotics Ordinance, LGBl. 2023 No. 172"
+    url: https://www.gesetze.li/chrono/pdf/2023172000
+    locator: "Annex 6, item 301; in force the day after publication on 28 April 2023"
   ocindex25:
     title: >-
       Global Organized Crime Index 2025 — Liechtenstein country profile, cannabis trade

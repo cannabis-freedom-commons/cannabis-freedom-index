@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 372
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Since September 2026, eligible first-time possession cases can receive a health referral. The
   Medical Cannabis Access Programme covers only a few conditions.
@@ -134,9 +134,12 @@ context:
       using EU-listed varieties under 0.2% THC.[@oireachtas,teagasc] No amount of THC is exempt
       in finished products, which leaves CBD oils and foods in a grey
       zone.[@teagasc]
+      HHC, a semi-synthetic cannabinoid that was sold in vapes and sweets, has been [an
+      illegal drug since July 2025](/history/ireland-hhc-banned-2025/).[@hhc25]
     sources:
       - oireachtas
       - teagasc
+      - hhc25
   production:
     status: none
     text: >-
@@ -257,6 +260,9 @@ context:
       sources:
         - hrs2026
 sources:
+  hhc25:
+    title: "The Irish Times — Semi-synthetic cannabinoid HHC reclassified as an illegal drug (29 July 2025)"
+    url: https://www.irishtimes.com/crime-law/2025/07/29/semi-synthetic-cannabinoid-hhc-reclassified-as-an-illegal-drug
   registrations26:
     title: "The Marijuana Herald — Ireland to Complete Medical Marijuana Access Review in June 2027, 10 December 2026"
     url: "https://themarijuanaherald.com/2026/12/ireland-to-complete-medical-marijuana-access-review-in-june-2027/"

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 690
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   CBD medicine rules introduced in 2020 require specialist assessment and public-health approval;
   recreational cannabis remains illegal.
@@ -17,27 +17,42 @@ scores:
 segments:
   possession:
     text: >-
-      Cannabis is a Class B controlled drug and unauthorised possession remains a criminal
-      offence.[@ahkong] [The governing 1990 Act](/history/seychelles-misuse-of-drugs-act-1990/) came into operation in
-      1995. The 2016 law removed the old mandatory
-      minimum for the cannabis trafficking offence considered in R v Ah Kong; the judge gave that
-      first offender a suspended sentence and a fine.[@ahkong]
+      Possessing or buying any amount is a crime under the [2016 drug
+      law](/history/seychelles-misuse-of-drugs-2016/), which replaced the [1990
+      Act](/history/seychelles-misuse-of-drugs-act-1990/).[@act16] The maximum is ten years in prison
+      and a fine of 200,000 rupees, but a court may send someone to prison only when no other
+      sentence is appropriate.[@act16] For a small amount, with 10 g as the guide, police can give a
+      written caution instead of prosecuting, and it leaves no criminal record.[@act16] After two
+      cautions within a year, a third requires a drug assessment.[@act16] From 25 g a person is
+      presumed to intend trafficking unless they prove otherwise.[@act16]
     sources:
-      - ahkong
+      - act16
+    currency: SCR
+    penalties:
+      - label: Possessing, buying or using cannabis
+        treatment: criminal
+        term: Class B drug, simple possession
+        prison: 10 years
+        fine: 200000
+        note: Maximum; prison only if no other sentence fits. Police may caution instead, with 10 g as the guide
   cultivation:
     text: >-
-      Cultivation carries a maximum of twenty years.[@wiki] The 2020 medical regulations restate the ban:
-      regulation 19 says no person shall cultivate cannabis of any form or type, and lets police
-      arrest without a warrant.[@reg]
+      Growing cannabis carries up to twenty years in prison and a fine of 300,000 rupees.[@act16]
+      For plants meant for personal use, with three as the guide, police can give a written caution
+      instead of prosecuting.[@act16] Growing indoors with enhanced equipment counts as aggravated,
+      with eight years as the indicative minimum.[@act16] The 2020 medical regulations restate the
+      ban on growing cannabis of any form or type, and let police arrest without a warrant.[@reg]
     sources:
+      - act16
       - reg
-      - wiki
+    currency: SCR
     penalties:
-      - label: Cultivation of any form or type
+      - label: Growing cannabis
         treatment: criminal
-        term: Production
+        term: Cultivation of a Class B drug
         prison: 20 years
-        note: Police may arrest without a warrant
+        fine: 300000
+        note: Maximum. Police may caution instead for personal use, with three plants as the guide
   enforcement:
     text: >-
       Sentences depend on the offence and circumstances. In October 2016 Paul Ah Kong received a
@@ -52,24 +67,32 @@ segments:
       - deas26
   sharing:
     text: >-
-      Possession with intent to traffic carries up to fifty years [under the 1990
-      Act](/history/seychelles-misuse-of-drugs-act-1990/).[@wiki]
+      Giving cannabis away counts as trafficking: the 2016 Act defines it as selling, supplying,
+      delivering or distributing any quantity, or offering to, and mentions no exception for
+      gifts.[@act16] Holding cannabis with intent to pass it on is punished the same way.[@act16] The
+      maximum is fifty years in prison and a fine of 500,000 rupees.[@act16] More than 1.5 kg of cannabis makes the offence
+      aggravated, with fifteen years as the indicative minimum.[@act16]
     sources:
-      - wiki
+      - act16
+    currency: SCR
     penalties:
-      - label: Possession with intent to traffic
+      - label: Supplying cannabis, or possessing it with intent to
         treatment: criminal
         term: Trafficking
         prison: 50 years
+        fine: 500000
+        note: Maximum; also covers giving for free
   consumption:
     text: >-
-      Use is an offence; the 2016 Act allows treatment-oriented outcomes for dependent
-      users.[@wiki] Regulation 19 of the 2020 medical regulations forbids smoking cannabis of any
+      Using cannabis is punished like possessing it, and the same police caution can replace a
+      prosecution.[@act16] Owning a pipe or other utensil for it carries up to five years in prison
+      and a fine of 100,000 rupees.[@act16] Courts can order probation, education or treatment for
+      drug users.[@act16] Regulation 19 of the 2020 medical regulations forbids smoking cannabis of any
       form, and using even the permitted cannabidiol products without authorisation is an
       offence.[@reg]
     sources:
+      - act16
       - reg
-      - wiki
   access:
     text: >-
       There is no adult-use supply. Rules effective from 1 July 2020 allow an application for
@@ -82,12 +105,12 @@ context:
   recreational:
     text: >-
       There is no adult-use supply. Use is an offence, though the 2016 Act allows
-      treatment-oriented outcomes for dependent users,[@wiki] and the 2020 medical regulations
+      treatment-oriented outcomes for drug users,[@act16] and the 2020 medical regulations
       forbid smoking cannabis of any form.[@reg] Sentences depend on offence and
       circumstances.[@ahkong]
     sources:
       - reg
-      - wiki
+      - act16
       - ahkong
   hemp:
     status: none
@@ -119,10 +142,12 @@ context:
       - volcere
   consequences:
     text: >-
-      A conviction is a criminal record; the reviewed sources describe no separate
-      employment-ban or expulsion regime beyond the penalties themselves.[@wiki]
+      A formal police caution bars prosecution for that act and creates no criminal record, though
+      it can be used as evidence in another case for five years.[@act16] After an
+      aggravated offence, a court may bar the person from leaving Seychelles for at least two years
+      after release.[@act16]
     sources:
-      - wiki
+      - act16
   planting:
     seeds: grey
     seeds_trade: unclear
@@ -133,16 +158,18 @@ context:
       the seed" and planting the cannabis plant "or any part thereof", and state that a person
       shall not cultivate cannabis of any form or type.[@si25] Patients may receive only imported
       cannabidiol-based products.[@si25] The regulations do not say whether seed on its own may
-      be held or sold; the definition of cannabis in the 2016 Act was not read.
+      be held or sold. The 2016 Act leaves seeds out of its definition of cannabis, but having or
+      dealing in seeds in order to grow cannabis is an offence.[@act16]
     sources:
+      - act16
       - si25
   clubs:
     status: none
     text: >-
       No cannabis clubs are known, and the law leaves no room for them: growing cannabis and
-      supplying it to another person are both prohibited.[@wiki]
+      supplying it to another person are both prohibited.[@act16]
     sources:
-      - wiki
+      - act16
   visitors:
     status: none
     text: >-
@@ -180,12 +207,11 @@ context:
   spotlights:
     - title: Fifty years or treatment
       text: >-
-        Possession with intent to traffic carries up to fifty years, but the 2016 Act allows
-        treatment-oriented outcomes for dependent users, and a first-time trafficker in R v Ah
-        Kong walked away with a suspended sentence and a fine.[@wiki,reg,ahkong]
+        Trafficking carries up to fifty years, but the 2016 Act lets police caution people with small
+        amounts and lets courts order treatment, and a first-time trafficker in R v Ah
+        Kong walked away with a suspended sentence and a fine.[@act16,ahkong]
       sources:
-        - wiki
-        - reg
+        - act16
         - ahkong
   arrests:
     text: >-
@@ -195,6 +221,14 @@ context:
     sources:
       - unodc_crimes26
 sources:
+  act16:
+    type: law
+    title: Seychelles — Misuse of Drugs Act, 2016 (Act 5 of 2016), Official Gazette scan
+    url: >-
+      https://web.archive.org/web/20251225061551/https://seylii.org/akn/sc/act/2016/5/eng@2016-04-20/source.pdf
+    locator: >-
+      Sections 2, 6–9, 12, 19, 38, 41, 42, 47 and 50; First Schedule, Part II, item 1.3; Second
+      Schedule. Text as enacted; later amendments not checked
   deas26:
     title: Seychelles Nation — National Assembly approves creation of Drug Enforcement Agency Seychelles (19 June 2026)
     url: https://www.nation.sc/articles/31178/national-assembly-approves-creation-of-drug-enforcement-agency-seychelles
@@ -214,9 +248,6 @@ sources:
       of 2020 (Official Gazette, PDF)
     url: >-
       https://www.gazette.sc/sites/default/files/2020-12/SI%2025%202020%20-%20Misuse%20of%20Drugs%20Act%202020.pdf
-  wiki:
-    title: Wikipedia — Cannabis in Seychelles
-    url: https://en.wikipedia.org/wiki/Cannabis_in_Seychelles
   reg:
     title: >-
       Seychelles Gazette — Misuse of Drugs (Cannabidiol-based Products for Medical Purposes)

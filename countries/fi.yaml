@@ -108,10 +108,14 @@ context:
       laboratory testing.[@hemp2026] CBD is controlled by Fimea as a prescription medicine, and no CBD
       extract has novel-food authorisation, so foods and supplements with CBD may not be
       marketed.[@mfi,ruoka]
+      Making, importing and selling HHC, a semi-synthetic cannabinoid, has been [banned since
+      January 2023](/history/finland-hhc-sales-banned-2023/); when Yle reported on it in April
+      2023, use and possession were not.[@hhc23]
     sources:
       - hemp2026
       - mfi
       - ruoka
+      - hhc23
   production:
     status: none
     text: >-
@@ -196,6 +200,9 @@ context:
     sources:
       - statfi24
 sources:
+  hhc23:
+    title: "Yle — Finland bans sale of 'legal cannabis' HHC products (11 April 2023)"
+    url: https://yle.fi/a/74-20026533
   fimea:
     title: Fimea — Sativex summary of product characteristics
     url: https://spc.fimea.fi/indox/nam/html/nam/humspc/0/26731590.pdf

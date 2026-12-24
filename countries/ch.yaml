@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 756
 recreational: decriminalised
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Possessing up to 10 g for personal use is not punishable. Adult consumption can bring a CHF
   100 fixed fine. Registered residents can buy regulated cannabis through scientific trials, and
@@ -240,9 +240,12 @@ context:
       CBD foods marketable: cannabinoid-rich extracts generally require novel-food
       authorisation.[@food] Ordinary hemp seeds and seed oil have a different food history from
       cannabinoid extracts.[@food]
+      HHC, a semi-synthetic cannabinoid sold online until then, has been [on the narcotics
+      list since March 2023](/history/switzerland-hhc-banned-2023/).[@hhc23]
     sources:
       - law
       - food
+      - hhc23
   research:
     status: licensed
     text: >-
@@ -275,6 +278,9 @@ context:
       - faq
       - clubsatlas
 sources:
+  hhc23:
+    title: "Nau.ch (Keystone-SDA) — Elf weitere Substanzen verboten, HHC darunter (31 March 2023)"
+    url: https://www.nau.ch/news/schweiz/designerdrogen-elf-weitere-substanzen-verboten-hhc-darunter-66463703
   swi20:
     title: >-
       SWI swissinfo.ch — Swiss cannabis market worth up to half a billion francs annually (23

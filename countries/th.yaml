@@ -3,15 +3,15 @@ region: Asia
 iso_numeric: 764
 recreational: illegal
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Flower has been a controlled herb since November 2022 and since June 2025 requires a prescription,
   which narrowed the dispensary boom to medical supply. From 2026 licences are limited to qualifying
   medical, pharmacy, herbal and cultivation premises with trained staff. Recreational use is
   officially no longer permitted.
 scores:
-  possession: 2
-  cultivation: 3
+  possession: 3
+  cultivation: 5
   enforcement: 4
   sharing: 1
   consumption: 2
@@ -24,17 +24,16 @@ answers:
 segments:
   possession:
     text: >-
-      Since 26 June 2025 cannabis flower has been a "controlled herb", and lawful possession
-      requires a PT 33 prescription from a Thai-licensed practitioner naming the product and
-      quantity, for no more than 30 days.[@tilleke,thaiger] Unauthorised possession is not a clear
-      standalone criminal offence: the 1999 Act's penalty covers unlicensed sale, processing, export
-      or research, not simple possession, and the 2025 notice regulates sale rather than
-      possession.[@tilleke,dtam] The flower can be seized and the seller prosecuted. Extracts with more
-      than 0.2% THC remain narcotics, with up to two years and a 40,000 baht fine for personal
-      possession.[@tilleke]
+      Holding a small amount of flower for yourself is not an offence of its own. Since 26 June 2025
+      the flower has been a "controlled herb": shops may sell it only on a PT 33 prescription for at
+      most 30 days, but the penalty falls on unlicensed sale, processing, export and research, not
+      on the person who buys or uses it.[@tilleke,thailaw] The authorities advise carrying the
+      prescription, and a large amount that points to unlicensed sale is a crime.[@dtam] Extracts
+      with more than 0.2% THC remain narcotics, with up to two years in prison or a 40,000 baht fine,
+      or both, for holding them for personal use.[@thailaw]
     sources:
       - tilleke
-      - thaiger
+      - thailaw
       - dtam
     currency: THB
     penalties:
@@ -45,7 +44,7 @@ segments:
       - label: Flower without a prescription
         treatment: tolerated
         term: Controlled herb
-        note: No clear standalone possession offence; seizure and seller prosecution
+        note: No standalone possession offence; a large amount that points to unlicensed sale is a crime
       - label: Extract over 0.2% THC for personal use
         treatment: criminal
         term: Narcotic
@@ -53,8 +52,9 @@ segments:
         fine: 40000
   cultivation:
     text: >-
-      Households may grow cannabis without a permit, in any number of plants, under the DTAM's 2026
-      guidance, but the harvested flower is a controlled herb and cannot be sold without a licence.[@dtam]
+      Anyone may grow cannabis without a permit, in any number of plants, the Thai traditional
+      medicine department says.[@dtam] The harvested flower is a controlled herb and cannot be sold
+      without a licence.[@dtam]
       Commercial cultivation, processing and sale require a section 46 licence and certified
       standards; unlicensed sale or processing carries up to one year and a 20,000 baht fine.[@tilleke]
     sources:
@@ -62,10 +62,10 @@ segments:
       - dtam
     currency: THB
     penalties:
-      - label: Registered household growing
+      - label: Growing without selling
         treatment: legal
-        term: Registered growing
-        note: Plookganja registration; flower controlled after harvest
+        term: Personal growing
+        note: No permit, whatever the number of plants; the flower is controlled after harvest
       - label: Commercial cultivation without a licence
         treatment: criminal
         term: Unlicensed cultivation
@@ -140,12 +140,15 @@ context:
   recreational:
     text: >-
       Recreational use is officially no longer permitted: since June 2025 flower is a controlled
-      herb available only on prescription for medical use in private. Smoking in public brings a
-      fine of up to 25,000 baht, and supplying flower without a prescription is an offence
-      whether or not money changes hands.[@tilleke,thaiger]
+      herb sold only on prescription for medical use.[@tilleke,thaiger] The person who buys or uses
+      it without one commits no offence under the herb law; the seller does.[@thailaw] Smoking in
+      public can bring up to a month in prison or a 2,000 baht fine, or both.[@dtam] Supplying
+      flower without a prescription is an offence whether or not money changes hands.[@tilleke]
     sources:
       - tilleke
       - thaiger
+      - thailaw
+      - dtam
   production:
     status: medical
     text: >-
@@ -278,6 +281,10 @@ sources:
     title: "Thailand DTAM — medical cannabis questions and answers (2026)"
     url: https://med-cannabis.dtam.moph.go.th/q-and-a-faq
     locator: "Home growing without a permit; public smoking 1 month/2,000 baht; foreign prescriptions invalid."
+  thailaw:
+    title: "ThaiLawOnline — Cannabis laws in Thailand (2026)"
+    url: https://www.thailawonline.com/?p=1685
+    locator: "Penalty table: sections 46 and 78 do not reach buying or consuming without a prescription; Narcotics Code extract penalties."
   premises26:
     title: "Thailand — Ministerial Regulation (No. 2) B.E. 2569 on cannabis premises, 30 April 2026"
     url: https://ratchakitcha.soc.go.th/documents/114061.pdf

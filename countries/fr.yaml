@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 250
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   One of Europe's strictest laws alongside its highest use rates. Since 20 August 2026 ordinary
   illicit use can be ended by a fixed fine of €500, or €400 if paid within 15 days and €1,000 if the
@@ -163,9 +163,12 @@ context:
       taking cuttings are expressly prohibited.[@hemp_order] CBD flower and products under 0.3%
       THC are lawful to sell.[@cx]
       [France's top court allowed CBD flower sales in 2022.](/history/france-cbd-flower-2022/)
+      HHC, a semi-synthetic cannabinoid that CBD shops used to sell, has been [a banned
+      narcotic since June 2023](/history/france-hhc-banned-2023/).[@hhc23]
     sources:
       - hemp_order
       - cx
+      - hhc23
   medical:
     text: >-
       France began a national trial for patients with severe conditions in 2021.[@hl] No new patients
@@ -292,6 +295,9 @@ context:
       - benoist75
       - cx
 sources:
+  hhc23:
+    title: "ANSM — L’ANSM classe l’hexahydrocannabinol (HHC) et deux de ses dérivés sur la liste des stupéfiants (12 June 2023)"
+    url: https://ansm.sante.fr/actualites/lansm-classe-lhexahydrocannabinol-hhc-et-deux-de-ses-derives-sur-la-liste-des-stupefiants
   assembly26:
     title: "French National Assembly — Second sitting, 24 November 2026"
     url: "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-24-novembre-2026"

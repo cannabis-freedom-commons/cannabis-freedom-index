@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 705
 recreational: decriminalised
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Possession for personal use is a minor offence punished by a fine. Voters backed medical and
   personal use in 2024 referendums, and a 2025 law set up a full medical cannabis system.
@@ -253,9 +253,12 @@ context:
       uses.[@hemp2024] In [2025 inspections](/history/slovenia-hemp-inspections-2025/), one of
       fifty samples exceeded the THC limit and was referred to police; inspectors also checked
       seed invoices and quality declarations.[@hempinspection2025]
+      HHC, a semi-synthetic cannabinoid, has been [on the list of banned drugs since November
+      2023](/history/slovenia-hhc-banned-2023/).[@hhc23]
     sources:
       - hemp2024
       - hempinspection2025
+      - hhc23
   culture:
     text: >-
       Ljubljana's [Metelkova](/culture/traditions/metelkova/) autonomous zone grew out of the
@@ -331,6 +334,10 @@ context:
     sources:
       - euda_szr
 sources:
+  hhc23:
+    title: "Slovenia — Decree supplementing the classification of illicit drugs, Uradni list 113/2023"
+    url: https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-3272/uredba-o-dopolnitvah-uredbe-o-razvrstitvi-prepovedanih-drog
+    locator: "Published 10 November 2023; in force on the fifteenth day after publication"
   fine2023:
     title: Celje Higher Court — PRp 32/2023, 28 March 2023
     url: https://iskalniksodneprakse.si/documents/docfile%3A5c808863-bf5b-4a3b-9a18-57c6d87e966a

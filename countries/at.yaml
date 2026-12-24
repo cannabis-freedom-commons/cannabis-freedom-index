@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 40
 recreational: decriminalised
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   People caught with cannabis for personal use can have their case dropped after probation and any
   required health measures. Growing to obtain the drug is a crime. Patients can receive cannabinoid
@@ -177,9 +177,13 @@ context:
       the end of 2028; from 2029 low-THC cannabis goods fall fully under the monopoly.[@orf25] The
       industry association announced it would challenge the law at the Constitutional Court.[@orf25]
       [Austria put hemp flowers under the tobacco monopoly in 2025.](/history/austria-cbd-tobacco-monopoly-2025/)
+      Making and selling HHC, a semi-synthetic cannabinoid once sold in growshops, has been
+      [banned since March 2023](/history/austria-hhc-banned-2023/); possession and use are not
+      punished.[@hhc23]
     sources:
       - eye25
       - orf25
+      - hhc23
   planting:
     seeds: grey
     seeds_trade: open
@@ -246,6 +250,9 @@ context:
     sources:
       - march
 sources:
+  hhc23:
+    title: "ORF — Gesundheitsministerium: HHC ist psychoaktive Substanz (22 March 2023)"
+    url: https://orf.at/stories/3309772/
   parl:
     title: >-
       Austrian Parliament — Patients have access to Sativex, Canemes and prescribed dronabinol (22

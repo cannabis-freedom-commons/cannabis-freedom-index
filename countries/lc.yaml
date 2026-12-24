@@ -65,11 +65,13 @@ segments:
       - schoolgrow
   sharing:
     text: >-
-      The 2021 amendment covers only personal private use, so supplying cannabis to others remains an
-      offence.[@mh,law] A magistrate can impose up to three years in prison or a fine of up to
+      Giving cannabis to someone is a crime even without payment: section 6 bans supplying it or
+      offering to, and the law counts distributing as supplying.[@supply6,act302] The 2021 reform
+      lifted the offence only for possessing up to 30 g.[@law] A magistrate can impose up to three years in prison or a fine of up to
       EC$100,000.[@sch3] A higher court can impose up to 14 years and EC$200,000.[@sch3]
     sources:
-      - mh
+      - supply6
+      - act302
       - law
       - sch3
     currency: XCD
@@ -87,10 +89,11 @@ segments:
         fine: 200000
         note: Prison and a fine
   consumption:
-    text: Private use only. Smoking in public places remains an offence.
+    text: >-
+      Private use only. Smoking cannabis in a public place is an offence with a fine of up to
+      EC$1,500, which does not go on the person's criminal record.[@act302]
     sources:
-      - mh
-      - wiki
+      - act302
   access:
     text: >-
       There is no operating retail system.[@rsa_act,bill_review] Both chambers [passed licensing and
@@ -230,6 +233,16 @@ sources:
     url: https://caricom.org/documents/13580-crime_tables_caricommsandam.pdf
     locator: >-
       Saint Lucia, table 3, 2001
+  supply6:
+    type: law
+    title: Revised Laws of Saint Lucia — Drugs (Prevention of Misuse) Act, section 6
+    url: http://attorneygeneralchambers.com/laws-of-saint-lucia/drugs-prevention-of-misuse-act/section-6-03
+  act302:
+    type: law
+    title: Saint Lucia — Drugs (Prevention of Misuse) Act, Cap. 3.02, revised edition as at 31 December 2021
+    url: >-
+      https://www.oas.org/ext/Portals/33/adam/Content/8SZdQwarRkKsfviRCd7ESA/Text/20250114-12%20-%20Drugs%20(Prevention%20of%20Misuse)%20Act%20-%20Cap.3.02-1.pdf
+    locator: Section 2 (supplying), sections 6, 8, 8A and 27A, Schedule 3
   sch3:
     type: law
     title: Revised Laws of Saint Lucia (2023) — Drugs (Prevention of Misuse) Act, Schedule 3

@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 616
 recreational: illegal
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Possession and home growing remain crimes, though small personal-possession cases can be
   dropped. Patients can obtain prescribed cannabis through pharmacies; prescribing normally
@@ -237,8 +237,11 @@ context:
       sources establish no CBD retail regime beyond authorised pharmaceutical raw
       materials.[@act]
       [State institutes may grow medical cannabis since 2022.](/history/poland-hemp-act-2022/)
+      HHC, a semi-synthetic cannabinoid, has been [a banned psychotropic substance since May
+      2023](/history/poland-hhc-banned-2023/).[@hhc23]
     sources:
       - act
+      - hhc23
   driving:
     status: consumption
     text: >-
@@ -283,6 +286,10 @@ context:
     sources:
       - euda_szr
 sources:
+  hhc23:
+    title: "Poland — Health Minister's regulation of 17 April 2023, Dz.U. 2023 item 744"
+    url: https://api.sejm.gov.pl/eli/acts/DU/2023/744/text.pdf
+    locator: "Annex 1, group I-P, items 99 and 100; published 20 April; section 2 sets entry into force after 14 days"
   slaskie:
     title: Śląskie Smaki — Siemieniotka (zupa wigilijna)
     url: https://www.slaskiesmaki.pl/dish/512120/siemieniotka-zupa-wigilijna

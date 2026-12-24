@@ -140,10 +140,13 @@ context:
       The Supreme Court held in 2007 that [approved hemp taken from a
       field](/history/sweden-hemp-field-ruling-2007/) is not a narcotic, and in 2019 that [CBD oil
       containing THC](/history/sweden-cbd-oil-ruling-2019/) is one even when made from legal hemp.
+      HHC, a semi-synthetic cannabinoid, has been [a narcotic since July
+      2023](/history/sweden-hhc-banned-2023/).[@hhc23]
     sources:
       - cannintel
       - axf
       - thca2026
+      - hhc23
   research:
     status: restricted
     text: >-
@@ -252,6 +255,9 @@ context:
     sources:
       - bra26
 sources:
+  hhc23:
+    title: "Government of Sweden — Nio nya substanser blir narkotikaklassade (June 2023)"
+    url: https://www.regeringen.se/pressmeddelanden/2023/06/nio-nya-substanser-blir-narkotikaklassade/
   tlv26:
     title: "Swedish reimbursement agency TLV — Exclusion of compounded dronabinol and cannabidiol oral solutions, 24 August 2026"
     url: "https://www.tlv.se/beslut/beslut-lakemedel/avslag-och-uteslutningar/arkiv/2026-08-24-extemporelakemedel-med-substanserna-dronabinol-och-cannabidiol-utesluts-ur-hogkostnadsskyddet-efter-omprovning.html?open.12_2d24f53418120eae3ff19aa6=true"

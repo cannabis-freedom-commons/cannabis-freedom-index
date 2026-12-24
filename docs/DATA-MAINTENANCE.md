@@ -1201,6 +1201,9 @@ them by how much is missing.
 - **Distrust `cannabisregulations.ai` and `tripbase.com`.** The first one described a 2024
   legalisation in Palau that never happened. Do not use either as the only source for anything.
   Sensi Seeds country blogs are weak too.
+- **Do not use Public Habit (`publichabit.co.uk`) as a source.** The user judged it unreliable on
+  24 December 2026. Find the statute instead: the Wayback Machine often keeps a full copy of a law
+  that the original site refuses to serve.
 - **GOV.UK travel advice is a source only for the United Kingdom and for closed countries.** The
   early profiles leaned on the Foreign Office's travel advice ("British travel advice says …")
   for visitors sections and sometimes for penalties. Do not add it anywhere new. It is acceptable
