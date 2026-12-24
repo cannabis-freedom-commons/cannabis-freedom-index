@@ -14,6 +14,9 @@ should be able to see what changed.
 
 ## Where to pick up the work
 
+- [How the Index compares](competitor-audit.md) reviews 22 other resources and gives
+  wording for the annual report. The [accuracy pilot](accuracy.md) checks three references
+  in 14 places. Neither review establishes a world ranking.
 - [2027 research notes](2027.md) have the first results, the sample behind each one and
   the checks that could change our interpretation. Start here.
 - [Question bank](questions.md) collects ideas by subject, with stable IDs for discussing
