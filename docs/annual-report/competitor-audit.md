@@ -2,7 +2,7 @@
 
 **23 December 2026 · Research for The State of Cannabis Freedom 2027**
 
-[Accuracy results and primary sources](accuracy.md) · [Test design](accuracy-method.md) · [Answer sheet](accuracy.csv)
+[Accuracy results and primary sources](accuracy.md) · [Test design](accuracy-method.md) · [Answer sheet](accuracy.csv) · [Blind follow-up across 30 jurisdictions](blind-review/README.md)
 
 **Neither “world's largest” nor “most reliable” is established.** We reviewed 22 other
 resources. The Cannabis Freedom Index (CFI) had the largest count among the four
