@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 152
 recreational: decriminalised
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Private personal use is not punishable and courts accept personal cultivation as a defence. Public
   use is a minor offence. A 2026 law could let trafficking penalties reach small amounts once its
@@ -122,6 +122,19 @@ words:
   - { word: Mota, lang: Chilean Spanish, meaning: "Latin American slang for marijuana", sources: [wiktionary-mota] }
   - { word: Yerba, lang: Chilean Spanish, meaning: "literally grass; slang for marijuana", sources: [wiktionary-yerba] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Chile published 34 papers mentioning cannabis in 2025, and 1
+      clinical trial with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] The agriculture service, SAG, may allow cannabis to be grown only
+      for medicine or scientific research.[@tercera17] Permits are rare: of 47 applications
+      between 2013 and July 2018, it approved eight.[@t13_18]
+    sources:
+      - openalex
+      - ctgov
+      - tercera17
+      - t13_18
   production:
     status: medical
     text: >-
@@ -229,6 +242,19 @@ context:
     sources:
       - uchile25
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  tercera17:
+    title: "La Tercera — SAG ha autorizado siete plantaciones medicinales y hay otras cinco en estudio (4 June 2017)"
+    url: https://www.latercera.com/noticia/sag-ha-autorizado-siete-plantaciones-medicinales-otras-cinco-estudio/
+  t13_18:
+    title: "T13 — SAG applications to plant cannabis, 2013 to July 2018"
+    url: https://www.t13.cl/noticia/nacional/sag-ha-autorizado-47-plantaciones-cannabis-2013-julio-este-ano
+    locator: "47 applications, eight authorised"
   deadline26:
     title: "BioBioChile — Ministry confirms implementing regulations for Law 21.817 still in draft, 14 December 2026"
     url: "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/14/steinert-la-firmo-y-bajo-arrau-vencio-el-plazo-ley-contra-el-fentanilo-sigue-sin-reglamento.shtml"

@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 604
 recreational: decriminalised
 medical: legal
-updated: '2026-10-26'
+updated: '2026-12-24'
 summary: >-
   Ordinary immediate personal possession is exempt up to 8 g of marijuana or 2 g of derivatives.
   Registered medical patients and qualifying caregivers have a separate treatment-needs exemption.
@@ -100,6 +100,15 @@ segments:
       - digemid
       - diris
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Peru published 13 papers mentioning cannabis in 2025.[@openalex]
+      Universities and farming or health research institutes can get a licence for scientific
+      research on medical cannabis, with or without growing the plant.[@law31312]
+    sources:
+      - openalex
+      - law31312
   recreational:
     text: >-
       Decriminalised but with no market: Article 299 leaves immediate personal possession
@@ -250,6 +259,9 @@ context:
       - law31312
       - tni
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   cp274:
     title: Peru — Código Penal, Article 274 (LP Derecho, updated text)
     url: https://lpderecho.pe/codigo-penal-peruano-actualizado/

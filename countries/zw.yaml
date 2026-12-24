@@ -104,6 +104,16 @@ segments:
       - si62
       - mcaz2022
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Zimbabwe published 7 papers mentioning cannabis in 2025.[@openalex]
+      The 2018 cannabis regulations offer a separate licence for research on cannabis beside
+      the one for producers.[@si62] Producers who run their own studies must record how much
+      cannabis they used, when and why.[@si62]
+    sources:
+      - openalex
+      - si62
   recreational:
     text: >-
       Cannabis is prohibited: unlawful acquisition, possession, use and personal growing carry a fine
@@ -253,6 +263,9 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   trafficact:
     title: Zimbabwe Ministry of Transport — published Road Traffic Act, Chapter 13:11
     url: https://testdomain8.gov.zw/download/road-traffic-act-chapter-13-11-updated/

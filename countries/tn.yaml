@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 788
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   Law 52 still makes use or possession of any amount a crime with one to five years, though since
   2017 judges may go below the minimum. A full rewrite has been in committee since 2025.
@@ -160,6 +160,16 @@ answers:
     answer: no
     text: No legal source; only authorised medicine and research are excepted
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Tunisia published 28 papers mentioning cannabis in 2025.[@openalex]
+      The 1992 drug law bans all work with narcotics except in medicine, veterinary medicine,
+      pharmacy and scientific research, where other legislation allows it.[@l52] The same
+      article forbids growing the plant outright.[@l52]
+    sources:
+      - openalex
+      - l52
   recreational:
     text: >-
       There is no legal recreational market. Use or possession of any amount is a crime carrying one
@@ -276,6 +286,9 @@ context:
     sources:
       - zatla_word
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   l52:
     title: "Tunisia — Law 92-52 of 18 May 1992 on narcotics (consolidated, DCAF legal database)"
     url: https://legislation-securite.tn/latest-laws/loi-n-92-52-du-18-mai-1992-relative-aux-stupefiants/

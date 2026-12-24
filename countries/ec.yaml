@@ -111,6 +111,16 @@ words:
   - { word: María, lang: Ecuadorian Spanish, meaning: "clipping of marihuana", sources: [wiktionary-maria] }
   - { word: Hierba, lang: Ecuadorian Spanish, meaning: "literally grass; slang for marijuana", sources: [wiktionary-yerba] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Ecuador published 43 papers mentioning cannabis in 2025.[@openalex]
+      One of the agriculture ministry's hemp licences, Licence 6, is for plant breeding, seed
+      banks and research on low-THC cannabis.[@mag109] Its holders may work in greenhouses or
+      closed buildings but may not sell what they grow.[@mag109]
+    sources:
+      - openalex
+      - mag109
   production:
     status: hemp
     text: >-
@@ -225,6 +235,9 @@ context:
       - lc
       - eu
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   trafficcoip:
     title: "Ecuador Quito Fire Service transparency portal — COIP, Lexis consolidation updated 24 October 2025 (PDF)"
     url: https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/coip26.pdf

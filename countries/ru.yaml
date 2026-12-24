@@ -185,6 +185,20 @@ segments:
       - uk2281
       - schedule
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Russia published 52 papers mentioning cannabis in 2025, and 3
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] Drug plants may be grown for science and teaching, but only by
+      state enterprises and institutions that hold a licence.[@bigenc] When the rule came in,
+      the health inspectorate was put in charge of those licences and asked for checks on
+      staff and premises.[@garant10]
+    sources:
+      - openalex
+      - ctgov
+      - bigenc
+      - garant10
   production:
     status: hemp
     text: >-
@@ -337,6 +351,19 @@ context:
       - vir98
       - thiry25
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  bigenc:
+    title: "Great Russian Encyclopedia — Cultivation of narcotic plants (legal definition)"
+    url: https://bigenc.ru/c/kul-tivirovanie-narkosoderzhashchikh-rastenii-legal-naia-definitsiia-0fcb86
+    locator: "Citing article 18 of Federal Law 3-FZ"
+  garant10:
+    title: "Garant — Licences to grow narcotic plants for teaching, science and forensic work"
+    url: https://www.garant.ru/news/284915/
   vir98:
     title: >-
       Journal of the International Hemp Association 5(2) — The VIR/IHA Cannabis Germplasm

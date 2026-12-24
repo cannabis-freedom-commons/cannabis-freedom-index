@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 804
 recreational: decriminalised
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-24'
 summary: >-
   Possession of up to 5 g is an administrative offence. Medical cannabis became legal in August
   2024; the first patients received prescribed capsules on 11 June 2026.
@@ -178,6 +178,16 @@ words:
   - { word: Канабіс, say: kanabis, lang: Ukrainian, meaning: "the medical law's loanword", sources: [dispensing2026] }
   - { word: Трава, say: trava, lang: Ukrainian, meaning: "literally grass; colloquial for a natural drug (cannabis)", sources: [wiktionary-trava] }
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Ukraine published 34 papers mentioning cannabis in 2025.[@openalex]
+      The drug law bans growing narcotic plants but makes an exception for teaching and
+      scientific work.[@narcotics] Handling the strictest class of drugs is likewise allowed
+      only for the purposes the law names, science among them.[@narcotics]
+    sources:
+      - openalex
+      - narcotics
   production:
     status: medical
     text: >-
@@ -333,6 +343,9 @@ context:
       - hemptransition
       - narcotics
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   pharmacyDate26:
     title: "Medplatforma — Five changes to controlled-substances licensing from 14 January 2027"
     url: "https://medplatforma.com.ua/news/133052-14-sichnia-2027-roku-naberut-chynnosti-piat-zmin-u-litsenzuvanni-pidkontrolnykh-rechovyn"

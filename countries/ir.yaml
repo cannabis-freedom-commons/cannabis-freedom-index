@@ -282,6 +282,21 @@ segments:
       - plos
       - hemp
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Iran published 109 papers mentioning cannabis in 2025, and 1
+      clinical trial with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] Iranian scientists have studied the country's own wild cannabis:
+      one team measured THC and CBD in 161 plants from 20 regions and found types rich in THC,
+      rich in CBD and balanced, as a first step towards breeding.[@mostafaei22] The drug law
+      lets the health ministry permit banned substances for medical and industrial purposes,
+      but does not name research.[@anl]
+    sources:
+      - openalex
+      - ctgov
+      - mostafaei22
+      - anl
   death_penalty:
     text: >-
       The older drug law prescribed death above 5 kg for Article 4 cannabis offences and for
@@ -471,6 +486,16 @@ context:
       - dehnavi25
       - babaei26
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  mostafaei22:
+    type: journal
+    title: "THC and CBD Fingerprinting of an Elite Cannabis Collection from Iran: Quantifying Diversity to Underpin Future Cannabis Breeding, Plants (2022)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8747537/
   babaei24:
     title: >-
       Babaei et al. — Characterization of indigenous populations of cannabis in Iran, BMC

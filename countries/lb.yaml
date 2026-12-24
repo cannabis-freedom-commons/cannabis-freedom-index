@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 422
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-24'
 summary: >-
   A 2020 law legalised licensed cultivation for medical and industrial use, but no licence had been
   issued by August 2026. Recreational use remains illegal: a small quantity for personal use brings
@@ -162,6 +162,16 @@ segments:
       - idpc
       - beiruter26
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Lebanon published 13 papers mentioning cannabis in 2025.[@openalex]
+      The 2020 cannabis law lists recognised research centres, laboratories and scientific
+      institutes among those who may apply for a licence, if their staff are qualified to work
+      with controlled substances.[@law178]
+    sources:
+      - openalex
+      - law178
   recreational:
     text: >-
       There is no legal recreational supply. A small quantity for personal use brings three months
@@ -293,6 +303,9 @@ context:
       - hri26
       - jied
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   law673:
     title: >-
       Lebanon — Law No. 673 of 16 March 1998 on narcotic drugs, psychotropic substances and

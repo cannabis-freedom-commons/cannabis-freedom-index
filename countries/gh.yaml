@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 288
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The 2020 Narcotics Control Commission Act fines possession for personal use. Buying a narcotic
   drug or plant for personal use is a separate offence, and the Second Schedule allows a fine of
@@ -113,6 +113,16 @@ segments:
       - graphic
       - acttext
 context:
+  research:
+    status: licensed
+    text: >-
+      Researchers based in Ghana published 7 papers mentioning cannabis in 2025.[@openalex]
+      Research and development is one of the licence types offered by the Narcotics Control
+      Commission; applicants send a research protocol, a project proposal and a plan for
+      destroying what is left.[@nccregs]
+    sources:
+      - openalex
+      - nccregs
   recreational:
     text: >-
       There is no legal recreational supply. Holding cannabis for personal use brings a fine of
@@ -228,6 +238,9 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   ncc261218:
     title: "Ghana Narcotics Control Commission — Second round of cannabis licences, 18 December 2026"
     url: "https://ncc.gov.gh/news/nacoc-grants-second-batch-of-cannabis-licenses-to-6-companies/"

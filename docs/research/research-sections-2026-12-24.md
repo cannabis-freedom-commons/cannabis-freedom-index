@@ -13,5 +13,19 @@ North Macedonia, Malawi, Georgia and Algeria.
   permit type for researchers was found.
 - **Nepal:** left out. The scanned act's research clause could not be read reliably.
 - **Skipped, others were editing them:** at bd fi fr ie it sa th.
-- **Next, by number of papers:** Italy, France, Belgium, Iran, Ireland, Russia, Austria, Greece,
-  Finland, Saudi Arabia, Chile, Romania, Ukraine, Tunisia, Hong Kong, Ecuador.
+
+## Second batch, same day
+
+Added 13 more: Belgium, Iran, Russia, Chile, Ukraine, Tunisia, Ecuador, Peru, Lebanon, Ghana, Zimbabwe
+(`licensed`), Hong Kong and Vietnam (`restricted`).
+
+- **Russia:** the text of article 18 could not be opened; the section rests on the Great Russian
+  Encyclopedia's account of it and a Garant notice.
+- **Chile:** the permit figures end in July 2018; no newer count was found.
+- **Iran:** article 41 names medical and industrial purposes only; no research permit rule was found.
+- **Hong Kong:** section 22(6) takes cannabis and resin out of the laboratories' general permission.
+  Whether the Director of Health licenses cannabis research separately was not confirmed.
+- **Tunisia, Peru:** read in the Internet Archive; the live pages did not open.
+- **Greece, Romania, Bulgaria:** left out, as no research rule could be read in their laws.
+- **Next, by number of papers:** Italy, France, Ireland, Austria, Greece, Finland, Saudi Arabia, Romania,
+  Bangladesh, Kenya, Bulgaria, Lithuania, Ethiopia, Uganda, Nepal, Cyprus, Luxembourg.

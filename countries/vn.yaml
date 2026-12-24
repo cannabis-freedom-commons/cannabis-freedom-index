@@ -180,6 +180,18 @@ segments:
       - l120
       - decree28
 context:
+  research:
+    status: restricted
+    text: >-
+      Researchers based in Vietnam published 2 papers mentioning cannabis in 2025.[@openalex]
+      With a state permit, researchers may study and test narcotic substances, but no permit
+      covers growing narcotic plants, and cannabis counts as one.[@l120] Cannabis is on the
+      list of drugs banned from medicine and everyday life, with research and testing among
+      the few uses left open.[@decree28]
+    sources:
+      - openalex
+      - l120
+      - decree28
   recreational:
     text: >-
       Possession starts at three to five years in prison.[@a249] Illegal sale starts at three to
@@ -340,6 +352,9 @@ context:
       - vn_wiki
       - l120
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
   code26:
     title: "Voice of Vietnam — Revised Penal Code abolishes death penalty for six offences, 11 December 2026"
     url: "https://english.vov.vn/en/politics/domestic/revised-penal-code-abolishes-death-penalty-for-six-offences-post1357598.vov"

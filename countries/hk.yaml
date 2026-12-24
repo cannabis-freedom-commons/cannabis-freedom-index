@@ -9,7 +9,7 @@ dependency:
     drug law, the Dangerous Drugs Ordinance, is separate from mainland China's.
 recreational: illegal
 medical: none
-updated: "2026-10-29"
+updated: '2026-12-24'
 summary: >-
   Possession and use carry up to seven years in prison; very small first-offence personal-use cases
   may receive a fine, probation or community service. Growing cannabis carries up to fifteen years.
@@ -168,6 +168,19 @@ context_not_applicable:
     sources:
       - wikipdp
 context:
+  research:
+    status: restricted
+    text: >-
+      Researchers based in Hong Kong published 21 papers mentioning cannabis in 2025, and 5
+      clinical trials with a cannabis treatment had been registered there by October
+      2026.[@openalex,ctgov] University laboratories may hold dangerous drugs for research
+      without applying for each one, but the law leaves cannabis and its resin out of that
+      permission.[@ddo22,ddo_sch1]
+    sources:
+      - openalex
+      - ctgov
+      - ddo22
+      - ddo_sch1
   recreational:
     text: >-
       There is no legal way to get cannabis. Possession and use carry up to seven years; first
@@ -278,6 +291,22 @@ context:
       - nd25
       - nd26h1
 sources:
+  openalex:
+    title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
+    url: https://openalex.org/
+  ctgov:
+    title: ClinicalTrials.gov — registered studies with a cannabis or cannabinoid intervention, as of 26 October 2026 (datasets/clinicaltrials-cannabis.csv)
+    url: https://clinicaltrials.gov/
+  ddo22:
+    type: law
+    title: "Hong Kong — Dangerous Drugs Ordinance (Cap. 134), section 22"
+    url: https://www.hklii.hk/en/legis/ord/134/s22
+    locator: "Subsections (1)(g) and (6)"
+  ddo_sch1:
+    type: law
+    title: "Hong Kong — Dangerous Drugs Ordinance (Cap. 134), First Schedule"
+    url: https://www.hklii.hk/en/legis/ord/134/sch1
+    locator: "Part I, paragraph 11: cannabis and cannabis resin"
   unodc_szr:
     title: UNODC Data Portal — Drug seizures, reported seizures in kilogram equivalents
     url: https://data.unodc.org/datareport/drug-seizure
