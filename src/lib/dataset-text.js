@@ -65,7 +65,7 @@ const GROUP_OF = {
   cannabis_use: "Use", survey_coverage: "Use", youth_use: "Use", germany_use_by_age: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use",
   canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society",
   population_by_age: "Society", consumer_prices: "Society",
-  malta_seizures: "Law",
+  malta_seizures: "Law", possession_fine_hours: "Law", canada_suspensions: "Law",
   uruguay_access: "Use",
   book_words: "Society", gallup_us: "Society", wikipedia_views: "Society", cannabis_parties: "Society",
 };

@@ -1462,6 +1462,83 @@
   pages:
     - { label: its map, path: map/government-effectiveness/ }
     - { label: the Charts page, path: charts/#state-capacity }
+- id: possession_fine_hours
+  file: possession-fine-hours.csv
+  name: Hours of pay for a possession fine
+  publisher: Cannabis Freedom Index, from national penalties and minimum wages
+  credit: CFI
+  title: Fixed tickets and citations for one gram of cannabis in Barbados, Jamaica and Palau
+  url: https://moj.gov.jm/sites/default/files/pdf/Dangerous%20Drugs%20Act%20Fact%20Sheet%20Booklet.pdf#page=3
+  data_url: https://palaulaw.gov.pw/pnc/34
+  data_label: Palau National Code, title 34
+  when: 1 December each year from 2024 to 2026
+  about: >-
+    How long a worker on the general minimum wage would have to work to earn the face
+    value of a first possession notice, before deductions. Assume an adult carrying
+    one gram of herbal cannabis for personal use who pays on time. Police can offer
+    a ticket in Barbados and Jamaica. Palau prescribes a citation. This measures the
+    amount due if issued. There are no enforcement frequencies in the figures.
+  origin: >-
+    Compiled on 24 December 2026. Each row links to the penalty and wage sources.
+    Multiply the fine by the hours in the quoted pay period and divide by gross pay
+    in the same currency. Round once to two decimal places. Use a newly hired adult
+    covered by the general rate. Exclude special occupations, exemptions, older
+    contracts at protected rates, overtime, court costs and penalties for nonpayment.
+  profile:
+    headline: "{hours} hours of minimum pay for a possession notice"
+    details: "1 December {year} · {currency} {fine} for a first offence"
+    each: "{hours} hours in {year}"
+    years: [2024, 2025]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    hours: { column: hours, format: decimal, about: "Gross minimum-wage hours equivalent to the fixed amount" }
+    currency: { column: currency, type: text, about: "Currency for both amounts" }
+    fine: { column: fine, about: "First notice, local currency" }
+    threshold: { column: threshold, type: text, about: "Upper quantity covered by this notice" }
+    notice: { column: notice, type: text, about: "Discretionary ticket or prescribed citation" }
+    payment_days: { column: payment_days, about: "Payment period in days" }
+    wage: { column: wage, about: "General minimum pay for the quoted period" }
+    wage_hours: { column: wage_hours, about: "Hours covered by the quoted wage" }
+
+- id: canada_suspensions
+  file: canada-cannabis-suspensions.csv
+  name: Cannabis record suspension applications in Canada
+  publisher: Parole Board of Canada
+  credit: PBC
+  title: Record Suspension Program reports to Parliament, section 5
+  url: https://www.canada.ca/en/parole-board/corporate/transparency/reporting-to-canadians/record-suspension-program/record-suspension-report-to-parliament-2025-2026.html#toc9
+  data_url: https://www.canada.ca/en/parole-board/corporate/transparency/reporting-to-canadians/record-suspension-program/record-suspension-report-to-parliament-2019-2020.html#toc9
+  data_label: First report covering cannabis applications
+  when: 2019–20 to 2025–26, by fiscal year ending in March
+  about: >-
+    Applications to suspend Canadian records containing only convictions for simple
+    possession of cannabis. Each row follows applications received that year up to
+    the reporting cutoff. Orders relating to earlier applications and automatic
+    record sealing are outside this series. The first year covers August to March.
+  origin: >-
+    Extracted on 24 December 2026 by scripts/extract-canada-suspensions.py
+    from the section 5 tables linked in each row. Year is the ending calendar year.
+    In 2023–24 the Board split incomplete files from those ineligible or outside
+    its jurisdiction. Keep both counts and their sum. Applications accepted for
+    processing can also appear among orders. Some files remain open.
+  profile:
+    headline: "{received} cannabis record suspension applications"
+    details: "{fiscal_year} · {ordered} ordered by year-end from those applications"
+    each: "{received} received in {fiscal_year}"
+    years: [2021, 2024, 2025]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    received: { column: received, about: "Applications received during the fiscal year" }
+    fiscal_year: { column: fiscal_year, type: text, about: "Fiscal year label" }
+    accepted: { column: accepted, about: "Applications accepted for processing" }
+    ordered: { column: ordered, about: "Suspensions ordered from these applications by the reporting cutoff" }
+    discontinued: { column: discontinued, about: "Discontinued files" }
+    ineligible_or_incomplete: { column: ineligible_or_incomplete, about: "Ineligible, outside jurisdiction or incomplete" }
+    ineligible_or_no_jurisdiction: { column: ineligible_or_no_jurisdiction, about: "Ineligible or outside jurisdiction where reported separately" }
+    incomplete: { column: incomplete, about: "Incomplete where reported separately" }
+
 - id: minimum_wage
   file: eurostat-minimum-wages.csv
   name: Minimum wage
