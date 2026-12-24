@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 762
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Small possession and growing are administrative; from about 100 g of dried cannabis, 20 g of
   hashish or five plants they become criminal, with up to twelve years for possession or
@@ -154,6 +154,14 @@ segments:
       - admin128
       - law
 context:
+  genetics:
+    text: >-
+      Tajikistan's cannabis stands between two families, the northern one of Europe and Russia
+      and the hashish plants of Afghanistan, Iran and Pakistan, a genetic study
+      found.[@balant24] One of its samples was a dried plant collected in a wheat field in
+      1969.[@balant24]
+    sources:
+      - balant24
   recreational:
     text: >-
       All recreational use is prohibited. Small possession is an administrative fine; above the
@@ -279,6 +287,11 @@ context:
     sources:
       - code
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   admin128:
     title: "Tajikistan — Administrative Code, article 128 (small drug possession)"
     url: https://andoz.tj/docs/drugie-kodeksi/Code_№2__Administrative_offences_RT_ru.pdf

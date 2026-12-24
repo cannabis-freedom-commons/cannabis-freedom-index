@@ -111,6 +111,16 @@ words:
   - { word: Baseado, lang: Brazilian Portuguese, meaning: "informal: a hashish or marijuana cigarette", sources: [priberam-baseado] }
   - { word: Erva, lang: Brazilian Portuguese, meaning: "literally grass; listed among maconha's synonyms", sources: [michaelis-maconha] }
 context:
+  genetics:
+    text: >-
+      Brazilian scientists use the plant's DNA to work out where seized cannabis was
+      grown.[@fett19,ribeiro20] The north and north-east are supplied from fields inside
+      Brazil, and the rest of the country mostly from Paraguay.[@fett19] Tests on 72 samples
+      seized by the federal police, and later on 94, could tell the plants of these regions
+      apart.[@fett19,ribeiro20] Police also seize more and more seeds sent by post.[@fett19]
+    sources:
+      - fett19
+      - ribeiro20
   production:
     status: medical
     text: >-
@@ -266,6 +276,16 @@ context:
       - gazeta25
       - openalex
 sources:
+  fett19:
+    type: journal
+    title: "13-loci STR multiplex system for Brazilian seized samples of marijuana: individualization and origin differentiation (2019)"
+    url: "https://doi.org/10.1007/s00414-018-1940-3"
+    locator: "Abstract"
+  ribeiro20:
+    type: journal
+    title: "Evaluation of two 13-loci STR multiplex systems regarding identification and origin discrimination of Brazilian Cannabis sativa samples (2020)"
+    url: "https://doi.org/10.1007/s00414-020-02338-5"
+    locator: "Abstract"
   fapesp26:
     title: >-
       Pesquisa FAPESP — Embrapa consegue autorização especial para cultivo e melhoramento

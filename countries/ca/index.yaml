@@ -102,6 +102,17 @@ segments:
       - justice
       - hc
 context:
+  genetics:
+    text: >-
+      A Canadian study of 81 marijuana and 43 hemp samples, published in 2015, showed that the
+      names of strains often say little about the plants.[@sawler15] In 6 of 17 comparisons, a
+      plant was closer to strains with other names than to one sharing its own.[@sawler15] A
+      strain called Jamaican Lambs Bread, listed as pure sativa, was nearly identical to an
+      Afghan one listed as pure indica, though a mix-up of samples could not be ruled
+      out.[@sawler15] The authors blamed the plant's years underground, and warned that its
+      variety could be lost.[@sawler15]
+    sources:
+      - sawler15
   production:
     status: open
     text: >-
@@ -285,6 +296,10 @@ words:
   - { word: herbe, lang: French, meaning: "'grass'; familiar", atlas: grass, sources: [wikt_herbe] }
   - { word: marihuana, lang: English, meaning: "the law's spelling until 2018", atlas: marijuana, sources: [mmar] }
 sources:
+  sawler15:
+    type: journal
+    title: "Sawler et al. — The Genetic Structure of Marijuana and Hemp, PLoS ONE (2015)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4550350/"
   hc_cbd:
     title: >-
       Health Canada — Cannabidiol (CBD)

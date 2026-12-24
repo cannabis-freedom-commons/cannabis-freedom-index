@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 748
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Illegal, though "Swazi Gold" is a major smallholder cash crop. A 1922 Act and the 1929 Pharmacy
   Act both apply; the Pharmacy Act allows up to fifteen years for possession. Bills to license
@@ -132,6 +132,15 @@ segments:
       - ht
       - bill26
 context:
+  genetics:
+    text: >-
+      Eswatini's cannabis is known abroad as Swazi Gold, and over 70% of the small farmers who
+      grow it sell it to South Africa and other countries.[@mdpi24] A 2024 review listed it as
+      high in THC, at 18–27%, and in the rarer cannabinoid THCV.[@mdpi24] The same review
+      found that no one had yet studied southern Africa's local cannabis varieties, so
+      different names may stand for the same plant.[@mdpi24]
+    sources:
+      - mdpi24
   recreational:
     text: >-
       All recreational use is prohibited. The 1922 Act covers possession, cultivation, sale and use
@@ -249,6 +258,11 @@ context:
       - unodc_crimes
       - spraying25
 sources:
+  mdpi24:
+    type: journal
+    title: "Plants 13(19), 2695 — review of Cannabis in southern Africa, section 2.4, landraces (2024)"
+    url: "https://www.mdpi.com/2223-7747/13/19/2695"
+    locator: "Sections on landraces and cannabinoid profiles"
   ohda:
     title: "Eswatini — Opium and Habit-forming Drugs Act 37 of 1922, 1998 consolidation"
     url: https://eswatinilii.org/akn/sz/act/1922/37/eng@1998-12-01

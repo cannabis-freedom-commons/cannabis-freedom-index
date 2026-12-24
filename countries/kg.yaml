@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 417
 recreational: decriminalised
 medical: none
-updated: "2026-10-29"
+updated: '2026-12-24'
 summary: >-
   Small personal possession and small unauthorised cultivation are administrative offences. Larger
   amounts and supply remain criminal; the dried-marijuana table sets the small-quantity ceiling at
@@ -139,6 +139,16 @@ segments:
       - rules
       - list
 context:
+  genetics:
+    text: >-
+      The cannabis of Kyrgyzstan has a genetic make-up not seen in any other country's samples
+      in a study of 94 plants.[@balant24] It belongs to the northern family of Europe and
+      Russia, but seems to have mixed with the hashish plants of Afghanistan, Iran and
+      Pakistan.[@balant24] The wider region was once known for fine hashish; its production
+      was banned under Soviet and Chinese rule, and hemp for fibre was brought in
+      instead.[@balant24]
+    sources:
+      - balant24
   recreational:
     text: >-
       Small personal possession and use are administrative offences; supply and larger amounts are
@@ -282,6 +292,11 @@ context:
     sources:
       - kg24
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   death25:
     title: >-
       Kloop / UN News — Kyrgyzstan's Constitutional Court blocks return of the death penalty (10

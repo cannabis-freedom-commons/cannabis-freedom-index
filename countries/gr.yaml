@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 300
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Personal use is a misdemeanour that is rarely jailed. Medical cannabis was legalised in 2017 and
   production licences are issued.
@@ -104,6 +104,15 @@ segments:
       - launch2024
       - patient2024
 context:
+  genetics:
+    text: >-
+      Wild cannabis from Greece is related to the plants of Turkey, Armenia, Lebanon and
+      Morocco, a genetic study found.[@balant24] All these countries except Armenia are also
+      known for hashish made by sieving dried plants.[@balant24] The authors think it
+      plausible that traders from the Caucasus and the Levant spread both the plant and the
+      method around the Mediterranean.[@balant24]
+    sources:
+      - balant24
   recreational:
     text: >-
       There is no legal recreational supply. Obtaining or possessing a personal-use quantity
@@ -249,6 +258,11 @@ context:
     sources:
       - rebetiko
 sources:
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   patient2024:
     title: Greek Ministry of Health — meeting with the first prescribed patient (27 February 2024)
     url: >-

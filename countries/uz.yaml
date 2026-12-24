@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 860
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Small personal cannabis holdings can bring a fine or up to fifteen days of administrative
   detention; above 1 g of dried cannabis they become criminal, with up to three years in prison
@@ -185,6 +185,17 @@ segments:
       - kursiv22
       - azattyq2020
 context:
+  genetics:
+    text: >-
+      Uzbekistan has started breeding its own industrial hemp, with research since 2022 and a
+      THC limit of 0.2%.[@uzreview] Hemp planted in the Havos district was brought from
+      France, and scientists want to select kinds that suit the local soil and
+      climate.[@uzbio24] The country's own wild and local cannabis has not been described by
+      science.[@uzreview] One sample tested in a 2021 study was closest to hemp.[@balant24]
+    sources:
+      - uzreview
+      - uzbio24
+      - balant24
   recreational:
     text: >-
       Adults have no legal way to buy cannabis. A small amount for personal use is an
@@ -333,6 +344,21 @@ context:
     sources:
       - talkingdrugs
 sources:
+  uzreview:
+    type: journal
+    title: "Plant Science Today — Genetics and cytology of Cannabis sativa L., with implications for industrial hemp development in Uzbekistan (review)"
+    url: "https://horizonepublishing.com/journals/index.php/PST/article/view/17468"
+    locator: "Abstract"
+  uzbio24:
+    type: journal
+    title: "BIO Web of Conferences 93, 02002 — The significance of technical hemp cultivation and biometric indicators of the researched varieties in Uzbekistan (2024)"
+    url: "https://www.bio-conferences.org/articles/bioconf/abs/2024/12/bioconf_ff2024_02002/bioconf_ff2024_02002.html"
+    locator: "Abstract"
+  balant24:
+    type: journal
+    title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"
+    url: "https://www.biorxiv.org/content/10.1101/2024.10.17.618884v1.full"
+    locator: "94 plants sampled; main groups and subgroups"
   zru99:
     title: "Uzbekistan — Law ZRU-99 of 11 July 2007 abolishing the death penalty from 1 January 2008"
     url: https://lex.uz/ru/docs/1317843

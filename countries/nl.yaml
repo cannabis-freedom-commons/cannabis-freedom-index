@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 528
 recreational: partial
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Formally illegal but tolerated: coffeeshops sell up to 5 g per person and five plants are usually
   only confiscated. A regulated supply-chain experiment now covers ten municipalities.
@@ -113,6 +113,17 @@ segments:
       - gov
       - kb24
 context:
+  genetics:
+    text: >-
+      A Dutch research programme that tested hemp as a raw material for paper built up a
+      collection of about 200 kinds of cannabis in Wageningen.[@demeijer] It held fibre hemp,
+      drug strains, an ornamental variety and wild plants.[@demeijer] The researchers found
+      that many modern fibre varieties go back to Italian and German strains.[@demeijer]
+      Strains sold in Dutch coffee shops were not always what their sellers said: tests of
+      their chemistry sometimes contradicted the stated ancestry.[@sawler15]
+    sources:
+      - demeijer
+      - sawler15
   recreational:
     text: >-
       Most adults who buy cannabis legally do so in a coffeeshop. At the end of 2024 there were
@@ -346,6 +357,15 @@ context:
     sources:
       - euda_dlo
 sources:
+  demeijer:
+    type: journal
+    title: "E.P.M. de Meijer — Diversity in Cannabis (doctoral thesis, Wageningen; abstract)"
+    url: "https://research.wur.nl/en/publications/diversity-in-cannabis/"
+    locator: "Abstract"
+  sawler15:
+    type: journal
+    title: "Sawler et al. — The Genetic Structure of Marijuana and Hemp, PLoS ONE (2015)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4550350/"
   wcs:
     title: Wikipedia — Coffeeshop (Netherlands)
     url: https://en.wikipedia.org/wiki/Coffeeshop_(Netherlands)

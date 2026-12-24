@@ -123,6 +123,12 @@ words:
   - { word: Kaņepe, lang: Latvian, meaning: "hemp, cannabis (the plant)", sources: [wiktionary-kanepe] }
   - { word: Marihuāna, lang: Latvian, meaning: "marijuana, the psychoactive substance", sources: [wiktionary-marihuana-lv] }
 context:
+  genetics:
+    text: >-
+      Latvia has local hemp varieties of its own: the regional gene bank lists three, Pūriņi,
+      Vietējās and Adzelvieši, kept by the Latvian forest research institute Silava.[@nbgene]
+    sources:
+      - nbgene
   research:
     status: licensed
     text: >-
@@ -268,6 +274,10 @@ context:
       - agriculture2024
       - lvp10
 sources:
+  nbgene:
+    title: "Nordic-Baltic Genebanks — Cannabis sativa accessions"
+    url: "https://nordic-baltic-genebanks.org/gringlobal/search?tg=2034"
+    locator: "LVA 2775 Purini, LVA 2701 Vietejas, LVA 2636 Adzelviesi"
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/
