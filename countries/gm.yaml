@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 270
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   First-time possession of 0.1–150 grams carries a 50,000–100,000-dalasi fine, one to two years in
   prison, or both.
@@ -214,6 +214,18 @@ context:
       strategy](/history/gambia-drug-strategy-rehabilitation-2019/)).
     sources:
       - duvall19
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Nobody may grow cannabis without special permission, which is meant for research and
+      teaching.[@law2003] The law counts any plant of the cannabis genus as cannabis, so
+      seedlings and cuttings are covered.[@law2003] The definition does not mention seeds,
+      and no rule on selling them was found.[@law2003]
+    sources:
+      - law2003
 sources:
   traffic2009:
     title: >-

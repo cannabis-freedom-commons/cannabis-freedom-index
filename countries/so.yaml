@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 706
 recreational: illegal
 medical: none
-updated: "2026-10-27"
+updated: '2026-12-24'
 summary: >-
   Cannabis remains prohibited; surviving drug laws prescribe prison, while enforcement depends on
   territorial control. Later amendments and nationwide sentencing practice remain incompletely
@@ -200,6 +200,18 @@ context:
     sources:
       - goobjoog24
       - raxanreeb24
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Growing, harvesting or processing narcotic plants needs special permission from the
+      health ministry.[@act1970] Planting seeds or cuttings without it carries six months to
+      two years in prison plus a fine.[@act1970] The article on growing does not mention
+      seeds that have not been planted.[@act1970]
+    sources:
+      - act1970
 answers:
   buy:
     answer: no

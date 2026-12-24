@@ -206,7 +206,7 @@ context:
       - guideline
       - law
   planting:
-    seeds: legal
+    seeds: grey
     seeds_trade: open
     clones: illegal
     clones_trade: banned

@@ -193,6 +193,17 @@ context:
       is known about how they work.[@ocindex25] No figures on seizures or prices were found.
     sources:
       - ocindex25
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Growing drugs without permission is a crime, with no exception for a few plants, so
+      planting seeds or cuttings is punishable.[@code2022] The article does not mention
+      seeds that have not been planted, or trade in them.[@code2022]
+    sources:
+      - code2022
 sources:
   ocindex25:
     title: >-

@@ -203,6 +203,20 @@ context:
     sources:
       - code18
       - yafa26
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Growing any plant that international treaties class as a narcotic is banned, and that
+      covers cuttings as well as seedlings.[@code99] Whoever occupies the land must destroy
+      such plants.[@code99] A few plants for personal use still carry one month to one year
+      in prison.[@code18] Neither law mentions cannabis seeds, so keeping or selling them is
+      not clearly settled.[@code99,code18]
+    sources:
+      - code99
+      - code18
 sources:
   yafa26:
     title: >-

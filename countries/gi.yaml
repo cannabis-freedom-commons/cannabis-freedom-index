@@ -249,6 +249,18 @@ context:
       monitoring cannabis-resin transportation and sales at the land frontier.[@annual]
     sources:
       - annual
+  planting:
+    seeds: illegal
+    seeds_trade: banned
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      The law counts any part of a cannabis plant as cannabis unless the resin has been
+      taken out, and makes no exception for seeds.[@law] Keeping or selling seeds is
+      therefore treated here as banned, although no case about seeds was found. Growing a
+      plant from a seed or cutting without permission is a separate offence.[@law]
+    sources:
+      - law
 sources:
   cpu:
     title: Capital Punishment UK — The End of Capital Punishment in Europe

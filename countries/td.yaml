@@ -191,6 +191,17 @@ context:
       - tinfo1
       - tinfo2
       - hiron
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      The 2000 pharmacy law doubles the usual drug penalties for people who grow narcotic
+      plants, which covers seedlings and cuttings.[@pharmacy2000] It does not mention
+      cannabis seeds, so keeping or selling them is not clearly settled.[@pharmacy2000]
+    sources:
+      - pharmacy2000
 sources:
   tinfo1:
     title: >-

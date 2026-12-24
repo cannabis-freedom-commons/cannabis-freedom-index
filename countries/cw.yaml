@@ -235,6 +235,17 @@ context:
       could not be read, so the penalty for driving on cannabis is not given here.
     sources:
       - oge24
+  planting:
+    seeds: grey
+    seeds_trade: open
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Loose seeds are not covered by the drug law, which leaves them out unless they are
+      still attached to the flowering tops.[@law] Growing any cannabis plant is banned, so
+      planting a seed or keeping a cutting is an offence.[@law]
+    sources:
+      - law
 sources:
   oge24:
     title: >-

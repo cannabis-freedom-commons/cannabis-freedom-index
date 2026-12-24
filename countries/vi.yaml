@@ -154,6 +154,20 @@ context:
     sources:
       - retailstatus
       - ndic08
+  planting:
+    seeds: licensed
+    seeds_trade: regulated
+    clones: licensed
+    clones_trade: regulated
+    text: >-
+      Seeds that can sprout count as cannabis under the 2023 law; sterilised seeds do
+      not.[@act] Resident patients and registered sacramental users may grow six flowering
+      and six young plants for themselves, but may not sell what they grow.[@act] Licensed
+      research businesses may sell seeds and young plants to shops and licensed
+      growers.[@act] A new growing business may also take seeds or young plants from people
+      without a licence during its first 30 days.[@act]
+    sources:
+      - act
 sources:
   ndic08:
     title: >-

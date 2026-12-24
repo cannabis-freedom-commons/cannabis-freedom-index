@@ -179,6 +179,19 @@ context:
     sources:
       - dr25
       - politi25
+  planting:
+    seeds: grey
+    seeds_trade: open
+    clones: licensed
+    clones_trade: regulated
+    text: >-
+      Loose cannabis seeds are left out of the list of controlled substances.[@schedule]
+      Every other part of the plant above the ground is on it, so a cutting counts as
+      cannabis.[@schedule] Growing is allowed only for purposes permitted under the
+      medicines rules.[@order]
+    sources:
+      - schedule
+      - order
 sources:
   dr25:
     title: >-

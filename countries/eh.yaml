@@ -143,6 +143,21 @@ context:
       found on local sales or prices.
     sources:
       - h24gue25
+  planting:
+    seeds: licensed
+    seeds_trade: regulated
+    clones: licensed
+    clones_trade: regulated
+    text: >-
+      In the part Morocco controls, only holders of a Moroccan licence may import cannabis
+      seeds or plants.[@anrac_law] Growing licences are limited to provinces named by
+      decree, all of them in northern Morocco, so nobody can get one
+      here.[@anrac_law,anrac_decrees] Growing without a licence carries five to ten years in
+      prison under the 1974 law.[@law1974]
+    sources:
+      - anrac_law
+      - anrac_decrees
+      - law1974
 sources:
   h24gue25:
     title: >-

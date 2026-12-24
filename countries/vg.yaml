@@ -233,6 +233,17 @@ context:
     sources:
       - vino24
       - bvinews25
+  planting:
+    seeds: illegal
+    seeds_trade: banned
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Seeds count as cannabis here, because the law covers the plant and any part of it,
+      with no exception for seeds.[@law] Keeping or selling them carries the same risk as
+      other cannabis, and growing any plant is banned without permission.[@law]
+    sources:
+      - law
 sources:
   vino24:
     title: >-

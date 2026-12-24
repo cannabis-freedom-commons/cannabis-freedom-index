@@ -255,6 +255,18 @@ context:
     sources:
       - rg26
       - bpsprice
+  planting:
+    seeds: grey
+    seeds_trade: open
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Loose cannabis seeds are not a controlled drug: the law leaves them out once they are
+      separated from the plant.[@drugs] Planting one is different, because growing any
+      cannabis plant without permission is an offence.[@drugs] The same goes for keeping a
+      cutting.[@drugs]
+    sources:
+      - drugs
 sources:
   rg26:
     title: >-

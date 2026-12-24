@@ -241,6 +241,18 @@ context:
     sources:
       - cbdjudgment
       - cbdvote
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Growing cannabis for yourself is an offence, so a planted seed or a rooted cutting can
+      bring arrest and a fine of €500 to €1,200.[@criminal2026] The criminal code names
+      cannabis but has no rule for seeds that have not been planted, or for selling
+      them.[@criminal2026]
+    sources:
+      - criminal2026
 sources:
   police2024:
     title: Andorra Police — Annual report 2024, dated 29 October 2025

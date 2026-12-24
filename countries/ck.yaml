@@ -155,7 +155,28 @@ context:
     sources:
       - ta07
       - ta16
+  planting:
+    seeds: illegal
+    seeds_trade: banned
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Cannabis seed is itself on the list of controlled drugs, so keeping, selling or
+      bringing it in is an offence, just as it is for the plant.[@nmda04] Sowing or
+      scattering seed already counts as cultivation.[@nmda04] Cultivation carries up to 20
+      years in prison.[@ckhc18] Police may destroy any seed they find with someone who has
+      no licence to grow.[@nmda04]
+    sources:
+      - nmda04
+      - ckhc18
 sources:
+  nmda04:
+    type: law
+    title: Cook Islands — Narcotics and Misuse of Drugs Act 2004 (PacLII)
+    url: https://pacliirms.paclii.org/ck/legis/num_act/namoda2004293
+    locator: >-
+      Section 2, "cultivate" and "prohibited plant"; sections 6, 7, 9, 13 and 18; Third Schedule,
+      "cannabis seed"
   ta07:
     title: >-
       Cook Islands — Transport Amendment Act 2007 (PacLII)

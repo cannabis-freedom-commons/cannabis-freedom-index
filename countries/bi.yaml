@@ -193,6 +193,18 @@ context:
     sources:
       - ocindex25
       - usalama26
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Growing, selling and keeping narcotic plants is forbidden unless the health minister
+      allows it, and courts order the crop destroyed.[@cp17] That covers seedlings and
+      cuttings.[@cp17] The code leaves the list of narcotic plants to a ministerial order
+      and says nothing about seeds.[@cp17]
+    sources:
+      - cp17
 sources:
   ocindex25:
     title: >-

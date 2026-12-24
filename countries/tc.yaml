@@ -161,6 +161,19 @@ context:
       - sun23a
       - sun23b
       - mm25
+  planting:
+    seeds: grey
+    seeds_trade: unclear
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Loose cannabis seeds are left out of the legal definition of cannabis.[@laws] Having
+      them in order to grow is still risky, because it is a separate offence to possess
+      material meant for producing a controlled drug.[@laws] Growing any cannabis plant is
+      banned too, and that includes cuttings.[@laws] The ordinance does not say whether
+      seeds may be sold.[@laws]
+    sources:
+      - laws
 sources:
   sun23a:
     title: >-

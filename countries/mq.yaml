@@ -163,7 +163,23 @@ context:
       drugs.[@antmq25] The figures cover all drugs, not cannabis alone.[@antmq25]
     sources:
       - antmq25
+  planting:
+    seeds: licensed
+    seeds_trade: regulated
+    clones: illegal
+    clones_trade: banned
+    text: >-
+      Only hemp farmers may plant cannabis seed, and it must be certified seed of an
+      approved variety with at most 0.3% THC.[@hemp_order] French law bans selling young
+      plants and taking cuttings, even of hemp.[@hemp_order] Any other growing counts as
+      producing narcotics, whatever the number of plants.[@cidj]
+    sources:
+      - hemp_order
+      - cidj
 sources:
+  hemp_order:
+    title: Arrêté du 30 décembre 2021 portant application de l'article R. 5132-86 (Légifrance)
+    url: https://www.legifrance.gouv.fr/loda/id/JORFTEXT000044793213
   antmq25:
     title: >-
       Antilla — Violence et narcotrafic : la Martinique est-elle vraiment le territoire
