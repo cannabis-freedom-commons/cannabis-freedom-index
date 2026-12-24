@@ -9,7 +9,7 @@ dependency:
     laws; cannabis is controlled by the territory's Control of Drugs Ordinance, not by UK law.
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Possessing cannabis can bring up to seven years in prison, growing it ten and supplying it
   fifteen. There is no medical
@@ -145,7 +145,28 @@ context:
     sources:
       - aol24
       - mm25
+  black_market:
+    text: >-
+      Cannabis is often smuggled in on the wooden boats that bring migrants from
+      Haiti.[@sun23a,sun23b] In August 2023 police and customs found 27 kg on one of them,
+      valued at half a million dollars.[@sun23a] A second boat with cannabis was stopped
+      less than three weeks later.[@sun23b] It also comes in as freight: border officers
+      seized more than 21 kg at the Providenciales transit shed in July 2025.[@mm25] No
+      reliable estimate of the market was found.
+    sources:
+      - sun23a
+      - sun23b
+      - mm25
 sources:
+  sun23a:
+    title: >-
+      The Sun (Turks and Caicos) — Half million dollars worth of marijuana found on illegal
+      sloop (2023)
+    url: https://suntci.com/half-million-dollars-worth-of-marijuana-found-on-illegal-sloop-p9694-129.htm
+  sun23b:
+    title: >-
+      The Sun (Turks and Caicos) — Drugs found on illegal vessel again (September 2023)
+    url: https://suntci.com/drugs-found-on-illegal-vessel-again-p9756-129.htm
   laws:
     type: law
     title: Turks and Caicos Islands — Control of Drugs Ordinance, chapter 3.14, revised to 31 March 2018

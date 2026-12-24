@@ -9,7 +9,7 @@ dependency:
     constitution, legislature and criminal law. Federal drug law applies there as in the states.
 recreational: illegal
 medical: legal
-updated: "2026-10-21"
+updated: '2026-12-24'
 summary: >-
   Unauthorised cannabis possession remains a felony, with probation and other alternatives
   available in qualifying cases. Medical dispensaries began serving patients in December 2016. The
@@ -191,7 +191,30 @@ context:
     sources:
       - ley4
       - medicalLaw
+  black_market:
+    text: >-
+      The last detailed official overview dates from 2008.[@ndic08] At that time most street
+      dealing took place in public housing projects and poorer neighbourhoods, run by Puerto
+      Rican and Dominican groups.[@ndic08] Little cannabis was grown on the island;
+      traffickers also sent it by parcel, mostly from California and the Mexican border
+      area.[@ndic08] A newer grey market has grown up around hemp: in May 2026 the
+      vice-president of the Senate announced plans for an inquiry into shops selling
+      smokable hemp products without permission.[@metro26] No recent street price or market
+      estimate was found.
+    sources:
+      - ndic08
+      - metro26
 sources:
+  ndic08:
+    title: >-
+      US National Drug Intelligence Center — Puerto Rico/US Virgin Islands drug market
+      analysis (June 2008)
+    url: https://www.justice.gov/archive/ndic/pubs27/27510/product.htm
+  metro26:
+    title: >-
+      Metro Puerto Rico — Senado pone en la mira la venta de productos de marihuana
+      sintética en comercios (18 May 2026)
+    url: https://www.metro.pr/noticias/2026/05/18/senado-pone-en-la-mira-la-venta-de-productos-de-marihuana-sintetica-en-comercios
   ley4:
     title: >-
       Oficina de Gerencia y Presupuesto — Ley de Sustancias Controladas de Puerto Rico (Ley 4 de

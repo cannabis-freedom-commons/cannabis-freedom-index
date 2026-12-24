@@ -223,7 +223,26 @@ context:
     sources:
       - rta13
       - rta25
+  black_market:
+    text: >-
+      Part of the illegal supply is grown on the islands.[@vino24] In May 2024 police pulled
+      up about 3,500 full-grown plants and destroyed some 4,000 seedlings on Virgin
+      Gorda.[@vino24] In the first three months of 2025 they seized another 2,900 plants,
+      2,447 seedlings and more than 12 kg of cannabis.[@bvinews25] No reliable price or
+      estimate of the market was found.
+    sources:
+      - vino24
+      - bvinews25
 sources:
+  vino24:
+    title: >-
+      Virgin Islands News Online — Probe into attempted armed robbery on VG leads to
+      discovery of cannabis farm (3 June 2024)
+    url: http://www.virginislandsnewsonline.com/en/news/probe-into-attempted-armed-robbery-on-vg-leads-to-discovery-of-cannabis-farm
+  bvinews25:
+    title: >-
+      BVI News — Crime drops to five-year low in key areas, RVIPF says (2025)
+    url: https://bvinews.com/crime-drops-to-five-year-low-in-key-areas-rvipf-says/
   rta13:
     title: >-
       Virgin Islands — Road Traffic Act, revised edition as at 30 June 2013 (PDF)

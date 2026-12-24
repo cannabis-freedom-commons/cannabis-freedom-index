@@ -248,7 +248,20 @@ context:
     sources:
       - gend25
       - gend24
+  black_market:
+    text: >-
+      The illegal market is small.[@ocindex25] Criminal groups from abroad supply the
+      cannabis, which is then sold locally.[@ocindex25] The Gendarmerie seized hashish and
+      cannabis plants in 2025, but gave no amounts.[@gend25] No figures on prices were
+      found.
+    sources:
+      - ocindex25
+      - gend25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — San Marino country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_san_marino_2025.pdf
   gend25:
     title: >-
       San Marino RTV — Resoconto delle attività del 2025 del Corpo della Gendarmeria

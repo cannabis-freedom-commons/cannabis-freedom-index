@@ -10,7 +10,7 @@ dependency:
     not by New Zealand's.
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis is illegal under the Narcotics and Misuse of Drugs Act 2004, with up to 20 years for
   growing it, twice New Zealand's maximum. Since 2 July 2024 patients with a prescription may bring
@@ -131,7 +131,28 @@ context:
       2021.[@cin21]
     sources:
       - cin21
+  black_market:
+    text: >-
+      The illegal supply is partly grown on the islands and partly smuggled in from New
+      Zealand.[@mfem24,cin25atiu] In August 2024 customs found just over 2 kg hidden in
+      cargo from New Zealand at the port of Aitutaki.[@mfem24] In January 2025 police
+      reported an arrest on Atiu over 40 plants and said they were watching growers on
+      Rarotonga and the outer islands.[@cin25atiu] No reliable price or estimate of the
+      market was found.
+    sources:
+      - mfem24
+      - cin25atiu
 sources:
+  mfem24:
+    title: >-
+      Cook Islands Ministry of Finance and Economic Management — Customs and Police joint
+      operation seize 2kg of cannabis in Aitutaki (16 August 2024)
+    url: https://www.mfem.gov.ck/post/customs-and-police-joint-operation-seize-2kg-of-cannabis-in-aitutaki
+  cin25atiu:
+    title: >-
+      Cook Islands News — Police seize cannabis plants from Atiu, warns cultivators (13
+      January 2025)
+    url: https://www.cookislandsnews.com/internal/national/crime/court/police-seize-cannabis-plants-from-atiu-warns-cultivators/
   cin25:
     title: Cook Islands News — 400 Cook Islanders permitted to bring in medicinal cannabis (25 June 2025)
     url: https://www.cookislandsnews.com/internal/national/health/parliament/400-cook-islanders-permitted-to-bring-in-medicinal-cannabis/

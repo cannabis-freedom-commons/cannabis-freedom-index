@@ -10,7 +10,7 @@ dependency:
     internationally, including under the UN drug conventions.
 recreational: illegal
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Cannabis remains a Class B drug. Small possession cases can bring a fine or a drug-education
   referral; home growing remains criminal. Private medical dispensing expanded beyond a
@@ -236,7 +236,27 @@ context:
     sources:
       - loungeapproval
       - lounge
+  black_market:
+    text: >-
+      Drugs reach the island by sea and by post, and organised gangs are involved in the
+      trade.[@cc2425] In almost all border cases the drugs were coming in and the money was
+      going out.[@cc2425] Operations against organised crime seized about 14.5 kg of
+      cannabis in 2024–25, valued at £250,000.[@cc2425] In another case four kilos were sent
+      by post in 2025; police valued them at £81,150, or about £20 a gram.[@iomt25]
+    sources:
+      - cc2425
+      - iomt25
 sources:
+  cc2425:
+    title: >-
+      Isle of Man Constabulary — Chief Constable's Annual Report 2024–2025 (PDF)
+    url: https://www.gov.im/media/1390170/final-annual-report-24-25-compressed.pdf
+    locator: >-
+      Serious and organised crime; Securing the Island's entry points, p. 18
+  iomt25:
+    title: >-
+      Isle of Man Today — Cannabis valued at £81,150 seized by police (6 November 2025)
+    url: https://www.iomtoday.co.im/news/cannabis-valued-at-ps81150-seized-by-police-848896
   wikipdp:
     title: Wikipedia — Capital punishment in the Isle of Man
     url: https://en.wikipedia.org/wiki/Capital_punishment_in_the_Isle_of_Man

@@ -166,7 +166,23 @@ context:
     sources:
       - politi25
       - politi24
+  black_market:
+    text: >-
+      Hashish costs about ten times as much as in Denmark. A gram sells for 500 to 1,000
+      kroner, a senior police officer said in October 2025.[@dr25] The high price reflects
+      how hard it is to bring drugs to such a remote place.[@dr25] It also attracts members
+      of Danish gangs, who stay in Greenland from time to time.[@dr25] Hashish dominates the
+      drug market, with some cocaine.[@dr25] Police seized about 95 kg of hashish in
+      2025.[@politi25]
+    sources:
+      - dr25
+      - politi25
 sources:
+  dr25:
+    title: >-
+      DR — Den danske underverden slikker sig om munden, når de hører narkotikapriserne i
+      Grønland (24 October 2025)
+    url: https://www.dr.dk/nyheder/indland/groenland/den-danske-underverden-slikker-sig-om-munden-naar-de-hoerer-narkotikapriserne-i-groenland
   politi25:
     title: >-
       Politiet i Grønland — Årsstatistik 2025 (PDF)

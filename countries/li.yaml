@@ -257,7 +257,22 @@ context:
     sources:
       - lp25
       - lp24
+  black_market:
+    text: >-
+      Cannabis is the most used illegal drug in the country, especially among young
+      people.[@ocindex25] Dealing is a small part of what police see: only 36 of the 582
+      drug offences in 2025 were for producing, buying or selling, and 11 for
+      smuggling.[@lp25] More people are ordering cannabis online.[@ocindex25] No figures on
+      prices were found.
+    sources:
+      - ocindex25
+      - lp25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Liechtenstein country profile, cannabis trade
+      (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_liechtenstein_2025.pdf
   lp25:
     title: >-
       Landespolizei Liechtenstein — Jahresbericht 2025 (PDF)

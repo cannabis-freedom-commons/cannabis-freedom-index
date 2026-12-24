@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 226
 recreational: illegal
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Growing or dealing carries up to three years in prison and a heavy fine under the Penal Code of
   2022. That code does not list possession or use, which an older decree of 1993 still covers. A
@@ -185,7 +185,20 @@ context:
     sources:
       - code2022
       - decree1993
+  black_market:
+    text: >-
+      Most cannabis on the market is grown in the country.[@ocindex25] Some is brought in
+      from abroad, for example from Benin, and the border area with Cameroon is a known
+      smuggling route.[@ocindex25] Small criminal networks run the local trade, but little
+      is known about how they work.[@ocindex25] No figures on seizures or prices were found.
+    sources:
+      - ocindex25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Equatorial Guinea country profile, cannabis trade
+      (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_equatorial_guinea_2025.pdf
   code2022:
     type: law
     title: Equatorial Guinea — Penal Code, Law 4/2022 of 17 August (scan, FAOLEX)

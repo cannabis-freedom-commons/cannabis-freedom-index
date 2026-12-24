@@ -215,7 +215,24 @@ context:
     sources:
       - ad24
       - omcw23
+  black_market:
+    text: >-
+      After cocaine, cannabis is the drug traded most on the island.[@raad20] Much of what
+      arrives is meant for other countries and leaves again by ship.[@raad20] Police
+      seizures of herbal cannabis went up and down sharply: 105 kg in 2015, 588 kg in 2016,
+      363 kg in 2017 and 42 kg in 2018.[@raad20] The justice inspectorate noted that people
+      working in the field thought the real trade was much larger, because street prices had
+      stayed stable.[@raad20] No newer national figures were found.
+    sources:
+      - raad20
 sources:
+  raad20:
+    title: >-
+      Raad voor de Rechtshandhaving — Inspection report on the approach to drug crime in
+      Curaçao (figures for 2015 to 2019, PDF)
+    url: https://www.raadrh.com/dash/files/Reports-CUR__auto/reports-cur-46/50o__Inspectierapport-aanpak-drugscriminaliteit_2024-08-26at13h24m45s___SW5zcGVjdGllcmFwcG9ydC1hYW5wYWstZHJ1Z3NjcmltaW5hbGl0ZWl0b_64.pdf
+    locator: >-
+      Chapter 3
   ad24:
     title: >-
       Antilliaans Dagblad — OM: 2024 bewogen jaar (report on the prosecution service's

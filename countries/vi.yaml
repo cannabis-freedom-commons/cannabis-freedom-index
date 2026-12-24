@@ -144,7 +144,22 @@ context:
       count of cannabis arrests in the territory was found.
     sources:
       - signing
+  black_market:
+    text: >-
+      Adults may use cannabis, but an October 2026 update still found no legal shop open, so
+      there was no legal place to buy it.[@retailstatus] Much of it has traditionally been
+      grown there: a federal report of 2008 described widespread outdoor growing on the
+      islands, mostly for local use.[@ndic08] Dealers sold mainly on street corners and in
+      bars.[@ndic08] No recent price or market estimate was found.
+    sources:
+      - retailstatus
+      - ndic08
 sources:
+  ndic08:
+    title: >-
+      US National Drug Intelligence Center — Puerto Rico/US Virgin Islands drug market
+      analysis (June 2008)
+    url: https://www.justice.gov/archive/ndic/pubs27/27510/product.htm
   act:
     type: law
     title: US Virgin Islands — signed Cannabis Use Act, January 2023

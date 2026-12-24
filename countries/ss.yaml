@@ -195,7 +195,22 @@ context:
     sources:
       - traffic03
       - traffic12
+  black_market:
+    text: >-
+      Cannabis is profitable to sell and there is clear local demand.[@ocindex25] Much of it
+      is smuggled in through the border posts of Nadapal, towards Kenya, and Nimule, towards
+      Uganda.[@ocindex25] In Juba the authorities have [raided drug-selling
+      spots](/history/south-sudan-juba-raids-2026/), where cannabis was found together with
+      tramadol and codeine syrups.[@eyeradio26] No figures on prices or yearly seizures were
+      found.
+    sources:
+      - ocindex25
+      - eyeradio26
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — South Sudan country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_south_sudan_2025.pdf
   traffic03:
     title: >-
       South Sudan — Traffic Act 2003 (Laws of the New Sudan), copy in the WTO accession file

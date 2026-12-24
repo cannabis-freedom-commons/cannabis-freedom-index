@@ -200,7 +200,33 @@ context:
       about cannabis.[@undrugcrimes]
     sources:
       - undrugcrimes
+  black_market:
+    text: >-
+      The cannabis market is small compared with neighbouring countries.[@ocindex25] Supply
+      comes from French Guiana and Brazil, helped by corruption at customs.[@ocindex25] In
+      Paramaribo and Wanica dealers sell at known spots that police raid regularly.[@gfc26]
+      Hashish now turns up in larger amounts than herbal cannabis: police burned 76.6 kg of
+      hashish and 17.9 kg of herb seized between June and October 2026.[@cul26] No reliable
+      street price was found.
+    sources:
+      - ocindex25
+      - gfc26
+      - cul26
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Suriname country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_suriname_2025.pdf
+  gfc26:
+    title: >-
+      GFC Nieuws — Narcoticabrigade neemt drugs in beslag tijdens straatacties in Paramaribo
+      en Wanica (17 December 2026)
+    url: https://www.gfcnieuws.com/narcoticabrigade-neemt-drugs-in-beslag-tijdens-straatacties-in-paramaribo-en-wanica/
+  cul26:
+    title: >-
+      Culturu — Narcoticabrigade vernietigt 155 kilo in beslag genomen drugs in Para
+      (October 2026)
+    url: https://www.culturu.com/nieuws/suriname/narcoticabrigade-vernietigt-155-kilo-in-beslag-genomen-drugs-in-para/
   rijwet71:
     title: >-
       Suriname — Rijwet 1971, consolidated text (PDF)

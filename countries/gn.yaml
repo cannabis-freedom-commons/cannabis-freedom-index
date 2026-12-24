@@ -192,7 +192,28 @@ context:
     sources:
       - undrugcrimes
       - ouragan25
+  black_market:
+    text: >-
+      Cannabis is grown in Guinea and also passes through it on the way to other
+      countries.[@ocindex25] Forécariah and Mamou are the main places for growing and
+      trading it.[@ocindex25] The government reported 11,447 kg of herbal cannabis seized in
+      2022, up from 1,480 kg in 2021.[@undrugseiz] No newer yearly figure was found. In and
+      around Conakry it is often sold in small ready-made balls, which police seized by the
+      dozen in raids in summer 2025.[@ouragan25]
+    sources:
+      - ocindex25
+      - undrugseiz
+      - ouragan25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Guinea country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_guinea_2025.pdf
+  undrugseiz:
+    title: >-
+      UNODC — World Drug Report 2026, statistical annex, table 7.1 Drug seizures
+      (datasets/unodc-wdr2026-7.1-drug-seizures.xlsx)
+    url: https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026-annex.html
   undrugcrimes:
     title: >-
       UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes

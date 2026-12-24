@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 178
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   The 2025 law allows a fine alone for small personal possession, purchase or growing; cannabis
   derivatives other than oil carry a one-to-six-month prison range.
@@ -211,7 +211,21 @@ context:
       limit.[@loi2025]
     sources:
       - loi2025
+  black_market:
+    text: >-
+      Most cannabis sold in the country is also grown there.[@ocindex25] Growing is
+      widespread in the Pool, Plateaux and Likouala regions, especially along the Congo
+      River and near the border with DR Congo.[@ocindex25] The 2025 Organized Crime Index
+      found no sign of notable exports or of large criminal groups behind the
+      trade.[@ocindex25] No figures on prices or market size were found.
+    sources:
+      - ocindex25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Republic of Congo country profile, cannabis trade
+      (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_congo_rep_2025.pdf
   l30:
     title: >-
       Loi n° 30-2025 du 22 août 2025 relative à la lutte contre les stupéfiants, Journal officiel du

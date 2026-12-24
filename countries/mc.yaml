@@ -249,7 +249,19 @@ context:
     sources:
       - mtbilan24
       - mh23
+  black_market:
+    text: >-
+      Cannabis is the most used illegal drug in Monaco.[@ocindex25] It seems to be sold
+      mainly from person to person, and the 2025 Organized Crime Index found no clear sign
+      of organised groups behind it.[@ocindex25] No figures on prices or seizures were
+      found.
+    sources:
+      - ocindex25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Monaco country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_monaco_2025.pdf
   mtbilan24:
     title: >-
       Monaco Tribune — La Sûreté Publique de Monaco tire le bilan 2024 (January 2025)

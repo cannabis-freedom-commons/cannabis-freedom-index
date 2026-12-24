@@ -235,7 +235,21 @@ context:
       licence.[@ley109] The code, reissued in August 2026, sets no THC limit.[@ley109]
     sources:
       - ley109
+  black_market:
+    text: >-
+      Cannabis is the most widely traded and used illegal drug in Cuba.[@ocindex25] Most of
+      it arrives by sea from the United States and the Dominican Republic, and some is grown
+      in the eastern provinces.[@ocindex25] Police counted 77 cases of growing in the first
+      nine months of 2023.[@oncuba23] It now competes with cheap synthetic cannabinoids,
+      known as "químico", which are increasingly popular among young people.[@ocindex25]
+    sources:
+      - ocindex25
+      - oncuba23
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Cuba country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_cuba_2025.pdf
   ley109:
     title: >-
       Cuba — Ley 109 “Código de Seguridad Vial”, annotated edition, Gaceta Oficial

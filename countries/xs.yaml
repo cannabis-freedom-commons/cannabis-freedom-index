@@ -8,7 +8,7 @@ disputed:
 flag: 🏳️
 recreational: illegal
 medical: limited
-updated: "2026-12-23"
+updated: '2026-12-24'
 summary: >-
   Since 2021 Somaliland has punished drug use with 40 lashes and two to three years in prison, and
   growing or dealing with five to fifteen years. The law names no drug, but covers anything that
@@ -224,7 +224,27 @@ context:
     sources:
       - law2021
       - code
+  black_market:
+    text: >-
+      Cannabis is smuggled in by truck, sometimes stuffed inside mattresses, the police
+      chief said in 2021.[@sd21] It is also grown in the country: police found plants on
+      farms outside Hargeisa and in people's homes.[@sd21,hiiraan21] In the first half of
+      2021 they seized 1,055 rolls of hashish.[@hiiraan21] No newer figures and no reliable
+      price were found.
+    sources:
+      - sd21
+      - hiiraan21
 sources:
+  sd21:
+    title: >-
+      Somali Dispatch — Somaliland Police Chief raises alarm on influx of drug (27 July
+      2021)
+    url: https://www.somalidispatch.com/latest-news/somaliland-police-chief-raises-alarm-on-influx-of-drug/
+  hiiraan21:
+    title: >-
+      Hiiraan Online — Over 25,000 litres of alcohol seized by police since January,
+      Somaliland police chief (July 2021)
+    url: https://hiiraan.com/news4/2021/July/183367/over_25_000_litres_of_alcohol_seized_by_police_since_january_somaliland_police_chief.aspx
   law2021:
     type: law
     title: >-

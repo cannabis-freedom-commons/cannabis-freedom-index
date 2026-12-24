@@ -190,7 +190,21 @@ context:
       limit.[@code2021] The road code, which may add fines or a driving ban, was not found.
     sources:
       - code2021
+  black_market:
+    text: >-
+      All cannabis on the market appears to be grown on the islands, and the amount is
+      rising.[@ocindex25] Growing is linked to gangs, mainly in the districts of Mé-Zóchi,
+      Cantagalo and Lobata.[@ocindex25] The city of São Tomé is the main place where it is
+      sold, mostly to young people.[@ocindex25] There is no evidence of exports.[@ocindex25]
+      No figures on prices were found.
+    sources:
+      - ocindex25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — São Tomé and Príncipe country profile, cannabis
+      trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_sao_tome_and_principe_2025.pdf
   stp2021:
     title: STP-Press — Governo não aprovou nenhum projecto para cultivo de cannabis (5 July 2021)
     url: https://www.stp-press.st/2021/07/05/governo-nao-aprovou-nenhum-projecto-para-cultivo-de-cannabis-e-nem-podia-por-nao-existir-legislacao-para-o-efeito/

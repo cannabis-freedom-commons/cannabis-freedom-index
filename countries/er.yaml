@@ -185,7 +185,20 @@ context:
     sources:
       - pc2015
       - gov2024
+  black_market:
+    text: >-
+      Cannabis is grown in many parts of the country, mostly for use at home and not on a
+      scale that would supply large traffickers.[@ocindex25] Eritrea's role in the
+      international trade is small.[@ocindex25] However, its ports are reported to be used
+      more often to smuggle cannabis from South Asia to Europe and the Americas.[@ocindex25]
+      No official figures were found to check these reports.
+    sources:
+      - ocindex25
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Eritrea country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_eritrea_2025.pdf
   pc2015:
     title: Penal Code of the State of Eritrea, 2015 (FAOLEX copy)
     url: https://faolex.fao.org/docs/pdf/eri210565.pdf

@@ -192,6 +192,19 @@ context:
       - sudafax26
       - tagpress26
       - stpt26
+  black_market:
+    text: >-
+      Bango, the local cannabis, is cheap and easy to find.[@stpt26] A bundle that makes
+      about 24 joints costs around 20 US dollars.[@stpt26] Much of it is grown in and around
+      Radom National Park in South Darfur, an area held by the Rapid Support Forces
+      (RSF).[@stpt26] Researchers say the war has doubled the area under cannabis there, and
+      that bango is now sold openly in markets such as Nyala's.[@stpt26] They think the
+      trade helps pay for the RSF's war.[@stpt26] Hashish from Ethiopia, called shashmandi,
+      is sold in smaller and cheaper portions and is popular with students.[@stpt26] Before
+      the war, a vice-president [asked the growers to plant rice
+      instead](/history/sudan-radom-rice-appeal-2016/).
+    sources:
+      - stpt26
 sources:
   sudafax26:
     title: >-

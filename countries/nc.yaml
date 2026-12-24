@@ -128,7 +128,28 @@ context:
     sources:
       - hc23
       - lnc25
+  black_market:
+    text: >-
+      Much of the cannabis is grown locally, and sales are moving from the street to TikTok,
+      Facebook, Snapchat and Telegram.[@ncla26,ncoct26] One Facebook group had more than
+      3,000 members before police shut it down in July 2023.[@ncla26] Sellers posted photos
+      there and arranged delivery by private message.[@ncla26] In October 2026 alone the
+      authorities destroyed 1,866 plants and seized 8.69 kg of cannabis.[@ncoct26] No
+      reliable price was found.
+    sources:
+      - ncla26
+      - ncoct26
 sources:
+  ncla26:
+    title: >-
+      Nouvelle-Calédonie La 1ère — Cannabis : les réseaux sociaux, nouvelles vitrines des
+      trafiquants (16 November 2026)
+    url: https://la1ere.franceinfo.fr/nouvellecaledonie/cannabis-les-reseaux-sociaux-nouvelles-vitrines-des-trafiquants-en-nouvelle-caledonie-1757634.html
+  ncoct26:
+    title: >-
+      Nouvelle-Calédonie La 1ère — Lutte contre les stupéfiants : l'État pose des chiffres
+      sur un mois de mobilisation (November 2026)
+    url: https://la1ere.franceinfo.fr/nouvellecaledonie/lutte-contre-les-stupefiants-en-caledonie-l-etat-pose-des-chiffres-sur-un-mois-de-mobilisation-1756011.html
   hc23:
     title: >-
       Haut-commissariat de la République en Nouvelle-Calédonie — Bilan de la délinquance

@@ -194,6 +194,15 @@ context:
       - omaw23
       - omaw22
       - om25
+  black_market:
+    text: >-
+      Cannabis is sold in many neighbourhoods, and the prosecution service says local
+      dealing is a serious nuisance there.[@omaw25] The police drug unit seized about 541 kg
+      of herbal cannabis in 2025, along with 10.5 kg of hashish and 534 plants.[@omaw25]
+      Drugs also arrive in freight, by post and with couriers at the airport.[@omaw25] No
+      reliable street price was found.
+    sources:
+      - omaw25
 sources:
   omaw25:
     title: >-

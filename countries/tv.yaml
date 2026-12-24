@@ -9,7 +9,7 @@ words:
     meaning: The word Tuvalu's own 2012 report to the UN child-rights committee uses — 5% of 15–24-year-olds in a 2006 Funafuti survey
     sources:
       - crc12
-updated: "2026-10-27"
+updated: '2026-12-24'
 summary: >-
   A 2025 amendment sets minimum prison terms for small cannabis offences and permits medical or
   scientific licences; ordinary recreational supply remains prohibited.
@@ -206,11 +206,24 @@ context:
       licence restrictions.[@traffic]
     sources:
       - traffic
+  black_market:
+    text: >-
+      Very little is known about illegal cannabis in Tuvalu. The 2025 Organized Crime Index
+      assumes that a small market exists, because cannabis is common across the
+      Pacific.[@ocindex25] The soil makes growing it there unlikely.[@ocindex25] Some may be
+      smuggled in from Fiji, though stricter border checks with drug-sniffing dogs have made
+      that harder.[@ocindex25] No link to criminal groups was found.[@ocindex25]
+    sources:
+      - ocindex25
 answers:
   buy:
     answer: limited
     text: Medical use and import require a ministerial licence; patient supply is not verified
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Tuvalu country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_tuvalu_2025.pdf
   amendment:
     title: Tuvalu Government — Dangerous Drugs (Amendment) Act 2025, Act 9 of 2025
     url: https://tuvalu-legislation.tv/cms/images/LEGISLATION/AMENDING/2025/2025-0009/2025-0009.pdf

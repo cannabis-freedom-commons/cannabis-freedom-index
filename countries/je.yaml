@@ -229,7 +229,33 @@ context:
       were still open in June 2025.[@foi8602]
     sources:
       - foi8602
+  black_market:
+    text: >-
+      Legal prescriptions have changed the illegal market.[@be26] Some patients resell their
+      medical cannabis, and a covert police officer said in late 2025 that this had almost
+      ended the smuggling of herbal cannabis.[@be26] Police seizures fell from 235 in 2019
+      to 160 in 2024.[@be26] Hashish is still smuggled in: a driver was jailed in July 2026
+      for hiding nearly £600,000 worth of cannabis in car bumpers.[@c103] A local
+      information site puts the street price at around £20 a gram.[@cannevi]
+    sources:
+      - be26
+      - c103
+      - cannevi
 sources:
+  be26:
+    title: >-
+      Bailiwick Express — Jersey's cannabis crossroads: stats show seizures falling steadily
+      after medicinal use legalised (2 January 2026)
+    url: https://www.bailiwickexpress.com/news/focus-jerseys-cannabis-crossroads-stats-show-seizures-falling-steadily-after-medicinal-use-legalised/
+  c103:
+    title: >-
+      Channel 103 — Man jailed for importing nearly £600k worth of cannabis in bumpers of
+      his car (24 July 2026)
+    url: https://www.channel103.com/news/jersey/man-jailed-for-importing-nearly-600k-worth-of-cannabis-in-bumpers-of-his-car/
+  cannevi:
+    title: >-
+      Cannevi.je — Black market cannabis in Jersey
+    url: https://cannevi.je/black-market-cannabis-in-jersey
   rtl56:
     title: >-
       Road Traffic (Jersey) Law 1956, current consolidation

@@ -11,7 +11,7 @@ dependency:
     Saint-Martin, follows French law.
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis possession remains an offence. Prosecutors can dismiss cases in the 0–25 g band after
   confiscation, subject to exceptions. The ordinance includes medical exemptions, while
@@ -218,7 +218,22 @@ context:
       plants alike.[@law]
     sources:
       - law
+  black_market:
+    text: >-
+      Sint Maarten was an important market for the cannabis traded in the region, according
+      to a police study of 2011.[@cpa] Its figures cover 2008 to 2010.[@cpa][@cpa] Most
+      comes by boat, and the main producers for the eastern Caribbean were Jamaica, Colombia
+      and Saint Vincent.[@cpa] A gram was sold from about three US dollars, which helped
+      make it the most used drug among young people.[@cpa] Seizures fell from 230 kg in 2008
+      to 61 kg in 2010.[@cpa] No newer study was found.
+    sources:
+      - cpa
 sources:
+  cpa:
+    title: >-
+      KLPD Dienst IPOL and Korps Politie Sint Maarten — Criminaliteitsbeeldanalyse Sint
+      Maarten (December 2011, PDF)
+    url: https://www.sintmaartengov.org/Documents/Reports/crime-pattern-analysis.pdf
   law:
     title: Sint Maarten — Opium Ordinance, official consolidated text
     url: https://lokaleregelgeving.overheid.nl/CVDR142115

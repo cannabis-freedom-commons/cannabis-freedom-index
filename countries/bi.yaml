@@ -182,7 +182,22 @@ context:
     sources:
       - usalama21
       - usalama26
+  black_market:
+    text: >-
+      Burundi is mainly a transit country: cannabis usually comes from DR Congo and moves on
+      to Rwanda.[@ocindex25] Some is also grown at home.[@usalama26] In October 2026 police
+      destroyed a field of 1.5 hectares with 15,000 plants in Ruvubu National
+      Park.[@usalama26] In the same operation they seized 361.5 kg of cannabis in the
+      provinces of Bujumbura and Burunga.[@usalama26] There is little reliable information
+      on how much is sold or used in the country.[@ocindex25]
+    sources:
+      - ocindex25
+      - usalama26
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Burundi country profile, cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_burundi_2025.pdf
   usalama21:
     title: >-
       Agence Burundaise de Presse — L'opération USALAMA organisée pour démanteler les

@@ -133,7 +133,21 @@ context:
       was found on the area run by the Polisario Front.
     sources:
       - road_code24
+  black_market:
+    text: >-
+      The territory lies on a smuggling route for Moroccan hashish.[@h24gue25] Trucks carry
+      it south to the Guerguerat border crossing and on towards countries below the
+      Sahara.[@h24gue25] In May 2025 police and customs found three tonnes there, hidden in
+      a load of artificial marble.[@h24gue25] These figures come from Moroccan authorities
+      and only cover the part of the territory they control.[@h24gue25] Nothing reliable was
+      found on local sales or prices.
+    sources:
+      - h24gue25
 sources:
+  h24gue25:
+    title: >-
+      H24info — Guerguerat: 3 tonnes de haschich interceptées dans un camion (18 May 2025)
+    url: https://h24info.ma/maroc/societe/guerguerat-3-tonnes-de-haschich-interceptees/
   road_code24:
     title: "Morocco General Secretariat of Government — Road Code 52-05, Arabic consolidation dated 10 July 2024"
     url: https://www.sgg.gov.ma/Portals/1/textesconsolides/52_05.pdf

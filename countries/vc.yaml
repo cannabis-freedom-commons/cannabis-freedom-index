@@ -168,7 +168,29 @@ context:
     sources:
       - drugs_amend
       - caricomcrime
+  black_market:
+    text: >-
+      Saint Vincent is the second-largest cannabis producer in the Caribbean and supplies
+      far more than its own people use.[@ocindex25] The rest goes to neighbouring islands,
+      North America and Europe.[@ocindex25] [Around 2010 half of the crop was thought to
+      stay in the region](/history/saint-vincent-market-split-2010/). A lawyer who campaigns
+      for growers said in October 2026 that American and Canadian cannabis is now pushing
+      them out of their old markets.[@svt26] The trade also fuels violence, because the same
+      groups smuggle weapons.[@ocindex25]
+    sources:
+      - ocindex25
+      - svt26
 sources:
+  ocindex25:
+    title: >-
+      Global Organized Crime Index 2025 — Saint Vincent and the Grenadines country profile,
+      cannabis trade (PDF)
+    url: https://ocindex.net/assets/downloads/2025/english/ocindex_profile_st_vincent_and_the_grenadines_2025.pdf
+  svt26:
+    title: >-
+      St Vincent Times — Connell urges return to glory days of ganja amid economic strain
+      (18 October 2026)
+    url: https://www.stvincenttimes.com/connell-urges-return-to-glory-days-of-ganja-amid-svgs-economic-strain/
   caricomcrime:
     title: >-
       CARICOM Secretariat — Crime Statistics, CARICOM Member States and Associate Members:

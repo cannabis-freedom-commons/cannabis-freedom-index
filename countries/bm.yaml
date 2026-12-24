@@ -242,7 +242,28 @@ context:
       - bps25
       - berdin25
       - berdinmeet
+  black_market:
+    text: >-
+      Cannabis is extremely expensive.[@rg26] A police expert told the Supreme Court in
+      September 2026 that a gram costs $100, against five to seven dollars in Canada.[@rg26]
+      The expert's explanation was that everything has to be imported.[@rg26] A police price
+      list published by the government gives $50 to $100 for a gram, depending on
+      quality.[@bpsprice] These prices make smuggling tempting: 12 kg brought in by one air
+      passenger would be worth close to $1.3 million if sold by the gram.[@rg26]
+    sources:
+      - rg26
+      - bpsprice
 sources:
+  rg26:
+    title: >-
+      The Royal Gazette — Drug expert takes to witness box in trial of visitor (11 September
+      2026)
+    url: https://www.royalgazette.com/court/news/article/20260911/drug-expert-takes-to-witness-box-in-trial-of-visitor/
+  bpsprice:
+    title: >-
+      Bermuda Police Service — Street prices for controlled drugs (presentation on gov.bm,
+      uploaded June 2026, some prices dated March 2022, PDF)
+    url: https://www.gov.bm/files/media-library/20260612/c5800877-street_prices_for_controlled_drugs-_roger_saints.pdf
   rta47:
     title: >-
       Bermuda Laws Online — Road Traffic Act 1947, consolidated
