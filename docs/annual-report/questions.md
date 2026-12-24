@@ -5,15 +5,17 @@ question. The second column gives the comparison that could answer it. The last 
 shows what the comparison might miss. See the [data guide](data.md) for dataset IDs
 and [2027 notes](2027.md) for the first results. [The second round](second-pass.md)
 tested every question formerly marked Join and added survey, price and seizure data.
+[The first gram and the first plant](access.md) compares B3 and B4 across 12 profiles
+and checks how often people actually bought cannabis in Uruguay's pharmacies.
 
-**24 December 2026** · **37 Checked** have exploratory results, **29 Read** need
+**24 December 2026** · **39 Checked** have exploratory results, **27 Read** need
 source review and **6 Gap** need new data. A checked question may still need verification,
 or the result may have ruled out the proposed story. A4 has national counts only and
 stays open. Use the [case tables](second-pass.md#reproduction) to inspect a finding.
 
-**Next work.** Read B3 and B4 together, keeping the route to a first gram separate
-from the right to grow. For D1 and D2 collect the fine and the wage in the same year
-and currency. For C6 the Austrian and Swiss frames are now documented. Look for
+**Next work.** For D1 and D2 collect the fine and the wage in the same year
+and currency. Follow up B3 with gifts and B4 with supplier exemptions. For C6
+the Austrian and Swiss frames are now documented. Look for
 population counts by residence type and survey precision before citing either.
 
 For the first edition, try **B1–B4** together, **A1** alongside **A2**, and **C1** before
@@ -36,8 +38,8 @@ making any claim about use after reform. **E1**, **F1** and **G1** each work ind
 |---|---|---|
 | B1 · Checked · **When possession gets easier, does sharing follow?** | Among countries where possession gained points in ten years, count changes in sharing. Read the rules for a small unpaid gift between adults. | A higher score can mean a lesser penalty. Check gifts, passing something for immediate use and supply separately. |
 | B2 · Checked · **How much legal access happens through another person?** | Break Uruguay's usual sources into direct access and sharing by origin. Compare what Canada's survey can tell us about friends and family. | Canada's social category leaves origin open. Report each survey in its own terms. |
-| B3 · Read · **Where could a resident who cannot grow get a first legal gram?** | Start with possession, access, clubs, production and profile answers. Verify which shops, pharmacies, clubs or gifts are actually available without a prescription. | Separate a lawful route, a tolerated one, a pilot and a licence for a shop that has yet to open. |
-| B4 · Read · **Can a household legally start the first plant it is allowed to grow?** | Join cultivation to seed and clone possession and trade statuses. Check whether ordinary adults may obtain, germinate and keep the plant. | A seed sold as a souvenir, a permit for hemp and a right to plant are different things. |
+| B3 · Checked · **Where could a resident who cannot grow get a first legal gram?** | Start with possession, access, clubs, production and profile answers. Verify which shops, pharmacies, clubs or gifts are actually available without a prescription. | Separate a lawful route, a tolerated one, a pilot and a licence for a shop that has yet to open. |
+| B4 · Checked · **Can a household legally start the first plant it is allowed to grow?** | Join cultivation to seed and clone possession and trade statuses. Check whether ordinary adults may obtain, germinate and keep the plant. | A seed sold as a souvenir, a permit for hemp and a right to plant are different things. |
 | B5 · Read · **Which freedoms disappear when you change your address?** | Take the same adult as resident and visitor. Compare purchase, club membership, gifting and possession within each jurisdiction. | Read visitor exceptions and local rules. Domestic possession says nothing about crossing a border. |
 | B6 · Checked · **Where do identical scores buy different freedoms?** | Pair exact totals with the largest differences across the six components. Verify one ordinary act possible in each place that the other restricts. | Show the actual trade-off. A tie caused by rounding is a separate question. |
 

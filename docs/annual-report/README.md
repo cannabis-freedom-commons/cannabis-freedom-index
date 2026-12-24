@@ -17,7 +17,10 @@ should be able to see what changed.
 - [How the Index compares](competitor-audit.md) reviews 22 other resources and gives
   wording for the annual report. The [accuracy pilot](accuracy.md) checks three references
   in 14 places. Neither review establishes a world ranking.
-- [What a second measure changes](second-pass.md) has the latest findings. Start with
+- [Where does the first gram come from?](access.md) compares access for two neighbours,
+  one with space to grow and one without. Uruguay's records show why sales grew
+  faster than the number of people buying.
+- [What a second measure changes](second-pass.md) covers 26 more questions. Start with
   the two kinds of tie, Malta's one seizure and the three Dutch sampling sites.
 - [First investigations](2027.md) cover the opening 11 questions, including the
   possession and sharing comparison, with the checks that could change each result.
