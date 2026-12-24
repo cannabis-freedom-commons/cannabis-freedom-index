@@ -16,13 +16,17 @@ sources:
     locator: Section 3.3; Article 54(3) fine converted under the Euro Introduction Act to EUR 663.61-2,654.46
   - title: Prohibition Partners — Croatia medical cannabis market overview 2025 (30 September 2025)
     url: https://prohibitionpartners.com/2025/09/30/croatia-medical-cannabis-market-overview-2025/
+  - type: journal
+    title: "Barbara Herceg Pakšić, Nikolina Kovač — Prekršajno pravo u službi suzbijanja zlouporabe droga u Republici Hrvatskoj, Pravni vjesnik (2019, Croatian)"
+    url: https://hrcak.srce.hr/file/344584
+    locator: "Change on 1 January 2013; fine of 5,000–20,000 kuna or 90 days"
 ---
 
-On 1 January 2013 possessing a small amount of cannabis for personal use stopped being a crime in Croatia. It became a misdemeanour instead — still punished, but no longer a criminal conviction.[@1]
+On 1 January 2013 possessing a small amount of cannabis for personal use stopped being a crime in Croatia. It became a misdemeanour instead — still punished, but no longer a criminal conviction.[@5]
 
 ## What it replaced
 
-Since April 1996, unauthorised possession of drugs had been a criminal offence called abuse of narcotics, carrying a fine or up to a year in prison.[@2] Croatia's Supreme Court scholars were already debating decriminalisation: possession without intent to sell, they argued, did not belong in criminal law.[@2] The new Criminal Code that took effect in 2013 settled it by taking small-amount possession out of criminal law altogether.[@1]
+Since April 1996, unauthorised possession of drugs had been a criminal offence called abuse of narcotics, carrying a fine or up to a year in prison.[@2] Croatia's Supreme Court scholars were already debating decriminalisation: possession without intent to sell, they argued, did not belong in criminal law.[@2] The new Criminal Code that took effect in 2013 settled it by taking small-amount possession out of criminal law altogether.[@5]
 
 ## What the misdemeanour means
 

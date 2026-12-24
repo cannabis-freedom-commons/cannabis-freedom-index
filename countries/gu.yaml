@@ -9,7 +9,7 @@ dependency:
     Federal drug law applies there as in the states.
 recreational: legal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-24'
 summary: >-
   Adults 21 and over may hold limited amounts, give cannabis away and grow six plants per residence,
   with no more than three flowering. Medical patients have a separate home-growing permit. Commercial
@@ -121,6 +121,8 @@ context:
       public consumption is fined up to $100.[@industry19] Personal activities within the limits are
       exempt from criminal and civil punishment under Guam law, which expressly preserves federal
       enforcement.[@industry19]
+      Congress had [banned marijuana on the island in
+      1956](/history/guam-federal-marijuana-ban-1956/).
     sources:
       - industry19
       - current

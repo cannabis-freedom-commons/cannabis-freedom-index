@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 626
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-24'
 summary: >-
   Cannabis use, possession and growing solely for personal consumption carry up to one year or a
   fine; above 5 g of herb, 2.5 g of resin or 1.25 g of oil the ceiling is two years. Trafficking
@@ -175,6 +175,8 @@ context:
       All recreational use is prohibited. Personal possession or use carries up to one year or a
       120-day fine, or two years above 5 g of herb, 2.5 g of resin or 1.25 g of oil; trafficking
       carries five to fifteen years.[@law] No adult-use supply exists.[@law]
+      [Indonesia’s narcotics law of 1976](/history/timor-leste-indonesian-narcotics-law-1976/) is
+      the oldest text found that names cannabis here.
     sources:
       - law
   hemp:

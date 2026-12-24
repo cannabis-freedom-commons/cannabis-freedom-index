@@ -43,7 +43,9 @@ an incomplete measure of whether a medical programme provides usable access.
 The commission's published timetable anticipates consideration of its proposed
 rulemaking package on 16 November. Adoption would still be followed by review
 by the Attorney General and approval by the Governor. Further changes or
-another hearing may be necessary after public comments are reviewed.
+another hearing may be necessary after public comments are reviewed. The attorney general and the
+governor [signed off on the package in December](/history/nebraska-medical-fees-review-2026/), with new
+business fees.
 
 The agency anticipates revised rules and a new manufacturer application period
 in early 2027. It says it may select up to four manufacturers. Meanwhile,

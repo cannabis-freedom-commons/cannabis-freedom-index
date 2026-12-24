@@ -20202,9 +20202,14 @@
   description: >-
     In three rulings, on the Ebers, Three Monkeys and Pannagh associations, the Supreme Court
     convicted club organisers, holding that what the clubs did was not genuine private or shared
-    consumption. The rulings left the clubs tolerated but without legal protection.
+    consumption. The first, on the Ebers club of Bilbao and its 290 members, gave five people three
+    to eight months in prison; it was [undone in 2018](/history/spain-ebers-acquittal-2018/). The
+    rulings left the clubs tolerated but without legal protection.
   checked: true
+  related: [spain-ebers-acquittal-2018, spain-social-clubs-2001]
   sources:
+    - title: "Consejo General del Poder Judicial — El Supremo considera delito el cultivo y distribución organizada de cannabis por un club de 290 socios (2015, Spanish)"
+      url: https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Supremo-considera-delito-el-cultivo-y-distribucion-organizada-de-cannabis-por-un-club-de-290-socios
     - title: Business of Cannabis — Is cannabis legal in Spain? Clubs, courts and a market in limbo (2 October 2026)
       url: https://businessofcannabis.com/is-cannabis-legal-in-spain-clubs-courts-and-a-market-in-limbo
 
@@ -21084,8 +21089,13 @@
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: The Cannigma — Is Marijuana Legal in Croatia? 2026 Cannabis Law Guide
-      url: https://cannigma.com/regulation/cannabis-laws-in-croatia/
+    - type: journal
+      title: "Barbara Herceg Pakšić, Nikolina Kovač — Prekršajno pravo u službi suzbijanja zlouporabe droga u Republici Hrvatskoj, Pravni vjesnik (2019, Croatian)"
+      url: https://hrcak.srce.hr/file/344584
+      locator: "Pp. 79 ff.: change on 1 January 2013; fine of 5,000–20,000 kuna or 90 days"
+    - title: "Croatian Parliament — bill P.Z. 668 of 8 July 2019, explanatory notes (Croatian)"
+      url: https://www.sabor.hr/sites/default/files/uploads/sabor/2019-07-09/155803/PZ_668.pdf
+      locator: "Criminal Code (NN 144/12): small amounts of cannabis for personal use are a misdemeanour"
     - title: Dražen Tripalo — Kaznenopravni aspekti zlouporabe droga, Vrhovni sud Republike Hrvatske (2003, PDF)
       url: https://www.vsrh.hr/CustomPages/Static/HRV/Files/DTripalo-Kaznenopravni_aspekti_zlouporabe_dro.PDF
 
@@ -24400,22 +24410,28 @@
       url: https://www.pic.commerce.mg/sites/default/files/2023-08/Loi%2097-039.pdf
       locator: Articles 8, 95–99, 140–141 and 148–149; promulgation on 4 November, official publication listed as 1 December 1997
 
-- id: ecuador-cannabis-growing-ban-1960
-  date: "1960-08-20"
+- id: ecuador-cannabis-growing-ban-1958
+  date: "1958-01-21"
   category: tightening
-  tags: [sentencing]
+  tags: [sentencing, trade]
   country: ec
-  title: Ecuador's narcotics act punishes growing cannabis with four to eight years
+  title: "Ecuador bans growing cannabis, with four to eight years in prison"
   description: >-
-    The act banned sowing, growing and processing Indian hemp in all its varieties, except for
-    scientific work with official permission.[@1] Breaking the ban brought four to eight years in
-    prison and a fine of 1,000 to 50,000 sucres.[@1] Owners of places where hashish was smoked faced
-    the same penalties, and people who reported them were entitled to half of the fine.[@1] The act
-    brought together decrees of 1957 and 1959.[@1]
-  unscored: "The estimate already assumes a ban; the penalties before this act are not known."
+    Ecuador’s government said cannabis, “commonly known as marihuana”, was being grown in parts of
+    the country for illegal trade.[@1] Its decree of 24 October 1957, published in January 1958,
+    banned sowing, growing and processing it except for scientific work with permission.[@1]
+    Breaking the ban brought four to eight years in prison and a fine of 1,000 to 50,000
+    sucres.[@1] Owners of places where hashish was smoked faced the same penalties, and informers
+    received half of the fine.[@1] An act of August 1960 brought this decree and one of 1959
+    together and kept the penalties.[@2]
+  unscored: "The estimate already assumes a ban; the penalties before this decree are not known."
   checked: true
   related: [ecuador-drug-law-1970]
   sources:
+    - type: law
+      title: "United Nations — Ecuador: Act on the traffic in raw materials for narcotics, E/NL.1958/53–54"
+      url: https://digitallibrary.un.org/record/1296516/files/e-nl-1958-53-54-e.pdf
+      locator: "Official Register 417, 21 January 1958; preamble and articles 6, 7, 34, 40 and 41"
     - type: law
       title: "United Nations — Ecuador: Act relating to traffic in raw materials for narcotics, narcotic drugs and preparations, E/NL.1965/4–6"
       url: https://digitallibrary.un.org/record/1296517
@@ -29083,7 +29099,7 @@
     those found dependent stayed in a medical facility until they completed
     rehabilitation.[@1] Enforcement aimed highest at growing plants for processing and at precursor
     chemicals, with pharmacies supervised and little attention to informal
-    trafficking.[@1] An [earlier act](/history/ecuador-cannabis-growing-ban-1960/) had already set
+    trafficking.[@1] An [earlier act](/history/ecuador-cannabis-growing-ban-1958/) had already set
     prison for growing cannabis. The law was reformed in 1972 and 1974.[@1]
   checked: true
   sources:
@@ -35662,8 +35678,10 @@
   title: Andorra first restricts cannabis
   description: >-
     No first law is recorded here for Andorra. Its first restrictions on cannabis are assumed to
-    date from between the 1925 Geneva convention, which put Indian hemp under international control,
-    and the 1961 Single Convention, which required a ban on non-medical use.
+    date from between the 1925 Geneva convention, which put Indian hemp under international
+    control, and the 1961 Single Convention, which required a ban on non-medical use. The earliest
+    rule found that names cannabis is in the [criminal code of
+    1990](/history/andorra-public-use-offence-1990/).
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   sources:
@@ -35828,9 +35846,11 @@
   title: Ecuador first restricts cannabis
   description: >-
     No first law is recorded here for Ecuador. Its first restrictions on cannabis are assumed to
-    date from after the 1925 Geneva convention, which put Indian hemp under international
-    control. They were in place by 1950: a United Nations survey published in January 1951
-    states that all the American states prohibited the keeping and consumption of hemp.
+    date from after the 1925 Geneva convention, which put Indian hemp under international control.
+    They were in place by 1950: a United Nations survey published in January 1951 states that all
+    the American states prohibited the keeping and consumption of hemp. The earliest act found
+    that names cannabis is the [growing ban of
+    1957–58](/history/ecuador-cannabis-growing-ban-1958/).
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   window: [1925, 1950]
@@ -36131,25 +36151,27 @@
       url: https://digitallibrary.un.org/nanna/record/87229/files/e-nl-1988-42-e.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1
       locator: Law No. 32 of 7 March 1988, articles 1-3; possession even if not for sale; cannabis drug list
 
-- id: sv-first-restriction-estimate
-  date: "1925"
+- id: el-salvador-cannabis-growing-ban-1939
+  date: "1939-02-14"
   category: ban
   country: sv
-  title: El Salvador first restricts cannabis
+  title: "El Salvador bans growing marijuana"
   description: >-
-    No first law is recorded here for El Salvador. Its first restrictions on cannabis are
-    assumed to date from after the 1925 Geneva convention, which put Indian hemp under
-    international control. They were in place by 1950: a United Nations survey published in
-    January 1951 states that all the American states prohibited the keeping and consumption of
-    hemp.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
-  window: [1925, 1950]
+    Legislative Decree 58 banned growing or harvesting marijuana, hashish and similar plants.[@1]
+    It did not cover using, sharing or selling them.[@1] The Salvadoran historian Carlos Cañas
+    Dinarte says the assembly passed it without technical discussion, because the United States
+    had done the same.[@1] It appeared in the official gazette on 28 September 1939.[@1] By 1950
+    El Salvador was counted among the American states that all banned keeping and using hemp.[@2]
+    The [drug law of 1991](/history/el-salvador-drug-law-1991/) came half a century later.
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [el-salvador-drug-law-1991]
   sources:
-    - title: J. Bouquet — Cannabis (concluded), UN Bulletin on Narcotics, 1951, issue 1
+    - title: "elsalvador.com — Carlos Cañas Dinarte, Una historia muy fumada: la marihuana en El Salvador (15 December 2018, Spanish)"
+      url: https://historico.elsalvador.com/historico/549231/una-historia-muy-fumada-la-marihuana-en-el-salvador.html
+      locator: "Passage on Legislative Decree 58 and the caption to its scan, Diario Oficial 208, 28 September 1939, p. 2945"
+    - title: "J. Bouquet — Cannabis (concluded), UN Bulletin on Narcotics, 1951, issue 1"
       url: https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1951-01-01_1_page005.html
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
 
 - id: tl-first-restriction-estimate
   date: "1925"
@@ -36157,9 +36179,11 @@
   country: tl
   title: Timor-Leste first restricts cannabis
   description: >-
-    No first law is recorded here for Timor-Leste. Its first restrictions on cannabis are assumed to
-    date from between the 1925 Geneva convention, which put Indian hemp under international control,
-    and the 1961 Single Convention, which required a ban on non-medical use.
+    No first law is recorded here for Timor-Leste. Its first restrictions on cannabis are assumed
+    to date from between the 1925 Geneva convention, which put Indian hemp under international
+    control, and the 1961 Single Convention, which required a ban on non-medical use. The earliest
+    text found that names cannabis is [Indonesia’s narcotics law of
+    1976](/history/timor-leste-indonesian-narcotics-law-1976/).
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   sources:
@@ -38953,8 +38977,9 @@
   title: Eritrea first restricts cannabis
   description: >-
     No first law is recorded here for Eritrea. Historians of cannabis in Africa find that most
-    colonial governments had banned it by 1920, so its first restriction is assumed to fall between
-    1900 and 1920.
+    colonial governments had banned it by 1920, so its first restriction is assumed to fall
+    between 1900 and 1920. The earliest drug rules found are those of [Ethiopia’s penal code,
+    extended to Eritrea in 1959](/history/eritrea-ethiopian-penal-code-1959/).
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   window: [1900, 1920]
@@ -63141,40 +63166,30 @@
     - title: Wikipedia — Cannabis in Denmark
       url: https://en.wikipedia.org/wiki/Cannabis_in_Denmark
 
-- id: gl-first-restriction-estimate
-  date: "1955"
+- id: greenland-euphoriant-substances-act-1955
+  date: "1955-05-24"
   category: ban
+  tags: [colonial, sentencing]
   country: gl
-  title: Greenland first restricts cannabis
+  title: "Denmark’s new drug law covers Greenland too"
   description: >-
-    Greenland inherited drug controls based on Denmark’s 1955 law; a local law replaced that
-    statute in January 2023.[@1,2] The first cannabis restriction is still estimated at 1955
-    because its earliest applicable instrument has not been recovered.
-  before:
-    possession: 10
-    cultivation: 10
-    enforcement: 10
-    sharing: 10
-    consumption: 10
-    access: 10
-  estimate: true
-  window:
-    - 1955
-    - 1979
+    Denmark’s [Euphoriant Substances Act](/history/denmark-euphoriants-act-1955/) banned
+    importing, making, selling, buying and possessing listed drugs without permission, with up to
+    two years in prison.[@1] It said it applied to Greenland, then still called a colony, with
+    changes needed to fit the special laws there.[@1] The act itself named no drugs; it left the
+    list to the minister.[@1] Greenland’s government later described cannabis as banned under this
+    law, which stayed in force until [Greenland’s own drug
+    law](/history/greenland-local-drug-law-2023/) replaced it in January 2023.[@2]
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [denmark-euphoriants-act-1955, greenland-drug-law-competence-1992, greenland-local-drug-law-2023]
   sources:
-    - title: Naalakkersuisut — Explanatory notes to the local drug-law bill, 17 August 2022
+    - type: law
+      title: "United Nations — Denmark: Act No. 169 of 24 May 1955, Narcotic Substances Act, E/NL.1955/99"
+      url: https://digitallibrary.un.org/record/1296485/files/e-nl-1955-99-e.pdf
+      locator: "Articles 1–4; Greenland clause in article 4(3)"
+    - title: "Naalakkersuisut — Explanatory notes to the local drug-law bill, 17 August 2022"
       url: https://ina.gl/media/3jgb5fzw/pkt129_em2022_euforiserende_stoffer_bem_da.pdf
-      locator: >-
-        pp. 1–3: inherited law, 1992 competence, 2019 parliamentary decisions and authority for
-        low-THC rules
-    - title: Greenland — Inatsisartut Act 24 of 25 November 2022 on euphoriant substances
-      url: https://nalunaarutit.gl/groenlandsk-lovgivning/2022/l-24-2022?sc_lang=da
-      locator: Sections 1–7; effective 1 January 2023
-  tags:
-    - trade
-  related:
-    - greenland-drug-law-competence-1992
-    - greenland-local-drug-law-2023
 
 - id: xs-first-restriction-estimate
   date: "1900"
@@ -63240,8 +63255,10 @@
   title: Bermuda first restricts cannabis
   description: >-
     No first law is recorded here for Bermuda. Its first restrictions on cannabis are assumed to
-    date from between the 1925 Geneva convention, which put Indian hemp under international control,
-    and the 1961 Single Convention, which required a ban on non-medical use.
+    date from between the 1925 Geneva convention, which put Indian hemp under international
+    control, and the 1961 Single Convention, which required a ban on non-medical use. A Dangerous
+    Drugs Act existed from 1936, but its text has not been found; it is known from [amendments of
+    1964](/history/bermuda-drug-sentence-maximum-1964/) and 1966.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   sources:
@@ -63294,15 +63311,18 @@
 
 - id: guam-ucsa-1972
   date: "1972"
-  category: ban
+  category: other
   country: gu
   title: Guam adopts the Uniform Controlled Substances Act
   description: >-
-    Guam adopted the Uniform Controlled Substances Act in 1972 and placed marijuana in Schedule I.
-    It remained the territory's main drug statute until the 2019 Cannabis Industry Act. The exact
-    date and original public-law number were not found.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
+    Guam adopted the Uniform Controlled Substances Act in 1972 and placed marijuana in Schedule I,
+    the strictest class. It took over from [a federal ban of
+    1956](/history/guam-federal-marijuana-ban-1956/) and remained the territory's main drug
+    statute until the 2019 Cannabis Industry Act. The exact date and original public-law number
+    were not found.
+  unscored: "Marijuana was already banned under the federal act of 1956; the first local penalties were not found."
   checked: true
+  related: [guam-federal-marijuana-ban-1956, guam-cannabis-industry-act-2019]
   sources:
     - title: "Guam — Uniform Controlled Substances Act, 9 GCA chapter 67, compilation 5 December 2024"
       url: https://col.guamcourts.gov/sites/default/files/9gc067.pdf
@@ -91253,3 +91273,335 @@
         the presidential decree of 18 January 2021 (Somali)
       url: http://www.somalilandlaw.com/Wax-ka-beddelka-iyo-Kaabista-Xeerka-Ladagaalanka-Maan-dooriyaha-Xeer-Lr.-21-2021.pdf
       locator: Preamble, which names Law 21/2001 as the law being amended
+
+- id: guam-federal-marijuana-ban-1956
+  date: "1956-08-01"
+  category: ban
+  tags: [sentencing, trade]
+  country: gu
+  title: "The United States bans marijuana on Guam"
+  description: >-
+    An act of Congress made it a crime to grow, make, possess, sell, give away or transport
+    marijuana on Guam, or to bring it in or out.[@1] A first offence carried two to five years in
+    jail, a fine of up to $2,000, or both; a repeat offence carried five to ten years.[@1] The same act kept the federal
+    marijuana tax off the island.[@1]
+    Congress repealed it when it passed the Controlled Substances Act of 1970, with effect from
+    May 1971.[@2] Guam then adopted [a drug law of its own](/history/guam-ucsa-1972/) in 1972.
+  before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
+  checked: true
+  related: [guam-ucsa-1972, guam-cannabis-industry-act-2019]
+  sources:
+    - type: law
+      title: "US Public Law 896 of 1 August 1956, 70 Stat. 908"
+      url: https://www.govinfo.gov/content/pkg/STATUTE-70/pdf/STATUTE-70-Pg908.pdf
+      locator: "Sections 14 and 15, 70 Stat. 910"
+    - type: law
+      title: "Legal Information Institute — 48 U.S. Code § 1421m (repealed)"
+      url: https://www.law.cornell.edu/uscode/text/48/1421m
+      locator: "Notes on the 1956 act, the repeal and its effective date"
+
+- id: eritrea-ethiopian-penal-code-1959
+  date: "1959-10-12"
+  category: other
+  tags: [sentencing]
+  country: er
+  title: "Ethiopia’s penal code is extended to Eritrea"
+  description: >-
+    Eritrea’s Assembly voted on 10 September 1959 to adopt Ethiopia’s [penal code of
+    1957](/history/ethiopia-penal-code-1957/), and the emperor’s representative signed the law on
+    12 October.[@1] The code punished producing, holding, moving and supplying narcotic drugs
+    without permission with at least three months in prison and a fine.[@2] It remained the base
+    of Eritrea’s drug penalties after independence, and [a newer code from 2015 was still waiting
+    to take effect](/history/eritrea-new-code-awaits-enforcement-2024/) in 2024.
+  unscored: "It replaced earlier rules whose penalties are not known."
+  checked: true
+  related: [ethiopia-penal-code-1957, eritrea-transitional-penal-code-1991]
+  sources:
+    - title: "Fasil Nahum — Enigma of Eritrean Legislation, Journal of Ethiopian Law"
+      url: http://ejol.aau.edu.et/index.php/JEL/article/download/7560/6076/12829
+      locator: "Note 22; Eritrean Gazette, vol. XXI (1959), No. 12"
+    - type: law
+      title: "Penal Code of Ethiopia, Proclamation 158 of 1957"
+      url: https://lawethiopia.com/images/codes/Criminal%20%28Penal%29%20Code%20%28English%29.pdf
+      locator: "Article 510"
+
+- id: timor-leste-indonesian-narcotics-law-1976
+  date: "1976-07-26"
+  category: other
+  tags: [sentencing, trafficking]
+  country: tl
+  title: "Indonesia’s narcotics law reaches occupied East Timor"
+  description: >-
+    Indonesia declared East Timor its province on 17 July 1976, a claim the United Nations did not
+    accept.[@2] Nine days later it passed [a new narcotics
+    law](/history/indonesia-narcotics-law-1976/) for the whole area it called its own.[@1] Growing
+    or holding cannabis plants carried up to six years in prison, and trafficking them up to
+    20.[@1] How far courts used the law in East Timor is not known. Its [successor of
+    1997](/history/timor-leste-indonesian-narcotics-law-1997/) was still used for years after
+    independence.
+  unscored: "An occupier’s law on top of a ban already assumed by the estimate; its use in the territory is not documented."
+  checked: true
+  related: [indonesia-narcotics-law-1976, timor-leste-indonesian-narcotics-law-1997]
+  sources:
+    - type: law
+      title: "United Nations — Indonesia: Law No. 9 of 26 July 1976 on narcotics, E/NL.1980/31"
+      url: https://digitallibrary.un.org/nanna/record/86325/files/e-nl-1980-31-e.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1
+      locator: "Article 1 (Indonesian territory; cannabis plant and resin), articles 23 and 36"
+    - title: "Wikipedia — East Timor (province)"
+      url: https://en.wikipedia.org/wiki/East_Timor_(province)
+
+- id: cook-islands-growing-penalty-2004
+  date: "2004"
+  category: tightening
+  tags: [sentencing]
+  country: ck
+  title: "The Cook Islands raise the top sentence for growing cannabis to 20 years"
+  description: >-
+    The Narcotics and Misuse of Drugs Act 2004 made dealing in controlled drugs, cannabis among
+    them, a crime.[@1] The most a court can give for growing cannabis went up from 14 to 20
+    years.[@2,3] Judges have pointed out that New Zealand’s limit for the same offence is seven
+    years.[@2,3] The act still governed cannabis when voters were asked in [a 2022
+    referendum](/history/cook-islands-cannabis-referendum-2022/) whether to review the law.[@1]
+  unscored: "Cannabis was already banned, and the first ban has not been found, so the step cannot be placed on the scale."
+  checked: true
+  related: [cook-islands-cannabis-referendum-2022, cook-islands-medicinal-cannabis-2024]
+  sources:
+    - title: "Office of the Prime Minister, Cook Islands — Referendum to be included in general election (21 June 2022)"
+      url: https://www.pmoffice.gov.ck/2022/06/21/referendum-to-be-included-in-general-election/
+    - title: "High Court of the Cook Islands — [2018] CKHC 8, sentencing for cultivating 15 cannabis plants"
+      url: https://pacliirms.austlii.edu.au/ck/cases/CKHC/2018/8.html
+    - title: "High Court of the Cook Islands — [2022] CKHC 4, sentencing decision"
+      url: https://pacliirms.austlii.edu.au/ck/cases/CKHC/2022/4.html
+
+- id: bermuda-drug-sentence-maximum-1964
+  date: "1964-07-18"
+  category: other
+  tags: [sentencing, police-powers]
+  country: bm
+  title: "Bermuda sets a top sentence of 15 years for drug crimes"
+  description: >-
+    An amendment to Bermuda’s Dangerous Drugs Act of 1936 set up to 15 years in prison, a fine of
+    up to £2,000, or both, for the most serious cases.[@1] It also removed limits on when police
+    could arrest a suspect without a warrant.[@1] The amendment names no drugs, but police were
+    using the act against marijuana by the late 1960s.[@2] [Wider search
+    powers](/history/bermuda-warrantless-drug-search-powers-1966/) followed in 1966.
+  unscored: "The previous maximum is not given, and the amendment does not name cannabis."
+  checked: true
+  related: [bermuda-warrantless-drug-search-powers-1966, bermuda-wooding-search-criticism-1969]
+  sources:
+    - type: law
+      title: "United Nations — Bermuda: Dangerous Drugs Act, 1936, amendment acts of 1964 and 1966, E/NL.1967/8–9"
+      url: https://digitallibrary.un.org/record/1296275/files/e-nl-1967-08-09-e.pdf
+      locator: "E/NL.1967/8, sections 2 and 3"
+    - type: report
+      title: "Bermuda Civil Disorders 1968 — Report of Commission"
+      url: https://decouto.bm/wp-content/uploads/2025/03/Wooding-report-1969.pdf
+
+- id: new-caledonia-french-drug-law-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [colonial, sentencing, treatment]
+  country: nc
+  title: "French drug law makes any drug use a crime in New Caledonia"
+  description: >-
+    [France’s drug law of 1970](/history/france-use-criminalised-1970/) applied to the overseas
+    territories, and named New Caledonia among them.[@1] Using a banned drug, even alone, could
+    now bring two months to one year in prison, a fine, or both.[@1] Trafficking carried two to
+    ten years, and producing or importing drugs ten to twenty.[@1] The territory’s assembly was to
+    decide how the treatment offered in place of punishment would work.[@1] Cannabis is still
+    listed as a narcotic there, and [so is CBD](/history/new-caledonia-cbd-hemp-motions-2024/).
+  unscored: "The rules in force before 1970 have not been found, so the size of the change is not known."
+  checked: true
+  related: [france-use-criminalised-1970, new-caledonia-cbd-hemp-motions-2024]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+
+- id: french-polynesia-french-drug-law-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [colonial, sentencing, treatment]
+  country: pf
+  title: "French drug law makes any drug use a crime in French Polynesia"
+  description: >-
+    [France’s drug law of 1970](/history/france-use-criminalised-1970/) applied to the overseas
+    territories, French Polynesia among them.[@1] Using a banned drug, even alone, could now bring
+    two months to one year in prison, a fine, or both, and trafficking two to ten years.[@1] The
+    local assembly was to settle how users would be treated instead of punished.[@1] Eight years
+    later the assembly wrote [a cannabis ban of its
+    own](/history/french-polynesia-cannabis-prohibition-adopted-1978/).
+  unscored: "The rules in force before 1970 have not been reconstructed, so the size of the change is not known."
+  checked: true
+  related: [france-use-criminalised-1970, french-polynesia-first-cannabis-control-1924, french-polynesia-cannabis-prohibition-adopted-1978]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+
+- id: comoros-french-drug-law-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [colonial, sentencing, treatment]
+  country: km
+  title: "French drug law makes any drug use a crime in the Comoros"
+  description: >-
+    The Comoros were still a French territory when [France’s drug law of
+    1970](/history/france-use-criminalised-1970/) was passed, and the law named them among the
+    places it covered.[@1] Using a banned drug, even alone, could bring two months to one year in
+    prison, a fine, or both; producing or importing drugs carried ten to twenty years.[@1] It was
+    in force for only a few years: after independence in 1975, Ali Soilih’s government [made
+    cannabis legal](/history/comoros-legalisation-1975/).
+  unscored: "The rules in force before 1970 have not been found, so the size of the change is not known."
+  checked: true
+  related: [france-use-criminalised-1970, comoros-legalisation-1975]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+
+- id: martinique-use-criminalised-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [sentencing, treatment]
+  country: mq
+  title: "Any drug use becomes a crime in Martinique"
+  description: >-
+    [France’s drug law of 1970](/history/france-use-criminalised-1970/) made using a banned drug a
+    crime even at home and alone, with two months to one year in prison, a fine, or both.[@1]
+    Martinique had been a French department since 1946, so it came under the law as mainland
+    France did.[@1,2] Users could avoid trial by completing the treatment a prosecutor
+    ordered.[@1] The offence is still the basis of the law on the island.
+  unscored: "France’s national law, already reflected in the scores; no earlier local step has been scored."
+  checked: true
+  related: [france-use-criminalised-1970]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+    - type: law
+      title: "France — Law 46-451 of 19 March 1946 making Guadeloupe, Martinique, Réunion and French Guiana departments"
+      url: https://mjp.univ-perp.fr/france/loi1946-451.htm
+      locator: "Articles 1–3"
+
+- id: guadeloupe-use-criminalised-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [sentencing, treatment]
+  country: gp
+  title: "Any drug use becomes a crime in Guadeloupe"
+  description: >-
+    Guadeloupe, a French department since 1946, came under [France’s drug law of
+    1970](/history/france-use-criminalised-1970/) as mainland France did.[@1,2] Using a banned
+    drug, even in private, could bring two months to one year in prison, a fine, or both.[@1]
+    Trafficking carried two to ten years, and producing or importing drugs ten to twenty.[@1] The
+    ban on use still applies; in 2021 [a medical cannabis
+    project](/history/guadeloupe-medical-cannabis-project-2021/) was discussed on the island.
+  unscored: "France’s national law, already reflected in the scores; no earlier local step has been scored."
+  checked: true
+  related: [france-use-criminalised-1970, guadeloupe-medical-cannabis-project-2021]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+    - type: law
+      title: "France — Law 46-451 of 19 March 1946 making Guadeloupe, Martinique, Réunion and French Guiana departments"
+      url: https://mjp.univ-perp.fr/france/loi1946-451.htm
+      locator: "Articles 1–3"
+
+- id: french-guiana-use-criminalised-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [sentencing, treatment]
+  country: gf
+  title: "Any drug use becomes a crime in French Guiana"
+  description: >-
+    French Guiana became a French department in 1946, so [France’s drug law of
+    1970](/history/france-use-criminalised-1970/) covered it as it did mainland France.[@1,2]
+    Private drug use, until then unpunished, could bring two months to one year in prison, a fine,
+    or both.[@1] Producing or importing drugs carried ten to
+    twenty years.[@1] The use
+    offence still applies there.
+  unscored: "France’s national law, already reflected in the scores; no earlier local step has been scored."
+  checked: true
+  related: [france-use-criminalised-1970]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+    - type: law
+      title: "France — Law 46-451 of 19 March 1946 making Guadeloupe, Martinique, Réunion and French Guiana departments"
+      url: https://mjp.univ-perp.fr/france/loi1946-451.htm
+      locator: "Articles 1–3"
+
+- id: reunion-use-criminalised-1970
+  date: "1970-12-31"
+  category: tightening
+  tags: [sentencing, treatment]
+  country: re
+  title: "Any drug use becomes a crime in Réunion"
+  description: >-
+    Réunion, a French department since 1946, came under [France’s drug law of
+    1970](/history/france-use-criminalised-1970/) as mainland France did.[@1,2] Using a banned
+    drug could bring two months to one year in prison, a fine, or both, unless the user completed
+    treatment.[@1] Cannabis, known locally as zamal, had long been smoked on the island. The
+    authorities there [dealt quietly with young
+    smokers](/history/reunion-youth-zamal-groups-1971/) at the time and saw no menace in them.
+  unscored: "France’s national law, already reflected in the scores; no earlier local step has been scored."
+  checked: true
+  related: [france-use-criminalised-1970, reunion-youth-zamal-groups-1971, reunion-zamal-malagasy-roots-1729]
+  sources:
+    - type: law
+      title: "Djibouti official archive — French Law 70-1320 of 31 December 1970"
+      url: https://www.journalofficiel.dj/arabe/texte-juridique/loi-n-70-1320-relative-aux-mesures-sanitaires-de-lutte-contre-la-toxicomanie-et-a-la-repression-du-trafie-et-de-lusage-illicite-des-substances-veneneuses-j-o-r-f-du-3-1-1971-p-74/
+      locator: "Article 2 (L 627, L 628 and L 628-1) and Article 4 on the overseas territories"
+    - type: law
+      title: "France — Law 46-451 of 19 March 1946 making Guadeloupe, Martinique, Réunion and French Guiana departments"
+      url: https://mjp.univ-perp.fr/france/loi1946-451.htm
+      locator: "Articles 1–3"
+
+- id: spain-ebers-acquittal-2018
+  date: "2018-02-21"
+  category: other
+  tags: [court, clubs]
+  country: es
+  title: Spain's Supreme Court clears five members of a cannabis club it had convicted
+  description: >-
+    The Supreme Court acquitted five members of the Ebers club in Bilbao, whom it had [sentenced to
+    three to eight months in 2015](/history/spain-supreme-court-clubs-2015/).[@1] The Constitutional
+    Court had ordered a new judgment because the five were never heard in person.[@1] The judges
+    still held that growing for a club of 290 members was a crime.[@1] They could not rule out that
+    the five had honestly believed it was allowed.[@1]
+  unscored: "The clubs' activity was still held to be a crime; only these five people were cleared."
+  checked: true
+  related: [spain-supreme-court-clubs-2015, spain-social-clubs-2001]
+  sources:
+    - title: "Consejo General del Poder Judicial — El Tribunal Supremo absuelve a cinco miembros de un club de cannabis (22 February 2018, Spanish)"
+      url: https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-absuelve-a-cinco-miembros-de-un-club-de-cannabis-al-no-descartar-que-pensaran-que-su-actividad-era-legal
+
+- id: samoa-hemp-plaster-exemption-ended-1947
+  date: "1947-12-01"
+  category: tightening
+  tags: [trade]
+  country: ws
+  title: Samoa ends its exemption for hemp plasters
+  description: >-
+    Samoa's [drug order of 1930](/history/samoa-dangerous-drugs-order-1930/) had left plasters and
+    other skin preparations with a trace of Indian hemp free of control. From 1 December 1947 that
+    exemption was gone.[@1] The amending order was made in Wellington, as New Zealand governed the
+    islands.[@1] It also let the administrator add new drugs to the list by a notice in the
+    gazette.[@1]
+  unscored: "Only weak skin preparations were affected; hemp itself was already controlled."
+  checked: true
+  related: [samoa-dangerous-drugs-order-1930, samoa-dangerous-drugs-regulations-1955]
+  sources:
+    - type: law
+      title: "United Nations — Western Samoa: Samoa Dangerous Drugs Amendment Order, 1947, E/NL.1948/19"
+      url: https://digitallibrary.un.org/record/1297545/files/e-nl-1948-19-e.pdf
+      locator: "Serial number 1947/165; clauses 3, 5 and 7"

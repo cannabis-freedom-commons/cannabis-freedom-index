@@ -5,7 +5,7 @@ also: [CSC, asociación cannábica, ARSEC]
 countries: [es, uy, mt, de, ch, za, it]
 featured: 4
 related: [traditions/the-coffeeshop, traditions/global-marijuana-march]
-history: [italy-racale-patient-club-2013, spain-arsec-conviction-1997, spain-social-clubs-2001, uruguay-club-registry-2014, spain-supreme-court-clubs-2015, spain-catalonia-club-law-2017, spain-barcelona-clubs-2023, malta-legalisation-2021, switzerland-pilot-law-2021, germany-cultivation-associations-2024, spain-smokers-club-exemption-draft-2026, spain-canamo-magazine-1993, belgium-trekt-uw-plant-2006, spain-rasquera-plantation-2012, malta-first-associations-2024, malta-cannabis-amendments-2025]
+history: [italy-racale-patient-club-2013, spain-arsec-conviction-1997, spain-social-clubs-2001, uruguay-club-registry-2014, spain-supreme-court-clubs-2015, spain-ebers-acquittal-2018, spain-catalonia-club-law-2017, spain-barcelona-clubs-2023, malta-legalisation-2021, switzerland-pilot-law-2021, germany-cultivation-associations-2024, spain-smokers-club-exemption-draft-2026, spain-canamo-magazine-1993, belgium-trekt-uw-plant-2006, spain-rasquera-plantation-2012, malta-first-associations-2024, malta-cannabis-amendments-2025]
 history_cards: [italy-racale-patient-club-2013, spain-arsec-conviction-1997, spain-social-clubs-2001, uruguay-club-registry-2014, spain-supreme-court-clubs-2015, spain-catalonia-club-law-2017, spain-barcelona-clubs-2023, germany-cultivation-associations-2024, spain-smokers-club-exemption-draft-2026, belgium-trekt-uw-plant-2006, spain-rasquera-plantation-2012, malta-first-associations-2024]
 image:
   src: ../../src/assets/culture/dr-dou-social-club.webp
@@ -73,6 +73,7 @@ The courts have never settled whether the argument holds.
 | [2012](/history/spain-rasquera-plantation-2012/) | The Catalan village of Rasquera votes on leasing land to a Barcelona club with 5,000 members, to pay its debts. The plan misses the required majority, and a court revokes the agreements in 2013 |
 | [2015](/history/spain-supreme-court-clubs-2015/) | The Supreme Court convicts the organisers of three large clubs, holding that what they did was not genuine shared consumption |
 | [2017](/history/spain-catalonia-club-law-2017/) | Catalonia passes a law regulating clubs. The Constitutional Court annuls it the next year |
+| [2018](/history/spain-ebers-acquittal-2018/) | The Supreme Court clears the five convicted members of the Ebers club, while still calling the club's activity a crime |
 | [2023](/history/spain-barcelona-clubs-2023/) | Barcelona's mayor promises to close the city's clubs |
 | [2026](/history/spain-smokers-club-exemption-draft-2026/) | A draft tobacco law would remove the exemption for private smokers' clubs that cannabis clubs rely on |
 

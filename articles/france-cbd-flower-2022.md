@@ -34,4 +34,4 @@ The ruling separated a difficulty of recognition from a justification for bannin
 
 The official judgment records annulment of the challenged prohibition and the rejection of other claims. This is why the timeline's shorthand “legalises CBD flower” needs the fuller explanation: the mechanism was judicial review of an administrative restriction.
 
-The decision belongs to [France's](/country/fr/) history of differentiating cannabis products by their properties and legal uses. It did not authorise a recreational market in high-THC cannabis. Its significance was to require the government to justify the boundary it had drawn around low-THC flowers and leaves.
+The decision belongs to [France's](/country/fr/) history of differentiating cannabis products by their properties and legal uses. It did not authorise a recreational market in high-THC cannabis, whose use has been [a crime since 1970](/history/france-use-criminalised-1970/). Its significance was to require the government to justify the boundary it had drawn around low-THC flowers and leaves.

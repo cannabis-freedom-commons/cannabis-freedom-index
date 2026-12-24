@@ -26,4 +26,5 @@ procedure, so the adult fine schedule should not be presented as the complete ru
 
 Parrella's overview calls the change legalisation while also mentioning fines. Reading the
 original act resolves that ambiguity. These are historical 2013 rules, not Vermont's current
-possession or growing limits.
+possession or growing limits. The state has since moved on to legal sales, including
+[a pilot for sales at events](/history/vermont-sale-only-event-pilot-2026/).

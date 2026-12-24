@@ -9,7 +9,8 @@ sources:
     url: https://www.law.cornell.edu/supct/html/93-144.ZO.html
 ---
 
-In the autumn of 1987 Montana began taxing marijuana. Not legal marijuana, which did not exist,
+In the autumn of 1987 Montana began taxing marijuana, half a century after Congress had used [a tax
+to end the legal trade](/history/us-marihuana-tax-act-1937/). Not legal marijuana, which did not exist,
 but the drugs that police found. Two weeks after the law took effect, officers raided a farm in
 central Montana, and the state went on to send the family who ran it a bill for almost $900,000.
 Seven years later the [United States](/country/us/) Supreme Court decided that the bill was not a
