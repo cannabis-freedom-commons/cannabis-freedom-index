@@ -125,13 +125,21 @@ context:
       - vac26
   consequences:
     text: >-
-      Drug-impaired driving law uses per-se THC blood limits, so a regular user can be over the
-      limit without being impaired. Past simple-possession convictions can be cleared through a
-      free, expedited record suspension — on application, not automatically. Admitting to cannabis
-      use can still get a traveller refused at the US border.
+      The RCMP seals records of simple possession under section 4(1) of the Controlled Drugs and
+      Substances Act in the national repository without an application.[@seal,rcmp] Its policy
+      also separates simple possession records under the Cannabis Act and the Narcotic Control
+      Act.[@sealingpolicy] People whose only convictions
+      are for simple cannabis possession can also apply to the Parole Board for a record
+      suspension.[@pbc] The Board charges no application fee, though documents can cost money.[@pbc]
+      Previous cannabis use can still lead to refusal at the US border.[@ustravel] Drivers can
+      face a separate charge for exceeding a THC blood limit even without proof of impairment.[@jus]
     sources:
-      - justice
-      - hc
+      - seal
+      - rcmp
+      - sealingpolicy
+      - pbc
+      - ustravel
+      - jus
   planting:
     seeds: legal
     seeds_trade: regulated-sale-plus-gifts
@@ -345,6 +353,26 @@ sources:
   ccs24:
     title: "Health Canada — Canadian Cannabis Survey 2024: Summary"
     url: https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/research-data/canadian-cannabis-survey-2024-summary.html
+  seal:
+    type: law
+    title: Controlled Drugs and Substances Act, section 10.6
+    url: https://laws-lois.justice.gc.ca/eng/acts/C-38.8/section-10.6.html
+  rcmp:
+    title: Royal Canadian Mounted Police — Managing criminal records
+    url: https://rcmp.ca/en/criminal-records/managing-criminal-records
+    locator: Simple possession of a controlled substance
+  sealingpolicy:
+    title: Royal Canadian Mounted Police — Dissemination of Criminal Record Information policy
+    url: https://rcmp.ca/en/criminal-records/police-dissemination-criminal-record-information-policy
+    locator: Note on simple possession convictions under the Narcotic Control Act and Cannabis Act
+  pbc:
+    title: Parole Board of Canada — Applying for a cannabis record suspension
+    url: https://www.canada.ca/en/parole-board/corporate/publications-and-forms/applying-for-a-cannabis-record-suspension.html
+    locator: Eligibility, effect of a suspension and costs
+  ustravel:
+    title: Government of Canada — United States travel advice
+    url: https://travel.gc.ca/destinations/united-states
+    locator: Entry and exit requirements, previous use of cannabis
   justice:
     title: Department of Justice Canada — Cannabis legalization and regulation
     url: https://www.justice.gc.ca/eng/cj-jp/cannabis/
