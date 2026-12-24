@@ -147,7 +147,7 @@ export default defineConfig({
   site: process.env.SITE || "https://cannabisfreedom.fyi",
   base,
   // exhibitions moved from culture/exhibitions/ to exhibitions/, and each one to the shortest address, <slug>/
-  redirects: { "/culture/exhibitions": "/exhibitions", "/culture/exhibitions/reefer-madness": "/reefer-madness", ...movedToTracker },
+  redirects: { "/culture/exhibitions": "/exhibitions", "/culture/exhibitions/reefer-madness": "/reefer-madness", "/history/bangladesh-naogaon-cultivation-1906": "/history/india-bengal-ganja-mahal-1854", ...movedToTracker },
   // Icons are Iconoir (https://iconoir.com/), through astro-icon and Iconify: `<Icon name="iconoir:…" />`
   // inlines the SVG at build time, so only the icons a page uses end up in it.
   integrations: [buildLock(), icon()],

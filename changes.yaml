@@ -43767,21 +43767,6 @@
     - title: La Nación — Nueva Alianza, golpe de USD 130 millones a narcos (28 September 2025)
       url: https://www.lanacion.com.py/pais_edicion_impresa/2025/09/28/nueva-alianza-golpe-de-usd-130-millones-a-narcos/
 
-- id: bangladesh-naogaon-cultivation-1906
-  date: "1906"
-  category: culture
-  tags: [traditional]
-  country: bd
-  title: The British start commercial ganja growing at Naogaon
-  description: >-
-    Ganja had long been grown around Naogaon, in northern Bengal; legend has the first seed
-    brought from Jessore. In 1906 the colonial government began commercial cultivation there and
-    appointed a registrar to collect the revenue.
-  checked: true
-  sources:
-    - title: Wikipedia — Ganja Society
-      url: https://en.wikipedia.org/wiki/Ganja_Society
-
 - id: bangladesh-dangerous-drugs-act-1931
   date: "1931-02-01"
   category: tightening
@@ -62206,7 +62191,7 @@
   related:
     - bangladesh-bengal-ganja-licences-1876
     - bangladesh-wild-hemp-order-cancelled-1893
-    - bangladesh-naogaon-cultivation-1906
+    - india-bengal-ganja-mahal-1854
     - bangladesh-dangerous-drugs-act-1931
   sources:
     - title: Indian Hemp Drugs Commission, 1893-94, Volume I, chapter XV
@@ -62231,7 +62216,7 @@
   related:
     - bangladesh-bengal-excise-act-1878
     - bangladesh-bengal-ganja-licences-1876
-    - bangladesh-naogaon-cultivation-1906
+    - india-bengal-ganja-mahal-1854
   sources:
     - title: Indian Hemp Drugs Commission, 1893-94, Volume I, chapter XV
       url: https://newrevenue.org/wp-content/uploads/2017/08/ihd-vol-1-pages-283-303-or-so74464868_53_72.pdf

@@ -11,8 +11,8 @@ spelling:
   - { text: "cần sa", lang: Vietnamese }
 countries: [in, bd, jm, tt, th, id, my, kh, la, vn]
 featured: 1
-history: [bangladesh-ganja-society-1917, jamaica-ganja-law-1913, trinidad-ganja-ordinance-1925, india-ndps-act-1985, jamaica-ganja-reform-2015, bangladesh-naogaon-cultivation-1906, bangladesh-cultivation-ban-1987, bangladesh-ban-1989, india-bhang-tax-1798, thailand-decriminalisation-2022, guyana-licensing-1861, suriname-ganja-petition-1921, jamaica-ganja-commission-2001]
-history_cards: [bangladesh-ganja-society-1917, jamaica-ganja-law-1913, trinidad-ganja-ordinance-1925, bangladesh-naogaon-cultivation-1906, suriname-ganja-petition-1921]
+history: [bangladesh-ganja-society-1917, jamaica-ganja-law-1913, trinidad-ganja-ordinance-1925, india-ndps-act-1985, jamaica-ganja-reform-2015, india-bengal-ganja-mahal-1854, bangladesh-cultivation-ban-1987, bangladesh-ban-1989, india-bhang-tax-1798, thailand-decriminalisation-2022, guyana-licensing-1861, suriname-ganja-petition-1921, jamaica-ganja-commission-2001]
+history_cards: [bangladesh-ganja-society-1917, jamaica-ganja-law-1913, trinidad-ganja-ordinance-1925, india-bengal-ganja-mahal-1854, suriname-ganja-petition-1921]
 image:
   src: ../../src/assets/culture/cannabis-ganja-farm-18272580718.jpg
   alt: Cannabis plants growing on a farm in Jamaica
@@ -75,7 +75,7 @@ The 1894 commission also recorded exceptions to this vocabulary. In the passage 
 
 ## A government crop
 
-The British in India did not ban ganja; they licensed it. From 1798 it was [taxed](/history/india-bhang-tax-1798/), and in Bengal the whole supply was brought under official control. Growing was centred on [the district of Naogaon](/culture/traditions/the-naogaon-ganja-society/), now in Bangladesh, where the crop was [organised from 1906](/history/bangladesh-naogaon-cultivation-1906/) and the growers formed the [Ganja Cultivators' Cooperative Society](/history/bangladesh-ganja-society-1917/) in 1917. They delivered the harvest to guarded government warehouses, and the society's profits paid for schools, dispensaries, mosques and a bridge.
+The British in India did not ban ganja; they licensed it. From 1798 it was [taxed](/history/india-bhang-tax-1798/), and in Bengal the whole supply was brought under official control. Growing was centred on [the district of Naogaon](/culture/traditions/the-naogaon-ganja-society/), now in Bangladesh, where the crop was [confined to one licensed tract from 1854](/history/india-bengal-ganja-mahal-1854/) and the growers formed the [Ganja Cultivators' Cooperative Society](/history/bangladesh-ganja-society-1917/) in 1917. They delivered the harvest to guarded government warehouses, and the society's profits paid for schools, dispensaries, mosques and a bridge.
 
 The system outlived the empire. Bangladesh [stopped cultivation only in 1987](/history/bangladesh-cultivation-ban-1987/). The [Ganja Society](https://en.wikipedia.org/wiki/Ganja_Society) still exists and still owns its warehouses.
 
