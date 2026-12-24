@@ -7,14 +7,17 @@ and [2027 notes](2027.md) for the first results. [The second round](second-pass.
 tested every question formerly marked Join and added survey, price and seizure data.
 [The first gram and the first plant](access.md) compares B3 and B4 across 12 profiles
 and checks how often people actually bought cannabis in Uruguay's pharmacies.
+[Tickets and records](penalties.md) tests D1, D2 and D4 with three fixed penalties
+and seven Canadian reports.
 
-**24 December 2026** · **39 Checked** have exploratory results, **27 Read** need
+**24 December 2026** · **42 Checked** have exploratory results, **24 Read** need
 source review and **6 Gap** need new data. A checked question may still need verification,
 or the result may have ruled out the proposed story. A4 has national counts only and
 stays open. Use the [case tables](second-pass.md#reproduction) to inspect a finding.
 
-**Next work.** For D1 and D2 collect the fine and the wage in the same year
-and currency. Follow up B3 with gifts and B4 with supplier exemptions. For C6
+**Next work.** For D5 separate legal thresholds from roadside screening tests.
+For D6 compare the statutory maximum with evidence of sentencing and executions.
+Follow up B3 with gifts and B4 with supplier exemptions. For C6
 the Austrian and Swiss frames are now documented. Look for
 population counts by residence type and survey precision before citing either.
 
@@ -58,10 +61,10 @@ making any claim about use after reform. **E1**, **F1** and **G1** each work ind
 
 | Question | How we could answer it | What to check |
 |---|---|---|
-| D1 · Read · **What can one gram cost a first-time adult?** | Read possession penalty tables for the same product, location, purpose and prior record. Compare seizure, fine, record, detention and diversion. | Keep statutory exposure, typical outcome and observed cases in separate columns. |
-| D2 · Read · **Where would a fine consume the most time at work?** | Pair verified fixed personal-use fines with the same year's minimum wage in the same currency. Compare with the cost of a gram in E1. | Avoid maxima, daily income-based penalties and stale exchange rates. Publish only matched cases. |
+| D1 · Checked · **What can one gram cost a first-time adult?** | Read possession penalty tables for the same product, location, purpose and prior record. Compare seizure, fine, record, detention and diversion. | Keep statutory exposure, typical outcome and observed cases in separate columns. |
+| D2 · Checked · **Where would a fine consume the most time at work?** | Pair verified fixed personal-use fines with the same year's minimum wage in the same currency. Compare with the cost of a gram in E1. | Avoid maxima, daily income-based penalties and stale exchange rates. Publish only matched cases. |
 | D3 · Checked · **After a penalty falls, do police record fewer cases?** | Overlay dated possession changes with within-country EUDA use-offence counts. Compare several complete years on either side. | Police practice, administrative recording and reporting breaks can all change the line. |
-| D4 · Read · **Does an old conviction survive the end of the offence?** | Look for automatic clearance, application, resentencing and discontinued proceedings in history and consequences. Find actual counts where possible. | Separate eligibility, applications, grants and outstanding cases. One person can have several records. |
+| D4 · Checked · **Does an old conviction survive the end of the offence?** | Look for automatic clearance, application, resentencing and discontinued proceedings in history and consequences. Find actual counts where possible. | Separate eligibility, applications, grants and outstanding cases. One person can have several records. |
 | D5 · Read · **Can the law punish a driver without proof of impairment even where possession is lawful?** | Cross driving status with possession, medical status and dates of reform. Verify the legal trigger and any prescription exception. | Separate impairment, presence and specific thresholds. Different sample types cannot share a numerical scale. |
 | D6 · Read · **Where does a headline about the harshest penalty mislead?** | Compare death-penalty sections, offence quantities, judicial discretion, moratoria and dated executions. Use Tracker reports to locate primary records. | Distinguish personal possession, trafficking, sentencing and execution. Missing reporting tells us little about incidence. |
 

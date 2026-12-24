@@ -14,6 +14,9 @@ should be able to see what changed.
 
 ## Where to pick up the work
 
+- [What does a possession ticket cost in time?](penalties.md) compares three notices
+  in hours of minimum pay. The second part asks how many people still need to apply
+  to clear a Canadian record when some records are sealed automatically.
 - [How the Index compares](competitor-audit.md) reviews 22 other resources and gives
   wording for the annual report. The [accuracy pilot](accuracy.md) checks three references
   in 14 places. Neither review establishes a world ranking.
