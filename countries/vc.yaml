@@ -103,6 +103,15 @@ context:
     sources:
       - mci_act
       - mca_seed
+  hemp:
+    status: none
+    text: >-
+      There is no separate licence for hemp. The 2018 law licenses cannabis for medicinal
+      purposes only, and its growing rules speak of cannabis plants in general, without a
+      category for hemp.[@mci_act] It sets no THC limit below which a plant would count as
+      hemp.[@mci_act] No official rule on selling or importing CBD products was found.
+    sources:
+      - mci_act
   production:
     status: medical
     text: >-

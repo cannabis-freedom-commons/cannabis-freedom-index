@@ -140,6 +140,20 @@ context:
     sources:
       - bmcla
       - import_process
+  hemp:
+    status: none
+    text: >-
+      Hemp is treated like any other cannabis here, so bringing in or keeping hemp or CBD
+      without permission is an offence.[@drugservice19] The Barbados Drug Service said so in
+      November 2019, after adverts for such products had appeared: oils, seeds, capsules and
+      tablets all need its licence.[@drugservice19] The law counts every plant of the
+      cannabis family as cannabis and sets no lower limit for THC.[@cap131] Growing for sale
+      is possible only with a medicinal cannabis licence, and that law has no separate rules
+      for hemp.[@mci_act] No newer official statement on hemp was found.
+    sources:
+      - drugservice19
+      - cap131
+      - mci_act
   production:
     status: medical
     text: >-
@@ -224,6 +238,11 @@ context:
     sources:
       - undrugcrimes
 sources:
+  drugservice19:
+    title: >-
+      Barbados Drug Service, via Caribbean News Global — Regulation on the purchase and sale
+      of cannabis products (21 November 2019)
+    url: https://www.caribbeannewsglobal.com/?p=3395
   undrugcrimes:
     title: >-
       UNODC — World Drug Report 2026, statistical annex, table 10.1 Drug-related crimes

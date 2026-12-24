@@ -195,6 +195,20 @@ context:
       - act
       - moa
       - wiki
+  hemp:
+    status: none
+    text: >-
+      There are no separate rules for hemp yet. The 2026 law counts any plant of the
+      cannabis family as cannabis and sets no THC limit, so a hemp field would be illegal
+      beyond the four plants a household may grow.[@act] The government wants to change
+      that: its policy paper of November 2024 describes hemp as cannabis with less than 0.3%
+      THC and proposes an industry making fibre, food, building materials and CBD oil for
+      export.[@policy24] Rules for a wider cannabis industry were still being prepared in
+      March 2026.[@moa]
+    sources:
+      - act
+      - policy24
+      - moa
   production:
     status: none
     text: >-
@@ -305,6 +319,13 @@ context:
       - caricom18
       - caricomcrime
 sources:
+  policy24:
+    title: >-
+      Grenada Cannabis Commission — Policy statement for the decriminalization of cannabis
+      for medical, religious, private use, and hemp agro-processing (November 2024, PDF)
+    url: https://www.cannabiscommission.gov.gd/component/edocman/6-policy-statement-for-the-decriminalization-of-cannabis-for-medical-religious-private-use-and-hemp-agro-processing-in-grenada-november-2024/viewdocument/6
+    locator: >-
+      Hemp and agro-processing, pp. 20–21
   caricom18:
     title: >-
       Report of the CARICOM Regional Commission on Marijuana (2018), PDF copy

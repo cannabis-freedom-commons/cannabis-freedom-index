@@ -78,6 +78,26 @@ segments:
       - grow
       - retailstatus
 context:
+  hemp:
+    status: standard
+    text: >-
+      Hemp may be grown and sold with a licence if it has no more than 0.3%
+      THC.[@hempplan,hemp] The US agriculture department approved the territory's hemp plan
+      in 2020, and the first grower was licensed that December.[@hempapproved,hempfirst]
+      Crops are tested before harvest, and those above the limit must be
+      destroyed.[@hempplan] Shops that sell CBD need a permit from the territory's hemp
+      commission.[@hemp] Since January 2026 intoxicating hemp products such as delta-8 and
+      THCA have needed a separate licence from the cannabis office, with a minimum age of
+      21, independent testing and child-resistant packaging.[@hemp] Shops were given a
+      deadline in March 2026 to sell or dispose of their old stock.[@hempamend] In September
+      2026 the rules for the new licences were still a draft.[@wtjx26]
+    sources:
+      - hempplan
+      - hemp
+      - hempapproved
+      - hempfirst
+      - hempamend
+      - wtjx26
   production:
     status: open
     text: >-
@@ -87,16 +107,6 @@ context:
     sources:
       - act
       - grow
-  products:
-    text: >-
-      The 2026 hemp law requires cannabis-regulator licences or permits for intoxicating hemp
-      and artificially derived cannabinoids, including specified THCA products. Licensed
-      retailers must verify buyers are at least 21, use independent testing and comply with
-      child-resistant, tamper-evident packaging requirements.[@hemp] A March amendment replaced
-      the original inventory freeze with reporting and sell-or-dispose deadlines.[@hempamend]
-    sources:
-      - hemp
-      - hempamend
   medical:
     text: >-
       The territory approved its medical cannabis programme in January 2019, sponsored by
@@ -169,6 +179,26 @@ context:
     sources:
       - act
 sources:
+  hempplan:
+    title: >-
+      US Virgin Islands Department of Agriculture — Virgin Islands Hemp Plan (published by
+      the US Department of Agriculture, PDF)
+    url: https://www.ams.usda.gov/sites/default/files/media/U.S.VirginIslandsHempPlan.pdf
+  hempapproved:
+    title: >-
+      Virgin Islands Consortium — U.S. Dept. of Agriculture approves USVI Hemp Plan (2 June
+      2020)
+    url: https://viconsortium.com/vi-business/virgin-islands-u-s-dept-of-agriculture-approves-usvi-hemp-plan-bryan-keeps-on-senators-to-legalize-marijuana
+  hempfirst:
+    title: >-
+      Virgin Islands News Online — First license for hemp cultivation granted in USVI (25
+      December 2020)
+    url: https://www.virginislandsnewsonline.com/en/news/first-license-for-hemp-cultivation-granted-in-usvi/
+  wtjx26:
+    title: >-
+      WTJX — Cannabis Advisory Board removes proposed hemp sales time limits in draft rules
+      after public comments (24 September 2026)
+    url: https://newsfeed.wtjx.org/2026-09-24/cannabis-advisory-board-removes-proposed-hemp-sales-time-limits-in-draft-rules-after-public-comments
   ndic08:
     title: >-
       US National Drug Intelligence Center — Puerto Rico/US Virgin Islands drug market

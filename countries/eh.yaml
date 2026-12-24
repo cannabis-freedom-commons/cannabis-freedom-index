@@ -95,6 +95,20 @@ segments:
     sources:
       - anrac_law
 context:
+  hemp:
+    status: high
+    text: >-
+      In the part Morocco controls, Moroccan law allows cannabis with up to 1% THC to be
+      used for industry and food, but only under a licence.[@anrac_law,anrac_order] Growing
+      licences are given only in provinces of northern Morocco named by decree, so nobody
+      can grow hemp legally here.[@anrac_law,anrac_decrees] Growing without a licence
+      carries five to ten years in prison.[@law1974] Nothing reliable was found on the area
+      run by the Polisario Front.
+    sources:
+      - anrac_law
+      - anrac_order
+      - anrac_decrees
+      - law1974
   production:
     status: none
     text: >-
@@ -170,6 +184,12 @@ context:
       - anrac_law
       - anrac_decrees
 sources:
+  anrac_order:
+    title: >-
+      Morocco — Joint order 1297-22 of 12 May 2022 on THC limits
+    url: https://www.anrac.gov.ma/fr/wp-content/uploads/sites/2/2023/11/n%C2%B0-1297-22-1.pdf
+    locator: >-
+      1% THC ceiling; above 1% only medical or pharmaceutical use
   h24gue25:
     title: >-
       H24info — Guerguerat: 3 tonnes de haschich interceptées dans un camion (18 May 2025)

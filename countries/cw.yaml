@@ -150,6 +150,17 @@ context:
       - guide
       - law
       - currency2025
+  hemp:
+    status: none
+    text: >-
+      There is no legal way to grow hemp in Curaçao. The ban on growing covers every kind of
+      cannabis plant, and the law sets no THC limit below which it would not apply.[@law]
+      CBD oil has no exception of its own either: extracts from the flowering tops are
+      banned unless they are for medical use through a pharmacist or doctor.[@law] Seeds and
+      leaves that are no longer attached to the tops fall outside the legal
+      definition.[@law] No official statement on the sale of CBD was found.
+    sources:
+      - law
   production:
     status: medical
     text: >-

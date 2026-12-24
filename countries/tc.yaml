@@ -105,6 +105,17 @@ segments:
     sources:
       - laws
 context:
+  hemp:
+    status: none
+    text: >-
+      Travellers may not bring in CBD oil or other products with CBD: the border force lists
+      them among controlled drugs.[@bordertc] Growing hemp is illegal too, because the law
+      covers every plant of the cannabis family and sets no THC limit.[@laws] Only the
+      stalk, its fibre and the seed are left out once they are separated from the plant, so
+      hemp cloth or rope is not a drug.[@laws]
+    sources:
+      - bordertc
+      - laws
   production:
     status: none
     text: >-
@@ -183,6 +194,12 @@ context:
     sources:
       - laws
 sources:
+  bordertc:
+    title: >-
+      Turks and Caicos Islands Border Force — Prohibitions and restrictions
+    url: https://borderforce.gov.tc/prohibitions-restrictions
+    locator: >-
+      Controlled drugs
   sun23a:
     title: >-
       The Sun (Turks and Caicos) — Half million dollars worth of marijuana found on illegal

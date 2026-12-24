@@ -96,6 +96,22 @@ segments:
       - ib24
       - cin25
 context:
+  hemp:
+    status: none
+    text: >-
+      The drug law makes no exception for hemp. Any part of a cannabis plant is a controlled
+      drug unless all its resin has been removed, and so is any product made from it that
+      contains THC, however little.[@nmda04] In October 2023 the head of the government's
+      cannabis committee said that importing CBD was illegal too.[@cin23cbd] Since July 2024
+      patients may bring in medicinal cannabis with a prescription.[@health24] Practice
+      seems looser than the law: a letter in the local paper in 2021 said that hemp foods
+      and fabrics were on sale in many shops on Rarotonga because customs let them
+      in.[@cin21hemp]
+    sources:
+      - nmda04
+      - cin23cbd
+      - health24
+      - cin21hemp
   production:
     status: none
     text: >-
@@ -179,6 +195,16 @@ context:
     sources:
       - nmda04
 sources:
+  cin23cbd:
+    title: >-
+      Cook Islands News — Letter from Tingika Elikana MP, chair of the Cannabis Referendum
+      Committee: Confirming our cannabis status (30 October 2023)
+    url: https://www.cookislandsnews.com/uncategorised/internal/opinion/letters-to-the-editor/letter-confirming-our-cannabis-status/
+  cin21hemp:
+    title: >-
+      Cook Islands News — Reader's letter: Where is the medicinal cannabis? (17 November
+      2021)
+    url: https://www.cookislandsnews.com/internal/opinion/letters-to-the-editor/where-is-the-medicinal-cannabis/
   nmda04:
     type: law
     title: Cook Islands — Narcotics and Misuse of Drugs Act 2004 (PacLII)
