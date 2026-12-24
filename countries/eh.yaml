@@ -95,6 +95,18 @@ segments:
     sources:
       - anrac_law
 context:
+  recreational:
+    text: >-
+      In the part Morocco controls, using cannabis is a crime, with two months to a year in
+      prison, a fine of 500 to 5,000 dirhams, or either.[@law1974] The law names no amount
+      that a person may keep for themselves, but someone who agrees to detoxification can
+      avoid prosecution.[@law1974] Giving some to another person, even for free, can bring
+      two to ten years.[@law1974] Morocco's legal cannabis is limited to medicine and
+      industry and offers nothing for pleasure.[@anrac_law] Nothing reliable was found on
+      how common use is here, or on the rules in the area run by the Polisario Front.
+    sources:
+      - law1974
+      - anrac_law
   hemp:
     status: high
     text: >-

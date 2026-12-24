@@ -108,6 +108,20 @@ segments:
       - amendment
       - rfp
 context:
+  recreational:
+    text: >-
+      There is nowhere to buy cannabis legally in Aruba, and using it is an offence as well
+      as having it.[@amendment] In practice prosecutors drop the case when someone is caught
+      with up to 30 g and hands it over.[@om25] [Until July 2025 that limit was 5
+      g](/history/aruba-cannabis-prosecution-revision-2025/).[@om25] It does not protect
+      minors or repeat offenders, or anyone caught in a carnival parade, at work or in a
+      government building.[@om25] Between 30 and 100 g prosecutors ask for a fine of 250
+      florins.[@om25] People who use cannabis depend on illegal dealers, who sell it in many
+      neighbourhoods.[@omaw25]
+    sources:
+      - amendment
+      - om25
+      - omaw25
   production:
     status: none
     text: >-

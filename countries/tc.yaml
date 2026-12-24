@@ -105,6 +105,21 @@ segments:
     sources:
       - laws
 context:
+  recreational:
+    text: >-
+      There is no legal way to use cannabis in the Turks and Caicos Islands. Having any
+      amount is an offence, with up to three years in prison before a magistrate and up to
+      seven in the Supreme Court.[@laws] A bar or guesthouse owner who knowingly lets people
+      smoke it commits an offence too.[@laws] Dealers are supplied from abroad: the cannabis
+      that is seized often comes on boats from Haiti or by air freight.[@aol24,mm25] The
+      latest change to the drug law, in 2024, [made some supply cases more
+      serious](/history/turks-and-caicos-supply-aggravation-2024/) and did nothing for
+      users.[@amend24] No plan to relax the rules was found.
+    sources:
+      - laws
+      - aol24
+      - mm25
+      - amend24
   hemp:
     status: none
     text: >-

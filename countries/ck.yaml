@@ -96,6 +96,21 @@ segments:
       - ib24
       - cin25
 context:
+  recreational:
+    text: >-
+      There is no legal way to use cannabis for pleasure in the Cook Islands. Having any can
+      bring up to two years in prison, a fine of up to $5,000 or both, and having a pipe or
+      bong up to five years.[@ckhc16] The only lawful cannabis is medicine, which patients
+      may bring in on prescription, up to a month's supply at a time.[@health24] What is
+      sold illegally is partly grown on the islands and partly smuggled in from New
+      Zealand.[@mfem24,cin25atiu] When [voters backed a review of the law in
+      2022](/history/cook-islands-cannabis-referendum-2022/), the question covered only
+      research and medicinal use.[@health24] No plan to allow other use was found.
+    sources:
+      - ckhc16
+      - health24
+      - mfem24
+      - cin25atiu
   hemp:
     status: none
     text: >-

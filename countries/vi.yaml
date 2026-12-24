@@ -78,6 +78,22 @@ segments:
       - grow
       - retailstatus
 context:
+  recreational:
+    text: >-
+      Adults aged 21 and over may have up to two ounces (57 g) of cannabis, but there was
+      still no shop to buy it from in late October 2026.[@act,sts26] By then two growers on
+      St. Croix were fully authorised, and one approved shop there hoped to open around the
+      festival season.[@sts26] Growing at home is open only to registered patients who live
+      there and to registered religious users.[@act,sacramental] Smoking in public is banned
+      unless the place has a permit, such as a licensed lounge.[@act] Taking cannabis from
+      one island to another is not allowed either.[@clarification] Until a shop opens, other
+      adults have no legal place to get it.[@retailstatus,sts26]
+    sources:
+      - act
+      - sts26
+      - sacramental
+      - clarification
+      - retailstatus
   hemp:
     status: standard
     text: >-
@@ -179,6 +195,11 @@ context:
     sources:
       - act
 sources:
+  sts26:
+    title: >-
+      St. Thomas Source, via MMJDaily — Virgin Islands Cannabis Career Expo links prospective
+      workers with licensed businesses (28 October 2026)
+    url: https://www.mmjdaily.com/article/9887001/virgin-islands-cannabis-career-expo-links-prospective-workers-with-licensed-businesses/
   hempplan:
     title: >-
       US Virgin Islands Department of Agriculture — Virgin Islands Hemp Plan (published by
