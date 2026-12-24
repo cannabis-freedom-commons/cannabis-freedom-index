@@ -194,6 +194,16 @@ context:
       No official figures were found to check these reports.
     sources:
       - ocindex25
+  clubs:
+    status: none
+    text: >-
+      The law leaves no room for cannabis clubs. Producing, receiving, storing or handing on
+      narcotics is punished with at least three months in prison and a fine.[@workingCode]
+      The same penalty can apply to anyone who knowingly offers a place for drug use, even
+      in private.[@workingCode] If an organised group is behind it, the maximum rises to
+      five years.[@workingCode]
+    sources:
+      - workingCode
 sources:
   ocindex25:
     title: >-

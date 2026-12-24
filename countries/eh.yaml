@@ -158,6 +158,17 @@ context:
       - anrac_law
       - anrac_decrees
       - law1974
+  clubs:
+    status: none
+    text: >-
+      The law Morocco applies here leaves no room for cannabis clubs. Making it easier for
+      others to use drugs, free or paid, carries two to ten years in prison.[@law1974]
+      Growing without a licence is banned, and licences are given only in northern provinces
+      of Morocco.[@anrac_law,anrac_decrees]
+    sources:
+      - law1974
+      - anrac_law
+      - anrac_decrees
 sources:
   h24gue25:
     title: >-

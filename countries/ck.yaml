@@ -169,6 +169,15 @@ context:
     sources:
       - nmda04
       - ckhc18
+  clubs:
+    status: none
+    text: >-
+      The law leaves no room for cannabis clubs. Growing cannabis and supplying it to
+      anyone, even without payment, are offences.[@nmda04] So is knowingly letting a place
+      be used for a drug offence, which can bring up to five years in prison or more,
+      depending on the drug.[@nmda04]
+    sources:
+      - nmda04
 sources:
   nmda04:
     type: law

@@ -157,6 +157,15 @@ context:
       - nc17c
       - hc23
       - lnc26b
+  clubs:
+    status: none
+    text: >-
+      The law leaves no room for cannabis clubs: growing cannabis is a narcotics offence and
+      supplying it is prosecuted as trafficking.[@delib26,lnc26] The hemp plan adopted in
+      2026 covers industrial hemp with little THC, not shared growing for members.[@delib26]
+    sources:
+      - delib26
+      - lnc26
 sources:
   nc17:
     title: >-

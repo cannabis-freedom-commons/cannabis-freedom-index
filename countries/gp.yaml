@@ -182,7 +182,24 @@ context:
       - hemp_order
       - cidj
       - ofdt_gp
+  clubs:
+    status: none
+    text: >-
+      A cannabis club would be illegal here: growing counts as producing narcotics even for
+      a few plants, and giving cannabis to another person can bring up to five years in
+      prison.[@cidj] In mainland France, where some clubs did form, a court in Tours
+      dissolved their federation in June 2013.[@tl13,vice13]
+    sources:
+      - cidj
+      - tl13
+      - vice13
 sources:
+  vice13:
+    title: Vice France — Des nouvelles de la ramasse (24 June 2013), on the Tours court's dissolution of the federation
+    url: https://www.vice.com/fr/article/des-nouvelles-de-la-ramasse-24-06-2013/
+  tl13:
+    title: The Local France — Leading French cannabis activist handed jail term (19 April 2013)
+    url: https://www.thelocal.fr/20130419/leading-french-cannabis-activist-handed-jail-term
   hemp_order:
     title: Arrêté du 30 décembre 2021 portant application de l'article R. 5132-86 (Légifrance)
     url: https://www.legifrance.gouv.fr/loda/id/JORFTEXT000044793213
