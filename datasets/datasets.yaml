@@ -1162,6 +1162,48 @@
     other: { column: other, format: percent }
   pages:
     - { label: the Charts page, path: charts/#sourcing }
+- id: uruguay_access
+  file: ircca-uruguay-access.csv
+  original: [ircca-uruguay-departments.csv, ircca-uruguay-monthly.csv]
+  name: Registration and pharmacy purchases in Uruguay
+  publisher: Observatorio Uruguayo de Drogas, from IRCCA records
+  credit: OUD
+  title: Mercado regulado del Cannabis — reports to 31 December 2024 and 31 December 2025
+  url: https://ircca.gub.uy/wp-content/uploads/2026/03/Mercado-regulado-Cannabis-al-31_12_25.pdf
+  data_url: https://ircca.gub.uy/wp-content/uploads/2026/01/Informe-MR-31-dic-2024.pdf
+  data_label: 2024 report, PDF
+  when: 2024 and 2025, monthly figures from 2023
+  about: >-
+    How many people bought cannabis from pharmacies during the year, and how many were
+    registered for each of the three routes at year-end. A person who buys in several
+    months counts once in each of those months and once in the annual total.
+  origin: >-
+    Extracted on 24 December 2026 by scripts/extract-ircca.py from the two reports,
+    table 2 and sections 2 and 2.1, with monthly observations from table 5 in the 2024
+    report and table 3 in the 2025 report. Both give the same 2024 monthly figures.
+    The companion CSVs are extracts. Department rows use the 2023 census population
+    aged 18 and over. Club members are assigned to the club location. The unknown
+    location row is retained. Blank pharmacy cells in 2024 are preserved. In 2025
+    table 2 lists 55 pharmacies while 56 recorded sales at some point in the year.
+    Use the tables for counts because the prose also gives two different club totals.
+  profile:
+    headline: "{buyers} people bought cannabis in pharmacies"
+    details: "{year} · {pharmacy_registered} registered for pharmacies at year-end"
+    each: "{buyers} buyers in {year}"
+    years: [2024]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    buyers: { column: buyers, about: "People who bought at least once in a pharmacy in the calendar year" }
+    pharmacy_registered: { column: pharmacy_registered, about: "People registered for pharmacy purchases at year-end" }
+    home_growers: { column: home_growers, about: "Valid home cultivation registrations at year-end" }
+    clubs: { column: clubs, about: "Registered clubs at year-end" }
+    club_members: { column: club_members, about: "People registered as club members at year-end" }
+    registered: { column: registered, about: "People registered across all three routes at year-end" }
+    pharmacies: { column: pharmacies, about: "Pharmacies in the year-end department table" }
+    transactions: { column: transactions, about: "Five-gram packs sold by pharmacies during the year" }
+    grams_sold: { column: grams_sold, about: "Grams sold by pharmacies during the year" }
+
 - id: uruguay_sourcing
   file: oud-uruguay-cannabis-sourcing.csv
   name: Where people in Uruguay get their cannabis
