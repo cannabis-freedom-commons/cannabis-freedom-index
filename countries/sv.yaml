@@ -14,11 +14,11 @@ summary: >-
   Article 34 sets prison for under 2 g, but since 2012 possession for one's own use is outside
   criminal punishment. Weight alone does not decide.
 scores:
-  possession: 0
+  possession: 2
   cultivation: 0
-  enforcement: 1
+  enforcement: 2
   sharing: 0
-  consumption: 1
+  consumption: 2
   access: 0
 segments:
   possession:
@@ -37,6 +37,10 @@ segments:
       - justia
       - inc2012
     penalties:
+      - label: Any amount found to be for one's own use
+        treatment: tolerated
+        term: Own use
+        note: Exempt from punishment since the 2012 ruling; the judge weighs the amount with other evidence
       - upto: 2 g
         treatment: criminal
         term: Possession under 2 g
@@ -102,6 +106,17 @@ segments:
       [A 2013 debate ended without legalisation.](/history/el-salvador-legalisation-debate-2013/)
     sources:
       - inc2012
+answers:
+  carry:
+    answer: limited
+    text: A small amount for your own use is exempt from punishment, but no gram limit is set and a judge decides
+  public:
+    answer: limited
+    text: Holding cannabis for your own use is exempt from punishment; the ruling creates no right to use it in public
+  caught:
+    answer: limited
+    label: No penalty, or prison
+    text: Own use is exempt from punishment; if a judge finds it was meant for supply, prison follows
 context:
   recreational:
     text: >-

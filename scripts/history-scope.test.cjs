@@ -660,11 +660,12 @@ test("El Salvador's own-use ruling, Manitoba's home grow and Portugal's influenc
   assert.match(sv.segments.possession.text, /outside criminal/);
   assert.match(sv.segments.possession.text, /less than 2 g/);
   assert.doesNotMatch(sv.summary, /Even under 2 g carries one to three years/);
-  assert.equal(sv.scores.possession, 0);
-  assert.equal(sv.scores.enforcement, 1);
+  assert.equal(sv.scores.possession, 2);
+  assert.equal(sv.scores.enforcement, 2);
+  assert.equal(sv.scores.consumption, 2);
   assert.equal(ruling.date, "2012-11-16");
-  assert.equal(ruling.before, undefined);
-  assert.match(ruling.unscored, /possession score stays/);
+  assert.equal(ruling.before.possession, 0);
+  assert.equal(ruling.unscored, undefined);
   assert.match(ca.segments.cultivation.text, /1 May 2025/);
   assert.match(ca.segments.cultivation.text, /indoors/);
   assert.doesNotMatch(ca.segments.cultivation.text, /Manitoba prohibit/);

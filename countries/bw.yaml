@@ -3,13 +3,13 @@ region: Africa
 iso_numeric: 72
 recreational: illegal
 medical: limited
-updated: "2026-12-20"
+updated: "2026-12-24"
 summary: >-
   Possession of 60 g or less remains an offence, but a December 2025 amendment excludes prison
   and caps the fine at P10,000. Licensed medical and industrial cannabis is permitted, though no
   patient-dispensing route was verified.
 scores:
-  possession: 1
+  possession: 2
   cultivation: 1
   enforcement: 2
   sharing: 1
@@ -149,6 +149,13 @@ answers:
   buy:
     answer: limited
     text: A medical prescription route is contemplated, but no dispensing route was verified
+  carry:
+    answer: "no"
+    text: It is an offence, but 60 g or less brings a fine and rehabilitation, never prison
+  caught:
+    answer: limited
+    label: Fine or prison
+    text: Up to P10,000 and rehabilitation for 60 g or less; prison is possible above that
 context:
   recreational:
     text: >-

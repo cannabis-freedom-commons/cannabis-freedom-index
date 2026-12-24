@@ -3,16 +3,16 @@ region: Asia
 iso_numeric: 795
 recreational: illegal
 medical: none
-updated: '2026-10-24'
+updated: '2026-12-24'
 summary: >-
   Cannabis remains illegal. Small-amount possession and use can bring a fine or administrative
   detention; criminal possession carries up to five years.
 scores:
-  possession: 0
+  possession: 1
   cultivation: 0
   enforcement: 1
   sharing: 0
-  consumption: 0
+  consumption: 1
   access: 0
 segments:
   possession:
@@ -123,6 +123,14 @@ segments:
     sources:
       - code
       - law17
+answers:
+  carry:
+    answer: "no"
+    text: A small amount brings a fine or up to 15 days’ detention; more is a crime
+  caught:
+    answer: limited
+    label: Fine, detention or prison
+    text: A fine or up to 15 days’ detention for a small amount; up to five years in prison above it
 context:
   production:
     status: medical

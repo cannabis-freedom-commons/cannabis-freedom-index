@@ -11,7 +11,7 @@ scores:
   possession: 1
   cultivation: 1
   enforcement: 2
-  sharing: 1
+  sharing: 0
   consumption: 1
   access: 1
 segments:
