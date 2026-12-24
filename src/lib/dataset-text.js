@@ -65,6 +65,7 @@ const GROUP_OF = {
   cannabis_use: "Use", youth_use: "Use", germany_use_by_age: "Use", canada_sourcing: "Use", uruguay_sourcing: "Use",
   canada_revenue: "Society", colonial_links: "Society", religion: "Society", population: "Society",
   population_by_age: "Society", consumer_prices: "Society",
+  malta_seizures: "Law",
   book_words: "Society", gallup_us: "Society", wikipedia_views: "Society", cannabis_parties: "Society",
 };
 export const groupOf = (d) => GROUP_OF[d.id] ?? d.map?.group ?? "Plant and market";

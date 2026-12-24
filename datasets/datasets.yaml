@@ -367,6 +367,58 @@
       UNODC World Drug Report 2026, table 10.1: persons in formal contact with the police for
       drug use or possession, all drugs, latest year reported. Not part of the score.
 
+- id: malta_seizures
+  file: malta-cannabis-seizures.csv
+  name: Cannabis seizures by product in Malta
+  publisher: National Drugs and Addictions Unit, Malta, and earlier national reports
+  credit: Malta
+  title: The Drug Situation and Responses in Malta — National Reports 2023, 2024 and 2025
+  url: https://familja.gov.mt/wp-content/uploads/2026/07/ndau-2025-National-Report-EN.pdf
+  when: 2022 to 2024, with routes for 2024
+  about: >-
+    How often the authorities seized cannabis herb and resin and how much they seized.
+    Includes goods passing through Malta. Count each product separately because one
+    operation can involve more than one product.
+  origin: >-
+    Transcribed on 24 December 2026 from the 2023 report table 2.1, 2024 table 2.2 and
+    2025 tables 2.4 and 2.5. Weights converted to grams. The 2022 table prints 156.67889 kg
+    for both products. UNODC reports 157 kg of herb and zero kg of resin at whole-kilogram
+    precision. We withhold the 2022 resin weight. Route columns are only available for 2024.
+    Empty cells include dashes in the original. Route figures are components of totals.
+    Excludes plants, joints and seeds.
+  profile:
+    headline: "{resin_count} seizures of cannabis resin"
+    details: "{herb_count} seizures of herb · {year}"
+    each: "{resin_count} resin seizures in {year}"
+    years: [2022, 2023]
+  country: { column: country, by: id }
+  year: { column: year }
+  fields:
+    resin_count: { column: resin_count, about: "Seizures of cannabis resin" }
+    herb_count: { column: herb_count, about: "Seizures of herbal cannabis" }
+    herb_g: { column: herb_g, about: "Grams of herb seized" }
+    resin_g: { column: resin_g, about: "Grams of resin seized, withheld for 2022" }
+    herb_air_g: { column: herb_air_g, about: "Grams of herb by air" }
+    herb_land_g: { column: herb_land_g, about: "Grams of herb on land" }
+    herb_mail_g: { column: herb_mail_g, about: "Grams of herb in the mail" }
+    herb_freeport_g: { column: herb_freeport_g, about: "Grams of herb at the Freeport" }
+    herb_catamaran_g: { column: herb_catamaran_g, about: "Grams of herb by catamaran" }
+    resin_air_g: { column: resin_air_g, about: "Grams of resin by air" }
+    resin_land_g: { column: resin_land_g, about: "Grams of resin on land" }
+    resin_mail_g: { column: resin_mail_g, about: "Grams of resin in the mail" }
+    resin_freeport_g: { column: resin_freeport_g, about: "Grams of resin at the Freeport" }
+    resin_catamaran_g: { column: resin_catamaran_g, about: "Grams of resin by catamaran" }
+    herb_air_count: { column: herb_air_count, about: "Herb seizures by air" }
+    herb_land_count: { column: herb_land_count, about: "Herb seizures on land" }
+    herb_mail_count: { column: herb_mail_count, about: "Herb seizures in the mail" }
+    herb_freeport_count: { column: herb_freeport_count, about: "Herb seizures at the Freeport" }
+    herb_catamaran_count: { column: herb_catamaran_count, about: "Herb seizures by catamaran" }
+    resin_air_count: { column: resin_air_count, about: "Resin seizures by air" }
+    resin_land_count: { column: resin_land_count, about: "Resin seizures on land" }
+    resin_mail_count: { column: resin_mail_count, about: "Resin seizures in the mail" }
+    resin_freeport_count: { column: resin_freeport_count, about: "Resin seizures at the Freeport" }
+    resin_catamaran_count: { column: resin_catamaran_count, about: "Resin seizures by catamaran" }
+
 - id: seizures
   file: unodc-cannabis-seizures.csv
   original: unodc-wdr2026-7.1-drug-seizures.xlsx

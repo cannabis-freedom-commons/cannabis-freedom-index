@@ -1,0 +1,4 @@
+country,year,herb_count,resin_count,herb_g,resin_g,herb_air_g,herb_land_g,herb_mail_g,herb_freeport_g,herb_catamaran_g,resin_air_g,resin_land_g,resin_mail_g,resin_freeport_g,resin_catamaran_g,herb_air_count,herb_land_count,herb_mail_count,herb_freeport_count,herb_catamaran_count,resin_air_count,resin_land_count,resin_mail_count,resin_freeport_count,resin_catamaran_count
+mt,2022,42,3,156678.89,,,,,,,,,,,,,,,,,,,,,
+mt,2023,48,13,154262,1497,,,,,,,,,,,,,,,,,,,,
+mt,2024,88,20,213860.94,4315654.81,71000,9127.94,111733,,22000,1508,610.55,13536.26,4300000,,4,23,59,,2,2,5,12,1,
