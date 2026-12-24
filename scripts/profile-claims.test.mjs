@@ -341,7 +341,8 @@ test('San Marino distinguishes authorised flower from verified dispensing (#187)
   assert.match(sm.sources.l113english.locator, /Articles 1–3 and 9–11/);
   assert.match(sm.sources.asccfaq.locator, /Q3/);
   assert.equal(sm.medical, 'limited');
-  assert.deepEqual(sm.scores, { possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 1 });
+  // Law 194/2023, article 26: a fine for adults with less than 3 g
+  assert.deepEqual(sm.scores, { possession: 2, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 1 });
 });
 
 // Issue #186

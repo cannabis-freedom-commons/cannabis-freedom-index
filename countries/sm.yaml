@@ -5,11 +5,11 @@ recreational: illegal
 medical: limited
 updated: '2026-12-24'
 summary: >-
-  Personal possession and use remain criminal, normally carrying six months to three years under the
-  statutory scale, with a possible reduction for particularly minor personal cases. Medical
-  cultivation and prescribing have separate authorisation rules.
+  Possession and use are still offences, but since December 2023 an adult with less than three grams
+  faces a fine instead of prison. Larger amounts carry six months to three years, growing and
+  supplying two to six years. Medical cultivation and prescribing have separate authorisation rules.
 scores:
-  possession: 1
+  possession: 2
   cultivation: 1
   enforcement: 2
   sharing: 1
@@ -18,14 +18,22 @@ scores:
 segments:
   possession:
     text: >-
-      Unauthorised possession, including for personal use, carries second-degree imprisonment: six
-      months to three years.[@druglaw,code2026] A judge may reduce a particularly minor personal-use
-      case by one grade, to three months–one year; the law sets no gram cutoff.[@druglaw,code2026]
+      An adult caught with less than three grams of cannabis for personal use faces a fine, not
+      prison.[@budget194,code2026] It is still an offence. The fine is counted in days, 20 to 60
+      of them, and a judge sets the amount per day from what the person can afford.[@code2026] The
+      [rule dates from December 2023](/history/san-marino-small-possession-fine-2023/). A second
+      offence within five years, or three grams or more, brings six months to three years in
+      prison.[@code2026] A judge may lower that to three months to one year in particularly minor
+      cases.[@code2026]
     sources:
-      - druglaw
+      - budget194
       - code2026
     penalties:
-      - label: Unauthorised possession
+      - label: Less than 3 g for personal use
+        treatment: criminal
+        term: Multa a giorni di terzo grado
+        note: 'Adults only: a fine counted as 20 to 60 days, at a daily amount set by the judge. A repeat within five years brings the ordinary prison range'
+      - label: 3 g or more; or a repeat within five years
         treatment: criminal
         term: Prigionia di secondo grado
         prison_min: 6 months
@@ -35,90 +43,88 @@ segments:
         term: Prigionia di primo grado
         prison_min: 3 months
         prison: 1 year
-        note: A judge may reduce the ordinary penalty by one grade; no fixed gram threshold
+        note: A judge may reduce the ordinary penalty by one grade
   cultivation:
     text: >-
-      Unauthorised cultivation or production remains punishable under the drug law; the ordinary
-      second-degree range is six months to three years.[@druglaw,code2026,l113english] Particularly
-      minor personal production may receive a one-grade reduction to three months–one
-      year.[@druglaw,code2026] The [medical industry
-      law](/history/san-marino-medical-cannabis-law-2021/) requires authorisation for its greenhouse
-      cultivation route.[@l113english]
+      Unauthorised cultivation or production remains punishable, with two to six years in
+      prison.[@code2026] That has been the range since a [2009 law raised
+      it](/history/san-marino-supply-penalties-raised-2009/).[@code2026] A judge may lower it to
+      six months to three years if the case is particularly minor and the plants were for personal
+      use.[@code2026] The 2023 fine for small amounts does not mention growing.[@budget194] The
+      [medical industry law](/history/san-marino-medical-cannabis-law-2021/) requires
+      authorisation for its greenhouse cultivation route.[@l113english]
     sources:
-      - druglaw
       - code2026
+      - budget194
       - l113english
     penalties:
       - label: Unauthorised cultivation or production
         treatment: criminal
+        term: Prigionia di terzo grado
+        prison_min: 2 years
+        prison: 6 years
+      - label: Particularly minor personal production; discretionary reduction
+        treatment: criminal
         term: Prigionia di secondo grado
         prison_min: 6 months
         prison: 3 years
-      - label: Particularly minor personal production; discretionary reduction
-        treatment: criminal
-        term: Prigionia di primo grado
-        prison_min: 3 months
-        prison: 1 year
-        note: A judge may reduce the ordinary penalty by one grade; no fixed gram threshold
+        note: A judge may reduce the ordinary penalty by one grade
   enforcement:
     text: >-
-      The law gives judges discretion to reduce particularly minor personal cases and to impose
-      probation, supervision or treatment conditions.[@druglaw] Those possibilities do not create a
-      fixed non-criminal allowance for possession or use.[@druglaw]
+      Less than three grams normally ends with a fine, and paying part of it before the trial
+      closes the case.[@code2026] For larger amounts a judge can reduce the sentence in
+      particularly minor cases and can order probation, supervision or treatment.[@code2026] None
+      of this makes possession or use legal.[@code2026]
     sources:
-      - druglaw
+      - code2026
   sharing:
     text: >-
-      Supplying cannabis for payment or free carries the ordinary six-month-to-three-year
-      range.[@druglaw,code2026] Particularly serious cases can be increased by one to three grades,
-      giving third-degree two–six years, fourth-degree four–ten years or fifth-degree six–fourteen
-      years.[@druglaw,code2026] The aggravating grounds include quality and quantity, a predominant
-      profit motive or supplying someone aged twenty-one or younger.[@druglaw]
+      Supplying cannabis, for payment or free, carries two to six years in prison.[@code2026]
+      Particularly serious cases can go up by one to three grades, to at most ten to twenty
+      years.[@code2026] Grounds for that include the amount and quality, a mainly commercial
+      motive, or supplying someone aged twenty-one or younger.[@code2026]
     sources:
-      - druglaw
       - code2026
     penalties:
       - label: Supply, including without payment
         treatment: criminal
-        term: Prigionia di secondo grado
-        prison_min: 6 months
-        prison: 3 years
-      - label: Particularly serious offence; one-grade increase
-        treatment: criminal
         term: Prigionia di terzo grado
         prison_min: 2 years
         prison: 6 years
-      - label: Particularly serious offence; two-grade increase
+      - label: Particularly serious offence; one-grade increase
         treatment: criminal
         term: Prigionia di quarto grado
         prison_min: 4 years
         prison: 10 years
-      - label: Particularly serious offence; three-grade increase
+      - label: Particularly serious offence; two-grade increase
         treatment: criminal
         term: Prigionia di quinto grado
         prison_min: 6 years
         prison: 14 years
+      - label: Particularly serious offence; three-grade increase
+        treatment: criminal
+        term: Prigionia di sesto grado
+        prison_min: 10 years
+        prison: 20 years
   consumption:
     text: >-
-      Personal use is itself criminal and carries six months to three years, with a possible
-      reduction to three months–one year for particularly minor cases.[@druglaw,code2026] Use
-      conforming to a prescription issued or recognised by the Social Security Institute is
-      exempt.[@druglaw]
+      Using cannabis is itself an offence. Since December 2023 an adult faces a fine for it rather
+      than prison.[@budget194,code2026] A second offence within five years brings six months to
+      three years in prison.[@code2026] Use that follows a prescription issued or recognised by
+      the Social Security Institute is exempt.[@code2026]
     sources:
-      - druglaw
+      - budget194
       - code2026
     penalties:
       - label: Unauthorised personal use
         treatment: criminal
+        term: Multa a giorni di terzo grado
+        note: 'Adults only: a fine counted as 20 to 60 days, at a daily amount set by the judge. A repeat within five years brings the ordinary prison range'
+      - label: Repeat within five years
+        treatment: criminal
         term: Prigionia di secondo grado
         prison_min: 6 months
         prison: 3 years
-      - label: Particularly minor personal use; discretionary reduction
-        treatment: criminal
-        term: Prigionia di primo grado
-        prison_min: 3 months
-        prison: 1 year
-        note: A judge may reduce the ordinary penalty by one grade; no fixed gram threshold
   access:
     text: >-
       Medical retail supply is reserved to state pharmacies against a medical prescription; the
@@ -218,12 +224,13 @@ context:
       - roadamendment2026
   recreational:
     text: >-
-      Recreational possession and use remain criminal, including when the cannabis is solely for the
-      holder.[@druglaw] A particularly minor personal case can receive a lower sentencing grade at
-      the judge’s discretion.[@druglaw] Free supply is also punishable, so passing cannabis to a
-      friend falls under the supply rule.[@druglaw]
+      Recreational possession and use are still offences, even when the cannabis is only for
+      yourself.[@code2026] For adults with less than three grams the penalty is now a
+      fine.[@budget194] Passing cannabis to a friend counts as supply, even without payment, and
+      carries two to six years in prison.[@code2026]
     sources:
-      - druglaw
+      - code2026
+      - budget194
   hemp:
     text: >-
       The medical cultivation system covers the plant and its parts, including seeds, flowers and
@@ -342,7 +349,14 @@ sources:
       https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17088264.html
     locator: >-
       Official ZIP, annotated PDF; articles 81–82 (pp. 25–26), article 244 original-text note and
-      current article 245 (pp. 101–102)
+      current article 245 (pp. 101–102); articles 69 and 85; Law 139/1997 as
+      amended, articles 1–5
+  budget194:
+    type: law
+    title: Grand and General Council — Law 194 of 22 December 2023, 2024 budget (official ZIP)
+    url: >-
+      https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17143243.html
+    locator: Article 26, adding paragraph 2 bis to article 4 of Law 139/1997; article 27 on entry into force
   amend2023:
     title: San Marino — Delegated Decree 28 of 23 February 2023
     url: >-

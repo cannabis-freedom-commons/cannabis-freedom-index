@@ -2963,6 +2963,48 @@
         JavaScript shell
   checked: true
 
+- id: san-marino-small-possession-fine-2023
+  date: "2023-12-27"
+  category: easing
+  country: sm
+  title: San Marino replaces prison with a fine for small amounts of cannabis
+  description: >-
+    Adults caught with less than three grams for personal use, or using cannabis, now face a fine
+    instead of six months to three years in prison.[@1,2] The judge sets it as 20 to 60 daily
+    amounts, based on what the person can afford.[@2] It remains an
+    offence, and a second one within five years brings the old prison range back.[@1,2] The
+    opposition movement Rete had proposed full decriminalisation; parliament accepted this smaller
+    step as an amendment to the 2024 budget.[@3,4]
+  checked: true
+  before: { possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 1 }
+  sources:
+    - title: San Marino Grand and General Council — Law 194 of 22 December 2023, articles 26 and 27
+      url: https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17143243.html
+    - title: San Marino Grand and General Council — Criminal Code coordinated to February 2026, Law 139/1997 as amended, with articles 81 and 85
+      url: https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17088264.html
+    - title: Libertas — Cannabis per uso personale, via libera all'emendamento che sostituisce la reclusione con la multa (22 December 2023)
+      url: https://www.libertas.sm/san-marino-cannabis-per-uso-personale-via-libera-allemendamento-che-sostituisce-la-reclusione-con-la-multa/
+    - title: San Marino RTV — Cannabis, Rete presenta il Pdl, depenalizzare non è legalizzare (30 October 2023)
+      url: https://www.sanmarinortv.sm/news/politica-c2/cannabis-rete-presenta-il-pdl-depenalizzare-non-e-legalizzare-a249536
+
+- id: san-marino-supply-penalties-raised-2009
+  date: "2009-06-19"
+  category: tightening
+  country: sm
+  title: San Marino doubles the maximum prison term for growing and supplying drugs
+  description: >-
+    Growing, selling, giving away or importing drugs without permission now brought two to six years
+    in prison, up from six months to three years.[@1,2] Possession without a commercial aim, and
+    personal use, stayed at the lower range.[@1] The law made no difference between cannabis and
+    other drugs.[@1] The date is that of Law 73.
+  unscored: Longer prison terms for conduct already punished with prison; growing and sharing stay in the same score band.
+  checked: true
+  sources:
+    - title: San Marino Grand and General Council — Criminal Code coordinated to February 2026, Law 139/1997 as amended, with articles 81 and 85
+      url: https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17088264.html
+    - title: San Marino Grand and General Council — Law 139 of 26 November 1997, original text, article 1
+      url: https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17022035.html
+
 - id: san-marino-medical-definition-revised-2023
   date: "2023-02-23"
   category: medical
