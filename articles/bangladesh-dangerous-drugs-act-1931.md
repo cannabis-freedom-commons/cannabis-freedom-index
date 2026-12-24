@@ -12,7 +12,7 @@ From 1 February 1931 hemp could not be brought into British India or sent out, a
 
 ## The licensed crop at Naogaon
 
-[Bengal had licensed its ganja growers and stores since 1876](/history/bangladesh-bengal-ganja-licences-1876/). In Naogaon the [growers' cooperative](/history/bangladesh-ganja-society-1917/), from 1917, farmed under government control and delivered the crop to guarded warehouses. From 1918 to 1947 that harvest averaged 55,000 maunds a year and was sent on to other provinces and to London.
+[Bengal had licensed its ganja growers and stores since 1876](/history/bangladesh-bengal-ganja-licences-1876/). In Naogaon the [growers' cooperative](/history/bangladesh-ganja-society-1917/), from 1917, farmed under government control and delivered the crop to guarded warehouses. The harvest was sent on to other provinces and to London.
 
 Britain's Indian government passed it to carry out the 1925 Geneva convention. The countries at Geneva had agreed further measures against smuggling and abuse of drugs made from opium, Indian hemp and coca.[@1] The Act received assent on 1 March 1930 and extended to the whole of British India. It took effect on 1 February 1931, the date a notice in the Gazette of India appointed.[@2]
 

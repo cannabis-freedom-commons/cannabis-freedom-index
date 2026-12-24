@@ -23,7 +23,7 @@ In 1987 the [Bangladesh](/country/bd/) government banned the cultivation of cann
 
 ## A taxed crop
 
-Under British rule ganja was taxed, not prohibited.[@2] From 1854 the colonial government confined commercial growing to a tract around Naogaon known as the Ganja Mahal; from 1876 it controlled the licensing of growers and sellers.[@2] In 1917 the growers formed the [Naogaon Ganja Cultivators' Co-operative Society](/history/bangladesh-ganja-society-1917/), which came to represent about 7,000 farmers working some 10,000 hectares.[@1] From 1918 to 1947 its harvest averaged about 55,000 maunds a year, and the society's funds paid for schools, dispensaries, mosques, a temple and a bridge.[@1]
+Under British rule ganja was taxed, not prohibited.[@2] From 1854 the colonial government confined commercial growing to a tract around Naogaon known as the Ganja Mahal; from 1876 it controlled the licensing of growers and sellers.[@2] In 1917 the growers formed the [Naogaon Ganja Cultivators' Co-operative Society](/history/bangladesh-ganja-society-1917/). The society's funds paid for schools, dispensaries, mosques, a temple and a bridge.[@1]
 
 The trade survived partition and independence.[@1,2] After 1971, Bangladesh signed an international anti-narcotics agreement in 1974; the government attributed the 1987 ban to the commitment it made.[@1,2] Licensed cultivation ceased that year.[@2]
 

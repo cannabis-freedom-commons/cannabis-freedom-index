@@ -27,9 +27,8 @@ cannabis into its law.[@1]
 
 Under British rule ganja in Bengal was not banned but taxed: it was grown under
 licence and sold by licensed vendors, and the system survived independence and the
-creation of Bangladesh. A growers' cooperative formed in Naogaon in 1917 served some
-7,000 farmers working about 10,000 hectares under government patronage, and from 1918
-to 1947 the trade yielded about 55,000 maunds a year.[@2]
+creation of Bangladesh. A growers' cooperative formed in Naogaon in 1917 served the
+ganja farmers, who worked under government patronage.[@2]
 
 ## Two steps to a ban
 

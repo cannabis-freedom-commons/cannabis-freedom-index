@@ -43838,16 +43838,23 @@
   country: bd
   title: Naogaon's ganja growers are organised in a cooperative
   description: >-
-    The Ganja Cultivators Cooperative Society was founded for some 7,000 growers, who became
-    shareholders at ten rupees a share. They farmed about 10,000 hectares under government
-    control and delivered the crop to guarded warehouses. From 1918 to 1947 the harvest averaged
-    55,000 maunds a year and brought the government about 66 lakh in revenue; it was sent to
-    Assam, Orissa, the United Provinces, Madras and London. The society's funds paid for
-    schools, dispensaries, mosques, a temple and a bridge.
+    After growers refused to take out licences in 1916, the government let them form a
+    cooperative and gave it the sole right to buy ganja from growers and sell it to wholesalers.
+    About 2,600 joined in 1917, at ten rupees a share, and membership soon reached 3,000. The
+    crop still went through guarded government warehouses. The society's profits paid for
+    schools, dispensaries, roads, mosques, a temple and a bridge.
   checked: true
   related:
     - bangladesh-dangerous-drugs-act-1931
   sources:
+    - type: book
+      title: "Ganja Matters: Empire and the Pursuits of Cannabis in British India"
+      authors: [Utathya Chattopadhyaya]
+      publisher: University of California Press
+      year: 2026
+      isbn: "9780520425705"
+      url: https://doi.org/10.1525/luminos.276
+      locator: "pp. 188–201; p. 195 on the 2,600 founding members and the monopoly, pp. 197 and 201 on 3,000 members"
     - title: Wikipedia — Ganja Society
       url: https://en.wikipedia.org/wiki/Ganja_Society
     - title: The Business Standard — British-era Naogaon cannabis society still basks in huge wealth (24 December 2021)
