@@ -4774,17 +4774,19 @@
       url: https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=6157
 
 - id: brunei-dangerous-drugs-enactment-1956
-  date: "1956"
+  date: "1957-07-01"
   category: ban
   tags: [colonial, trade, sentencing]
   country: bn
   title: Brunei makes unauthorised possession of Indian hemp a crime
   description: >-
-    Importing, exporting or possessing Indian hemp without the British Resident's permission could
-    bring up to five years in prison and a $10,000 fine.[@1] Cannabis resin was treated like
-    prepared opium and banned outright, including its use.[@1] The law let the Sultan in Council
-    regulate growing and selling hemp.[@1] It replaced a drugs law of 1936 whose text was not found,
-    so hemp may have been controlled earlier.[@1] It stood until the [Misuse of Drugs
+    From 1 July 1957, importing, exporting or possessing Indian hemp without the British Resident's
+    permission could bring up to five years in prison and a $10,000 fine.[@1,2] Growing it without
+    permission carried up to four years.[@2] Cannabis resin was treated like prepared opium and
+    banned outright, including its use.[@1] Customs lists had already named Indian hemp by 1931,
+    with a duty of $500 an ounce on drugs brought in without a permit.[@3,4] A drugs law of 1936 put
+    a treaty on manufactured drugs into effect; its text was not found, so whether it covered hemp
+    is not known.[@5] The 1957 rules stood until the [Misuse of Drugs
     Act](/history/brunei-misuse-of-drugs-1978/) took over.
   before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
   checked: true
@@ -4794,6 +4796,22 @@
       title: "United Nations — Brunei: Dangerous Drugs Enactment, 1956 (No. 14 of 1956), E/NL.1957/132"
       url: https://digitallibrary.un.org/record/1297805/files/e-nl-1957-132-e.pdf
       locator: "Sections 1, 4–10 and 52"
+    - type: law
+      title: "United Nations — Brunei: Dangerous Drugs Enactment, 1956, date of commencement, and Dangerous Drugs Regulations, 1957, E/NL.1961/94–98"
+      url: https://digitallibrary.un.org/record/1296307/files/e-nl-1961-94-98-e.pdf
+      locator: "E/NL.1961/95, p. 17; E/NL.1961/96, regulation 3, pp. 19–20"
+    - type: report
+      title: "Colonial Reports No. 1751 — State of Brunei, 1934"
+      url: https://archive.org/details/colonial-reports-1934-1751
+      locator: "Appendix C, import tariff, pp. 28 and 30–31"
+    - type: report
+      title: "Colonial Reports — State of Brunei, 1931 (volume of Nos. 1568–1593)"
+      url: https://archive.org/details/colonial-reports-1931-1568
+      locator: "Appendix C, import tariff in force, “Dangerous Drugs”, and “Specification of Dangerous Drugs”, p. 34"
+    - type: report
+      title: "Colonial Reports — State of Brunei, 1936 (volume of Nos. 1811–1839)"
+      url: https://archive.org/details/colonial-reports-1936-1811
+      locator: "Legislation, item 6, Deleterious Drugs Enactment, 1936, p. 26"
 
 - id: kenya-colonial-sentencing-divide-1956
   date: '1956'

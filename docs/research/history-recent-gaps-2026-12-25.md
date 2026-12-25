@@ -146,9 +146,13 @@ Written: `samoa-dangerous-drugs-order-1930`, `cayman-jamaican-ganja-law-1948`,
 `guam-federal-marijuana-ban-1956`, `brunei-dangerous-drugs-enactment-1956` and
 `greenland-euphoriant-substances-act-1955`. No new entries. What stays uncertain:
 
-- Brunei: the 1956 law repealed a Deleterious Drugs Enactment of 1936 (No. 6 of 1936). Its text was not
-  found. If it covered Indian hemp, as Singapore's law of the same name did, the first ban and its
-  score step belong in 1936. Look for Brunei's enactments of 1936 and the annual report for that year.
+- Brunei: traced the same day. The 1956 law came into force on 1 July 1957 (UN document
+  E/NL.1961/95), so the entry's date moved from 1956 to that day. Growing without permission was
+  banned from the same day (E/NL.1961/96, regulation 3). The Deleterious Drugs Enactment of 1936
+  (No. 6 of 1936) is summed up in the yearly report for 1936 as carrying out the 1931 convention; the
+  text was not found, so hemp is unproven and the ban was not moved to 1936. Customs lists of
+  1931–1935 named Indian hemp, with $500 an ounce due on drugs without a permit; the 1936 tariff has
+  no such line. Still to find: Brunei's enactments of 1936, for example in the UK National Archives.
 - Greenland: the 1955 act kept the drugs of Denmark's 1936 act and the notices of 27 December 1939 and
   23 July 1953 covered. Those lists were not seen, so the date cannabis was first covered is open.
 - Samoa: the 1930 order (New Zealand Gazette, 3 July 1930, p. 2085) was not found. Papers Past, which

@@ -10,7 +10,7 @@ sources:
 ---
 
 Brunei has controlled cannabis under the same statute since the summer of 1978. An
-[enactment of 1956](/history/brunei-dangerous-drugs-enactment-1956/) had already set up to five years
+[earlier law](/history/brunei-dangerous-drugs-enactment-1956/), in force from July 1957, had already set up to five years
 in prison for possessing Indian hemp without the British Resident's permission. The Misuse of Drugs Act, Chapter 27 — an Act to control dangerous or otherwise harmful drugs — commenced on 1 July 1978, and its text, consolidated in the 2001 revised edition that Brunei communicated to the United Nations, still carries the original prohibitions.[@1]
 
 ## Five core offences from day one
