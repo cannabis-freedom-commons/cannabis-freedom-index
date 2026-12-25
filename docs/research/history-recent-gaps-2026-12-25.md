@@ -153,8 +153,12 @@ Written: `samoa-dangerous-drugs-order-1930`, `cayman-jamaican-ganja-law-1948`,
   text was not found, so hemp is unproven and the ban was not moved to 1936. Customs lists of
   1931–1935 named Indian hemp, with $500 an ounce due on drugs without a permit; the 1936 tariff has
   no such line. Still to find: Brunei's enactments of 1936, for example in the UK National Archives.
-- Greenland: the 1955 act kept the drugs of Denmark's 1936 act and the notices of 27 December 1939 and
-  23 July 1953 covered. Those lists were not seen, so the date cannabis was first covered is open.
+- Greenland: traced the same day. Denmark's 1953 committee report on drug misuse (p. 26) says the
+  opium law of 1936 covered marijuana. The 1955 act carried that list over, so cannabis was covered
+  in Greenland from the start of the act; the date stands. The older laws of 1922, 1930 and 1936
+  punished dealing, not possession (p. 23), and no sign was found that they applied in Greenland.
+  Still to find: the 1936 order's own list, and whether the Danish order of 1963, which banned
+  cannabis completely, also applied in Greenland. The Danish entry now has the date 24 May 1955.
 - Samoa: the 1930 order (New Zealand Gazette, 3 July 1930, p. 2085) was not found. Papers Past, which
   has the yearly reports on Samoa, was behind a bot check.
 - Cayman: 15 April 1948 is the date printed on the consolidated Jamaican law. Its clause on the

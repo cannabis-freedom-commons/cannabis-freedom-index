@@ -12,6 +12,14 @@ sources:
   - title: "Naalakkersuisut — Explanatory notes to a bill on drug testing in schools, 29 March 2016 (in Danish)"
     url: https://ina.gl/media/j0jjsbkc/pkt112_fm2016_euforiserende_stoffer_bem_rettblad_dk.pdf
     locator: "pp. 4–5"
+  - type: report
+    title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+    url: https://krim.dk/?mdocs-file=477
+    locator: "Chapter I; pp. 23 and 26"
+  - type: report
+    title: "Aarhus University, Department of Psychology — Legalisering af cannabis: En gennemgang af forskningslitteratur (2024, in Danish)"
+    url: https://psy.au.dk/fileadmin/site_files/filer_rusmiddelforskning/dokumenter/rapporter/2024/Legalisering_af_cannabis_En_gennemgang_af_forskningslitteratur_Rapport_2024.pdf
+    locator: "Section 3.0, Cannabispolitik i Danmark"
 ---
 
 Greenland's cannabis ban began as one sentence in a Danish law. The drug act of May 1955 ended by saying that it also applied to Greenland, which it still called a "colony".[@1] That law stayed in force there for more than 67 years.
@@ -22,17 +30,23 @@ Nobody could import, export, sell, buy, make or possess a listed drug without pe
 
 For Greenland, the law allowed "such modifications as arise out of the special legislation applicable to the colony".[@1] It does not say what those were.
 
-## Cannabis is not named
+## Cannabis came in through an older list
 
-The act does not mention cannabis. It let a minister decide which drugs were covered. Until a new list came out, the drugs in Denmark's older law of 1936 and two later notices still counted.[@1]
+The act does not mention cannabis. It let a minister decide which drugs were covered. Until a new list came out, the drugs in Denmark's opium law of 1936 still counted.[@1]
 
-Those lists were not found, so the day cannabis itself became illegal in Greenland is uncertain. Greenland's government later described cannabis and cannabis oils as banned under this law.[@2]
+Marijuana was among them. A Danish government report of 1953 mentions a few smuggled marijuana cigarettes and says that the opium law covered them.[@4] So cannabis was part of the new law from the start, in Denmark and in Greenland.
+
+The old law had punished only dealing and supply. Having the drug was not a crime until 1955.[@4] No sign was found that the old law had applied in Greenland.
+
+Hashish was not what the lawmakers were worried about. The same report says it played no role in Denmark and deals almost entirely with drugs from pharmacies, such as morphine.[@4] It does not mention Greenland.
+
+Doctors could still use cannabis at first. In Denmark it joined the drugs that were banned completely in 1963.[@5] Whether that step reached Greenland at the same time is not known.
 
 ## Danish changes did not always follow
 
 | Year | Step |
 |---|---|
-| 1955 | Danish drug act covers Greenland |
+| 1955 | Danish drug act covers Greenland, and cannabis with it |
 | 1982 | Denmark amends the act |
 | 1989 | A royal order brings the 1982 change to Greenland |
 | 1992 | Greenland takes over drug law |

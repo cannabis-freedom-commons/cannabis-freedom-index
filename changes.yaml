@@ -30739,18 +30739,26 @@
       url: https://vlex.com/vid/dangerous-drugs-act-chapter-923861310
 
 - id: denmark-euphoriants-act-1955
-  date: "1955"
+  date: "1955-05-24"
   category: ban
   country: dk
   title: Denmark passes the Euphoriant Substances Act
   description: >-
-    The Act is still the basis of Danish drug law. It prohibited possessing cannabis without
-    authorisation.
+    The act made it a crime to possess cannabis without permission, with up to two years in
+    prison.[@1,2] The opium law of 1936 had covered marijuana too, but punished only dealing and
+    supply, not possession.[@2] Patients could still have controlled drugs on prescription.[@1] The act is
+    still the basis of Danish drug law.[@3]
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Denmark
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Denmark
+    - type: law
+      title: "United Nations — Denmark: Act No. 169 of 24 May 1955, Narcotic Substances Act, E/NL.1955/99"
+      url: https://digitallibrary.un.org/record/1296485/files/e-nl-1955-99-e.pdf
+      locator: "Articles 1–4"
+    - type: report
+      title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+      url: https://krim.dk/?mdocs-file=477
+      locator: "pp. 23 and 26, on the opium laws of 1922, 1930 and 1936"
     - title: "Transnational Institute — Cannabis Regulation in Europe: Country Report Denmark"
       url: https://www.tni.org/files/publication-downloads/cr_denmark_02052019.pdf
 
@@ -63431,10 +63439,10 @@
     Denmark’s [Euphoriant Substances Act](/history/denmark-euphoriants-act-1955/) banned importing,
     making, selling, buying and possessing listed drugs without permission, with up to two years in
     prison.[@1] It said it applied to Greenland, then still called a colony, with changes needed to
-    fit the special laws there.[@1] The act itself did not name cannabis; it left the list to the
-    minister and kept the drugs of a 1936 law covered until then.[@1] Greenland’s government later
-    described cannabis as banned under this law, which stayed in force until [Greenland’s own drug
-    law](/history/greenland-local-drug-law-2023/) replaced it in January 2023.[@2]
+    fit the special laws there.[@1] It kept the drugs of Denmark’s opium law of 1936 on the list,
+    and a government report of 1953 says that law covered marijuana.[@1,3] The act stayed in force
+    until [Greenland’s own drug law](/history/greenland-local-drug-law-2023/) replaced it in January
+    2023.[@2]
   before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
   checked: true
   related: [denmark-euphoriants-act-1955, greenland-drug-law-competence-1992, greenland-local-drug-law-2023]
@@ -63445,6 +63453,10 @@
       locator: "Articles 1–4; Greenland clause in article 4(3)"
     - title: "Naalakkersuisut — Explanatory notes to the local drug-law bill, 17 August 2022"
       url: https://ina.gl/media/3jgb5fzw/pkt129_em2022_euforiserende_stoffer_bem_da.pdf
+    - type: report
+      title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+      url: https://krim.dk/?mdocs-file=477
+      locator: "p. 26, on smuggled marijuana cigarettes"
 
 - id: xs-first-restriction-estimate
   date: "1900"
