@@ -56,8 +56,25 @@ context sections, and wrote a first group of 14 profiles from the text of their 
   return the text (browser checks or empty pages).
 - Burundi, Nauru, Eritrea, Malawi: the texts at hand gave no clear rule on the three topics.
 
+## Fourth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | ar at br ch es jp se tr |
+| `paraphernalia` | ar br es se tr |
+| `youth` | ar at br ch co es tr uy |
+
+- India was left out: the official PDF is a scan without readable text, and the copy on AdvocateKhoj still
+  has section 25 as it stood before the 2001 amendment. Do not take penalties from that copy.
+- France was left out: Légifrance showed a robot check. Portugal, Mexico and Poland did not answer.
+- Italy: the Normattiva page gave only part of the 1990 decree.
+- South Africa: the 1992 act is readable, but the 2024 cannabis act was not, and the act's
+  presumptions have to be checked against later court rulings.
+- Argentina: the sections describe the 1989 law; the 2009 Arriola ruling limits it for private use.
+- Colombia, Uruguay, Japan: only the topics with a clear rule in the texts read were written.
+
 ## Next countries
 
 Clauses found by a text search, each still to be read. Treatment: ir np. Pipes and places: sc tc.
-Young people: au mn sd. Large countries still without the topics: au br ca es fr in it jp mx nl nz pl sg
-th tr za.
+Young people: au mn sd. Large countries still without any of the topics: au ca fr in it mx nl nz pl pt sg
+th za.

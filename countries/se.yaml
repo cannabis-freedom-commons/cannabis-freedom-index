@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 752
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: "Zero-tolerance model: use itself is criminal and police can compel drug tests."
 scores:
   possession: 1
@@ -117,6 +117,20 @@ segments:
     sources:
       - lva
 context:
+  treatment:
+    text: >-
+      Swedish law allows compulsory care for people with a serious drug problem, whether or
+      not they have committed an offence.[@lvm] It applies when voluntary help is not enough
+      and their health is in serious danger, among other grounds.[@lvm] The care lasts six
+      months at most.[@lvm]
+    sources:
+      - lvm
+  paraphernalia:
+    text: >-
+      Pipes and other items suited to drug use are confiscated in Sweden when found with someone who has committed a drug offence, even if they belong to somebody else.[@nsl] The drug law
+      itself sets no separate penalty for owning them.[@nsl]
+    sources:
+      - nsl
   recreational:
     text: >-
       There is no legal way to get cannabis. Adults buy hashish or domestically grown weed from
@@ -255,6 +269,10 @@ context:
     sources:
       - bra26
 sources:
+  lvm:
+    type: law
+    title: "Lag (1988:870) om vård av missbrukare i vissa fall — Sveriges riksdag"
+    url: https://data.riksdagen.se/dokument/sfs-1988-870.text
   hhc23:
     title: "Government of Sweden — Nio nya substanser blir narkotikaklassade (June 2023)"
     url: https://www.regeringen.se/pressmeddelanden/2023/06/nio-nya-substanser-blir-narkotikaklassade/

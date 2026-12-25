@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 170
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 'personal dose' of 20 g and up to 20 plants are protected by constitutional case law. A
   licensed medical industry exists; adult-use market bills have repeatedly fallen short.
@@ -132,6 +132,15 @@ segments:
       - cato
       - lc
 context:
+  youth:
+    text: >-
+      Adults in Colombia face the highest class of police fine for giving or selling drugs to
+      a child or teenager, on top of any criminal case.[@cnp] The same fine applies to
+      carrying or using drugs, even a personal dose, in the zone that the mayor sets around a
+      school.[@cnp] Children and teenagers who break these school rules are dealt with under
+      the law on childhood and adolescence.[@cnp]
+    sources:
+      - cnp
   research:
     status: licensed
     text: >-
@@ -294,6 +303,10 @@ context:
       - pike26
       - enriquez25
 sources:
+  cnp:
+    type: law
+    title: "Secretaría del Senado — Colombia Ley 1801 de 2016, Police and Coexistence Code, articles 34 and 38"
+    url: http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

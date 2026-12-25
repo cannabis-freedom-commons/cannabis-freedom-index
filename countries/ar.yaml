@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 32
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The Supreme Court's Arriola ruling (2009) protects private personal use. The REPROCANN registry
   lets patients grow their own or use a designated grower.
@@ -150,6 +150,33 @@ segments:
       - res
       - sechat
 context:
+  treatment:
+    text: >-
+      Under Argentina's 1989 drug law, a judge can order treatment instead of a penalty for
+      someone who has drugs for personal use and depends on them.[@ley23737] The case ends if
+      the treatment works, and the penalty can return after two years without
+      cooperation.[@ley23737] Someone who is not dependent can be sent once to an educational
+      programme of at least three months.[@ley23737]
+      Cases about a small amount used in private are dismissed under a 2009 Supreme Court
+      ruling.[@lc]
+    sources:
+      - ley23737
+      - lc
+  paraphernalia:
+    text: >-
+      Providing a place where people gather to use drugs carries three to 12 years in prison
+      in Argentina.[@ley23737] If it is a business, the owner is also banned from trading for
+      as long as the sentence, or twice as long for an entertainment venue.[@ley23737] A judge
+      can close it while the case is open.[@ley23737]
+    sources:
+      - ley23737
+  youth:
+    text: >-
+      Argentina raises penalties for supplying drugs when a person under 18 is used to commit
+      the offence, or when it happens in or near a school.[@ley23737] The minimum goes up by
+      half and the maximum by a third.[@ley23737]
+    sources:
+      - ley23737
   research:
     status: licensed
     text: >-

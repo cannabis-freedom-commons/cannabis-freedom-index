@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 792
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession carries two to five years, often converted to probation and treatment. Hemp is licensed
   in selected provinces; cannabinoid medicines have a tightly controlled individual import route.
@@ -128,6 +128,29 @@ segments:
       - titck_guide
       - products2026
 context:
+  treatment:
+    text: >-
+      In Türkiye, prosecutors put a first case of using or having drugs for personal use on
+      hold for five years.[@tck] The person spends at least one year on probation, which can
+      include treatment.[@tck] The case is dropped if they keep to the conditions, and goes to
+      court if they use drugs again or refuse the treatment.[@tck]
+    sources:
+      - tck
+  paraphernalia:
+    text: >-
+      Providing a place, equipment or materials to make drug use easier carries five to ten
+      years in prison and a fine in Türkiye.[@tck] The same penalty applies to telling others
+      how to use drugs.[@tck]
+    sources:
+      - tck
+  youth:
+    text: >-
+      Selling or giving drugs to a child carries at least 15 years in prison in Türkiye,
+      compared with at least ten for an adult buyer.[@tck] Penalties for supply rise by half
+      in public places within 200 metres of a school or student residence.[@tck] The same
+      increase applies to using or having drugs there.[@tck]
+    sources:
+      - tck
   research:
     status: licensed
     text: >-
@@ -351,7 +374,7 @@ sources:
   tck:
     title: Türkiye — Turkish Criminal Code (Law 5237), consolidated text
     url: https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5
-    locator: Articles 188 and 191; supply, manufacture, import, export and personal use.
+    locator: Articles 188, 190 and 191; supply, manufacture, import, export, facilitating use and personal use.
   tubim2025:
     title: Türkiye — 2025 Turkey Drug Report (TUBİM)
     url: https://narkotik.pol.tr/kurumlar/narkotik.pol.tr/Duyurular/2025/10/2025-Uyusturucu-Raporu.pdf

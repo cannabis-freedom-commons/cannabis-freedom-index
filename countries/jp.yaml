@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 392
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession carries up to seven years, and since December 2024 use itself is a crime. The same
   reform allowed cannabis-derived medicines, though none has been approved yet; CBD is legal only
@@ -180,6 +180,14 @@ segments:
       - mhlw_cbd
       - mhlw_cbn
 context:
+  treatment:
+    text: >-
+      Japan's narcotics law covers cannabis too.[@narcotics] A governor can have a person suspected of addiction examined by a
+      psychiatrist, and place them in hospital if they are likely to keep using.[@narcotics]
+      The stay is limited to three months and can be extended to six in total.[@narcotics]
+      Doctors must report every patient they diagnose as addicted.[@narcotics]
+    sources:
+      - narcotics
   genetics:
     text: >-
       Most hemp grown in Japan is one variety, Tochigishiro, named after the prefecture north

@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 724
 recreational: partial
 medical: limited
-updated: "2026-12-25"
+updated: '2026-12-25'
 summary: >-
   Private use and cultivation out of public view are not crimes; possession or use in public brings
   fines from €601. Hundreds of cannabis social clubs operate in a legal grey zone.
@@ -144,6 +144,33 @@ segments:
       - ebers
       - ice24
 context:
+  treatment:
+    text: >-
+      A Spanish court can suspend a prison sentence of up to five years for someone who
+      committed the offence because of a drug dependency.[@penal] The person must have
+      overcome it or be in treatment, confirmed by an approved centre.[@penal] The suspension
+      depends on staying in treatment to the end, but a relapse alone does not count as giving
+      up.[@penal]
+    sources:
+      - penal
+  paraphernalia:
+    text: >-
+      Owners and managers of public places in Spain can be fined €601 to €30,000 if they
+      tolerate drug use there or do too little to prevent it.[@boe] When the owner or staff
+      deal drugs on the premises, the prison sentence for dealing goes up.[@penal]
+    sources:
+      - boe
+      - penal
+  youth:
+    text: >-
+      Children under 14 cannot be fined under Spain's public safety law; the case goes to the
+      prosecutor for minors instead.[@boe] For those aged 14 to 17, a fine for having or using
+      cannabis in public can be put on hold if they agree to treatment or an educational
+      programme.[@boe] Supplying drugs to someone under 18, or dealing in or near a school,
+      carries a higher prison sentence than ordinary dealing.[@penal]
+    sources:
+      - boe
+      - penal
   recreational:
     text: >-
       Personal use and exclusively personal possession in private fall outside criminal trafficking
@@ -387,7 +414,7 @@ sources:
     url: https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444
     locator: >-
       Articles 368–370: cultivation for supply, trafficking, facilitating consumption; ordinary and
-      aggravated penalties
+      aggravated penalties. Article 80(5): suspended sentences and treatment
   hempmapa:
     title: Spanish Agriculture Ministry — Information note on hemp cultivation
     url: >-

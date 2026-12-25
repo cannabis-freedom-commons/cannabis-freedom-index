@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 76
 recreational: decriminalised
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   In 2024 the Supreme Court decriminalised possession of up to 40 g or six female plants, now an
   administrative matter. Medical products are sold in pharmacies; policing remains uneven.
@@ -111,6 +111,28 @@ words:
   - { word: Baseado, lang: Brazilian Portuguese, meaning: "informal: a hashish or marijuana cigarette", sources: [priberam-baseado] }
   - { word: Erva, lang: Brazilian Portuguese, meaning: "literally grass; listed among maconha's synonyms", sources: [michaelis-maconha] }
 context:
+  treatment:
+    text: >-
+      Brazil's drug law has no prison term for having drugs for personal use, so treatment
+      does not replace one.[@lei] The judge must have the authorities offer the person free
+      specialist treatment.[@lei] Relatives or health and social workers can ask for a
+      dependent person to be admitted to hospital against their will, but a doctor has to authorise it and the stay cannot pass 90 days.[@lei]
+    sources:
+      - lei
+  paraphernalia:
+    text: >-
+      Letting someone use your property for drug trafficking carries the same penalty as
+      trafficking in Brazil: five to 15 years in prison and a fine.[@lei] The ban on tools
+      covers equipment for making or processing drugs.[@lei]
+    sources:
+      - lei
+  youth:
+    text: >-
+      Brazil raises the penalties for trafficking by between a sixth and two thirds when the
+      offence involves or targets a child or teenager.[@lei] The same increase applies in or
+      close to schools, sports venues and youth or student centres.[@lei]
+    sources:
+      - lei
   genetics:
     text: >-
       Brazilian scientists use the plant's DNA to work out where seized cannabis was

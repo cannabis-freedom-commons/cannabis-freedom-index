@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 40
 recreational: decriminalised
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   People caught with cannabis for personal use can have their case dropped after probation and any
   required health measures. Growing to obtain the drug is a crime. Patients can receive cannabinoid
@@ -130,6 +130,24 @@ segments:
       - parl
       - svg
 context:
+  treatment:
+    text: >-
+      Austrian prosecutors must provisionally drop a case about drugs for personal use, with a
+      trial period of one to two years.[@ris] A medical body first advises whether the person
+      needs treatment or other health support, though this step can be skipped in some
+      cases.[@ris] A prison sentence of up to three years can also be postponed for up to two
+      years so that a dependent person can be treated.[@ris]
+    sources:
+      - ris
+  youth:
+    text: >-
+      When an Austrian school has reason to believe a pupil uses drugs, the head must send
+      them to the school doctor.[@ris] If help is needed but not arranged, or the family
+      refuses the check, the school informs the health authority instead of the police.[@ris]
+      An adult who gives drugs to a minor more than two years younger faces up to three years
+      in prison.[@ris]
+    sources:
+      - ris
   recreational:
     text: >-
       There is no legal recreational supply. Possessing cannabis for personal use stays a crime

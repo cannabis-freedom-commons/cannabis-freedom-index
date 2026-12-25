@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 858
 recreational: legal
 medical: legal
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   First country to legalise (2013). Registered residents choose between growing six plants, joining
   a club, or buying up to 40 g a month in pharmacies at state-set prices.
@@ -122,6 +122,14 @@ words:
   - { word: Porro, lang: Uruguayan Spanish, meaning: "a marijuana cigarette (joint, spliff, blunt)", sources: [wiktionary-porro] }
   - { word: Hierba, lang: Uruguayan Spanish, meaning: "literally grass; slang for marijuana", sources: [wiktionary-yerba] }
 context:
+  youth:
+    text: >-
+      Supplying drugs to someone under 21 without authorisation carries four to 15 years in
+      prison under Uruguay's drug law, against two to ten for an adult buyer.[@uy1494]
+      Offences also count as more serious when the victim is under 18, or when they take place
+      in or at the entrance to a school.[@uy1494]
+    sources:
+      - uy1494
   recreational:
     text: >-
       Uruguay is the only country where the state runs the whole market. A resident who wants
@@ -321,7 +329,7 @@ sources:
     type: law
     title: Decreto-Ley N° 14.294, articles 30, 31 and 34, as amended (IMPO)
     url: https://www.impo.com.uy/bases/decretos-ley/14294-1974
-    locator: "Art. 30: unauthorised production, 20 months to 10 years for cannabis; art. 31: possession not for personal use, 2 to 12 years; 40 g presumed personal; art. 34: supply, paid or free, 2 to 10 years"
+    locator: "Art. 30: unauthorised production, 20 months to 10 years for cannabis; art. 31: possession not for personal use, 2 to 12 years; 40 g presumed personal; art. 34: supply, paid or free, 2 to 10 years; arts. 36 and 60: supply to minors and near schools"
   mujica:
     title: "Brookings / WOLA — Walsh and Ramsey, Uruguay's Drug Policy: Major Innovations, Major Challenges (2015)"
     url: https://www.brookings.edu/wp-content/uploads/2016/07/Walsh-Uruguay-final.pdf
