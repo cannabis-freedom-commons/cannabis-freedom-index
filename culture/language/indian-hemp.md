@@ -57,7 +57,7 @@ The Bahamas definition shows what had happened to the word. It began as the name
 
 ## The Indian Hemp Decree
 
-Nigeria gave the term its harshest form. Months after taking power in 1966, the military government issued a decree under that name that replaced the colonial fines with some of the severest penalties in the world: death for cultivation, twenty-one years for importing. The death penalty was [removed in 1975](/history/nigeria-death-penalty-removed-1975/); penalties were raised again in 1984.
+Nigeria gave the term its harshest form. Months after taking power in 1966, the military government issued a decree under that name that replaced the colonial fines with some of the severest penalties in the world: death or at least twenty-one years for cultivation, death or at least fifteen for importing. The death penalty was [removed in 1975](/history/nigeria-death-penalty-removed-1975/); penalties were raised again in 1984.
 
 In Nigerian speech the plant has many other names, and the source lists *kaya*, *wee-wee*, *igbo*, *oja*, *gbana*, *blau*, *kpoli*, *kpocha* and *abana*. In court it was Indian hemp.
 

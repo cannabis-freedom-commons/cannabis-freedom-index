@@ -13449,8 +13449,10 @@
   before: {possession: 5, cultivation: 4, enforcement: 6, sharing: 1, consumption: 5, access: 1}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Germany
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Germany
+    - type: law
+      title: "Germany — Cannabis Act (KCanG)"
+      url: https://www.gesetze-im-internet.de/kcang/BJNR06D0B0024.html
+      locator: "Sections 11 ff., in force from 1 July 2024"
 
 - id: greece-prescriptions-2024
   date: 2024-02
@@ -16465,8 +16467,10 @@
   before: {possession: 3, cultivation: 1, enforcement: 3, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Argentina
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Argentina
+    - type: law
+      title: "Argentina — Decree 883/2020"
+      url: https://www.argentina.gob.ar/normativa/nacional/decreto-883-2020-344131/texto
+      locator: "Annex, article 8"
 
 - id: dominica-decriminalisation-2020
   date: "2020-10-30"
@@ -17260,19 +17264,25 @@
       url: https://www.ravimiamet.ee/en/node/83
 
 - id: ecuador-medical-2019
-  date: "2019-09"
+  date: "2020-06-21"
   category: medical
   tags: [hemp]
   country: ec
   title: Ecuador legalises medical cannabis and hemp
   description: >-
-    A reform of the criminal code took cannabis with less than 1% THC out of the list of controlled
-    substances and allowed cannabis medicines on prescription.
+    A reform of the criminal code took cannabis with less than 1% THC off the list of controlled
+    substances.[@1] Holding medicines made from cannabis stopped being punishable for people whose
+    illness is shown by a professional diagnosis.[@1] The law was published on 24 December 2019 and
+    took effect 180 days later.[@1,2]
   before: {possession: 3, cultivation: 1, enforcement: 4, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Ecuador
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Ecuador
+    - type: law
+      title: "Ecuador — Organic Law reforming the Comprehensive Criminal Code, 2019, UNODC copy"
+      url: https://sherloc.unodc.org/cld/uploads/res/document/ecu/2014/codigo_organico_integral_penal_html/Ley_Organica_Reformatoria_al_Codigo_Organico_Integral_Penal_2019.pdf
+      locator: "Article 127, amended article 220 and final provision"
+    - title: "Primicias — report on hemp growing and cannabis products in Ecuador"
+      url: https://primicias.ec/noticias/economia/elaboracion-productos-cannabis-legal-siembra
 
 - id: belize-industrial-hemp-regulations-2019
   date: "2019-08-17"
@@ -18866,13 +18876,15 @@
   description: >-
     Three and a half years after the law passed, registered residents could buy state-licensed
     cannabis in pharmacies. Home growing and clubs had opened in 2014; this was the route the law
-    had promised to most people. Banks threatened the pharmacies' accounts, and only a few took
-    part.
+    had promised to most people. Sixteen pharmacies had signed up when sales began.[@1] Within weeks
+    banks said they would close the accounts of pharmacies that sold it.[@2]
   before: {possession: 6, cultivation: 4, enforcement: 6, sharing: 3, consumption: 7, access: 2}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Uruguay
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Uruguay
+    - title: "Presidency of Uruguay — Cannabis sales in pharmacies begin on Wednesday 19 July"
+      url: https://www.gub.uy/presidencia/comunicacion/noticias/miercoles-19-julio-comenzara-venta-marihuana-farmacias
+    - title: "AFP via Yahoo News — Bank boycott snuffs Uruguay's legal marijuana sales"
+      url: https://sg.news.yahoo.com/bank-boycott-snuffs-uruguays-legal-marijuana-sales-054315673.html
 
 - id: spain-catalonia-club-law-2017
   date: "2017"
@@ -19588,8 +19600,9 @@
   before: {possession: 4, cultivation: 5, enforcement: 4, sharing: 2, consumption: 5, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Colombia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Colombia
+    - type: law
+      title: "Colombia — Law 1787 of 2016"
+      url: http://www.secretariasenado.gov.co/senado/basedoc/ley_1787_2016.html
 
 - id: colombia-medical-flower-2025
   date: "2025-10-27"
@@ -20007,20 +20020,22 @@
       url: https://en.wikipedia.org/wiki/Cannabis_in_Austria
 
 - id: chile-medical-decree-2015
-  date: "2015-12"
+  date: "2015-12-07"
   category: medical
   country: cl
   title: Chile allows cannabis medicines
   description: >-
-    A decree moved cannabis out of the list of banned substances so that medicines made from it can
-    be produced and sold in pharmacies on prescription.
+    The health ministry could now authorise cannabis for making medicines, which pharmacies may sell
+    on a prescription they keep.[@1] Everything else, from growing the drug to holding it, stayed
+    prohibited in the same decree, apart from approved research.[@1] It was published on 7 December
+    2015.[@1]
   before: {possession: 3, cultivation: 2, enforcement: 4, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Chile
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Chile
-    - title: Wikipedia — Cannabis en Chile
-      url: https://es.wikipedia.org/wiki/Cannabis_en_Chile
+    - type: law
+      title: "Chile — Decree 84 of the Ministry of Health, published 7 December 2015"
+      url: https://www.bcn.cl/leychile/navegar?idNorma=1085003
+      locator: "Amended article 5 and the rule on retained prescriptions"
 
 - id: mongolia-criminal-code-2015
   date: "2015-12-03"
@@ -21370,12 +21385,20 @@
   country: us
   title: Colorado and Washington become the first US states to legalise
   description: >-
-    Voters in both states approved possession by adults and a licensed market, the first anywhere in
-    the world. Shops opened in 2014, and the federal government chose not to block them.
+    Voters in both states approved possession of up to an ounce by adults over 21.[@1,2] They also
+    approved a licensed market, the first anywhere in the world.[@3] Colorado's amendment took
+    effect on 10 December 2012.[@2] Shops opened in 2014, and the federal government chose not to
+    block them.[@3]
   before: {possession: 2, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 2}
   checked: true
   sources:
-    - title: Wikipedia — Legal history of cannabis in the United States
+    - type: law
+      title: "Washington — Initiative Measure No. 502"
+      url: https://www.sos.wa.gov/_assets/elections/initiatives/i502.pdf
+    - type: law
+      title: "Colorado Supreme Court — opinion in case 15SC752, on Amendment 64"
+      url: https://www.coloradojudicial.gov/sites/default/files/2024-05/15SC752.pdf
+    - title: "Wikipedia — Legal history of cannabis in the United States"
       url: https://en.wikipedia.org/wiki/Legal_history_of_cannabis_in_the_United_States
 
 - id: sao-tome-penal-code-2012
@@ -22123,12 +22146,19 @@
   country: cz
   title: Czechia sets decriminalised amounts
   description: >-
-    A new criminal code and a government decree defined what counts as a small amount: up to 15 g
-    or five plants became an administrative offence with a fine, not a crime.
+    A new criminal code and government decrees defined what counts as more than a small
+    amount.[@1,2] Holding up to 15 g, or growing up to five plants, became an administrative offence
+    with a fine, not a crime.[@3]
   before: {possession: 2, cultivation: 1, enforcement: 4, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the Czech Republic
+    - type: law
+      title: "Czechia — Government Regulation 467/2009"
+      url: https://www.zakonyprolidi.cz/cs/2009-467
+    - type: law
+      title: "Czechia — Government Regulation 455/2009"
+      url: https://www.zakonyprolidi.cz/cs/2009-455
+    - title: "Wikipedia — Cannabis in the Czech Republic"
       url: https://en.wikipedia.org/wiki/Cannabis_in_the_Czech_Republic
 
 - id: china-yunnan-hemp-2010
@@ -22203,10 +22233,8 @@
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Argentina
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Argentina
-    - title: Wikipedia (Spanish) — Fallo Arriola
-      url: https://es.wikipedia.org/wiki/Fallo_Arriola
+    - title: "Palabras del Derecho — Aniversario del fallo Arriola"
+      url: https://www.palabrasdelderecho.com.ar/articulo/4477/Aniversario-del-fallo-Arriola-El-ambito-de-libertad-personal-para-elegir-y-sostener-un-proyecto-de-vida-
 
 - id: mexico-small-amounts-2009
   date: "2009-08-21"
@@ -22391,13 +22419,19 @@
   country: gb
   title: The United Kingdom moves cannabis back to Class B
   description: >-
-    Five years after downgrading it, the government returned cannabis to Class B against the advice
-    of its own drugs advisory council. The maximum for possession went back up from two to five
-    years in prison.
+    Five years after downgrading it, the government returned cannabis to Class B.[@1] The maximum
+    for possession went back up from two to five years in prison.[@2] The government's own drugs
+    advisory council had recommended leaving it in Class C.[@3]
   before: {possession: 2, cultivation: 1, enforcement: 4, sharing: 1, consumption: 2, access: 1}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the United Kingdom
+    - type: law
+      title: "UK — Misuse of Drugs Act 1971 (Amendment) Order 2008, SI 2008/3130"
+      url: https://www.legislation.gov.uk/uksi/2008/3130/made
+    - title: "UK Home Office — Impact assessment of reclassifying cannabis, 2008"
+      url: https://www.legislation.gov.uk/ukia/2008/253/pdfs/ukia_20080253_en.pdf
+      locator: "Background; penalties; cannabis warnings"
+    - title: "Wikipedia — Cannabis in the United Kingdom"
       url: https://en.wikipedia.org/wiki/Cannabis_in_the_United_Kingdom
 
 - id: switzerland-hemp-initiative-2008
@@ -22869,19 +22903,23 @@
       locator: Article 1(2), annex Articles 4-bis, 4-ter and 4-vicies ter; Gazette publication 27 February 2006
 
 - id: russia-six-grams-2006
-  date: "2006-02-07"
+  date: "2006-02-11"
   category: tightening
   tags: [thresholds]
   country: ru
   title: Russia cuts the decriminalised amount to 6 g
   description: >-
     Less than two years after setting generous thresholds, the government lowered them sharply.
-    Above 6 g of cannabis, possession is a crime again.
+    Holding more than 6 g of cannabis, or 2 g of hashish, became a crime again.[@1] The decree was
+    signed on 7 February 2006 and the earlier limits ended on 11 February.[@1,2]
   before: {possession: 3, cultivation: 1, enforcement: 2, sharing: 0, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "Russia — Government Decree No. 76 of 7 February 2006"
+      url: https://legalacts.ru/doc/postanovlenie-pravitelstva-rf-ot-07022006-n-76/
+    - title: "PMC — article on the 2006 change in Russian drug policy"
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2474596/
 
 - id: bosnia-narcotics-law-2005
   date: "2005-11-28"
@@ -23266,13 +23304,17 @@
   country: ru
   title: Russia decriminalises small amounts
   description: >-
-    New thresholds made possession of up to 20 g of cannabis an administrative offence punished by a
-    fine, not a crime.
+    New thresholds set a single dose of cannabis at 2 g and made possession a crime only above ten
+    doses.[@1] Up to 20 g became an administrative offence punished by a fine. The rules took effect
+    on 12 May 2004 and reached back to people already convicted, who could ask for their sentences
+    to be reviewed.[@2]
   before: {possession: 1, cultivation: 1, enforcement: 1, sharing: 0, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - title: "Kommersant — report on Government Decree No. 231 of 6 May 2004"
+      url: https://www.kommersant.ru/doc/579582
+    - title: "Gazeta.ru — report of 12 May 2004 on the new drug doses"
+      url: https://www.gazeta.ru/2004/05/12/oa_120471.shtml
 
 - id: australia-western-australia-notices-2004
   date: "2004-03-22"
@@ -23297,14 +23339,18 @@
   country: gb
   title: The United Kingdom downgrades cannabis to Class C
   description: >-
-    Cannabis moved from Class B to Class C. The maximum for possession fell from five to two years,
-    and police were told that adults caught with a small amount should normally get a warning, not
-    be arrested.
+    Cannabis moved from Class B to Class C.[@1] The maximum for possession fell from five to two
+    years.[@2] Police chiefs introduced cannabis warnings, and most adults caught with cannabis were
+    then warned and had it confiscated.[@2]
   before: {possession: 1, cultivation: 1, enforcement: 3, sharing: 1, consumption: 1, access: 1}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the United Kingdom
-      url: https://en.wikipedia.org/wiki/Cannabis_in_the_United_Kingdom
+    - type: law
+      title: "UK — Misuse of Drugs Act 1971 (Modification) (No. 2) Order 2003, SI 2003/3201"
+      url: https://www.legislation.gov.uk/uksi/2003/3201/made
+    - title: "UK Home Office — Impact assessment of reclassifying cannabis, 2008"
+      url: https://www.legislation.gov.uk/ukia/2008/253/pdfs/ukia_20080253_en.pdf
+      locator: "Background; penalties; cannabis warnings"
 
 - id: uk-cams-trial-results-2003
   date: "2003-11-08"
@@ -23774,13 +23820,19 @@
   country: ca
   title: Canada opens legal medical access
   description: >-
-    After courts ruled that a ban with no medical exemption was unconstitutional, federal
-    regulations let authorised patients possess cannabis and grow their own or name a grower.
-    Recreational possession stayed a crime.
+    Ontario's highest court had ruled in 2000 that a ban on possession with no legal route for
+    patients was unconstitutional.[@1] Federal regulations then let authorised patients possess
+    cannabis and grow their own or name a grower. They took effect on 30 July 2001.[@3] Canada was
+    the first country with a formal system of this kind.[@2] Recreational possession stayed a crime.
   before: {possession: 1, cultivation: 1, enforcement: 3, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Canada
+    - type: law
+      title: "Canada Gazette, Part I, 15 December 2012 — Marihuana for Medical Purposes Regulations, background"
+      url: https://canadagazette.gc.ca/rp-pr/p1/2012/2012-12-15/html/reg4-eng.html
+    - title: "CBC News — Marijuana's journey to legal health treatment: the Canadian experience"
+      url: https://www.cbc.ca/news/health/marijuana-s-journey-to-legal-health-treatment-the-canadian-experience-1.799488
+    - title: "Wikipedia — Cannabis in Canada"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Canada
 
 - id: mali-drug-law-2001
@@ -24364,15 +24416,17 @@
   country: cz
   title: Czechia makes possession a crime again
   description: >-
-    Possession for personal use had not been a crime since 1990. An amendment to the criminal code
-    made holding an amount "greater than small" a criminal offence, without saying how much that
-    was; smaller amounts stayed an administrative offence.
+    Possession for personal use had not been a crime since 1990.[@2] An amendment to the criminal
+    code made holding an amount "greater than small" a criminal offence, without saying how much
+    that was; smaller amounts were an administrative offence.[@1]
   before: {possession: 3, cultivation: 1, enforcement: 5, sharing: 1, consumption: 4, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the Czech Republic
-      url: https://en.wikipedia.org/wiki/Cannabis_in_the_Czech_Republic
-    - title: Wikipedia — Drug policy of the Czech Republic
+    - type: law
+      title: "Czechia — Act 112/1998"
+      url: https://www.zakonyprolidi.cz/cs/1998-112
+      locator: "Points 1 and 5; article II; in force 1 January 1999"
+    - title: "Wikipedia — Drug policy of the Czech Republic"
       url: https://en.wikipedia.org/wiki/Drug_policy_of_the_Czech_Republic
 
 - id: saint-vincent-us-eradication-1998
@@ -25066,13 +25120,17 @@
   subunit: ca
   title: California legalises medical cannabis
   description: >-
-    Proposition 215 let patients with a doctor's recommendation possess and grow cannabis, the first
-    state medical law. Dozens of states followed, and dispensaries became the first legal shops in
-    the country.
+    Proposition 215 protected patients with a doctor's recommendation, and their caregivers, from
+    prosecution for having and growing cannabis.[@1] It was the first state medical law.[@2] Dozens
+    of states followed, and dispensaries became the first legal shops in the country.[@2]
   before: {possession: 2, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Legal history of cannabis in the United States
+    - type: law
+      title: "California — Health and Safety Code, section 11362.5"
+      url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.5
+      locator: "Added 5 November 1996 by Proposition 215"
+    - title: "Wikipedia — Legal history of cannabis in the United States"
       url: https://en.wikipedia.org/wiki/Legal_history_of_cannabis_in_the_United_States
 
 - id: netherlands-five-grams-1996
@@ -25450,8 +25508,9 @@
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Colombia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Colombia
+    - type: law
+      title: "Constitutional Court of Colombia — Judgment C-221 of 1994"
+      url: https://www.corteconstitucional.gov.co/relatoria/1994/C-221-94.htm
 
 - id: germany-constitutional-court-1994
   date: "1994-03-09"
@@ -26034,21 +26093,22 @@
       url: https://sherloc.unodc.org/cld/uploads/res/document/tun/loi-no--92-52_html/Loi_n_92-52_du_18_mai_1992fr.pdf
 
 - id: spain-corcuera-law-1992
-  date: "1992-02-21"
+  date: "1992-03-13"
   category: tightening
   country: es
   title: Spain starts fining possession and use in public
   description: >-
-    Private use had been left alone since 1983. A public safety law now made having or using drugs
-    in a public place an administrative offence with a fine, which could be suspended if the person
-    entered treatment.
+    Private use had been left alone since 1983. A public safety law now made using drugs in public
+    places, and holding them illegally, a serious administrative offence.[@1] The penalty could be
+    suspended if the person entered treatment.[@1] Signed on 21 February 1992, the law took effect
+    on 13 March.[@1]
   before: {possession: 4, cultivation: 3, enforcement: 5, sharing: 2, consumption: 4, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Spain
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Spain
-    - title: Wikipedia (Spanish) — Cannabis en España
-      url: https://es.wikipedia.org/wiki/Cannabis_en_Espa%C3%B1a
+    - type: law
+      title: "Spain — Organic Law 1/1992 on the Protection of Citizens’ Security"
+      url: https://www.boe.es/buscar/doc.php?id=BOE-A-1992-4252
+      locator: "Article 25"
 
 - id: ecuador-law-108-1991
   date: "1990-09-17"
@@ -26344,10 +26404,12 @@
   before: {possession: 3, cultivation: 1, enforcement: 4, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Argentina
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Argentina
-    - title: Wikipedia — Cannabis en Argentina
-      url: https://es.wikipedia.org/wiki/Cannabis_en_Argentina
+    - type: law
+      title: "Argentina — Law 23.737"
+      url: https://www.argentina.gob.ar/normativa/nacional/ley-23737-138/actualizacion
+      locator: "Article 14; official gazette of 11 October 1989"
+    - title: "Palabras del Derecho — Aniversario del fallo Arriola"
+      url: https://www.palabrasdelderecho.com.ar/articulo/4477/Aniversario-del-fallo-Arriola-El-ambito-de-libertad-personal-para-elegir-y-sostener-un-proyecto-de-vida-
 
 - id: sudan-narcotics-act-1989
   date: "1989-07-27"
@@ -27861,21 +27923,22 @@
       locator: "pp. 341–361"
 
 - id: brazil-law-6368-1976
-  date: "1976-10-21"
+  date: "1976-11-21"
   category: easing
   tags: [trafficking]
   country: br
   title: Brazil separates users from traffickers again
   description: >-
-    Law 6.368 ended the 1968 rule that punished users like dealers. Possession for personal use
-    carried six months to two years in prison; trafficking carried three to fifteen.
+    Law 6.368 ended the 1968 rule that punished users like dealers.[@1] Possession for personal use
+    carried six months to two years in prison; trafficking carried three to fifteen.[@1,2] The law
+    was signed on 21 October 1976 and took effect 30 days after it was published.[@1]
   before: {possession: 1, cultivation: 1, enforcement: 0, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Brazil
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Brazil
-    - title: Wikipedia — Cannabis no Brasil
-      url: https://pt.wikipedia.org/wiki/Cannabis_no_Brasil
+    - type: law
+      title: "Brazil — Law 6.368 of 21 October 1976"
+      url: http://www.planalto.gov.br/ccivil_03/leis/L6368.htm
+      locator: "Articles 12, 16 and 47"
     - type: book
       title: "História da maconha no Brasil"
       authors: [Jean Marcel Carvalho França]
@@ -28306,10 +28369,12 @@
   before: {possession: 3, cultivation: 1, enforcement: 4, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Argentina
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Argentina
-    - title: Wikipedia — Cannabis en Argentina
-      url: https://es.wikipedia.org/wiki/Cannabis_en_Argentina
+    - type: law
+      title: "Argentina — Law 20.771"
+      url: https://www.argentina.gob.ar/normativa/nacional/norma-40025/texto
+      locator: "Article 6"
+    - title: "Palabras del Derecho — Aniversario del fallo Arriola"
+      url: https://www.palabrasdelderecho.com.ar/articulo/4477/Aniversario-del-fallo-Arriola-El-ambito-de-libertad-personal-para-elegir-y-sostener-un-proyecto-de-vida-
 
 - id: micronesia-controlled-substances-act-1974
   date: "1974"
@@ -28478,21 +28543,23 @@
       locator: "Annex, articles 1–3, 8 and 12–13."
 
 - id: latvia-soviet-ban-1974
-  date: "1974"
+  date: "1974-04-25"
   category: tightening
   country: lv
   title: The USSR tightens its drug law
   description: >-
-    Under Soviet law in Latvia smuggling and dealing in marijuana had been punished with one to
-    three years, while possession and use were not penalised. A Soviet decree of 1974 on
-    strengthening the fight against drug addiction changed that across the union, Soviet Latvia
-    included: possession without intent to sell became a crime.
+    A Soviet edict made it a crime to make, buy, hold or carry drugs even with no intent to sell,
+    with up to three years in prison or two years of correctional labour.[@1] The republics were
+    told to change their own codes, Soviet Latvia included.[@1] Until then possession and use had
+    gone unpunished.[@2]
   before: {possession: 3, cultivation: 1, enforcement: 3, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Drug policy of the Soviet Union
-      url: https://en.wikipedia.org/wiki/Drug_policy_of_the_Soviet_Union
-    - title: Wikipedia — Cannabis in Latvia
+    - type: law
+      title: "Presidium of the Supreme Soviet of the USSR — Edict 5928-VIII of 25 April 1974, consolidated 1991"
+      url: https://meganorm.ru/mega_doc/dop1/74/zakon_sssr_ot_25_12_1958_red_ot_08_04_1989_ob_utverzhdenii/0/ukaz_prezidiuma_vs_sssr_ot_25_04_1974_N_5928-VIII_ob.html
+      locator: "Articles 6 and 14"
+    - title: "Wikipedia — Cannabis in Latvia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Latvia
 
 - id: netherlands-lammie-interception-1974
@@ -28608,13 +28675,18 @@
   subunit: or
   title: Oregon becomes the first US state to decriminalise
   description: >-
-    Possession of up to an ounce became a violation with a $100 fine. Ten more states followed by
-    1978, covering about a third of Americans, before the trend stopped for two decades.
+    Possession of up to an ounce became a violation with a fine of at most $100, instead of a crime
+    with up to a year in jail. Oregon was the first state to do so. By 1978 eleven states had
+    reduced their penalties, before the trend stopped for two decades.
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Legal history of cannabis in the United States
-      url: https://en.wikipedia.org/wiki/Legal_history_of_cannabis_in_the_United_States
+    - title: "Oregon Daily Emerald, 5 October 1973 — Some grass possession penalties lessened"
+      url: https://oregonnews.uoregon.edu/lccn/2004260239/1973-10-05/ed-1/seq-1/
+    - title: "Associated Press, 25 December 1974 — Oregon adapts to mild marijuana law"
+      url: https://s3.documentcloud.org/documents/808796/oregon-adapts-to-mild-marijuana-law-dec-25-1974.pdf
+    - title: "Law & Society Review — Dissonance and Contradictions in the Origins of Marihuana Decriminalization, abstract"
+      url: https://www.cambridge.org/core/journals/law-and-society-review/article/abs/dissonance-and-contradictions-in-the-origins-of-marihuana-decriminalization/472BF8C55E898CD1B7CECBE1351A5EAC
     - type: chapter
       title: "PRIDE International and Drug War Diplomacy: The Parent Movement’s Global Battle against Marijuana in the United States, ca. 1970–1985"
       authors: [Emily Dufton]
@@ -28870,13 +28942,18 @@
   country: lu
   title: Luxembourg passes its drug law
   description: >-
-    The law on the sale of medicinal substances and the fight against drug addiction replaced the
-    1953 rules, under which holding cannabis without a licence was already an offence, and made using,
-    holding and growing it crimes, with prison for personal use.
+    Using cannabis, or holding it for oneself, now carried three months to three years in prison, a
+    fine, or both.[@1] Growing the plants came under state control.[@1] The law replaced one of 1922
+    on medicines and toxic substances.[@1] Holding cannabis without a licence had already been an
+    offence under rules of 1953.[@2]
   before: {possession: 2, cultivation: 1, enforcement: 3, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Luxembourg
+    - type: law
+      title: "Luxembourg — Law of 19 February 1973 on the sale of medicinal substances and the fight against drug addiction, Mémorial 1973 No. 12"
+      url: https://data.legilux.public.lu/file/eli-etat-leg-memorial-1973-12-fr-pdf.pdf
+      locator: "Articles 1, 7, 8 and 33"
+    - title: "Wikipedia — Cannabis in Luxembourg"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Luxembourg
 
 - id: us-california-legalisation-vote-1972
@@ -29237,15 +29314,17 @@
   title: The United States passes the Controlled Substances Act
   description: >-
     The Act replaced the tax law struck down the year before. It put marijuana in Schedule I, the
-    category for drugs with no accepted medical use, where it largely remains. It also repealed the
-    mandatory minimum sentences of the 1950s and made simple possession a misdemeanour.
+    category for drugs with no accepted medical use. Simple possession now carried at most a year in
+    prison for a first offence. The mandatory minimum sentences of the 1950s were repealed.
   before: {possession: 1, cultivation: 1, enforcement: 0, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Legal history of cannabis in the United States
+    - type: law
+      title: "United States — Public Law 91-513, 84 Stat. 1236"
+      url: https://www.govinfo.gov/content/pkg/STATUTE-84/pdf/STATUTE-84-Pg1236.pdf
+      locator: "Sections 202 and 404"
+    - title: "Wikipedia — Legal history of cannabis in the United States"
       url: https://en.wikipedia.org/wiki/Legal_history_of_cannabis_in_the_United_States
-    - title: Wikipedia — Controlled Substances Act
-      url: https://en.wikipedia.org/wiki/Controlled_Substances_Act
     - type: chapter
       title: "PRIDE International and Drug War Diplomacy: The Parent Movement’s Global Battle against Marijuana in the United States, ca. 1970–1985"
       authors: [Emily Dufton]
@@ -29381,14 +29460,15 @@
   country: pt
   title: Portugal makes drug use a crime
   description: >-
-    Decree-Law 420/70 was the first Portuguese law to punish using drugs, with up to two years in
-    prison. The approach lasted until the 2001 decriminalisation.
+    Decree-Law 420/70 of 3 September 1970 made using drugs a crime.[@1] The penalty was up to two
+    years in prison.[@2] The approach lasted until the 2001 decriminalisation.
   before: {possession: 2, cultivation: 1, enforcement: 3, sharing: 1, consumption: 2, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Portugal
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Portugal
-    - title: Wikipedia — Drug policy of Portugal
+    - title: "PMC — study of the evolution of Portuguese drug laws"
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8285857/
+      locator: "Section on 1970–2000"
+    - title: "Wikipedia — Drug policy of Portugal"
       url: https://en.wikipedia.org/wiki/Drug_policy_of_Portugal
 
 - id: papua-new-guinea-possession-act-1970
@@ -29702,7 +29782,7 @@
       locator: "pp. 342"
 
 - id: brazil-users-as-traffickers-1968
-  date: "1968-12-26"
+  date: "1968-12-27"
   category: tightening
   tags: [trafficking, military]
   country: br
@@ -29715,10 +29795,10 @@
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Brazil
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Brazil
-    - title: Wikipedia — Cannabis no Brasil
-      url: https://pt.wikipedia.org/wiki/Cannabis_no_Brasil
+    - type: law
+      title: "Brazil — Decree-Law 385 of 26 December 1968"
+      url: http://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/Del0385.htm
+      locator: "In force on publication, 27 December 1968"
     - type: book
       title: "História da maconha no Brasil"
       authors: [Jean Marcel Carvalho França]
@@ -29962,20 +30042,27 @@
       url: https://www.boe.es/eli/es/l/1967/04/08/17
 
 - id: nigeria-indian-hemp-decree-1966
-  date: "1966"
+  date: "1966-03-31"
   category: tightening
   tags: [military]
   country: ng
   title: Nigeria's military government issues the Indian Hemp Decree
   description: >-
     Months after taking power, the military government replaced colonial-era fines with some of the
-    harshest penalties in the world: the death penalty for cultivation, 21 years for importation,
-    and severe penalties for use and possession. The death penalty was later removed.
+    harshest penalties in the world. Growing cannabis carried death or at least 21 years in prison.
+    Importing or selling it carried death or at least 15 years, and smoking or possessing it at
+    least ten. The death penalty was later removed.
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Nigeria
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Nigeria
+    - type: law
+      title: "Nigeria — Indian Hemp Act, consolidated text"
+      url: https://placng.org/lawsofnigeria/print.php?sn=202
+      locator: "Commenced 31 March 1966"
+    - type: law
+      title: "Nigeria — Official Gazette supplement, 30 October 1975, Indian hemp amendment decree"
+      url: https://archive.gazettes.africa/archive/ng/1975/ng-government-gazette-supplement-dated-1975-10-30-no-53.pdf
+      locator: "Quotes the 1966 penalties it replaced"
     - type: chapter
       title: "The Origins of Cannabis Prohibition in Nigeria and the Indian Hemp Decree of 1966"
       authors: [Gernot Klantschnig]
@@ -31041,14 +31128,20 @@
   country: nl
   title: The Netherlands bans possession of cannabis
   description: >-
-    Import and export had been restricted since 1928. An amendment to the Opium Act now made
-    possessing, producing, selling and using cannabis offences too, with a maximum four-year prison
-    term, just over twenty years before the country became known for tolerating it.
+    Since 1928 only importing, exporting and transporting Indian hemp across the border had been
+    banned. An amendment to the Opium Act now made possessing and using it offences too, with up to
+    four years in prison if done on purpose. That was just over twenty years before the country
+    became known for tolerating it.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 8}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the Netherlands
-      url: https://en.wikipedia.org/wiki/Cannabis_in_the_Netherlands
+    - type: law
+      title: "Netherlands — Act of 18 June 1953, Staatsblad 322"
+      url: https://zoek.officielebekendmakingen.nl/stb-1953-322.pdf
+      locator: "Amended articles 3 and 10; issued 17 July 1953"
+    - type: law
+      title: "Netherlands — Explanatory memorandum to the bill amending the Opium Act, 1951–1952"
+      url: https://repository.overheid.nl/frbr/sgd/19511952/0000291177/1/pdf/SGD_19511952_0001950.pdf
     - type: chapter
       title: "Cannabis, Counterculture, and Criminals: The Rise of Smuggling in the Netherlands, ca. 1962–1976"
       authors: [Stephen Snelders]
@@ -31219,17 +31312,14 @@
   description: >-
     The Boggs Act gave marijuana and the narcotic drugs one scale of penalties: two to five years in
     prison for a first offence, five to ten for a second and ten to twenty for a third, each with a
-    fine of up to $2,000.[@1,2,3] From the second offence, probation, suspended sentences and parole were
-    barred.[@4] Seventeen states and Alaska passed their own "little Boggs acts" by 1953.[@4]
+    fine of up to $2,000.[@1] From the second offence, probation, suspended sentences and parole
+    were barred.[@1,2] Seventeen states and Alaska passed their own "little Boggs acts" by 1953.[@2]
   before: {possession: 1, cultivation: 1, enforcement: 2, sharing: 1, consumption: 1, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Boggs Act
-      url: https://en.wikipedia.org/wiki/Boggs_Act
-    - title: Wikipedia — Legal history of cannabis in the United States
-      url: https://en.wikipedia.org/wiki/Legal_history_of_cannabis_in_the_United_States
-    - title: Wikipedia — Boggs Act of 1951
-      url: https://en.wikipedia.org/wiki/Boggs_Act_of_1951
+    - type: law
+      title: "United States — Boggs Act, 65 Stat. 767"
+      url: https://www.govinfo.gov/content/pkg/STATUTE-65/pdf/STATUTE-65-Pg767.pdf
     - type: book
       title: "The Marijuana Conviction: A History of Marijuana Prohibition in the United States"
       authors: [Richard J. Bonnie, Charles H. Whitebread II]
@@ -31767,14 +31857,18 @@
   country: jp
   title: Japan passes the Cannabis Control Act
   description: >-
-    Hemp had been an everyday crop in Japan for centuries. Under the American occupation, a new law
-    banned possession and made growing subject to a licence, which was kept mainly for farmers
-    supplying fibre for ropes and shrines. It did not punish use, which shielded farmers who might
-    breathe in their crop. Japan had about 25,000 hemp farms in 1950 and 37 licensed ones in 2016.
+    Hemp had been an everyday crop in Japan for centuries.[@2] Under the American occupation, a new
+    law let only licensed growers and researchers possess or grow it.[@1] It did not punish use,
+    which shielded farmers who might breathe in their crop.[@2] Japan had about 25,000 hemp farms in
+    1950 and 37 licensed ones in 2016.[@2]
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Japan
+    - type: law
+      title: "Japan — Cannabis Control Act, Act No. 124 of 10 July 1948"
+      url: https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480710124.htm
+      locator: "Articles 2–4"
+    - title: "Wikipedia — Cannabis in Japan"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Japan
 
 - id: netherlands-amsterdam-narcotics-section-1947
@@ -32969,16 +33063,19 @@
   country: us
   title: The United States passes the Marihuana Tax Act
   description: >-
-    Most states had already restricted cannabis.[@1,3] The federal act did not ban it outright but taxed
-    and registered every transaction so heavily that legal supply, including prescriptions, became
-    impractical.[@1,2,4] The first arrests came within days.[@1]
+    Most states had already restricted cannabis.[@3] The federal act did not ban it outright but
+    registered and taxed every transfer: $1 an ounce for registered people and $100 an ounce for
+    everyone else.[@2] That made legal supply, including prescriptions, impractical.[@4] It was
+    approved on 2 August 1937 and took effect on 1 October.[@1,2]
   before: {possession: 2, cultivation: 2, enforcement: 3, sharing: 2, consumption: 2, access: 2}
   checked: true
   sources:
-    - title: Wikipedia — Marihuana Tax Act of 1937
-      url: https://en.wikipedia.org/wiki/Marihuana_Tax_Act_of_1937
-    - title: Wikipedia — Timeline of cannabis law
-      url: https://en.wikipedia.org/wiki/Timeline_of_cannabis_law
+    - type: law
+      title: "United States — Marihuana Tax Act of 1937, 50 Stat. 551"
+      url: https://www.govinfo.gov/content/pkg/STATUTE-50/pdf/STATUTE-50-Pg551.pdf
+    - type: law
+      title: "Marihuana Tax Act of 1937 and regulations, full text, Schaffer Library"
+      url: https://www.druglibrary.org/schaffer/hemp/taxact/mjtaxact.htm
     - type: chapter
       title: "Squaring a Circle: Cannabis and the Dubious Legacy of the League of Nations"
       authors: [Haggai Ram]
@@ -33640,45 +33737,58 @@
       url: https://saudipedia.com/en/law-of-combating-narcotics-and-psychotropic-substances-in-the-kingdom
 
 - id: russia-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: ru
   title: The Soviet Union bans growing cannabis
   description: >-
-    The Soviet Union prohibited the unauthorised cultivation of Indian hemp and the opium poppy.
+    The Soviet Union banned sowing Indian hemp from 1935, except for crops grown only for medicine
+    and science.[@1] Unauthorised growers faced criminal liability and lost the crop, and the
+    republics were told to change their criminal codes.[@1] The decree was signed on 27 October
+    1934.[@1]
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "USSR — Decree prohibiting opium-poppy and Indian-hemp sowing, 27 October 1934, Istmat reproduction"
+      url: https://istmat.org/node/42491
+      locator: "Collected Laws of the USSR, 1934, No. 56, article 422; commencement from 1935"
 
 - id: ukraine-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: ua
   title: The Soviet ban on growing cannabis covers Ukraine
   description: >-
-    The Soviet Union prohibited the unauthorised cultivation of Indian hemp and the opium poppy.
-    Ukraine was a Soviet republic.
+    The Soviet Union banned sowing Indian hemp from 1935, except for crops grown only for medicine
+    and science.[@1] Unauthorised growers faced criminal liability and lost the crop, and the
+    republics were told to change their criminal codes.[@1] The decree was signed on 27 October
+    1934.[@1] Ukraine was a Soviet republic.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "USSR — Decree prohibiting opium-poppy and Indian-hemp sowing, 27 October 1934, Istmat reproduction"
+      url: https://istmat.org/node/42491
+      locator: "Collected Laws of the USSR, 1934, No. 56, article 422; commencement from 1935"
 
 - id: belarus-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: by
   title: The Soviet ban on growing cannabis covers Belarus
   description: >-
-    The Soviet Union prohibited the unauthorised cultivation of Indian hemp and the opium poppy.
-    Belarus was a Soviet republic.
+    The Soviet Union banned sowing Indian hemp from 1935, except for crops grown only for medicine
+    and science.[@1] Unauthorised growers faced criminal liability and lost the crop, and the
+    republics were told to change their criminal codes.[@1] The decree was signed on 27 October
+    1934.[@1] Belarus was a Soviet republic.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "USSR — Decree prohibiting opium-poppy and Indian-hemp sowing, 27 October 1934, Istmat reproduction"
+      url: https://istmat.org/node/42491
+      locator: "Collected Laws of the USSR, 1934, No. 56, article 422; commencement from 1935"
 
 - id: moldova-soviet-possession-crime-1974
   date: "1974-04-25"
@@ -33707,18 +33817,23 @@
       url: https://meganorm.ru/mega_doc/dop1/74/zakon_sssr_ot_25_12_1958_red_ot_08_04_1989_ob_utverzhdenii/0/ukaz_prezidiuma_vs_sssr_ot_25_04_1974_N_5928-VIII_ob.html
 
 - id: moldova-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: md
   title: The Soviet ban on growing cannabis covers Moldova
   description: >-
-    The Soviet Union prohibited the unauthorised cultivation of Indian hemp and the opium poppy.
-    Moldova was a Soviet republic from 1940.
+    The Soviet Union banned sowing Indian hemp from 1935, except for crops grown only for medicine
+    and science.[@1] Unauthorised growers faced criminal liability and lost the crop, and the
+    republics were told to change their criminal codes.[@1] The decree was signed on 27 October
+    1934.[@1] It applied at once east of the Dniester; most of today's Moldova belonged to Romania
+    until the Soviet Union took it in 1940.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "USSR — Decree prohibiting opium-poppy and Indian-hemp sowing, 27 October 1934, Istmat reproduction"
+      url: https://istmat.org/node/42491
+      locator: "Collected Laws of the USSR, 1934, No. 56, article 422; commencement from 1935"
 
 - id: georgia-soviet-possession-crime-1974
   date: "1974-04-25"
@@ -33756,21 +33871,25 @@
         draws an administrative penalty; repeat within a year brings up to three years)
 
 - id: georgia-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: ge
   title: The Soviet ban on growing cannabis covers Georgia
   description: >-
-    The Soviet Union prohibited the unauthorised cultivation of Indian hemp and the opium poppy.
-    Georgia was a Soviet republic.
+    The Soviet Union banned sowing Indian hemp from 1935, except for crops grown only for medicine
+    and science.[@1] Unauthorised growers faced criminal liability and lost the crop, and the
+    republics were told to change their criminal codes.[@1] The decree was signed on 27 October
+    1934.[@1] Georgia was a Soviet republic.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "USSR — Decree prohibiting opium-poppy and Indian-hemp sowing, 27 October 1934, Istmat reproduction"
+      url: https://istmat.org/node/42491
+      locator: "Collected Laws of the USSR, 1934, No. 56, article 422; commencement from 1935"
 
 - id: armenia-soviet-ban-1934
-  date: "1934-10-27"
+  date: "1935"
   category: ban
   country: am
   title: The Soviet ban on growing cannabis covers Armenia
@@ -33815,7 +33934,7 @@
       locator: "Header names the 25 April 1974 decree on strengthening the fight against drug addiction."
 
 - id: azerbaijan-soviet-ban-1934
-  date: "1934-10-27"
+  date: "1935"
   category: ban
   country: az
   title: The Soviet Union bans unauthorised Indian hemp growing, Azerbaijan included
@@ -33951,18 +34070,22 @@
         liability, confiscation and commencement from 1935
 
 - id: turkmenistan-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: tm
   title: The Soviet ban on growing cannabis covers Turkmenistan
   description: >-
-    The Soviet Union prohibited the unauthorised cultivation of Indian hemp and the opium poppy.
-    Turkmenistan was a Soviet republic.
+    The Soviet Union banned sowing Indian hemp from 1935, except for crops grown only for medicine
+    and science.[@1] Unauthorised growers faced criminal liability and lost the crop, and the
+    republics were told to change their criminal codes.[@1] The decree was signed on 27 October
+    1934.[@1] Turkmenistan was a Soviet republic.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Russia
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Russia
+    - type: law
+      title: "USSR — Decree prohibiting opium-poppy and Indian-hemp sowing, 27 October 1934, Istmat reproduction"
+      url: https://istmat.org/node/42491
+      locator: "Collected Laws of the USSR, 1934, No. 56, article 422; commencement from 1935"
 
 - id: uzbekistan-soviet-ban-1934
   date: "1935"
@@ -34656,14 +34779,21 @@
   country: rs
   title: Yugoslavia's criminal code covers Serbia
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. Serbia was part of the
-    kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] Serbia was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: croatia-yugoslav-code-1930
   date: "1930-01-01"
@@ -34671,14 +34801,21 @@
   country: hr
   title: Yugoslavia's criminal code covers Croatia
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. Croatia was part of the
-    kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] Croatia was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: slovenia-yugoslav-code-1930
   date: "1930-01-01"
@@ -34686,14 +34823,21 @@
   country: si
   title: Yugoslavia's criminal code covers Slovenia
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. Slovenia was part of
-    the kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] Slovenia was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: bosnia-and-herzegovina-yugoslav-code-1930
   date: "1930-01-01"
@@ -34701,14 +34845,21 @@
   country: ba
   title: Yugoslavia's criminal code covers Bosnia and Herzegovina
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. Bosnia and Herzegovina
-    was part of the kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] Bosnia and Herzegovina was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: montenegro-yugoslav-code-1930
   date: "1930-01-01"
@@ -34716,14 +34867,21 @@
   country: me
   title: Yugoslavia's criminal code covers Montenegro
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. Montenegro was part of
-    the kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] Montenegro was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: north-macedonia-yugoslav-code-1930
   date: "1930-01-01"
@@ -34731,14 +34889,21 @@
   country: mk
   title: Yugoslavia's criminal code covers North Macedonia
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. North Macedonia was
-    part of the kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] North Macedonia was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: kosovo-yugoslav-code-1930
   date: "1930-01-01"
@@ -34746,16 +34911,21 @@
   country: xk
   title: Yugoslavia's criminal code covers Kosovo
   description: >-
-    The criminal code of the Kingdom of Yugoslavia took effect and set prison sentences for drug
-    offences. Yugoslavia had ratified the Geneva convention the year before. Kosovo was part of the
-    kingdom.
+    The criminal code of the Kingdom of Yugoslavia took effect and punished serving narcotics to
+    others with up to six months in prison.[@1] Enjoying them was not punishable, as a hashish
+    seller's trial in 1934 showed.[@2] Kosovo was part of the kingdom.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Serbia
+    - title: "Wikipedia — Cannabis in Serbia"
       url: https://en.wikipedia.org/wiki/Cannabis_in_Serbia
-    - title: Wikipedia — Cannabis in Kosovo
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Kosovo
+    - type: journal
+      title: "The use of psychoactive substances in the Kingdom of Serbs, Croats, and Slovenes (1918-1929) and the Kingdom of Yugoslavia (1929-1941)"
+      authors: [Aleksandar Medarević, Kristina Djordjić]
+      container: "Vojnosanitetski Pregled"
+      year: 2024
+      url: https://aseestant.ceon.rs/index.php/vsp/article/download/48622/25097/
+      locator: "Vol. 81(4), pp. 247–252; the 1934 trial in Skopje"
 
 - id: germany-opium-law-1929
   date: "1929-12-10"
@@ -34993,7 +35163,12 @@
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the United Kingdom
+    - title: "House of Lords, 28 July 1925 — Dangerous Drugs Bill, second reading"
+      url: https://api.parliament.uk/historic-hansard/lords/1925/jul/28/dangerous-drugs-bill-hl
+    - title: "PMC — history of British medicines and drugs legislation"
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10087031/
+      locator: "Section on the 1925 Act"
+    - title: "Wikipedia — Cannabis in the United Kingdom"
       url: https://en.wikipedia.org/wiki/Cannabis_in_the_United_Kingdom
     - type: book
       title: "Cannabis Britannica: Empire, Trade, and Prohibition, 1800–1928"
@@ -35206,15 +35381,14 @@
   country: nl
   title: The Netherlands restricts the cannabis trade
   description: >-
-    To carry out the Geneva convention, a new Opium Act prohibited importing and exporting Indian
-    hemp. Possession and use inside the country were not covered until 1953.
+    To carry out the Geneva convention, a new Opium Act prohibited importing, exporting and transit
+    of Indian hemp. Possession and use inside the country were not covered until 1953.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in the Netherlands
-      url: https://en.wikipedia.org/wiki/Cannabis_in_the_Netherlands
-    - title: Wikipedia — Opium Law
-      url: https://en.wikipedia.org/wiki/Opium_Law
+    - type: law
+      title: "Netherlands — Explanatory memorandum to the bill amending the Opium Act, 1951–1952"
+      url: https://repository.overheid.nl/frbr/sgd/19511952/0000291177/1/pdf/SGD_19511952_0001950.pdf
     - type: chapter
       title: "Cannabis, Counterculture, and Criminals: The Rise of Smuggling in the Netherlands, ca. 1962–1976"
       authors: [Stephen Snelders]
@@ -36017,8 +36191,12 @@
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   sources:
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: "International Opium Convention, Geneva, 19 February 1925"
+      url: https://treaties.un.org/doc/Treaties/1925/02/19250219%2006-36%20AM/Ch_VI_6_6a_6bp.pdf
+    - type: law
+      title: "Single Convention on Narcotic Drugs, 1961"
+      url: https://www.unodc.org/pdf/convention_1961_en.pdf
 
 - id: dubai-dangerous-drugs-law-1971
   date: "1971"
@@ -36499,8 +36677,12 @@
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   sources:
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: "International Opium Convention, Geneva, 19 February 1925"
+      url: https://treaties.un.org/doc/Treaties/1925/02/19250219%2006-36%20AM/Ch_VI_6_6a_6bp.pdf
+    - type: law
+      title: "Single Convention on Narcotic Drugs, 1961"
+      url: https://www.unodc.org/pdf/convention_1961_en.pdf
 
 - id: tonga-drugs-poisons-act-1930
   date: "1930-08-12"
@@ -37252,13 +37434,19 @@
   title: South Africa bans dagga nationwide
   description: >-
     Provinces had restricted dagga since the nineteenth century, at first only for Indian labourers.
-    A national law now prohibited growing, selling and possessing it. South Africa then asked the
-    League of Nations to put cannabis under international control.
+    An amendment to the national customs law now made it a criminal drug. The office of Prime
+    Minister Smuts then asked the League of Nations to put cannabis under international control,
+    which it did in 1925.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in South Africa
-      url: https://en.wikipedia.org/wiki/Cannabis_in_South_Africa
+    - type: journal
+      title: "Cannabis policing in mid-twentieth century South Africa"
+      authors: [Phumla Innocent Nkosi, Richard Devey, Thembisa Waetjen]
+      container: "Historia"
+      year: 2020
+      url: https://upjournals.up.ac.za/index.php/historia/article/download/832/739/3178
+      locator: "65(1), pp. 61–86"
     - type: chapter
       title: "Dagga: How South Africa Made a Dangerous Drug, 1902–1928"
       authors: [Thembisa Waetjen]
@@ -37678,15 +37866,19 @@
   country: mx
   title: Mexico bans marijuana
   description: >-
-    A federal decree removed marijuana from the medicines recognised by the sanitary code and
-    penalised unauthorised sale and possession with a fine or, if the fine could not be paid,
-    fifteen days in jail. Its title also placed cultivation under the new national policy. Isaac
-    Campos dates the sanitary council's proclamation of the dispositions to 2 March 1920.
+    A federal decree strictly prohibited growing and trading marijuana, while opium, morphine and
+    cocaine stayed legal as medicines under state control. The rules were sanitary and carried no
+    criminal sentences. Unauthorised sale and possession brought a fine or, if it could not be paid,
+    fifteen days in jail. Isaac Campos dates the sanitary council's proclamation of the dispositions
+    to 2 March 1920.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 1}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Mexico
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Mexico
+    - type: chapter
+      title: "A partir de la Constitución de 1917, cien años de política de drogas en México"
+      authors: [Jorge Javier Romero Vadillo]
+      url: https://archivos.juridicas.unam.mx/www/bjv/libros/9/4320/21.pdf
+      locator: "pp. 326–328"
     - type: chapter
       title: "A Historical Approach to the Criminalization of Marijuana Use in Mexico"
       authors: [José Domingo Schievenini]
@@ -38165,15 +38357,17 @@
   country: fr
   title: France passes its first drug law
   description: >-
-    Hashish was listed with opium and cocaine. The law punished importing, selling, possessing and
-    using these drugs in company, but left private use alone, which stayed the position until 1970.
+    Hashish was listed with opium and cocaine. Breaking the rules on these drugs, using them in
+    company or being found carrying them without good reason brought three months to two years in
+    prison, a fine, or both. Using them alone was not named as an offence, which stayed the position
+    until 1970.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in France
-      url: https://en.wikipedia.org/wiki/Cannabis_in_France
-    - title: Wikipedia — Cannabis en France
-      url: https://fr.wikipedia.org/wiki/Cannabis_en_France
+    - type: law
+      title: "France — Law of 12 July 1916, Criminocorpus"
+      url: https://criminocorpus.org/ref/25/17187/
+      locator: "Articles 2 and 3"
     - type: chapter
       title: "Taming the Orient: France and the First Global Movement to Medicalize Cannabis, ca. 1800–1850"
       authors: [David A. Guba Jr.]
@@ -38298,13 +38492,25 @@
   country: tt
   title: Trinidad puts ganja under licence
   description: >-
-    The Ganja Ordinance created a licensed system for selling cannabis, which Indian indentured
-    workers had brought to the islands. Ten years later it was banned outright.
+    The Ganja Ordinance allowed growing under the director of agriculture and set rules for
+    importing, packing, taxing and selling cannabis, with limits on how much people could
+    possess.[@1] Indian indentured workers had brought the smoking custom to the islands.[@2] The
+    licences ended with the [ban of 1925](/history/trinidad-ganja-ordinance-1925/).
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 8}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Trinidad and Tobago
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Trinidad_and_Tobago
+    - type: report
+      title: "House of Representatives debate, 11 December 2019 (unrevised)"
+      authors: [Parliament of Trinidad and Tobago]
+      year: 2019
+      url: https://www.ttparliament.org/wp-content/uploads/2022/01/hh20191211.pdf
+      locator: "pp. 23–24, Attorney General Faris Al-Rawi"
+    - type: journal
+      title: "Altered States: Globalization, Governmentality, and Ganja in the British Caribbean, 1880–1913"
+      authors: [Eron Ackerman]
+      container: "Points — the Blog of the Alcohol and Drugs History Society"
+      year: 2014
+      url: https://www.pointshistory.org/post/pushing-drugs-beyond-borders-cannabis-and-heroin-in-modern-atlantic-history-the-b
 
 - id: us-el-paso-ban-1915
   date: "1915"
@@ -38461,15 +38667,20 @@
   country: ke
   title: The East Africa Protectorate bans cannabis
   description: >-
-    The Opium Ordinance of the British protectorate that became Kenya took effect and prohibited
-    cannabis, which had been widely used there.
+    The Abuse of Opiates Prevention Ordinance of the British protectorate that became Kenya took
+    effect. It banned possessing, making and exporting cannabis, or bhang, without a permit, with a
+    fine of up to 750 rupees, six months in prison or both. People who smoked it for medical reasons
+    could get a permit, yet owning a pipe was an offence. Cannabis had been widely used there.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Timeline of cannabis law
-      url: https://en.wikipedia.org/wiki/Timeline_of_cannabis_law
-    - title: Wikipedia — Cannabis in Kenya
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Kenya
+    - type: journal
+      title: "Cannabis in Kenya"
+      authors: [Samson Ndanyi]
+      container: "Southern Journal for Contemporary History"
+      year: 2021
+      url: https://journals.ufs.ac.za/index.php/jch/article/download/5623/4374
+      locator: "46(2), pp. 9–13"
     - type: chapter
       title: "Sub-Saharan Africa, Cannabis, and Contemporary Drug Policy"
       authors: [Neil Carrier]
@@ -38496,8 +38707,8 @@
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Jamaica
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Jamaica
+    - title: "Jamaica Observer — The ganja law of 1913: 100 years of oppressive injustice"
+      url: https://jamaicaobserver.com/columns/the-ganja-law-of-1913-100-years-of-oppressive-injustice
     - type: chapter
       title: "Ganja Madness: Cannabis, Insanity, and Indentured Labor in British Guiana and Trinidad, 1881–1912"
       authors: [Jamie Banks]
@@ -40818,23 +41029,26 @@
       url: https://www.tni.org/files/download/rise_and_decline_web.pdf
 
 - id: burma-hemp-drugs-prohibited-1874
-  date: "1874"
+  date: "1873"
   category: ban
   tags: [colonial, madness]
   country: mm
   title: British India prohibits hemp drugs in Burma
   description: >-
-    After its inquiry of 1872 concluded that habitual use of hemp drugs tends to produce insanity,
-    the Government of India prohibited their cultivation and use in Burma, while it went on
-    licensing and taxing them in India. Importing them by sea was prohibited in 1874, and possession
-    was illegal by the end of the decade. Indian workers, soldiers and police in Burma went on
-    wanting ganja, and by the 1890s officials in Rangoon admitted that the prohibition was
-    ineffective there. The exact year of the first order is not given in the sources read.
+    The British government of India prohibited growing and selling ganja in Burma in 1873, while it
+    went on licensing and taxing it in India. An inquiry of 1872 had concluded that habitual use of
+    hemp drugs tends to produce insanity. Importing ganja by sea was prohibited in September 1874.
+    Indian workers, soldiers and police in Burma went on wanting it, and by the 1890s officials in
+    Rangoon admitted that the prohibition was ineffective there.
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   related:
     - myanmar-dangerous-drugs-act-1931
   sources:
+    - type: report
+      title: "Report of the Indian Hemp Drugs Commission, 1893–94, chapter XVI, p. 339"
+      url: https://deriv.nls.uk/dcn9/7443/74435087.9.htm
+      locator: "Letter of the Government of India to the Chief Commissioner of Burma, 1878"
     - type: book
       title: "Cannabis Britannica: Empire, Trade, and Prohibition, 1800–1928"
       authors: [James H. Mills]
@@ -40842,8 +41056,6 @@
       year: 2003
       isbn: "0-19-924938-5"
       locator: "pp. 83, 93, 110, 214"
-    - title: Wikipedia — Cannabis in Myanmar
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Myanmar
 
 - id: india-cannabis-insanity-inquiry-1872
   date: '1872'
@@ -41153,15 +41365,19 @@
   country: gy
   title: British Guiana regulates the sale of bhang
   description: >-
-    Ordinance No. 22 licensed the sale of ganja and bhang.[@1] The chapter describes the measure as
+    An ordinance licensed the sale of ganja and bhang.[@1,2] The chapter describes the measure as
     anticipatory: officials introduced it before cannabis was treated as a significant local
-    problem. The smoking custom had arrived with indentured labourers from India, though by the
+    problem.[@2] The smoking custom had arrived with indentured labourers from India, though by the
     early twentieth century it had fallen from fashion.[@2]
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Guyana
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Guyana
+    - type: journal
+      title: "Altered States: Globalization, Governmentality, and Ganja in the British Caribbean, 1880–1913"
+      authors: [Eron Ackerman]
+      container: "Points — the Blog of the Alcohol and Drugs History Society"
+      year: 2014
+      url: https://www.pointshistory.org/post/pushing-drugs-beyond-borders-cannabis-and-heroin-in-modern-atlantic-history-the-b
     - type: chapter
       title: "Ganja Madness: Cannabis, Insanity, and Indentured Labor in British Guiana and Trinidad, 1881–1912"
       authors: [Jamie Banks]
@@ -44042,19 +44258,23 @@
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11780856/
 
 - id: armenia-soviet-possession-crime-1974
-  date: "1974"
+  date: "1974-04-25"
   category: tightening
   country: am
   title: Soviet law makes possession for personal use a crime in Armenia
   description: >-
-    Until 1974 the Soviet criminal codes punished making and dealing in drugs; personal use and
-    possession without intent to sell carried no penalty. A decree of the Supreme Soviet, copied
-    into the code of every republic, made possession without intent to sell punishable with up
-    to three years in prison. Armenia was a Soviet republic.
+    A Soviet edict made possession without intent to sell punishable with up to three years in
+    prison or two years of correctional labour, and told every republic to change its code.[@1]
+    Until then the Soviet codes had punished making and dealing in drugs, but not personal use or
+    possession.[@2] Armenia was a Soviet republic.
   before: {possession: 3, cultivation: 1, enforcement: 3, sharing: 1, consumption: 3, access: 0}
   checked: true
   sources:
-    - title: Wikipedia — Drug policy of the Soviet Union
+    - type: law
+      title: "Presidium of the Supreme Soviet of the USSR — Edict 5928-VIII of 25 April 1974, consolidated 1991"
+      url: https://meganorm.ru/mega_doc/dop1/74/zakon_sssr_ot_25_12_1958_red_ot_08_04_1989_ob_utverzhdenii/0/ukaz_prezidiuma_vs_sssr_ot_25_04_1974_N_5928-VIII_ob.html
+      locator: "Articles 6 and 14"
+    - title: "Wikipedia — Drug policy of the Soviet Union"
       url: https://en.wikipedia.org/wiki/Drug_policy_of_the_Soviet_Union
 
 - id: armenia-police-exterminate-wild-hemp-2018
@@ -63001,8 +63221,6 @@
       publisher: Oxford University Press
       year: 2003
       isbn: "9780199249381"
-    - title: Wikipedia — Cannabis in Bangladesh
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Bangladesh
 
 - id: bengal-ganja-harvest-customs-1876
   date: "1876"
@@ -63406,7 +63624,7 @@
       url: https://www.cylaw.org/nomoi/arith/1925_1_022.pdf
 
 - id: transnistria-soviet-ban-1934
-  date: "1934"
+  date: "1935"
   category: ban
   country: xt
   title: The Soviet ban on growing cannabis covers Transnistria
@@ -63424,7 +63642,7 @@
       locator: "Collected Laws of the USSR, 1934, No. 56, article 422: prohibition on sowing Indian hemp without permit from 1935, criminal liability with crop confiscation"
 
 - id: abkhazia-soviet-ban-1934
-  date: "1934-10-27"
+  date: "1935"
   category: ban
   country: xa
   title: The Soviet ban on growing cannabis covers Abkhazia
@@ -63684,8 +63902,12 @@
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
   estimate: true
   sources:
-    - title: Wikipedia — International Opium Convention
-      url: https://en.wikipedia.org/wiki/International_Opium_Convention
+    - type: law
+      title: "International Opium Convention, Geneva, 19 February 1925"
+      url: https://treaties.un.org/doc/Treaties/1925/02/19250219%2006-36%20AM/Ch_VI_6_6a_6bp.pdf
+    - type: law
+      title: "Single Convention on Narcotic Drugs, 1961"
+      url: https://www.unodc.org/pdf/convention_1961_en.pdf
 
 - id: turks-and-caicos-jamaican-ganja-law-1948
   date: "1948-04-15"

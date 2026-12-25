@@ -53,9 +53,9 @@ smoking as proof that discipline had gone lax.[@1]
 
 The Indian Hemp Decree was the first Nigerian drug law about a single substance.
 
-- **Cultivation:** death.
-- **Importation:** twenty-one years in prison.
-- **Use and possession:** tough penalties as well.
+- **Cultivation:** death, or at least twenty-one years in prison.
+- **Importation and sale:** death, or at least fifteen years.
+- **Use and possession:** at least ten years.
 
 It set aside the one medical voice available. The psychiatrist
 [Thomas Adeoye Lambo](/history/nigeria-lambo-addiction-study-1965/) had published a

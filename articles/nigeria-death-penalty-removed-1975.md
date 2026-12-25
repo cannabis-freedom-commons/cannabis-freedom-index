@@ -22,8 +22,8 @@ military government that had written the penalty took it out.
 
 The [Indian Hemp Decree of 1966](/history/nigeria-indian-hemp-decree-1966/) had been
 issued months after the first coup, as part of a campaign against indiscipline. It set
-death for cultivation, twenty-one years for importation and heavy penalties for
-possession and use.
+death or at least twenty-one years for cultivation, death or at least fifteen years
+for importation and sale, and at least ten years for possession and use.
 
 ## Why it changed
 
