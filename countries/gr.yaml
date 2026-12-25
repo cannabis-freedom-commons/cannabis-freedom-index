@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 300
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal use is a misdemeanour that is rarely jailed. Medical cannabis was legalised in 2017 and
   production licences are issued.
@@ -29,33 +29,35 @@ segments:
   possession:
     text: >-
       Under Law 4139/2013, using drugs or obtaining or processing them for personal use, in
-      quantities for one's own needs, carries at most five months in prison.[@euda_cdr18,n4139] The
-      offence stays off the criminal record if no further relevant offence follows within five
-      years, and courts can suspend the penalty for offenders entering a recognised treatment
-      programme.[@euda_cdr18] No fixed quantity defines personal use; the judge decides on the
+      quantities for one's own needs, is a crime with at most five months in prison.[@n4139,bark26] A
+      court can leave it unpunished when it was a one-off and unlikely to happen again, and
+      convictions are left out of copies of the criminal record.[@n4139] Courts can also suspend the
+      penalty for offenders entering a recognised treatment programme.[@euda_cdr18] No fixed quantity defines personal use; the judge decides on the
       substance, its quantity and purity, and the offender's needs.[@euda_cdr18]
       [Personal use became a minor offence in 2013.](/history/greece-law-4139-2013/)
     sources:
       - euda_cdr18
       - n4139
+      - bark26
     penalties:
       - label: Personal-use quantity (misdemeanour)
-        treatment: civil
-        term: Possession
+        treatment: criminal
+        term: Misdemeanour (plimmelima)
         prison: 5 months
-        note: Usually suspended or replaced by treatment; off the record if no repeat within five years
+        note: Usually suspended or replaced by treatment; a one-off can go unpunished; left out of copies of the criminal record
   cultivation:
     text: >-
       Growing cannabis plants in numbers and areas justified for personal use falls under the same
-      personal-use misdemeanour, at most five months.[@euda_cdr18] Anything more counts as
+      personal-use misdemeanour, at most five months.[@n4139,euda_cdr18] Anything more counts as
       production for trafficking.[@euda_cdr18]
       [Personal use became a minor offence in 2013.](/history/greece-law-4139-2013/)
     sources:
+      - n4139
       - euda_cdr18
     penalties:
       - label: Personal-use numbers and areas
-        treatment: civil
-        term: Cultivation
+        treatment: criminal
+        term: Misdemeanour (plimmelima)
         prison: 5 months
         note: Judge decides what counts as personal use; suspended or replaced by treatment in practice
       - label: Production for trafficking
@@ -73,21 +75,44 @@ segments:
       - euda_cdr18
   sharing:
     text: >-
-      Supply is a felony. Addicted suppliers, and those sharing within a group, face up to three
-      years instead; dependent dealers who complete treatment can be conditionally released after a
+      Supply is a felony with at least eight years in prison and a fine of up to €300,000.[@n4139,bark26]
+      Dealing in schools, prisons or barracks, or for a criminal group, brings at least ten years and a
+      fine of €50,000–500,000; the gravest cases can bring life.[@n4139] Giving some of your own
+      cannabis to someone for their own use, without profit, is a crime with up to three years, and so
+      is small-scale dealing by dependent users to cover their own needs.[@n4139] Dependent dealers who complete treatment can be conditionally released after a
       fifth of the sentence.[@euda_cdr18]
       [Personal use became a minor offence in 2013.](/history/greece-law-4139-2013/)
     sources:
+      - n4139
+      - bark26
       - euda_cdr18
     currency: EUR
     penalties:
+      - label: Giving away part of your own supply without profit
+        treatment: criminal
+        term: Special cases, Article 21
+        prison: 3 years
+        note: Also small-scale dealing by dependent users to cover their own needs
       - label: Trafficking and production for trafficking
         treatment: criminal
-        term: Supply
+        term: Trafficking, Article 20
         prison_min: 8 years
-        note: Up to life for offences by medical staff, teachers or therapists
+        fine: 300000
+      - label: Aggravated trafficking
+        treatment: criminal
+        term: Aggravated cases, Article 22
+        prison_min: 10 years
         fine_min: 50000
         fine: 500000
+        note: In schools, prisons or barracks, for a criminal group, or after an earlier trafficking conviction
+      - label: Gravest cases
+        treatment: criminal
+        term: Specially aggravated cases, Article 23
+        life: possible
+        prison_min: 10 years
+        fine_min: 50000
+        fine: 600000
+        note: Serious harm to others, or using minors as a business; life and up to €1 million for armed or large-scale professional trafficking
   consumption:
     text: >-
       Use is covered by the same personal-use misdemeanour, at most five months, usually suspended
@@ -286,8 +311,11 @@ sources:
     url: https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/13104286.pdf
     locator: "Page 3; article 46 and Joint Ministerial Decision 2500/15/135-i of 6 September 2011, Gazette B2077"
   n4139:
-    title: Νόμος 4139/2013 περί εξαρτησιογόνων ουσιών, κωδικοποιημένος — άρθρα 1, 2Α (PDF)
+    title: Νόμος 4139/2013 περί εξαρτησιογόνων ουσιών, κωδικοποιημένος — άρθρα 1, 2Α, 20–23, 29 (PDF)
     url: https://www.oenet.gr/media/k2/attachments/N._4139-2013.pdf
+  bark26:
+    title: "Barkagiannis law office, Athens — Criminal penalties for drugs: possession and trafficking (Greek, updated 29 November 2026)"
+    url: https://barkagiannis.gr/poiniko-dikaio/poinikes-kyroseis-gia-narkotika-ti-ischyei-gia-katochi-kai-diakinisi/
   pardal20:
     title: Pardal, Decorte, Bone, Parés & Johansson — Mapping Cannabis Social Clubs in Europe, European Journal of Criminology (2020, PDF)
     url: https://cdn.sanity.io/files/6u5teakk/production/f4c3728d3dc15f3ae1e89790c1f62033dcaa4140.pdf?dl=

@@ -47,12 +47,12 @@
   es: 'Es una falta: multa, trabajo comunitario, tratamiento o suspensión de la licencia de conducir'
   fr: 'Une contravention : amende, travail d''intérêt général, traitement ou suspension du permis'
   pt: 'Uma infração menor: multa, trabalho comunitário, tratamento ou suspensão da carta de condução'
-  de: 'Eine geringfügige Übertretung: Geldbuße, gemeinnützige Arbeit, Behandlung oder Entzug des Führerscheins'
+  de: 'Eine geringfügige Übertretung: Geldstrafe, gemeinnützige Arbeit, Behandlung oder Entzug des Führerscheins'
 - en: Fine, or a dealing charge
   es: Multa o cargo por tráfico
   fr: Amende ou accusation de trafic
   pt: Multa ou acusação de tráfico
-  de: Geldbuße oder Handelsvorwurf
+  de: Geldstrafe oder Handelsvorwurf
 - en: >-
     In public, a fine, community service or treatment; with no set amount, some people are charged with
     dealing
@@ -66,7 +66,7 @@
     Em público, multa, trabalho comunitário ou tratamento; sem quantidade fixada, algumas pessoas são acusadas
     de tráfico
   de: >-
-    In der Öffentlichkeit eine Geldbuße, gemeinnützige Arbeit oder Behandlung; weil keine Menge festgelegt
+    In der Öffentlichkeit eine Geldstrafe, gemeinnützige Arbeit oder Behandlung; weil keine Menge festgelegt
     ist, werden manche wegen Handels angeklagt
 - en: Exclusive personal use in private
   es: Uso exclusivamente personal en privado

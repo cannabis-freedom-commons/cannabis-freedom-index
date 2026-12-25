@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 152
 recreational: decriminalised
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Private personal use is not punishable and courts accept personal cultivation as a defence. Public
   use is a minor offence. A 2026 law could let trafficking penalties reach small amounts once its
@@ -37,20 +37,24 @@ segments:
     text: >-
       Possession for 'exclusive personal use in the near term' in private is not punished under Law
       20.000.[@tni,ley] The law sets no gram threshold, so police and prosecutors decide whether an amount
-      looks like personal use or small-scale dealing.[@ley] Carrying it in public is a minor offence.[@tni]
+      looks like personal use or small-scale dealing.[@ley] Carrying it in public for yourself is a
+      minor criminal offence, a falta: a judge can order a fine of one to ten monthly tax units (UTM),
+      treatment, a prevention programme or community work, but not prison.[@ley,cp] Someone who does
+      not pay the fine can be locked up for a time instead.[@ley]
       Non-punishable private use dates to a [1995 law](/history/chile-private-use-1995/).
     sources:
       - tni
       - ley
+      - cp
     penalties:
       - label: Exclusive personal use in private
         treatment: tolerated
         term: Personal use
         note: Not punished; no gram threshold — police and prosecutors decide
       - label: Public carrying as minor offence
-        treatment: civil
-        term: Personal use
-        note: Fine, community service, mandatory treatment or licence suspension
+        treatment: criminal
+        term: Minor offence (falta)
+        note: Fine of 1–10 UTM, treatment, a prevention programme or community work; no prison unless the fine goes unpaid
       - label: Amounts treated as small-scale dealing
         treatment: criminal
         term: Trafficking
@@ -59,18 +63,22 @@ segments:
         note: Micro-trafficking band for amounts not accepted as personal
   cultivation:
     text: >-
-      Growing is an offence unless you can show it is for your own exclusive personal use — a
-      defence accepted by the Supreme Court since 2015, and strengthened for patients by a 2023 law
-      that treats a medical prescription as justification.[@tni,dc] There is no plant number, and homes are
+      Growing without a permit is a serious crime unless you can show it is only for your own use in
+      the near term; the law then applies just the penalties for minor offences.[@ley] In 2015 the
+      Supreme Court went further and [acquitted a grower](/history/chile-supreme-court-2015/), because
+      nobody had used or carried the cannabis in public.[@udec25] Legal scholars still disagree on
+      whether such growing can be fined.[@udec25] Since 2023 a medical prescription justifies
+      growing.[@ley] There is no plant number, and homes are
       still raided over a handful of plants.[@dc]
     sources:
-      - tni
+      - ley
+      - udec25
       - dc
     penalties:
       - label: Growing shown to be for exclusive personal use
         treatment: tolerated
         term: Personal use
-        note: Defence accepted since 2015; raids still happen
+        note: Supreme Court acquitted a grower in 2015; the law allows a minor-offence fine; raids still happen
       - label: Growing with a medical prescription
         treatment: legal
         term: Medical growing
@@ -287,6 +295,15 @@ sources:
   ley:
     title: Ley 20.000 — tráfico ilícito de estupefacientes (Biblioteca del Congreso Nacional)
     url: https://www.bcn.cl/leychile/navegar?idNorma=235507
+    locator: "Articles 4 (small amounts), 8 (growing), 50–54 (minor offences and their penalties)"
+  cp:
+    title: Código Penal de Chile (Biblioteca del Congreso Nacional)
+    url: https://www.bcn.cl/leychile/navegar?idNorma=1984
+    locator: "Article 3: offences are divided into crímenes, simples delitos and faltas"
+  udec25:
+    title: "Revista de Derecho, Universidad de Concepción 257 (2025) — M. Rodríguez Vega on growing cannabis for medical treatment under Law 20.000"
+    url: https://revistas.udec.cl/index.php/revista_de_derecho/article/download/19729/19280/56219
+    locator: "Pp. 221–222, note 33: how courts and scholars treat growing for personal use"
   unodc_szr:
     title: "UNODC Data Portal — Drug seizures, reported seizures in kilogram equivalents (World Drug Report data)"
     url: https://data.unodc.org/datareport/drug-seizure
