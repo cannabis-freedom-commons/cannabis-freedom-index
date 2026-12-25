@@ -139,3 +139,20 @@ Open cases:
 - Namibia: the governor's 1910 letter is known from a German chronology that cites the federal
   archive; the letter and the 1912 ordinance were not seen.
 - Cameroon: a French annual report on Gallica that also mentions the August 1917 order was blocked.
+
+## Articles on five more first bans (same day)
+
+Written: `samoa-dangerous-drugs-order-1930`, `cayman-jamaican-ganja-law-1948`,
+`guam-federal-marijuana-ban-1956`, `brunei-dangerous-drugs-enactment-1956` and
+`greenland-euphoriant-substances-act-1955`. No new entries. What stays uncertain:
+
+- Brunei: the 1956 law repealed a Deleterious Drugs Enactment of 1936 (No. 6 of 1936). Its text was not
+  found. If it covered Indian hemp, as Singapore's law of the same name did, the first ban and its
+  score step belong in 1936. Look for Brunei's enactments of 1936 and the annual report for that year.
+- Greenland: the 1955 act kept the drugs of Denmark's 1936 act and the notices of 27 December 1939 and
+  23 July 1953 covered. Those lists were not seen, so the date cannabis was first covered is open.
+- Samoa: the 1930 order (New Zealand Gazette, 3 July 1930, p. 2085) was not found. Papers Past, which
+  has the yearly reports on Samoa, was behind a bot check.
+- Cayman: 15 April 1948 is the date printed on the consolidated Jamaican law. Its clause on the
+  dependencies refers to Law 45 of 1948; earlier coverage is possible.
+- Guam: the commission report behind the 1956 act and any older local rule were not found.
