@@ -10,13 +10,17 @@ sources:
     title: "United Nations — Denmark: Act No. 169 of 24 May 1955, Narcotic Substances Act, E/NL.1955/99"
     url: https://digitallibrary.un.org/record/1296485/files/e-nl-1955-99-e.pdf
     locator: "Articles 1–4"
+  - type: law
+    title: "Lógasavn — Order No. 347 of 21 December 1956 for the Faroe Islands on euphoriant substances, as amended to 2014 (in Danish)"
+    url: https://logir.fo/Anordning/347-fra-21-12-1956-anordning-for-Faeroerne-om-euforiserende-stoffer-som-senest-aendret-ved
+    locator: "§ 4"
 ---
 
 Denmark's opium law of March 1936 decided how cannabis was treated for the next 19 years. Selling it could mean prison. Buying it or having it was not a crime.[@1]
 
 ## Why a new law
 
-The [law of 1930](/history/denmark-opium-act-1930/) had put cannabis under control for the first time. In 1936 Denmark joined another drug treaty, from 1931, which set stricter rules for manufactured medicines. The new law replaced the older one to fit it.[@1]
+The [law of 1930](/history/denmark-opium-act-1930/) had put cannabis under control for the first time. In 1936 Denmark joined another drug treaty, from 1931, which set stricter rules for manufactured medicines. The new law replaced the older one to fit it.[@1] It also applied [in the Faroe Islands](/history/faroes-opium-act-1936/).[@3]
 
 ## Permits, pharmacies and prescriptions
 

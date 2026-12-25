@@ -179,5 +179,15 @@ prescription.
   limiting it to medical or scientific use. The page is written by an AI, so it is not cited.
 - Not seen: the two laws themselves. Folketingstidende and the genealogists' library
   (bibliotek.dis-danmark.dk) are behind bot checks. Open: the penalties under the 1930 law, whether
-  growing hemp was covered, and whether either law applied in the Faroe Islands or Greenland.
+  growing hemp was covered, and whether either law applied in Greenland.
 - Articles for both entries were written the same day, from the sources above and the 1955 act.
+
+## Faroe Islands: the 1955 estimate replaced
+
+- `fo-first-restriction-estimate` is now `faroes-opium-act-1936`, with a redirect. Section 4 of Order
+  347 of 21 December 1956, which is the Faroese version of the 1955 act, repeals the 1936 opium law
+  and keeps its drugs and Order 161 of 1936 in force. The 1936 law therefore applied there.
+- The 1953 report (pp. 24, 27, 56) says that law covered marijuana and punished dealing and supply,
+  not possession. So the 1956 order is now a scored ban: it added buying and possession.
+- Open: whether the Danish law of 1930 applied in the Faroes as well (no source found either way),
+  and the day the 1936 law was announced on the islands; the date used is that of the Danish law.

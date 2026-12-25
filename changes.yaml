@@ -63473,21 +63473,30 @@
       url: https://lokaleregelgeving.overheid.nl/CVDR142115?show-wti=true
       locator: Original signed 28 March 1960 (P.B. 1960, no. 65), in force 1 June 1964 under decree of 29 April 1964
 
-- id: fo-first-restriction-estimate
-  date: "1955"
+- id: faroes-opium-act-1936
+  date: "1936-03-06"
   category: ban
+  tags: [trade]
   country: fo
-  title: The Faroe Islands first restricts cannabis
+  title: Denmark's opium law controls the cannabis trade in the Faroe Islands
   description: >-
-    Denmark's Euphoriant Substances Act of 1955 is the law applied in the Faroe Islands, and [an order
-    of December 1956](/history/faroes-euphoriant-substances-order-1956/) set the detailed rules
-    there. The first restriction is assumed to fall between the two.
+    [Denmark’s opium law of 1936](/history/denmark-opium-act-1936/) also applied in the Faroe
+    Islands, until an order of 1956 repealed it there.[@1] It covered marijuana.[@2] Selling or
+    handing it out without a permit could bring up to six months in prison, and patients needed a
+    prescription.[@2] Buying cannabis or having it was not punished.[@2] That changed [with the
+    order of 1956](/history/faroes-euphoriant-substances-order-1956/).
   before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
-  estimate: true
-  window: [1955, 1956]
+  checked: true
+  related: [denmark-opium-act-1936, faroes-euphoriant-substances-order-1956]
   sources:
-    - title: Wikipedia — Cannabis in Denmark
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Denmark
+    - type: law
+      title: "Lógasavn — Order No. 347 of 21 December 1956 for the Faroe Islands on euphoriant substances, as amended to 2014 (in Danish)"
+      url: https://logir.fo/Anordning/347-fra-21-12-1956-anordning-for-Faeroerne-om-euforiserende-stoffer-som-senest-aendret-ved
+      locator: "§ 4, repealing Act No. 53 of 6 March 1936"
+    - type: report
+      title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+      url: https://krim.dk/?mdocs-file=477
+      locator: "pp. 24, 27, 49 and 56"
 
 - id: greenland-euphoriant-substances-act-1955
   date: "1955-05-24"
@@ -67830,25 +67839,32 @@
 
 - id: faroes-euphoriant-substances-order-1956
   date: "1956-12-21"
-  category: other
-  tags:
-    - trade
+  category: ban
   country: fo
-  title: Denmark extends its drug-control law to the Faroe Islands
+  title: The Faroe Islands make buying or having cannabis a crime
   description: >-
-    Denmark issued a separate order applying its euphoriant-substances law to the Faroe Islands,
-    providing the basis for the islands’ later drug controls.[@1] The law carried forward
-    controls from an older opium statute; later amendments in 1969, 1988 and 2014 changed the
-    scheme.[@1]
+    A royal order brought [Denmark’s drug act of 1955](/history/denmark-euphoriants-act-1955/) to
+    the Faroe Islands.[@1] It banned buying, making and possessing the listed drugs without
+    permission, with up to two years in prison.[@1,2] The [opium law of
+    1936](/history/faroes-opium-act-1936/) had punished only dealing and supply.[@3] Its drugs,
+    marijuana among them, stayed on the list until new ones came out.[@1,3] The order is still the
+    basis of the islands’ drug law, with changes made in 1969, 1988 and 2014.[@1]
+  before: {possession: 10, cultivation: 10, enforcement: 8, sharing: 1, consumption: 10, access: 3}
   checked: true
-  related:
-    - faroes-drug-sentencing-amendment-2014
+  related: [faroes-opium-act-1936, denmark-euphoriants-act-1955, faroes-drug-sentencing-amendment-2014]
   sources:
-    - title: Lógasavn — Faroese euphoriant-substances order, consolidated in 2015
-      url: https://logir.fo/ViewLaw.aspx?id=1711314942
-      locator: >-
-        Preamble, §§ 1–4 and commencement notes; Order 347 of 21 December 1956 and later
-        amendments
+    - type: law
+      title: "Lógasavn — Order No. 347 of 21 December 1956 for the Faroe Islands on euphoriant substances, as amended to 2014 (in Danish)"
+      url: https://logir.fo/Anordning/347-fra-21-12-1956-anordning-for-Faeroerne-om-euforiserende-stoffer-som-senest-aendret-ved
+      locator: "§§ 1–4 and amendment notes"
+    - type: law
+      title: "United Nations — Denmark: Act No. 169 of 24 May 1955, Narcotic Substances Act, E/NL.1955/99"
+      url: https://digitallibrary.un.org/record/1296485/files/e-nl-1955-99-e.pdf
+      locator: "Articles 1–4"
+    - type: report
+      title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+      url: https://krim.dk/?mdocs-file=477
+      locator: "pp. 24, 27 and 56"
 
 - id: faroes-drug-sentencing-amendment-2014
   date: "2014-12-20"
