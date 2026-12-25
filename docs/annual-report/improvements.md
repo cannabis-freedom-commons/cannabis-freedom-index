@@ -5,7 +5,7 @@ indexes are built, checked and used. Ranked by what each step adds before the Ja
 
 ## What we tested on our own data
 
-**Done on 25 December:** numbers 1 to 4 are in the draft and on the web page.
+**Done on 25 December:** numbers 1 to 4 are in the draft and on the web page. The draft also has a table of every ranked country, and it now opens with people: six in ten live where one gram can mean prison. The one-gram count was read again from the laws and went from 124 to 130 countries.
 
 Run `node docs/annual-report/check_weights.mjs` after a site build. It rescores the 196 countries under
 1,000 random sets of weights per setting.

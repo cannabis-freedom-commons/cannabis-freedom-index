@@ -88,7 +88,9 @@
 #let words = ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve")
 #let w(k) = words.at(k)
 #let W(k) = { let s = w(k); upper(s.first()) + s.slice(1) }
+#let thousand-(k) = { let s = str(k); let out = ""; for (i, c) in s.clusters().enumerate() { if i > 0 and calc.rem(s.len() - i, 3) == 0 { out += "," }; out += c }; out }
 #let one(x) = str(calc.round(x, digits: 1))
+#let thousand(k) = if k >= 1000 { thousand-(k) } else { str(k) }
 
 // Text that links to its history entry. The sources page lists every entry a chapter links to.
 #let chapter-no = state("chapter", 0)
@@ -138,8 +140,22 @@
   set par(leading: 1.15mm)
   range(k).map(_ => box(circle(radius: r, ..if ring { (stroke: 0.7pt + fill) } else { (fill: fill) }))).join(h(1.05mm, weak: false))
 }
+// The answers to "what can one gram bring?", each with a mark that also works in black and white.
+#let answers = (
+  prison: ("Prison possible", "full"), detention: ("Detention possible", "half"), civil: ("Fine or treatment", "ring"), criminal_no_prison: ("Crime, no prison", "grey"),
+  varies: ("Varies by state", "faint"), unclear: ("Not clear", "faint"), tolerated: ("Not punished", "green-ring"), legal: ("Legal", "green"),
+)
+#let answer-dot(kind, r: 1.25mm) = box(width: 2 * r, height: 2 * r, baseline: 0.1 * r, {
+  if kind == "full" { circle(radius: r, fill: ink) }
+  if kind == "half" { place(circle(radius: r, stroke: (paint: ink, thickness: 0.7pt))); place(box(width: r, height: 2 * r, clip: true, circle(radius: r, fill: ink))) }
+  if kind == "ring" { circle(radius: r, stroke: 0.7pt + ink) }
+  if kind == "grey" { circle(radius: r, fill: rgb("#a5a39b")) }
+  if kind == "faint" { circle(radius: r, stroke: 0.7pt + rgb("#a5a39b")) }
+  if kind == "green-ring" { circle(radius: r, stroke: 0.7pt + green) }
+  if kind == "green" { circle(radius: r, fill: green) }
+})
 #let tally(rows, label: side) = grid(columns: (label, 11mm, 1fr), row-gutter: 5.2mm, align: top,
-  ..rows.map(((name, k, style)) => (text(size: 8.6pt, name), text(size: 8.6pt, weight: 600, str(k)), pad(top: 0.1mm, dots(k, ..style)))).flatten())
+  ..rows.map(((name, k, style)) => (text(size: 8.6pt, name), text(size: 8.6pt, weight: 600, str(k)), pad(top: 0.1mm, if type(style) == str { set par(leading: 1.15mm); range(k).map(_ => answer-dot(style)).join(h(1.05mm)) } else { dots(k, ..style) }))).flatten())
 
 // A dated list: date on the left, what happens on the right.
 #let dated(rows) = grid(columns: (side, 1fr), column-gutter: gap,

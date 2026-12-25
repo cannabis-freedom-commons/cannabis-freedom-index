@@ -35,10 +35,20 @@ const acts = [["get", "Get it"], ["carry", "Carry it in public"], ["grow", "Grow
 const states = { yes: "Allowed", some: "Allowed for some, or in some places", fine: "Fine", no: "Crime", none: "No legal source" };
 
 const gram = [
-  ["Legal", g.legal, "green"], ["Not punished", g.tolerated, "green ring"], ["Fine, notice or treatment", g.civil, "ring"],
+  ["Legal", g.legal, "green"], ["Not punished", g.tolerated, "green ring"], ["Fine or treatment", g.civil, "ring"], ["Detention, not a crime", g.detention, "half"],
   ["A crime, without prison", g.criminal_no_prison, "grey"], ["A crime that can bring prison", g.prison, ""],
   ["Depends on the state", g.varies, "grey ring"], ["Not clear", g.unclear, "grey ring"],
 ];
+// the same answers as if the world were 100 people
+const living = Object.fromEntries(d.gram.living.map((x) => [x.group, x]));
+const hundred = [
+  ["can go to prison", living.prison.of_100, ""], ["can be detained, although it is not a crime", living.detention.of_100, "half"],
+  ["can be fined, sent to treatment or punished in another way", living.civil.of_100 + living.criminal_no_prison.of_100, "ring"],
+  ["live where it depends on the state, or is not clear", living.varies.of_100 + living.unclear.of_100, "grey ring"],
+  ["are not punished, although it is not legal", living.tolerated.of_100, "green ring"], ["may carry it legally", living.legal.of_100, "green"],
+];
+const c = d.caught, num = (x) => x.toLocaleString("en-GB"), few = c.rows.slice(0, 5), rest = c.rows.slice(5);
+const cases = [...few.map((r) => [r.name, r.offences]), [`${Word(rest.length)} others`, rest.reduce((a, r) => a + r.offences, 0)]];
 const killed = [["Saudi Arabia", ex.saudi], ["Iran", ex.iran], ["Singapore", ex.singapore]];
 const [ca, se] = d.pair, s0 = d.spain[0], s1 = d.spain.at(-1), m = d.malta;
 
@@ -64,7 +74,7 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
       <div class="rp-title">
         <p class="eyebrow">Annual report <span>{reportReleased ? "First edition" : "Preliminary"}</span></p>
         <h1>The State of Cannabis Freedom <em>{report.edition}</em></h1>
-        <p class="rp-lead">The average country scores {one(w.mean)} out of 100 for cannabis freedom. Ten years ago it scored {one(w.mean_decade_ago)}. The world is a little freer than it was, but reform has lost most of its speed.</p>
+        <p class="rp-lead">Six in ten people live where one gram of cannabis can mean prison. The average country scores {one(w.mean)} out of 100 for cannabis freedom. Ten years ago it scored {one(w.mean_decade_ago)}. Reform has lost most of its speed.</p>
         <p class="front-go">
           <a class="go solid" href={pdf}>Read the report <span>PDF</span></a>
           <a class="go" href="#findings">The findings <span aria-hidden="true">↓</span></a>
@@ -80,6 +90,22 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
     </section>
 
     <div id="findings" class="rp-findings">
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>Six in ten people live where one gram can mean prison.</h2>
+          <p>That is five billion people in {g.prison} countries. Many would get less: in the Nordic countries, a case like this normally ends in a fine.</p>
+          <p>Another {one(living.detention.people / 1e9)} billion live where it is not a crime, but the state can still detain them, for days in some countries and up to three months in others. Most of them live in China.</p>
+        </div>
+        <figure>
+          <h3>If the world were 100 people, each with one gram in public</h3>
+          <div class="rp-hundred" aria-hidden="true">{hundred.flatMap(([, k, m]) => Array.from({ length: k }, () => <i class={`dot ${m}`}></i>))}</div>
+          <dl class="rp-tally rp-hkey">
+            {hundred.map(([t, k, m]) => <div><dt><i class={`dot ${m}`} aria-hidden="true"></i><b>{k}</b></dt><dd>{t}</dd></div>)}
+          </dl>
+          <p class="rp-note">Adults, first offence, herbal cannabis. This is the most the written law allows. Prison includes other custody under criminal law.</p>
+        </figure>
+      </section>
+
       <section class="rp-f">
         <div class="rp-text">
           <h2>Reform has slowed.</h2>
@@ -162,7 +188,7 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
       <section class="rp-f">
         <div class="rp-text">
           <h2>One gram can mean prison in {g.prison} countries.</h2>
-          <p>That is what the written law allows for an adult with one gram in public, on a first offence. Many people get less: in Finland, Denmark, Norway and Sweden, a case like this normally ends in a fine.</p>
+          <p>That is what the written law allows for an adult with one gram in public, on a first offence. Many people get less: in Finland, Denmark, Iceland, Norway and Sweden, a case like this normally ends in a fine.</p>
           <p>In at least {d.gram.five_years} countries the maximum is five years or more.</p>
         </div>
         <figure>
@@ -170,7 +196,22 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
           <dl class="rp-tally">
             {gram.map(([t, k, c]) => <div><dt>{t}</dt><dd><b>{k}</b><span aria-hidden="true">{Array.from({ length: k }, () => <i class={`dot ${c}`}></i>)}</span></dd></div>)}
           </dl>
-          <p class="rp-note">One dot is one country. “Legal” is Switzerland and ten of the {n.legal} countries above. Luxembourg and South Africa punish carrying cannabis in public.</p>
+          <p class="rp-note">One dot is one country. Prison includes other custody under criminal law, such as weekend arrest. Luxembourg and South Africa, two of the {n.legal} countries above, punish carrying cannabis in public.</p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>In Europe, police record a cannabis use offence every minute.</h2>
+          <p>{c.countries} countries counted {num(c.total)} offences in {c.year}. More than half were in Spain, where having cannabis in public is not a crime but brings <a href={country("ES")}>a fine of at least €601</a>.</p>
+          <p>Germany made possession <a href={h("germany-cannabis-act-2024")}>legal for adults</a> in April 2024. Police there recorded {num(c.germany_before)} offences in 2023 and {num(c.rows.find((r) => r.id === "de").offences)} in 2024.</p>
+        </div>
+        <figure>
+          <h3>Offences of using cannabis or having it for yourself, {c.year}</h3>
+          <dl class="rp-bars">
+            {cases.map(([t, k]) => <div><dt>{t}</dt><dd><span aria-hidden="true" style={`--v:${k / cases[0][1]}`}></span><b>{num(k)}</b></dd></div>)}
+          </dl>
+          <p class="rp-note">Dealing is not included. An offence is not a conviction, and one person can be counted more than once. France, the United Kingdom, Poland and the Netherlands have not sent this figure for years. Source: <a href={`${base}datasets/cannabis-offences/`}>EU Drugs Agency</a>.</p>
         </figure>
       </section>
 
@@ -283,6 +324,7 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
   .dot.green { --c: var(--green); }
   .dot.grey { --c: var(--muted); }
   .dot.ring { background: var(--bg); border: 1.5px solid var(--c); }
+  .dot.half { background: linear-gradient(90deg, var(--c) 50%, var(--bg) 50%); border: 1.5px solid var(--c); }
 
   .rp-years { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
   .rp-years > div { --u: clamp(7px, .95vw, 12px); min-width: 0; padding: 0 clamp(1px, .18vw, 3px); }
@@ -328,6 +370,16 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
   .rp-tally dd { display: grid; grid-template-columns: 44px minmax(0, 1fr); margin: 0; }
   .rp-tally b { font-weight: 600; line-height: 20px; font-variant-numeric: tabular-nums; }
   .rp-tally dd > span { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 4px; }
+  .rp-hundred { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 8px 6px; margin: 4px 0 22px; }
+  .rp-hundred .dot { width: 100%; max-width: 22px; height: auto; aspect-ratio: 1; }
+  .rp-hkey > div { grid-template-columns: 58px minmax(0, 1fr); padding: 5px 0; }
+  .rp-hkey dt { display: flex; align-items: center; gap: 12px; }
+  .rp-hkey dd { display: block; font-size: 14px; line-height: 20px; }
+  .rp-bars { margin: 0; }
+  .rp-bars > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; align-items: center; padding: 7px 0; font-size: 14px; }
+  .rp-bars dd { display: flex; align-items: center; gap: 10px; margin: 0; }
+  .rp-bars dd span { width: calc((100% - 80px) * var(--v)); min-width: 3px; height: 10px; background: var(--text); border-radius: 0 3px 3px 0; }
+  .rp-bars b { font-weight: 600; font-variant-numeric: tabular-nums; }
   .rp-tally.people .dot { width: 15px; height: 15px; }
   .rp-tally.people dd > span { padding-top: 2px; }
 
@@ -375,6 +427,9 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
   }
   @media (max-width: 480px) {
     .rp-tally > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .rp-tally.rp-hkey > div { grid-template-columns: 58px minmax(0, 1fr); gap: 16px; }
+    .rp-hundred { grid-template-columns: repeat(10, minmax(0, 1fr)); max-width: 320px; }
+    .rp-bars > div { grid-template-columns: 96px minmax(0, 1fr); }
     .rp-moves li { grid-template-columns: 74px minmax(0, 1fr) 84px; gap: 10px; }
     .rp-watch li a { grid-template-columns: 88px minmax(0, 1fr); }
     .rp-watch time { font-size: 20px; }

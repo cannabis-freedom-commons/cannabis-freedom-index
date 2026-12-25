@@ -5,10 +5,47 @@
 #let big = data.weights.by_size.find(r => r.min == 2)
 
 #opener(1)[Where the\ world stands][
-  The average country scores #one(x.mean) out of 100 for cannabis freedom. Ten years ago it scored #one(x.mean_decade_ago).
+  Five billion people live where one gram of cannabis can mean prison.
 
-  The world is a little freer than it was, but the wave of reform that began around 2017 has lost most of its strength.
+  The average country scores #one(x.mean) out of 100 for cannabis freedom. Ten years ago it scored #one(x.mean_decade_ago). The world is a little freer than it was, but reform has lost most of its speed.
 ]
+
+#let living(k) = data.gram.living.find(g => g.group == k)
+#let hundred = (
+  ("full", living("prison").of_100, [can go to prison]),
+  ("half", living("detention").of_100, [can be detained, although it is not a crime]),
+  ("ring", living("civil").of_100 + living("criminal_no_prison").of_100, [can be fined, sent to treatment or punished in another way]),
+  ("faint", living("varies").of_100 + living("unclear").of_100, [live where it depends on the state, or is not clear]),
+  ("green-ring", living("tolerated").of_100, [are not punished, although it is not legal]),
+  ("green", living("legal").of_100, [may carry it legally]),
+)
+#metadata(none)<finding>
+#statement[Six in ten people live where\ one gram can mean prison.]
+#v(8mm)
+#chart(
+  [If the world were 100 people, each with one gram in public],
+  alt: "One hundred dots in six groups. " + str(hundred.at(0).at(1)) + " people can go to prison, " + str(hundred.at(1).at(1)) + " can be detained, " + str(hundred.at(2).at(1)) + " can be fined or punished in another way, for " + str(hundred.at(3).at(1)) + " it depends on the state, " + str(hundred.at(4).at(1)) + " are not punished and " + str(hundred.at(5).at(1)) + " may carry it legally.",
+  note: [Adults, first offence, herbal cannabis. The chart shows the most the written law allows in the country where people live. Prison includes other custody under criminal law. All ages are counted in the population.],
+  {
+    let marks = hundred.map(((kind, k, _)) => range(k).map(_ => kind)).flatten()
+    layout(s => grid(columns: (s.width / 20,) * 20, row-gutter: 2.4mm, ..marks.map(m => answer-dot(m, r: 2.9mm))))
+    v(7mm)
+    grid(columns: (8mm, 11mm, 1fr), row-gutter: 3.6mm, align: horizon,
+      ..hundred.map(((kind, k, what)) => (answer-dot(kind, r: 1.6mm), serif(17pt)[#k], what)).flatten())
+  },
+)
+
+#section[Five billion people][
+  About #one(living("prison").people / 1e9) billion people live in the #living("prison").countries countries where a court can lock them up for one gram. Many would get less. In the Nordic countries, a case like this normally ends in a fine.
+
+  Another #one(living("detention").people / 1e9) billion live in #w(living("detention").countries) countries where it is not a crime, but the state can still detain them, for days in some and for up to three months in others. Most of them live in China.
+]
+
+#section[The other end][
+  About #calc.round(living("legal").people / 1e6) million people live where an adult may carry cannabis legally. That is roughly two in every hundred.
+]
+
+#pagebreak()
 
 #statement[Only two of #n.ranked countries score above 50.]
 #v(8mm)

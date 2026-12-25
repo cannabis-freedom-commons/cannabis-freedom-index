@@ -10,7 +10,7 @@
     q([Which countries], [This report counts #data.counts.ranked countries. Territories and disputed places have their own profiles on the site and are left out of the counts here.]),
     q([What counts as legal], [We call a country Legal when adults may legally possess cannabis, within limits. The United States is missing because federal law still bans it, whatever a state allows.]),
     q([Past years], [Scores for earlier years are worked out from the dated changes in our history, so they describe today’s countries looking back. A new find in the archives can change them.]),
-    q([One gram], [We read the first step of each country’s penalty table. Where the table did not answer the question, we read the law or profile by hand. We looked at the written maximum for one gram of herbal cannabis.]),
+    q([One gram], [The case is an adult with one gram of herbal cannabis in public, on a first offence. We took the most the written law allows, from each country’s penalty table. Where the table did not answer the question, we read the law or profile by hand.]),
     q([Executions], [We counted cases with a date and a source that names cannabis. #data.world.death countries in our data have a law that allows death for a cannabis offence. Harm Reduction International keeps its own list for all drugs. The two lists share 27 countries.]),
     q([What is missing], [Rules of single states, regions and cities, the price of legal cannabis, and how often police act. Three of the recent falls in chapter 1, in Ecuador, Georgia and Thailand, rest mainly on press reports and legal guides.]),
     q([Check it yourself], [Every score, change and source is at #link(site + "/data/")[cannabisfreedom.fyi/data]. If you find a mistake, please tell us. Figures in this draft are provisional and will be run again after 31 December.]),
@@ -32,6 +32,7 @@
   let set-(f) = "https://cannabisfreedom.fyi/datasets/" + f + "/"
   head[1 · Where the world stands]
   entry([Scores, averages and yearly changes], ("Cannabis Freedom Index, scores and yearly panel", site + "/data/"))
+  entry([How many people live in each country], ("World Bank, total population, mostly 2025", "https://data.worldbank.org/indicator/SP.POP.TOTL"))
   events(1)
   head[2 · What changed in 2026]
   events(2)
@@ -47,6 +48,7 @@
   events(3)
   head[4 · What prohibition costs people]
   entry([One gram in #data.counts.ranked countries], ("Penalty tables of the Cannabis Freedom Index country profiles", site + "/data/"))
+  entry([Cannabis use offences in Europe], ("EU Drugs Agency, Statistical Bulletin 2026, drug law offences, table DLO-03-2-0", "https://www.euda.europa.eu/data/stats2026/dlo_en#displayTable:DLO-03-2-0"))
   entry([Hashish and herbal cannabis in Bangladesh], ("Narcotics Control Act 2018", "https://bdlaws.minlaw.gov.bd/act-print-1276.html"))
   entry([Tickets and minimum wages],
     ("Jamaica: Dangerous Drugs Act fact sheet, Ministry of Justice", "https://moj.gov.jm/sites/default/files/pdf/Dangerous%20Drugs%20Act%20Fact%20Sheet%20Booklet.pdf#page=3"),

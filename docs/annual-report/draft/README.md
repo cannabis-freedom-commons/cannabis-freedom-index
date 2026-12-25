@@ -16,7 +16,7 @@ The site's page `/report/2027/` shows `cover.png` and offers the PDF.
 `build-data.mjs` stops when the list of legal countries, a carrying limit, a linked history entry or one of the claims it
 checks no longer matches the data. It also draws the map. `ev("<entry id>")[words]` in a chapter links to that history
 entry and adds its sources to the sources pages.
-It also runs `../check_weights.mjs`, which tests the findings and the ranking under other weights; `chapters/trust.typ` shows the result.
+It also runs `../check_one_gram.mjs` (what one gram can bring in each country, with the hand-read cases and their laws) and `../check_weights.mjs`, which tests the findings and the ranking under other weights; `chapters/trust.typ` shows the result. `chapters/countries.typ` prints the table of every ranked country from the same data.
 After 31 December, rerun it, reread the text against the new figures and change the date in `main.typ`.
 
 Fonts: Instrument Serif and Inter, SIL Open Font License, unpacked by `fonts/make-fonts.mjs` from the site's own copies.

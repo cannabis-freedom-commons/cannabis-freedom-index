@@ -295,16 +295,164 @@
  },
  "gram": {
   "counts": {
-   "legal": 11,
+   "legal": 10,
    "tolerated": 14,
-   "civil": 28,
-   "criminal_no_prison": 15,
-   "prison": 124,
+   "civil": 20,
+   "detention": 8,
+   "criminal_no_prison": 9,
+   "prison": 130,
    "life_or_death": 0,
-   "varies": 3,
+   "varies": 4,
    "unclear": 1
   },
-  "five_years": 45
+  "five_years": 45,
+  "living": [
+   {
+    "group": "prison",
+    "countries": 130,
+    "people": 5010351288,
+    "share": 0.6108617846415274,
+    "of_100": 61
+   },
+   {
+    "group": "detention",
+    "countries": 8,
+    "people": 1649240650,
+    "share": 0.20107533960248591,
+    "of_100": 20
+   },
+   {
+    "group": "criminal_no_prison",
+    "countries": 9,
+    "people": 157405554,
+    "share": 0.019190877465861296,
+    "of_100": 2
+   },
+   {
+    "group": "civil",
+    "countries": 20,
+    "people": 491590145,
+    "share": 0.0599346464999576,
+    "of_100": 6
+   },
+   {
+    "group": "varies",
+    "countries": 4,
+    "people": 372653046,
+    "share": 0.04543384119130874,
+    "of_100": 5
+   },
+   {
+    "group": "unclear",
+    "countries": 1,
+    "people": 11005850,
+    "share": 0.0013418326951642986,
+    "of_100": 0
+   },
+   {
+    "group": "tolerated",
+    "countries": 14,
+    "people": 368037018,
+    "share": 0.04487105528270615,
+    "of_100": 4
+   },
+   {
+    "group": "legal",
+    "countries": 10,
+    "people": 141819468,
+    "share": 0.017290622620988565,
+    "of_100": 2
+   }
+  ]
+ },
+ "caught": {
+  "year": 2024,
+  "countries": 16,
+  "total": 538239,
+  "rows": [
+   {
+    "id": "es",
+    "name": "Spain",
+    "offences": 294071
+   },
+   {
+    "id": "tr",
+    "name": "Türkiye",
+    "offences": 83744
+   },
+   {
+    "id": "de",
+    "name": "Germany",
+    "offences": 61670
+   },
+   {
+    "id": "be",
+    "name": "Belgium",
+    "offences": 34294
+   },
+   {
+    "id": "it",
+    "name": "Italy",
+    "offences": 27503
+   },
+   {
+    "id": "gr",
+    "name": "Greece",
+    "offences": 8359
+   },
+   {
+    "id": "cz",
+    "name": "Czechia",
+    "offences": 7688
+   },
+   {
+    "id": "pt",
+    "name": "Portugal",
+    "offences": 6637
+   },
+   {
+    "id": "hr",
+    "name": "Croatia",
+    "offences": 5874
+   },
+   {
+    "id": "hu",
+    "name": "Hungary",
+    "offences": 3266
+   },
+   {
+    "id": "si",
+    "name": "Slovenia",
+    "offences": 2733
+   },
+   {
+    "id": "lu",
+    "name": "Luxembourg",
+    "offences": 880
+   },
+   {
+    "id": "lt",
+    "name": "Lithuania",
+    "offences": 682
+   },
+   {
+    "id": "cy",
+    "name": "Cyprus",
+    "offences": 602
+   },
+   {
+    "id": "sk",
+    "name": "Slovakia",
+    "offences": 235
+   },
+   {
+    "id": "mt",
+    "name": "Malta",
+    "offences": 1
+   }
+  ],
+  "germany_before": 173945,
+  "per_minute": 1.0212488615664845
  },
  "executions": {
   "total": 50,
@@ -2470,6 +2618,78 @@
     }
    ]
   },
+  "kazakhstan-hhc-scheduled-2026": {
+   "title": "Kazakhstan bans HHC, a hemp-derived cannabinoid",
+   "date": "2026-02-24",
+   "sources": [
+    {
+     "title": "Kazakhstan — Government resolution 470 of 2019, list of narcotic drugs, psychotropic substances and precursors, as amended on 24 February 2026 (in Russian)",
+     "url": "https://old.adilet.zan.kz/rus/docs/P1900000470"
+    }
+   ]
+  },
+  "czechia-hhc-banned-2026": {
+   "title": "Czechia bans the semi-synthetic cannabinoid HHC",
+   "date": "2026-03-16",
+   "sources": [
+    {
+     "title": "Advokátní deník (ČTK) — Vláda zařadila konopný HHC na seznam zakázaných látek, držení bude trestné (17 March 2026)",
+     "url": "https://advokatnidenik.cz/2026/03/17/vlada-zaradila-konopny-hhc-na-seznam-zakazanych-latek-drzeni-bude-trestne/"
+    },
+    {
+     "title": "ČT24 — Psychomodulační látky (topic page; ČTK report of 23 January 2024)",
+     "url": "https://ct24.ceskatelevize.cz/tema/psychomodulacni-latky-16599"
+    }
+   ]
+  },
+  "portugal-hhc-control-2026": {
+   "title": "Portugal brings HHC under its controlled-drug law",
+   "date": "2026-05-09",
+   "sources": [
+    {
+     "title": "Diário da República — Law 19-F/2026, articles 3 and 7",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei/19-f-2026-1114077553"
+    }
+   ]
+  },
+  "kuwait-hhc-scheduled-2026": {
+   "title": "Kuwait adds HHC to its controlled psychotropics",
+   "date": "2026-05-31",
+   "sources": [
+    {
+     "title": "Kuwait Al-Youm No. 1793 — Health Ministry Decision 165/2026 on updated drug schedules (reproduced PDF)",
+     "url": "https://mesferlaw.com/wp-content/uploads/2026/06/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D9%82%D9%85-%D9%A1%D9%A6%D9%A5-%D9%84%D8%B3%D9%86%D8%A9-%D9%A2%D9%A0%D9%A2%D9%A6-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%AC%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%81%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-%D9%A1%D9%A5%D9%A9-%D9%84%D8%B3%D9%86%D8%A9-%D9%A2%D9%A0%D9%A2%D9%A5.pdf"
+    }
+   ]
+  },
+  "kyrgyzstan-hhc-controls-2026": {
+   "title": "Kyrgyzstan brings HHC and new synthetic drugs under control",
+   "date": "2026-08-14",
+   "sources": [
+    {
+     "title": "24.kg — New drugs and their analogues added to Kyrgyzstan's controlled substances list (18 August 2026)",
+     "url": "https://24.kg/english/385642_New_drugs_their_analogues_added_to_Kyrgyzstans_controlled_substances_list/"
+    },
+    {
+     "title": "Kyrgyzstan — Resolution No. 551 of 14 August 2026 amending the controlled-drug lists",
+     "url": "https://aqlex.ai/doc/230024646"
+    }
+   ]
+  },
+  "macau-hhc-control-2026": {
+   "title": "Macau adds HHC to its controlled drugs",
+   "date": "2026-08-18",
+   "sources": [
+    {
+     "title": "Law 12/2026 — HHC and other additions to controlled-drug schedules",
+     "url": "https://bo.dsaj.gov.mo/bo/i/2026/33/lei12.asp"
+    },
+    {
+     "title": "Law 17/2009 — consolidated drug offences and schedules",
+     "url": "https://bo.dsaj.gov.mo/bo/i/2009/32/lei17.asp"
+    }
+   ]
+  },
   "un-hhc-scheduled-2025": {
    "title": "HHC becomes the first semi-synthetic cannabinoid under UN control",
    "date": "2025-12-06",
@@ -2549,6 +2769,16 @@
     {
      "title": "St. Lucia Times — Parliament passes landmark cannabis laws, 18 December 2026",
      "url": "https://stluciatimes.com/186905/2026/12/parliament-passes-landmark-cannabis-laws/"
+    }
+   ]
+  },
+  "germany-cannabis-act-2024": {
+   "title": "Germany legalises possession and home growing",
+   "date": "2024-04-01",
+   "sources": [
+    {
+     "title": "Bundesgesundheitsministerium — FAQ zum Cannabisgesetz",
+     "url": "https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz"
     }
    ]
   },
@@ -2756,6 +2986,16 @@
     }
    ]
   },
+  "virginia-retail-regulations-2026": {
+   "title": "Virginia approves rules for an initial 163 cannabis shops",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "title": "Virginia Adopts Final Adult-Use Cannabis Regulations: How Many Licenses and When Can You Apply? • Vicente LLP",
+     "url": "https://vicentellp.com/insights/virginia-final-cannabis-regulations-license-caps-fees/"
+    }
+   ]
+  },
   "bahamas-cannabis-rollout-2027-announced-2026": {
    "title": "The Bahamas sets its cannabis rollout for early 2027",
    "date": "2026-12-08",
@@ -2773,16 +3013,6 @@
     {
      "title": "Bosnia and Herzegovina Ministry of Civil Affairs — second follow-up meeting on medical cannabis (22 September 2026)",
      "url": "https://www.mcp.gov.ba/hr/portal/objava/odrzan-drugi-follow-up-sastanak-o-primjeni-kanabisa-u-medicinske-svrhe-1790073591914"
-    }
-   ]
-  },
-  "virginia-retail-regulations-2026": {
-   "title": "Virginia approves rules for an initial 163 cannabis shops",
-   "date": "2026-12-16",
-   "sources": [
-    {
-     "title": "Virginia Adopts Final Adult-Use Cannabis Regulations: How Many Licenses and When Can You Apply? • Vicente LLP",
-     "url": "https://vicentellp.com/insights/virginia-final-cannabis-regulations-license-caps-fees/"
     }
    ]
   },
@@ -2842,1178 +3072,3336 @@
    "id": "CA",
    "name": "Canada",
    "score": 53,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    6,
+    4,
+    6,
+    5,
+    5,
+    6
+   ],
+   "gram": "legal",
+   "change": 38
   },
   {
    "id": "UY",
    "name": "Uruguay",
    "score": 52,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    6,
+    4,
+    6,
+    4,
+    7,
+    4
+   ],
+   "gram": "legal",
+   "change": 3
   },
   {
    "id": "ZA",
    "name": "South Africa",
    "score": 49,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    6,
+    6,
+    6,
+    3,
+    3,
+    1
+   ],
+   "gram": "prison",
+   "change": 38
   },
   {
    "id": "CZ",
    "name": "Czechia",
    "score": 44,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    6,
+    4,
+    6,
+    1,
+    5,
+    1
+   ],
+   "gram": "legal",
+   "change": 15.5
   },
   {
    "id": "DE",
    "name": "Germany",
    "score": 43.5,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    5,
+    3
+   ],
+   "gram": "legal",
+   "change": 24
   },
   {
    "id": "MT",
    "name": "Malta",
    "score": 41,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    4,
+    4,
+    6,
+    2,
+    3,
+    4
+   ],
+   "gram": "legal",
+   "change": 20
   },
   {
    "id": "CO",
    "name": "Colombia",
    "score": 38.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    4,
+    5,
+    4,
+    2,
+    5,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 0
   },
   {
    "id": "DM",
    "name": "Dominica",
    "score": 38.5,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 27.5
   },
   {
    "id": "GD",
    "name": "Grenada",
    "score": 38.5,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 27.5
   },
   {
    "id": "LC",
    "name": "Saint Lucia",
    "score": 38.5,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 27.5
   },
   {
    "id": "TT",
    "name": "Trinidad and Tobago",
    "score": 38.5,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 33
   },
   {
    "id": "AG",
    "name": "Antigua and Barbuda",
    "score": 37,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    4,
+    4,
+    6,
+    1,
+    3,
+    1
+   ],
+   "gram": "legal",
+   "change": 26
   },
   {
    "id": "LU",
    "name": "Luxembourg",
    "score": 37,
-   "legal": true
+   "legal": true,
+   "freedoms": [
+    4,
+    4,
+    6,
+    1,
+    3,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 18.5
   },
   {
    "id": "NL",
    "name": "Netherlands",
    "score": 36.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    6,
+    2,
+    5,
+    5
+   ],
+   "gram": "tolerated",
+   "change": 0
   },
   {
    "id": "JM",
    "name": "Jamaica",
    "score": 34.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    4,
+    4,
+    2,
+    3,
+    4
+   ],
+   "gram": "civil",
+   "change": 4
   },
   {
    "id": "TH",
    "name": "Thailand",
    "score": 34,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    5,
+    4,
+    1,
+    2,
+    3
+   ],
+   "gram": "tolerated",
+   "change": 28.5
   },
   {
    "id": "US",
    "name": "United States",
    "score": 33.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    4,
+    3,
+    2,
+    4,
+    3,
+    5
+   ],
+   "gram": "varies",
+   "change": 0
   },
   {
    "id": "KN",
    "name": "Saint Kitts and Nevis",
    "score": 32.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    4,
+    3,
+    5,
+    1,
+    3,
+    1
+   ],
+   "gram": "civil",
+   "change": 21.5
   },
   {
    "id": "ES",
    "name": "Spain",
    "score": 31,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    3,
+    4,
+    2,
+    3,
+    3
+   ],
+   "gram": "civil",
+   "change": 0
   },
   {
    "id": "CH",
    "name": "Switzerland",
    "score": 29.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    4,
+    1,
+    5,
+    3,
+    2,
+    2
+   ],
+   "gram": "tolerated",
+   "change": 6.5
   },
   {
    "id": "AR",
    "name": "Argentina",
    "score": 26,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    3,
+    3,
+    1,
+    3,
+    1
+   ],
+   "gram": "prison",
+   "change": 6
   },
   {
    "id": "MX",
    "name": "Mexico",
    "score": 26,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    3,
+    3,
+    1,
+    3,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 9.5
   },
   {
    "id": "CL",
    "name": "Chile",
    "score": 25.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    3,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
   },
   {
    "id": "IT",
    "name": "Italy",
    "score": 25.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    2,
+    2
+   ],
+   "gram": "civil",
+   "change": 2.5
   },
   {
    "id": "IL",
    "name": "Israel",
    "score": 25,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    3,
+    3
+   ],
+   "gram": "civil",
+   "change": 5.5
   },
   {
    "id": "PT",
    "name": "Portugal",
    "score": 25,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    5,
+    1,
+    3,
+    1
+   ],
+   "gram": "civil",
+   "change": 1
   },
   {
    "id": "BE",
    "name": "Belgium",
    "score": 24.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    2,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BZ",
    "name": "Belize",
    "score": 24.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    4,
+    1,
+    4,
+    1,
+    3,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 13.5
   },
   {
    "id": "CR",
    "name": "Costa Rica",
    "score": 24.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    3,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 2.5
   },
   {
    "id": "VC",
    "name": "Saint Vincent and the Grenadines",
    "score": 24,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    3,
+    2
+   ],
+   "gram": "civil",
+   "change": 13
   },
   {
    "id": "SI",
    "name": "Slovenia",
    "score": 23,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    2,
+    2
+   ],
+   "gram": "civil",
+   "change": 1
   },
   {
    "id": "BR",
    "name": "Brazil",
    "score": 22.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "civil",
+   "change": 9
   },
   {
    "id": "AU",
    "name": "Australia",
    "score": 22,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    3,
+    1,
+    2,
+    3
+   ],
+   "gram": "varies",
+   "change": 0
   },
   {
    "id": "AT",
    "name": "Austria",
    "score": 22,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    4,
+    1,
+    2,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BB",
    "name": "Barbados",
    "score": 22,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    2,
+    1
+   ],
+   "gram": "civil",
+   "change": 11
   },
   {
    "id": "PE",
    "name": "Peru",
    "score": 21,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    3,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 1
   },
   {
    "id": "AM",
    "name": "Armenia",
    "score": 20.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 2.5
   },
   {
    "id": "KG",
    "name": "Kyrgyzstan",
    "score": 20.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 2.5
   },
   {
    "id": "MD",
    "name": "Moldova",
    "score": 20.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    0,
+    2,
+    0
+   ],
+   "gram": "civil",
+   "change": -1
   },
   {
    "id": "HR",
    "name": "Croatia",
    "score": 20,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "detention",
+   "change": 0
   },
   {
    "id": "EE",
    "name": "Estonia",
    "score": 20,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "detention",
+   "change": 1
   },
   {
    "id": "UA",
    "name": "Ukraine",
    "score": 20,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "detention",
+   "change": 1
   },
   {
    "id": "DK",
    "name": "Denmark",
    "score": 19.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    4,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "NZ",
    "name": "New Zealand",
    "score": 19.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    4,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 6.5
   },
   {
    "id": "ME",
    "name": "Montenegro",
    "score": 18,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
   },
   {
    "id": "EC",
    "name": "Ecuador",
    "score": 17.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "tolerated",
+   "change": -4.5
   },
   {
    "id": "FM",
    "name": "Micronesia",
    "score": 17.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    2,
+    2,
+    0
+   ],
+   "gram": "varies",
+   "change": 0
   },
   {
    "id": "PY",
    "name": "Paraguay",
    "score": 17.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 1
   },
   {
    "id": "MK",
    "name": "North Macedonia",
    "score": 17,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 5
   },
   {
    "id": "GY",
    "name": "Guyana",
    "score": 16.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 7.5
   },
   {
    "id": "IS",
    "name": "Iceland",
    "score": 16.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "NO",
    "name": "Norway",
    "score": 16.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 4.5
   },
   {
    "id": "PW",
    "name": "Palau",
    "score": 16.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    2,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
   },
   {
    "id": "GE",
    "name": "Georgia",
    "score": 15.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    3,
+    0
+   ],
+   "gram": "civil",
+   "change": 2
   },
   {
    "id": "GH",
    "name": "Ghana",
    "score": 15.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 13.5
   },
   {
    "id": "NI",
    "name": "Nicaragua",
    "score": 15.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
   },
   {
    "id": "GB",
    "name": "United Kingdom",
    "score": 15,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "BW",
    "name": "Botswana",
    "score": 14.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 3.5
   },
   {
    "id": "LT",
    "name": "Lithuania",
    "score": 14.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": -4.5
   },
   {
    "id": "SM",
    "name": "San Marino",
    "score": 14.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 2.5
   },
   {
    "id": "FI",
    "name": "Finland",
    "score": 14,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "FR",
    "name": "France",
    "score": 14,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 3
   },
   {
    "id": "GR",
    "name": "Greece",
    "score": 14,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "IE",
    "name": "Ireland",
    "score": 14,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 3
   },
   {
    "id": "LI",
    "name": "Liechtenstein",
    "score": 14,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "PL",
    "name": "Poland",
    "score": 14,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    3
+   ],
+   "gram": "prison",
+   "change": 3
   },
   {
    "id": "AL",
    "name": "Albania",
    "score": 13.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 0
   },
   {
    "id": "AZ",
    "name": "Azerbaijan",
    "score": 13.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
   },
   {
    "id": "KZ",
    "name": "Kazakhstan",
    "score": 13.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "LV",
    "name": "Latvia",
    "score": 13.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
   },
   {
    "id": "FJ",
    "name": "Fiji",
    "score": 13,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "IN",
    "name": "India",
    "score": 13,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MA",
    "name": "Morocco",
    "score": 13,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "TJ",
    "name": "Tajikistan",
    "score": 13,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
   },
   {
    "id": "LA",
    "name": "Laos",
    "score": 12,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 0
   },
   {
    "id": "NP",
    "name": "Nepal",
    "score": 12,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "AD",
    "name": "Andorra",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "AO",
    "name": "Angola",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BS",
    "name": "Bahamas",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BA",
    "name": "Bosnia and Herzegovina",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "varies",
+   "change": 0
   },
   {
    "id": "CI",
    "name": "Côte d'Ivoire",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "SV",
    "name": "El Salvador",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 0
   },
   {
    "id": "GQ",
    "name": "Equatorial Guinea",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SZ",
    "name": "Eswatini",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "HN",
    "name": "Honduras",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "unclear",
+   "change": 0
   },
   {
    "id": "XK",
    "name": "Kosovo",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "LB",
    "name": "Lebanon",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "LS",
    "name": "Lesotho",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MW",
    "name": "Malawi",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MH",
    "name": "Marshall Islands",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MC",
    "name": "Monaco",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MZ",
    "name": "Mozambique",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "PA",
    "name": "Panama",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "RO",
    "name": "Romania",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SC",
    "name": "Seychelles",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "SK",
    "name": "Slovakia",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "SB",
    "name": "Solomon Islands",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SE",
    "name": "Sweden",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TO",
    "name": "Tonga",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TR",
    "name": "Türkiye",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "VU",
    "name": "Vanuatu",
    "score": 11,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "RU",
    "name": "Russia",
    "score": 10.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
   },
   {
    "id": "UZ",
    "name": "Uzbekistan",
    "score": 10.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
   },
   {
    "id": "KH",
    "name": "Cambodia",
    "score": 10,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "ER",
    "name": "Eritrea",
    "score": 10,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "HU",
    "name": "Hungary",
    "score": 10,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "PK",
    "name": "Pakistan",
    "score": 10,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "VE",
    "name": "Venezuela",
    "score": 10,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
   },
   {
    "id": "CN",
    "name": "China",
    "score": 9.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
   },
   {
    "id": "BJ",
    "name": "Benin",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BO",
    "name": "Bolivia",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
   },
   {
    "id": "BI",
    "name": "Burundi",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "CV",
    "name": "Cabo Verde",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "CM",
    "name": "Cameroon",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "CF",
    "name": "Central African Republic",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TD",
    "name": "Chad",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "CG",
    "name": "Congo",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "DJ",
    "name": "Djibouti",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "CD",
    "name": "DR Congo",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "ET",
    "name": "Ethiopia",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "GA",
    "name": "Gabon",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "GM",
    "name": "Gambia",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "GT",
    "name": "Guatemala",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "GN",
    "name": "Guinea",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "GW",
    "name": "Guinea-Bissau",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "HT",
    "name": "Haiti",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "KI",
    "name": "Kiribati",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "LR",
    "name": "Liberia",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MG",
    "name": "Madagascar",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "ML",
    "name": "Mali",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "NA",
    "name": "Namibia",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "NE",
    "name": "Niger",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "WS",
    "name": "Samoa",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "ST",
    "name": "São Tomé and Príncipe",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SN",
    "name": "Senegal",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "LK",
    "name": "Sri Lanka",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SR",
    "name": "Suriname",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TL",
    "name": "Timor-Leste",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TG",
    "name": "Togo",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "ZW",
    "name": "Zimbabwe",
    "score": 9,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MU",
    "name": "Mauritius",
    "score": 8.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 3
   },
   {
    "id": "RS",
    "name": "Serbia",
    "score": 8.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -2.5
   },
   {
    "id": "BT",
    "name": "Bhutan",
    "score": 7.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BG",
    "name": "Bulgaria",
    "score": 7.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MN",
    "name": "Mongolia",
    "score": 7.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "PS",
    "name": "Palestine",
    "score": 7.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TZ",
    "name": "Tanzania",
    "score": 7.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "PG",
    "name": "Papua New Guinea",
    "score": 6.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -4.5
   },
   {
    "id": "IR",
    "name": "Iran",
    "score": 6,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
   },
   {
    "id": "DZ",
    "name": "Algeria",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0.5
   },
   {
    "id": "BF",
    "name": "Burkina Faso",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "CY",
    "name": "Cyprus",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "DO",
    "name": "Dominican Republic",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "JO",
    "name": "Jordan",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "KE",
    "name": "Kenya",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 4.5
   },
   {
    "id": "RW",
    "name": "Rwanda",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TM",
    "name": "Turkmenistan",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
   },
   {
    "id": "TV",
    "name": "Tuvalu",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -3.5
   },
   {
    "id": "UG",
    "name": "Uganda",
    "score": 5.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -3.5
   },
   {
    "id": "BY",
    "name": "Belarus",
    "score": 4.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "SD",
    "name": "Sudan",
    "score": 4.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MM",
    "name": "Myanmar",
    "score": 4,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BD",
    "name": "Bangladesh",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -2
   },
   {
    "id": "CU",
    "name": "Cuba",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "EG",
    "name": "Egypt",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MR",
    "name": "Mauritania",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "NG",
    "name": "Nigeria",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "KP",
    "name": "North Korea",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SO",
    "name": "Somalia",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "KR",
    "name": "South Korea",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
   },
   {
    "id": "SY",
    "name": "Syria",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TN",
    "name": "Tunisia",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "ZM",
    "name": "Zambia",
    "score": 3,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "VN",
    "name": "Vietnam",
    "score": 2.5,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "civil",
+   "change": -1
   },
   {
    "id": "IQ",
    "name": "Iraq",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "JP",
    "name": "Japan",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -1
   },
   {
    "id": "LY",
    "name": "Libya",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MY",
    "name": "Malaysia",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "OM",
    "name": "Oman",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "QA",
    "name": "Qatar",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SS",
    "name": "South Sudan",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "TW",
    "name": "Taiwan",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "AE",
    "name": "United Arab Emirates",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
   },
   {
    "id": "YE",
    "name": "Yemen",
    "score": 2,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "AF",
    "name": "Afghanistan",
    "score": 1,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "PH",
    "name": "Philippines",
    "score": 1,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BH",
    "name": "Bahrain",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "BN",
    "name": "Brunei",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "KM",
    "name": "Comoros",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -9
   },
   {
    "id": "ID",
    "name": "Indonesia",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "KW",
    "name": "Kuwait",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "MV",
    "name": "Maldives",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "NR",
    "name": "Nauru",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -7.5
   },
   {
    "id": "SA",
    "name": "Saudi Arabia",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   },
   {
    "id": "SL",
    "name": "Sierra Leone",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -2
   },
   {
    "id": "SG",
    "name": "Singapore",
    "score": 0,
-   "legal": false
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
   }
+ ],
+ "az": [
+  "AF",
+  "AL",
+  "DZ",
+  "AD",
+  "AO",
+  "AG",
+  "AR",
+  "AM",
+  "AU",
+  "AT",
+  "AZ",
+  "BS",
+  "BH",
+  "BD",
+  "BB",
+  "BY",
+  "BE",
+  "BZ",
+  "BJ",
+  "BT",
+  "BO",
+  "BA",
+  "BW",
+  "BR",
+  "BN",
+  "BG",
+  "BF",
+  "BI",
+  "CV",
+  "KH",
+  "CM",
+  "CA",
+  "CF",
+  "TD",
+  "CL",
+  "CN",
+  "CO",
+  "KM",
+  "CG",
+  "CR",
+  "CI",
+  "HR",
+  "CU",
+  "CY",
+  "CZ",
+  "DK",
+  "DJ",
+  "DM",
+  "DO",
+  "CD",
+  "EC",
+  "EG",
+  "SV",
+  "GQ",
+  "ER",
+  "EE",
+  "SZ",
+  "ET",
+  "FJ",
+  "FI",
+  "FR",
+  "GA",
+  "GM",
+  "GE",
+  "DE",
+  "GH",
+  "GR",
+  "GD",
+  "GT",
+  "GN",
+  "GW",
+  "GY",
+  "HT",
+  "HN",
+  "HU",
+  "IS",
+  "IN",
+  "ID",
+  "IR",
+  "IQ",
+  "IE",
+  "IL",
+  "IT",
+  "JM",
+  "JP",
+  "JO",
+  "KZ",
+  "KE",
+  "KI",
+  "XK",
+  "KW",
+  "KG",
+  "LA",
+  "LV",
+  "LB",
+  "LS",
+  "LR",
+  "LY",
+  "LI",
+  "LT",
+  "LU",
+  "MG",
+  "MW",
+  "MY",
+  "MV",
+  "ML",
+  "MT",
+  "MH",
+  "MR",
+  "MU",
+  "MX",
+  "FM",
+  "MD",
+  "MC",
+  "MN",
+  "ME",
+  "MA",
+  "MZ",
+  "MM",
+  "NA",
+  "NR",
+  "NP",
+  "NL",
+  "NZ",
+  "NI",
+  "NE",
+  "NG",
+  "KP",
+  "MK",
+  "NO",
+  "OM",
+  "PK",
+  "PW",
+  "PS",
+  "PA",
+  "PG",
+  "PY",
+  "PE",
+  "PH",
+  "PL",
+  "PT",
+  "QA",
+  "RO",
+  "RU",
+  "RW",
+  "KN",
+  "LC",
+  "VC",
+  "WS",
+  "SM",
+  "ST",
+  "SA",
+  "SN",
+  "RS",
+  "SC",
+  "SL",
+  "SG",
+  "SK",
+  "SI",
+  "SB",
+  "SO",
+  "ZA",
+  "KR",
+  "SS",
+  "ES",
+  "LK",
+  "SD",
+  "SR",
+  "SE",
+  "CH",
+  "SY",
+  "TW",
+  "TJ",
+  "TZ",
+  "TH",
+  "TL",
+  "TG",
+  "TO",
+  "TT",
+  "TN",
+  "TR",
+  "TM",
+  "TV",
+  "UG",
+  "UA",
+  "AE",
+  "GB",
+  "US",
+  "UY",
+  "UZ",
+  "VU",
+  "VE",
+  "VN",
+  "YE",
+  "ZM",
+  "ZW"
  ],
  "rows": [
   {
@@ -4064,7 +6452,7 @@
    ],
    "carry": [
     "yes",
-    "40 g",
+    "40 g counts as own use",
     40
    ],
    "grow": [
@@ -4161,6 +6549,7 @@
     "€235"
    ],
    "max_years": 99,
+   "max_lower": 10,
    "name": "Malta",
    "visitors": "residents",
    "sources": [
@@ -4178,7 +6567,7 @@
    "id": "CZ",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "yes",
@@ -4215,7 +6604,7 @@
    "id": "GD",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "yes",
@@ -4235,6 +6624,7 @@
     "EC$300 ticket"
    ],
    "max_years": 20,
+   "max_lower": 5,
    "name": "Grenada",
    "visitors": "none",
    "sources": [
@@ -4252,7 +6642,7 @@
    "id": "DM",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "yes",
@@ -4272,6 +6662,7 @@
     "EC$1,500"
    ],
    "max_years": 14,
+   "max_lower": 3,
    "name": "Dominica",
    "visitors": "none",
    "sources": [
@@ -4289,7 +6680,7 @@
    "id": "LC",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "yes",
@@ -4309,6 +6700,7 @@
     "EC$1,500"
    ],
    "max_years": 14,
+   "max_lower": 3,
    "name": "Saint Lucia",
    "visitors": "none",
    "sources": [
@@ -4326,7 +6718,7 @@
    "id": "TT",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "yes",
@@ -4346,6 +6738,7 @@
     "TT$2,000 ticket"
    ],
    "max_years": 99,
+   "max_lower": 10,
    "name": "Trinidad and Tobago",
    "visitors": "none",
    "sources": [
@@ -4363,7 +6756,7 @@
    "id": "AG",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "yes",
@@ -4383,6 +6776,7 @@
     "EC$2,000"
    ],
    "max_years": 7,
+   "max_lower": 2,
    "name": "Antigua and Barbuda",
    "visitors": "none",
    "sources": [
@@ -4400,7 +6794,7 @@
    "id": "ZA",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "no",
@@ -4440,7 +6834,7 @@
    "id": "LU",
    "get": [
     "none",
-    "No source"
+    "No shop or club"
    ],
    "carry": [
     "fine",

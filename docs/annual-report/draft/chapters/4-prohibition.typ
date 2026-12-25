@@ -7,41 +7,68 @@
 #opener(4)[What prohibition\ costs people][
   In #g.prison of #data.counts.ranked countries, the law lets a court lock you up for a single gram of cannabis.
 
-  In 2026, at least #e.total people were executed in cannabis cases.
+  Police in 16 European countries together record a cannabis use offence about once a minute.
+
+  At least #e.total people were executed in cannabis cases in 2026, most of them for smuggling hashish.
 ]
 
-#metadata(none)<finding>
 #bignum(g.prison)[countries where one gram\ can mean prison]
 #v(9mm)
 #chart(
   [What the law allows for one gram in public, first offence],
-  alt: "One dot per country. Legal 11, not punished 14, fine or similar outside criminal law 28, a crime without prison 15, a crime that can bring prison 124, depends on the state 3, not clear 1.",
-  note: [One dot is one country. The case is an adult with one gram of herbal cannabis. “Legal” is Switzerland and ten of the 12 countries of chapter 3; Luxembourg and South Africa punish carrying it in public. The chart shows the most the written law allows, which is often far more than people receive. “Prison” includes other custody under criminal law.],
+  alt: "One dot per country. Legal " + str(g.legal) + ", not punished " + str(g.tolerated) + ", fine or treatment " + str(g.civil) + ", not a crime but detention possible " + str(g.detention) + ", a crime without prison " + str(g.criminal_no_prison) + ", a crime that can bring prison " + str(g.prison) + ", depends on the state " + str(g.varies) + ", not clear " + str(g.unclear) + ".",
+  note: [One dot is one country. The case is an adult with one gram of herbal cannabis. The chart shows the most the written law allows, which is often far more than people receive. Prison includes other custody under criminal law, such as weekend arrest. Detention outside criminal law lasts from days to three months. Luxembourg and South Africa, two of the 12 countries of chapter 3, punish carrying it in public.],
   tally((
-    ([Legal], g.legal, (fill: green)),
-    ([Not punished], g.tolerated, (fill: green, ring: true)),
-    ([Fine, notice or treatment], g.civil, (fill: ink, ring: true)),
-    ([A crime, without prison], g.criminal_no_prison, (fill: rgb("#a5a39b"))),
-    ([A crime that can bring prison], g.prison, (fill: ink)),
-    ([Depends on the state], g.varies, (fill: soft, ring: true)),
-    ([Not clear], g.unclear, (fill: soft, ring: true)),
+    ([Legal], g.legal, "green"),
+    ([Not punished], g.tolerated, "green-ring"),
+    ([Fine or treatment], g.civil, "ring"),
+    ([Detention, not a crime], g.detention, "half"),
+    ([A crime, without prison], g.criminal_no_prison, "grey"),
+    ([A crime that can bring prison], g.prison, "full"),
+    ([Depends on the state], g.varies, "faint"),
+    ([Not clear], g.unclear, "faint"),
   )),
 )
 
 #section[The law and the outcome][
-  Finland, Denmark, Norway and Sweden are among the #g.prison. Their laws allow prison, and a case like this normally ends in a fine. We found no worldwide count of how often one gram leads to a cell. The chart shows the power each state keeps for itself.
+  Finland, Denmark, Iceland, Norway and Sweden are among the #g.prison. Their laws allow prison, and a case like this normally ends in a fine. We found no worldwide count of how often one gram leads to a cell.
 ]
 
 #section[The longest terms][
   In at least #data.gram.five_years countries the maximum is five years or more. Mauritania sets #link(site + "/country/mr/", underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[fifteen to thirty years]) for having any amount. The Philippines sets #link(site + "/country/ph/", underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[at least twelve years]) for any amount under 300 grams. Nigeria sets #link(site + "/country/ng/", underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[at least fifteen]), though small cases often end shorter through plea deals.
-]
 
-#section[Same plant, other sentence][
-  In Bangladesh, having 60 grams of herbal cannabis can bring up to five years in prison. For having 60 grams of hashish, made from the same plant, #link("https://bdlaws.minlaw.gov.bd/act-print-1276.html", underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[the law allows death]).
+  In Bangladesh, 60 grams of herbal cannabis can bring up to five years in prison. For 60 grams of hashish, made from the same plant, #link("https://bdlaws.minlaw.gov.bd/act-print-1276.html", underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[the law allows death]).
 ]
 
 #pagebreak()
 
+#metadata(none)<finding>
+#let c = data.caught
+#let under = underline.with(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))
+#statement[Together, police in 16 European countries record\ a cannabis use offence every minute.]
+#v(8mm)
+#chart(
+  [Offences of using cannabis or having it for yourself, #c.year],
+  alt: "Bars. " + c.rows.slice(0, 9).map(r => r.name + " " + thousand(r.offences)).join(", ") + ". Seven other countries together " + thousand(c.rows.slice(9).map(r => r.offences).sum()) + ".",
+  note: [Offences recorded by the police, #thousand(c.total) in all. Dealing and trafficking are not included. An offence is not a conviction, and one person can be counted more than once. Countries count in different ways, so compare a country with itself over time. Source: EU Drugs Agency, Statistical Bulletin 2026.],
+  bars((..c.rows.slice(0, 9).map(r => (r.name, r.offences, thousand(r.offences))), ([Seven others], c.rows.slice(9).map(r => r.offences).sum(), thousand(c.rows.slice(9).map(r => r.offences).sum()))), max: c.rows.first().offences, highlight: _ => false),
+)
+
+#section[Not a crime, still a case][
+  More than half of these cases were in Spain. Having cannabis in public is not a crime there, but it brings #link(site + "/country/es/", under[a fine of at least €601]).
+]
+
+#section[After legalisation][
+  Germany made possession #ev("germany-cannabis-act-2024")[legal for adults on 1 April 2024]. Police there recorded #thousand(c.germany_before) offences in 2023 and #thousand(c.rows.find(r => r.id == "de").offences) in 2024, although the old law still applied until the end of March.
+]
+
+#section[Who is missing][
+  France, the United Kingdom, Poland and the Netherlands have not sent this figure for years, so the true number for Europe is higher. We found no worldwide count for cannabis alone. The United Nations counts all drugs together.
+]
+
+#pagebreak()
+
+#metadata(none)<finding>
 #bignum(e.total)[people, at least, were executed\ in cannabis cases in 2026]
 #v(9mm)
 #chart(

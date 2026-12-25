@@ -3,7 +3,6 @@
 #let t = data.weights
 #let n = data.counts
 #let pc(v) = str(calc.round(v * 100)) + "%"
-#let thousand(k) = if k >= 1000 { str(calc.quo(k, 1000)) + "," + str(1000 + calc.rem(k, 1000)).slice(1) } else { str(k) }
 
 // ---------- What happens to the results when the weights change
 #pagebreak()
@@ -40,7 +39,7 @@
 ]
 
 #section[Do not read too much into a place][
-  #t.sharing_a_score of the #n.ranked countries share their score with at least one other. Two more points would move a typical country up #w(t.two_points_more.typical) places, and one country up #t.two_points_more.most. That is why this report gives scores and leaves out places in the table.
+  #t.sharing_a_score of the #n.ranked countries share their score with at least one other. Two more points would move a typical country up #w(t.two_points_more.typical) places, and one country up #t.two_points_more.most. That is why #context link(query(<every>).first().location(), underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[our table of every country]) runs from A to Z and gives no places.
 ]
 
 #pagebreak()

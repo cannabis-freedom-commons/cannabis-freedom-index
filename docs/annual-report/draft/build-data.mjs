@@ -97,6 +97,26 @@ world.bins = RAMP.map((color, i) => ({ color, label: ["Under 10", "10 to 20", "2
 
 // ---------- Chapter 4: one gram, tickets, executions
 const gram = JSON.parse(execFileSync("node", [path.join(root, "docs/annual-report/check_one_gram.mjs")], { encoding: "utf8" }));
+// How many people live under each answer, and the same as if the world were 100 people
+const GROUPS = ["prison", "detention", "criminal_no_prison", "civil", "varies", "unclear", "tolerated", "legal"];
+const answer = new Map(GROUPS.flatMap((k) => gram[k].map((id) => [id.toUpperCase(), k])));
+const prisonPeople = people(scores.filter((r) => answer.get(r.id) === "prison"));
+must(Math.round(prisonPeople / 1e8) === 50 && Math.round((prisonPeople / worldPop) * 10) === 6, "five billion people, six in ten (chapter 1 and contents)");
+must(scores.every((r) => answer.has(r.id)) && answer.size === scores.length, "every ranked country has a one-gram answer (chapter 1)");
+const living = GROUPS.map((k) => { const p = people(scores.filter((r) => answer.get(r.id) === k)); return { group: k, countries: gram[k].length, people: p, share: p / worldPop }; });
+const hundred = living.map((g) => ({ ...g, exact: g.share * 100, of_100: Math.floor(g.share * 100) }));
+for (const g of hundred.toSorted((a, b) => (b.exact % 1) - (a.exact % 1)).slice(0, 100 - hundred.reduce((n, g) => n + g.of_100, 0))) g.of_100++;
+
+// Offences of using cannabis or having it for oneself, as the police report them to the EU drugs agency
+const offences = csv(path.join(root, "datasets/euda-cannabis-use-offences.csv"));
+const caughtYear = 2024, caughtRows = offences.filter((r) => +r.year === caughtYear && +r.offences > 0).map((r) => ({ id: r.country, name: r.euda_name, offences: +r.offences })).sort((a, b) => b.offences - a.offences);
+const lastYear = (c) => Math.max(...offences.filter((r) => r.country === c && +r.offences > 0).map((r) => +r.year));
+const caught = { year: caughtYear, countries: caughtRows.length, total: caughtRows.reduce((n, r) => n + r.offences, 0), rows: caughtRows, germany_before: +offences.find((r) => r.country === "de" && +r.year === caughtYear - 1).offences };
+caught.per_minute = caught.total / (366 * 24 * 60);
+must(caught.per_minute >= 1 && caught.per_minute < 1.1, "about one offence a minute (chapter 4)");
+must(caughtRows[0].id === "es" && caughtRows[0].offences > caught.total / 2, "Spain recorded more than half (chapter 4)");
+must(["fr", "gb", "pl", "nl"].every((c) => lastYear(c) <= 2017), "France, the UK, Poland and the Netherlands sent no figure since 2017 (chapter 4)");
+
 const deaths = JSON.parse(fs.readFileSync(path.join(here, "data/executions-2026.json"), "utf8"));
 const killed = (f) => deaths.cases.filter(f).reduce((n, c) => n + c.people, 0);
 const executions = { total: killed(() => true), saudi: killed((c) => c.country === "Saudi Arabia"), iran: killed((c) => c.country === "Iran"), singapore: killed((c) => c.country === "Singapore"), ethiopian: killed((c) => c.nationality === "Ethiopian") };
@@ -120,11 +140,13 @@ const malta = { ...kg, rest: kg.resin - kg.port, seizures: +mt.resin_count, with
 const weights = JSON.parse(execFileSync("node", [path.join(root, "docs/annual-report/check_weights.mjs"), data], { encoding: "utf8", maxBuffer: 1 << 24 }));
 must(weights.half.slower === 1 && weights.any.slower === 1, "the slowdown holds under every set of weights (How sure are we?)");
 must(weights.half.top_two_worst <= 3, "Canada and Uruguay stay in the top three when weights move by up to half (How sure are we?)");
+must(scores.every((r) => +at(r.id, last).score === +r.score_exact), "the yearly panel ends on today's scores (the country table)");
 must(weights.by_size.every((r) => r.late.up < r.early.up && r.late.down > r.early.down), "fewer rises and more falls at every size of change (How sure are we?)");
 
 // ---------- The history entries the text links to, with their sources
 // The report fonts have Latin and Greek letters only. A title in another alphabet is shown in English here.
-const english = { "https://ana.ir/fa/news/1066416/": "Ana News Agency — Death penalty for drug offences cut from eight cases to two (30 June 2026, in Persian)" };
+const english = { "https://ana.ir/fa/news/1066416/": "Ana News Agency — Death penalty for drug offences cut from eight cases to two (30 June 2026, in Persian)",
+  "https://old.adilet.zan.kz/rus/docs/P1900000470": "Kazakhstan — Government resolution 470 of 2019, list of narcotic drugs, psychotropic substances and precursors, as amended on 24 February 2026 (in Russian)" };
 const shown = (s) => {
   const title = english[s.url] ?? s.title;
   if (/(?![\p{Script=Latin}\p{Script=Greek}])\p{L}/u.test(title)) fail.push(`the report fonts cannot show this title, add an English one: ${title}`);
@@ -143,9 +165,10 @@ for (const id of ids) {
 if (fail.length) { console.error(fail.join("\n")); process.exit(1); }
 
 const out = {
-  world, gram: { counts: gram.counts, five_years: gram.prison_five_years_or_more }, executions, tickets, pair, spain, malta, weights, events,
+  world, gram: { counts: gram.counts, five_years: gram.prison_five_years_or_more, living: hundred.map(({ exact, ...g }) => g) }, caught, executions, tickets, pair, spain, malta, weights, events,
   generated: new Date().toISOString().slice(0, 10), year: last,
-  countries: scores.map((r) => ({ id: r.id, name: r.name, score: +r.score_exact, legal: r.recreational === "Legal" })).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)),
+  countries: scores.map((r) => ({ id: r.id, name: r.name, score: +r.score_exact, legal: r.recreational === "Legal", freedoms: SEG.map((k) => +r[k]), gram: answer.get(r.id), change: +r.score_exact - +at(r.id, first).score })).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)),
+  az: scores.map((r) => [r.id, r.name]).sort((a, b) => a[1].localeCompare(b[1], "en")).map(([id]) => id),
   rows, legal_people_millions: people(legal) / 1e6, legal_people_share: people(legal) / people(scores),
   counts: { ranked: scores.length, legal: legal.length, get: count("get", "yes", "some"), carry: count("carry", "yes", "some"), grow: count("grow", "yes", "some"), give: count("give", "yes", "some"), give_crime: count("give", "no"), use: count("use", "yes", "some"), use_fine: count("use", "fine"), visitors: rows.filter((r) => r.visitors === "open").length,
     all_five: rows.filter((r) => ["get", "carry", "grow", "give", "use"].every((a) => ["yes", "some"].includes(r[a][0]))).length },
