@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 616
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession and home growing remain crimes, though small personal-possession cases can be
   dropped. Patients can obtain prescribed cannabis through pharmacies; prescribing normally
@@ -138,6 +138,31 @@ segments:
       - act
       - rx
 context:
+  treatment:
+    text: >-
+      Polish prosecutors can pause a case linked to drug use, if the maximum penalty is five
+      years or less, while the person goes through treatment or an educational
+      programme.[@act] They then decide, in light of the result, whether to continue or ask
+      the court to end the case on conditions.[@act] A dependent person given a suspended
+      sentence must be ordered into treatment.[@act]
+    sources:
+      - act
+  paraphernalia:
+    text: >-
+      Adapting containers or tools for unlawful drug use is an offence in Poland, with a fine,
+      community sentence or up to two years in prison.[@act] Owners and managers of bars,
+      clubs and other service businesses must tell the police if they have reliable
+      information about drug supply on their premises.[@act]
+    sources:
+      - act
+  youth:
+    text: >-
+      Giving drugs to a minor in Poland, or persuading one to use them, carries six months to
+      eight years in prison.[@act] The limit for giving drugs to an adult is three
+      years.[@act] These penalties apply when no gain is sought; dealing for profit is
+      punished more heavily.[@act]
+    sources:
+      - act
   recreational:
     text: >-
       There is no legal recreational supply. Possession without authorisation brings up to
@@ -318,7 +343,7 @@ sources:
     title: Sejm — Act on Counteracting Drug Addiction, consolidated text (2023)
     url: https://api.sejm.gov.pl/eli/acts/DU/2023/1939/text.html
     locator: >-
-      Articles 4(5), 4(37), 33a–33b, 49a, 58–59 and 62–63; relevant rules checked alongside the
+      Articles 4(5), 4(37), 33a–33b, 49a, 54, 58–60, 62–63 and 71–72; relevant rules checked alongside the
       2026 amendment
   code:
     title: Sejm — Criminal Code, consolidated text (2025, PDF)

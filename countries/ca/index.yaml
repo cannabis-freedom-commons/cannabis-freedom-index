@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 124
 recreational: legal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Fully legal since October 2018: 30 g in public, four plants per household in most provinces,
   gifting between adults, and licensed retail and delivery across the country.
@@ -102,6 +102,28 @@ segments:
       - justice
       - hc
 context:
+  treatment:
+    text: >-
+      A Canadian court can delay sentencing for a cannabis offence so that the person can take
+      part in a drug treatment court programme or another approved treatment.[@act]
+    sources:
+      - act
+  paraphernalia:
+    text: >-
+      Pipes, bongs, rolling papers and vaporisers count as cannabis accessories in Canada, and
+      adults may buy them.[@act] Shops may not sell them to anyone under 18, or display them
+      where young people can see them.[@act] Accessories designed in a way that could appeal
+      to young people are banned.[@act]
+    sources:
+      - act
+  youth:
+    text: >-
+      Federal law in Canada makes it a crime for someone aged 12 to 17 to have more than the
+      equivalent of 5 grams of dried cannabis.[@act] The penalty is a youth sentence under the
+      youth justice law.[@act] An adult who gives or sells cannabis to someone under 18 faces
+      up to 14 years in prison.[@act]
+    sources:
+      - act
   genetics:
     text: >-
       A Canadian study of 81 marijuana and 43 hemp samples, published in 2015, showed that the

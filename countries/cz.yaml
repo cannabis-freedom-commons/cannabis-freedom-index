@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 203
 recreational: legal
 medical: legal
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Since 1 January 2026 adults aged 21+ may grow three plants and keep 100 g of cannabis at home or
   25 g elsewhere. Recreational sales remain illegal. Pharmacies dispense medical cannabis on
@@ -136,6 +136,14 @@ segments:
       - z40
       - sukl
 context:
+  youth:
+    text: >-
+      Supplying cannabis to someone under 18 carries up to five years in prison in Czechia,
+      compared with one year in the basic case.[@z40] It rises to five to ten years if the
+      child is under 15 or the amount is larger.[@z40] Encouraging a child to misuse drugs is
+      a separate offence with one to five years.[@z40]
+    sources:
+      - z40
   recreational:
     text: >-
       There is still nowhere to buy cannabis legally, so adults who use it either grow their own,
@@ -449,7 +457,7 @@ sources:
   z40:
     title: Criminal Code 40/2009 — current text (Zákony pro lidi)
     url: https://www.zakonyprolidi.cz/cs/2009-40
-    locator: §§ 283a and 285(1), (2), (4), (5)
+    locator: §§ 283a, 285(1), (2), (4), (5) and 287
   smoking:
     title: Health Protection Act 65/2017 — smoking restrictions (Zákony pro lidi)
     url: https://www.zakonyprolidi.cz/cs/2017-65

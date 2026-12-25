@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 528
 recreational: partial
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Formally illegal but tolerated: coffeeshops sell up to 5 g per person and five plants are usually
   only confiscated. A regulated supply-chain experiment now covers ten municipalities.
@@ -113,6 +113,14 @@ segments:
       - gov
       - kb24
 context:
+  paraphernalia:
+    text: >-
+      A Dutch mayor can close a home or business where cannabis is sold, or kept in order to
+      be sold.[@ow13b] The same power applies where equipment for large-scale or professional
+      growing is found.[@ow13b] Supplying or holding such equipment is an offence with up to
+      three years in prison.[@ow13b]
+    sources:
+      - ow13b
   genetics:
     text: >-
       A Dutch research programme that tested hemp as a raw material for paper built up a
@@ -357,6 +365,10 @@ context:
     sources:
       - euda_dlo
 sources:
+  ow13b:
+    type: law
+    title: "Opiumwet — official consolidated text of 26 November 2026, articles 11a and 13b"
+    url: https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001941/2026-11-26_0/xml/BWBR0001941_2026-11-26_0.xml
   demeijer:
     type: journal
     title: "E.P.M. de Meijer — Diversity in Cannabis (doctoral thesis, Wageningen; abstract)"

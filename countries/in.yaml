@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 356
 recreational: death
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The NDPS Act bans flower and resin. Leaf-only bhang falls outside its cannabis definition, but
   state law differs: some states license shops, while Maharashtra restricts unauthorised possession
@@ -143,6 +143,29 @@ segments:
       - boom
       - maharashtra2025
 context:
+  treatment:
+    text: >-
+      In India, someone dependent on drugs who is charged with using them or with a small
+      quantity cannot be prosecuted if they volunteer for treatment and complete it.[@ndps31a]
+      After a conviction for the same offences, the court can release the person for treatment
+      instead of prison, with their consent.[@ndps31a] They must report the result within a
+      year.[@ndps31a]
+    sources:
+      - ndps31a
+  paraphernalia:
+    text: >-
+      Owners and occupiers in India who knowingly let a house, room or vehicle be used for a
+      drug offence face the same punishment as for the offence itself.[@ndps31a]
+    sources:
+      - ndps31a
+  youth:
+    text: >-
+      Indian courts can go above the minimum sentence for a drug offence when minors are
+      affected by it or used to commit it.[@ndps31a] The same applies when it happens in or
+      right beside a school, or another place where pupils go for study, sport or social
+      activities.[@ndps31a]
+    sources:
+      - ndps31a
   recreational:
     text: >-
       Flower and resin are criminal nationwide, with small quantities up to one year and repeat
@@ -360,7 +383,9 @@ sources:
   ndps31a:
     title: Narcotics Control Bureau — NDPS Act, section 31A and 2014 amendment notes
     url: https://www.narcoordindia.gov.in/narcoordindia/ActsRulesOrders/1656000266-6312-DOC-Narcotic-Drugs-and-Psychotropic-Substances-Act-1985.pdf
-    locator: Printed page 24, table and note 4 (death discretionary from 1 May 2014)
+    locator: >-
+      Printed page 24, table and note 4 (death discretionary from 1 May 2014); sections 25, 32B,
+      39 and 64A
   cbn:
     title: Central Bureau of Narcotics — NDPS Act and Rules, updated 2025
     url: https://www.cbn.gov.in/pdf/NDPS_Act_and_Rules_1985-%28updated_2025%29.pdf

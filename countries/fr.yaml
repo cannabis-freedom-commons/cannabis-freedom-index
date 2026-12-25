@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 250
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   One of Europe's strictest laws alongside its highest use rates. Since 20 August 2026 ordinary
   illicit use can be ended by a fixed fine of €500, or €400 if paid within 15 days and €1,000 if the
@@ -134,6 +134,29 @@ words:
   - { word: Joint, lang: French, meaning: "informal for a marijuana cigarette", sources: [wiktionary-joint-fr] }
   - { word: Chanvre, lang: French, meaning: "hemp; the standard fibre word", sources: [wiktionary-chanvre] }
 context:
+  treatment:
+    text: >-
+      A French prosecutor can order someone caught using drugs to accept medical care or
+      monitoring for six months, renewable up to three times.[@cspfull] There is no
+      prosecution if the person completes it.[@cspfull] The same goes for someone who has
+      already sought treatment on their own.[@cspfull]
+    sources:
+      - cspfull
+  paraphernalia:
+    text: >-
+      Making drug use easier for others, by any means, carries up to ten years in prison in
+      France.[@cpfull] The rule is worded broadly and does not name pipes, bars or
+      homes.[@cpfull]
+    sources:
+      - cpfull
+  youth:
+    text: >-
+      Selling or offering cannabis for personal use carries up to five years in prison in
+      France, or ten when the buyer is a minor or it happens in or around a school.[@cpfull]
+      Directly encouraging a minor to use drugs carries up to five years.[@cpfull] That
+      becomes seven if the child is under 15 or it happens at a school.[@cpfull]
+    sources:
+      - cpfull
   recreational:
     text: >-
       There is no legal recreational market. Ordinary illicit use is a criminal offence, but
@@ -295,6 +318,14 @@ context:
       - benoist75
       - cx
 sources:
+  cspfull:
+    type: law
+    title: "Code de la santé publique — full text as of 24 December 2026, reproduced by codes.droit.org, articles L3421-1 and L3423-1"
+    url: https://codes.droit.org/PDF/Code%20de%20la%20sant%C3%A9%20publique.pdf
+  cpfull:
+    type: law
+    title: "Code pénal — full text as of 18 December 2026, reproduced by codes.droit.org, articles 222-37, 222-39 and 227-18"
+    url: https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf
   hhc23:
     title: "ANSM — L’ANSM classe l’hexahydrocannabinol (HHC) et deux de ses dérivés sur la liste des stupéfiants (12 June 2023)"
     url: https://ansm.sante.fr/actualites/lansm-classe-lhexahydrocannabinol-hhc-et-deux-de-ses-derives-sur-la-liste-des-stupefiants

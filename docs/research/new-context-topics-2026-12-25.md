@@ -73,8 +73,33 @@ context sections, and wrote a first group of 14 profiles from the text of their 
 - Argentina: the sections describe the 1989 law; the 2009 Arriola ruling limits it for private use.
 - Colombia, Uruguay, Japan: only the topics with a clear rule in the texts read were written.
 
+## Fifth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | ca fi fr in pl pt |
+| `paraphernalia` | ca fr in nl pl |
+| `youth` | ca cz fi fr in pl za |
+
+Copies that can be read when the usual law site cannot:
+
+- Canada: the Justice Department's own XML at `github.com/justicecanada/laws-lois-xml`.
+- Netherlands: `repository.officiele-overheidspublicaties.nl/bwb/<BWBR number>/manifest.xml` names the latest XML.
+- France: whole codes as PDF at `codes.droit.org`, with the date of the last change. Not an official site.
+- India: the Narcotics Control Bureau PDF has readable text with the 2001 and 2014 amendments. The scan has
+  small reading errors, so search with loose patterns.
+- Poland: `api.sejm.gov.pl/eli/acts/...`. South Africa: `parliament.gov.za` for the 2024 act.
+
+Limits:
+
+- Portugal: read in the text of 2000; later changes to the commissions' rules were not compared.
+- South Africa: only the 2024 act, which is not in force. The 1992 act's school presumption was not used,
+  because it has to be checked against later court rulings.
+- Poland: the 2023 consolidated text. Article 59 has a wording that changes later, so its penalties for
+  dealing to minors for profit are not stated.
+- Canada: federal law only; the provinces' rules for minors and places of use were not read.
+
 ## Next countries
 
 Clauses found by a text search, each still to be read. Treatment: ir np. Pipes and places: sc tc.
-Young people: au mn sd. Large countries still without any of the topics: au ca fr in it mx nl nz pl pt sg
-th za.
+Young people: au mn sd. Large countries still without any of the topics: au be dk gr it mx no nz sg th.

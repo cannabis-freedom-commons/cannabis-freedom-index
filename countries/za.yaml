@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 710
 recreational: legal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   A 2018 Constitutional Court ruling protects adult possession, use and cultivation in private, and
   the 2024 Cannabis for Private Purposes Act writes that into law. The Act is not yet in force:
@@ -134,6 +134,15 @@ segments:
       - chats25
       - dm22
 context:
+  youth:
+    text: >-
+      South Africa's 2024 cannabis law, which is not yet in force, would send a child caught
+      using or having cannabis into the child care or treatment system.[@act] An adult who
+      knowingly lets a child use or have it would face up to 12 months in prison, a fine, or
+      both.[@act] Adults would also have to store cannabis out of children's reach, or pay up
+      to 2,000 rand.[@act]
+    sources:
+      - act
   research:
     status: licensed
     text: >-
