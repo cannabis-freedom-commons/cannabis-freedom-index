@@ -7,7 +7,7 @@
 #let pct(v) = str(calc.round(v * 100)) + "%"
 
 #opener(5)[Three surprising\ comparisons][
-  Two countries that are equally free, until you ask about cannabis. A gram that costs more and takes less work. One shipment that turned a whole country’s statistics around.
+  Two countries with the same score for general freedom, until you ask about cannabis. A gram that costs more and takes less work. One shipment that turned a whole country’s statistics around.
 ]
 
 #metadata(none)<finding>
@@ -30,7 +30,7 @@
 )
 
 #section[The same grade][
-  Canada and Sweden share a score of #ca.freedom on the Human Freedom Index, which looks at courts, speech, religion, movement and trade. Their incomes per person are close too.
+  Canada and Sweden share a score of #ca.freedom for 2023, the newest year in the Human Freedom Index. It looks at courts, speech, religion, movement and trade. Their incomes per person are close too.
 ]
 
 #section[Two different evenings][
