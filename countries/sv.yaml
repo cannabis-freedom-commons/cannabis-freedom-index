@@ -9,7 +9,7 @@ words:
     meaning: The word Salvadoran courts and press use for the drug — a man drew six years for carrying marijuana on a motorbike
     sources:
       - em
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Article 34 sets prison for under 2 g, but since 2012 possession for one's own use is outside
   criminal punishment. Weight alone does not decide.
@@ -118,6 +118,14 @@ answers:
     label: No penalty, or prison
     text: Own use is exempt from punishment; if a judge finds it was meant for supply, prison follows
 context:
+  youth:
+    text: >-
+      Giving drugs to someone under 18 in El Salvador carries six to eight years in prison,
+      against three to six years for an adult who consents.[@lrard] Encouraging or helping a
+      minor to use drugs carries five to ten years.[@lrard] Offences that affect minors, or
+      that make drugs available in schools and youth centres, count as aggravated.[@lrard]
+    sources:
+      - lrard
   recreational:
     text: >-
       No legal recreational market, but own-use possession sits outside criminal punishment

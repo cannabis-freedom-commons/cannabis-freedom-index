@@ -21,9 +21,23 @@ context sections, and wrote a first group of 14 profiles from the text of their 
   2026 needs its own reading.
 - These sections say what the law provides. How often courts use the rules was not researched.
 
+## Second group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | bb bf bn bo cg cm dz gw ht mg mr sl |
+| `paraphernalia` | bb bf bn bo cg cm dm dz gw ht je mg ml mr sl |
+| `youth` | bb bf bo cg cm dm dz gw ht mg ml mr sl sv |
+
+- Barbados: the 1990 act was read in a 1991 edition; later changes to its penalties may be missing.
+- Algeria: the penalty for tolerating use on the premises comes from the 2004 law. No change to it was found
+  in the 2023 and 2025 amendments.
+- Haiti: the rules come from the 2001 law; the new penal code due on 1 January 2027 was not compared.
+- Burkina Faso, Republic of the Congo, Cameroon: the laws speak of "high-risk" drugs and name cannabis oil among them.
+- Liberia was left out: the 2023 law is a scan without readable text, and it replaced the 2014 law.
+- Solomon Islands was left out: its rules on pipes and premises cover opium only.
+
 ## Next countries
 
-A search of law texts already cited by the profiles found matching clauses in more places.
-Treatment: bf bm cg cm do dz ga gh ht ir km lr mg ml mr na ni np sd sl.
-Pipes: bf bi bn cg cm cu dz ga gh gw je km lr mg ml mr ni nr sb tc. Young people: au bb bi bo dm er
-km lr mn mw ni nr sd sv. These are pattern matches and each needs reading.
+Clauses found by a text search, each still to be read. Treatment: ga gh ir km ni np. Pipes and
+places: bi ga gh km ni nr sc tc. Young people: au bi er ga km mn mw ni sd.

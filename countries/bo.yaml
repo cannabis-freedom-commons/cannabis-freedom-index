@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 68
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Recreational cannabis remains prohibited. A medically assessed personal-use quantity leads to
   compulsory treatment; possession above it falls under trafficking, with ten to twenty-five years
@@ -109,6 +109,32 @@ segments:
       - medicalbill
       - pendingbill
 context:
+  treatment:
+    text: >-
+      Bolivia's drug law sends people caught with a small amount for immediate personal use to
+      compulsory treatment in an institute, until they are considered rehabilitated.[@l1008]
+      This applies to occasional users as well as dependent ones.[@l1008] Two specialists
+      decide whether the amount is small enough, and the rules set the line at what a person
+      would use in 48 hours.[@l1008,reg22099]
+    sources:
+      - l1008
+      - reg22099
+  paraphernalia:
+    text: >-
+      Hotels, restaurants, bars, clubs and other places open to the public in Bolivia must
+      tell the authorities if people use or hold drugs there.[@l1008] Owners and managers who
+      do not report it face one to two years in prison and a fine.[@l1008] If they allowed it
+      or covered it up, the sentence is two to six years.[@l1008]
+    sources:
+      - l1008
+  youth:
+    text: >-
+      Users under 16 in Bolivia are brought straight before a juvenile court, which must
+      decide on measures for their rehabilitation.[@l1008] Parents or guardians are expected
+      to help.[@l1008] Encouraging a minor to use drugs, or doing so in or near a school,
+      carries 10 to 20 years in prison, twice the usual penalty.[@l1008]
+    sources:
+      - l1008
   recreational:
     text: >-
       Fully illegal with no decriminalisation. Users with the medically assessed immediate-use

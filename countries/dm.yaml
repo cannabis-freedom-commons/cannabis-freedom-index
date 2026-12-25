@@ -119,6 +119,26 @@ segments:
       - caricom
       - caricom20
 context:
+  paraphernalia:
+    text: >-
+      Knowingly letting someone smoke cannabis on premises you occupy or manage is an offence
+      in Dominica's 1988 drug law.[@act1988] It carries up to three years in prison from a
+      magistrate, or 14 in the higher court.[@act1988] The ban on owning pipes in the same law
+      covers opium only.[@act1988] The 2020 reform allowed small amounts and use at home, and
+      the text read does not say how the older rule on premises applies to them.[@act2020]
+    sources:
+      - act1988
+      - act2020
+  youth:
+    text: >-
+      Only people aged 18 or over may grow the three cannabis plants that Dominica has allowed
+      at home since 2020.[@act2020] Old convictions for small amounts are treated as spent,
+      but not for people under 18.[@act2020] Anyone found with drugs at a school is assumed to
+      be there to deal unless they prove otherwise, and dealing at a school carries at least
+      seven years in prison.[@act1988]
+    sources:
+      - act2020
+      - act1988
   research:
     status: licensed
     text: >-

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 466
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is illegal. The 2001 law gives small personal supplies, including cultivation,
   a lighter penalty with a fine-only option. Ordinary high-risk drug cultivation carries
@@ -152,6 +152,21 @@ segments:
       - law
       - hemp2020
 context:
+  paraphernalia:
+    text: >-
+      Providing a place for others to use high-risk drugs carries six months to three years in
+      prison in Mali, a fine, or both.[@law] The rule names people who run hotels and similar
+      businesses.[@law] The law also provides for confiscating the equipment and furniture of
+      the place.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      The maximum penalties for many drug offences double in Mali when a minor is offered
+      drugs or takes part in the offence.[@law] They also double in or right beside schools
+      and other places where pupils and students learn, play sport or meet.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       Cannabis is prohibited, but small personal supplies, including cultivation, fall

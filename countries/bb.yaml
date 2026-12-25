@@ -9,7 +9,7 @@ words:
     meaning: The Rastafari word for cannabis as a daily sacrament, quoted in the Barbadian press debate over the sacramental law
     sources:
       - bt
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Up to 14 g is a fixable fine; a medical industry is licensed and Rastafari sacramental use is
   permitted.
@@ -112,6 +112,36 @@ segments:
     sources:
       - mci_act
 context:
+  treatment:
+    text: >-
+      A court in Barbados can order a convicted person who is addicted, or likely to become
+      so, to be detained for treatment for up to six months, on top of the sentence or instead
+      of it.[@cap131] For amounts of up to 14 grams, police can send an adult they believe to
+      be addicted to an assessment and counselling when they issue the fixed penalty.[@bill]
+    sources:
+      - cap131
+      - bill
+  paraphernalia:
+    text: >-
+      Owning a pipe or other equipment meant for using cannabis is an offence in the 1990 drug
+      law of Barbados, with up to two years in prison from a magistrate or five in the higher
+      court.[@cap131] Knowingly letting someone use drugs on premises you own, occupy or
+      manage carries up to five years from a magistrate, or 20 in the higher court.[@cap131]
+      The text read is a 1991 edition, so later changes to these penalties may be
+      missing.[@cap131]
+    sources:
+      - cap131
+  youth:
+    text: >-
+      Someone under 18 caught with up to 14 grams of cannabis in Barbados has to be assessed
+      by the National Council on Substance Abuse and take counselling, as well as pay the
+      fixed penalty.[@bill] Having any drug within 100 yards of a school is a separate offence
+      in the 1990 law, and the person is assumed to be supplying it unless they prove
+      otherwise.[@cap131] It carried up to seven years from a magistrate, or life in the
+      higher court.[@cap131]
+    sources:
+      - bill
+      - cap131
   research:
     status: licensed
     text: >-

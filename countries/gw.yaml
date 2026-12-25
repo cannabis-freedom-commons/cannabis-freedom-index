@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 624
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 1993 decree-law criminalises use and small personal possession or cultivation, with different
   custody bands for high-risk plants, cannabis oil and other cannabis derivatives. Its youth waiver
@@ -120,6 +120,31 @@ segments:
     sources:
       - dl2b93
 context:
+  treatment:
+    text: >-
+      A court in Guinea-Bissau can suspend the sentence of a dependent person convicted of
+      using drugs, on condition that they accept treatment or enter a clinic.[@dl2b93] People
+      who refuse the treatment can be made to serve the sentence.[@dl2b93] Users who ask a
+      health service for help on their own are guaranteed anonymity, and staff cannot be made
+      to testify about them.[@dl2b93]
+    sources:
+      - dl2b93
+  paraphernalia:
+    text: >-
+      People who run a hotel, restaurant, café, club or other meeting place in Guinea-Bissau
+      and allow drug use there face one to six years in prison.[@dl2b93] Letting a building, a
+      fenced plot or a vehicle be used regularly for it carries one to five years.[@dl2b93]
+    sources:
+      - dl2b93
+  youth:
+    text: >-
+      A judge in Guinea-Bissau can spare a minor any punishment for using drugs or holding a
+      small amount, if it is the first time and the minor solemnly promises not to do it
+      again.[@dl2b93] Sentences for dealing go up by a quarter when the drugs are meant for
+      minors, when minors are used in the offence, or when it takes place in or near a
+      school.[@dl2b93]
+    sources:
+      - dl2b93
   recreational:
     text: >-
       Cannabis is prohibited: small personal possession, cultivation and use carry

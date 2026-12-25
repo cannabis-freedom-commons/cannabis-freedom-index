@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 12
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal use or possession carries two months to two years and a fine; personal growing two to
   five years. Supply and production carry ten years to life, and the 2025 law allows death for
@@ -145,6 +145,34 @@ answers:
     answer: no
     text: No legal source; only authorised medical and scientific handling
 context:
+  treatment:
+    text: >-
+      People who used drugs in Algeria are not prosecuted if they have followed detoxification
+      treatment or medical supervision since the offence.[@law23] Treatment takes place in a
+      specialised centre or outside it under a doctor's supervision.[@law25] After it ends, a
+      court can add up to a year of medical supervision.[@law25]
+    sources:
+      - law23
+      - law25
+  paraphernalia:
+    text: >-
+      People who run a hotel, bar, restaurant, club or other public place in Algeria and
+      tolerate drug use there face five to fifteen years in prison and a fine of 500,000 to
+      one million dinars under the 2004 drug law.[@l0418] The same penalty applies to anyone
+      who provides others with a place to use drugs, even for free.[@l0418]
+    sources:
+      - l0418
+  youth:
+    text: >-
+      Police in Algeria must have a minor suspected of being under the influence of drugs
+      medically tested, with a parent, guardian or lawyer present.[@law23] If the minor is
+      found to be dependent, the prosecutor orders treatment, and completing it ends any
+      prosecution.[@law23] Since 2025, regular medical checks of pupils can include drug
+      tests, with the consent of the parents or a juvenile judge.[@law25] Recruiting or using
+      a minor to carry, hold or sell drugs carries 20 to 30 years in prison.[@law25]
+    sources:
+      - law23
+      - law25
   research:
     status: licensed
     text: >-

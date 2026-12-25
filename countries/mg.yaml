@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 450
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Small personal quantities of cannabis bring two to six months, a fine, or both; rongony is
   nonetheless grown on a large scale. Cannabis is in Table I, with no medical, hemp or research
@@ -163,6 +163,30 @@ context_not_applicable:
       and promulgated in January 2015; no cannabis offence carries a capital sentence.[@amn15]
     sources: [amn15]
 context:
+  treatment:
+    text: >-
+      A court in Madagascar can ask a convicted person who is dependent on drugs to accept
+      treatment, instead of the sentence or on top of it.[@law] Avoiding the treatment carries
+      one to five years in prison, a fine, or both.[@law]
+    sources:
+      - law
+  paraphernalia:
+    text: >-
+      People who run a hotel, bar, restaurant, club or other public place in Madagascar and
+      tolerate the use of high-risk drugs, cannabis included, face five to ten years in
+      prison, a fine, or both.[@law,arrete2013] Intent is presumed once the police find drug
+      use there a second time.[@law] The law also provides for closing the place for one to
+      five years.[@law]
+    sources:
+      - law
+      - arrete2013
+  youth:
+    text: >-
+      Madagascar's drug law treats an offence as more serious when drugs are given or offered
+      to a minor, or when a minor takes part.[@law] The same goes for offences in schools and
+      other places where pupils and students learn, play sport or meet.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       There is no legal recreational market. Rongony is grown on a large scale in the north and

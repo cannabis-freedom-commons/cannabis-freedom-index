@@ -117,6 +117,27 @@ segments:
     sources:
       - medgrow
 context:
+  treatment:
+    text: >-
+      A court in Sierra Leone can order treatment at an approved centre for up to two years, and can suspend the sentence.[@act] A panel follows the treatment, and the court can
+      bring the sentence back if the person does not complete it.[@act]
+    sources:
+      - act
+  paraphernalia:
+    text: >-
+      Owning a pipe for smoking cannabis is an offence in Sierra Leone under the 2001 pharmacy
+      law.[@pharmacy2001] So is letting someone smoke cannabis on premises you own or occupy,
+      and regularly going to a place used for it.[@pharmacy2001]
+    sources:
+      - pharmacy2001
+  youth:
+    text: >-
+      A court in Sierra Leone can order treatment, education or social support for a minor
+      convicted of having or using drugs, in place of the normal penalty.[@act] For others,
+      using a minor to commit a drug offence counts as an aggravating circumstance, and so
+      does an offence in or near a school.[@act]
+    sources:
+      - act
   recreational:
     text: >-
       There is no legal recreational supply: possession can bring at least five years, and unlicensed cultivation at least fifteen

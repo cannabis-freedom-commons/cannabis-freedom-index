@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 96
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Severe penalties include prison and, for specified trafficking offences, caning or a mandatory
   death sentence. Death sentences are imposed but no execution is known since 1957. Simple
@@ -237,6 +237,24 @@ segments:
       - mda
       - regs
 context:
+  treatment:
+    text: >-
+      Officials in Brunei can send people to compulsory drug treatment without a trial.[@mda]
+      The head of the narcotics bureau can have a suspected addict medically examined, and the
+      minister can then order them into a closed centre for six months.[@mda] The stay can be
+      extended by up to six months at a time.[@mda] The minister can also order up to two
+      years of supervision, and courts can add treatment to a sentence.[@mda]
+    sources:
+      - mda
+  paraphernalia:
+    text: >-
+      Having a pipe or anything else intended for smoking or taking drugs is an offence in
+      Brunei.[@mda] If one is found in a house, the law assumes that drugs are used there
+      unless someone proves otherwise.[@mda] Owners, tenants and others in charge who let a
+      place be used for smoking cannabis face up to ten years in prison and a fine of up to
+      40,000 Brunei dollars, and at least two years or a 4,000 dollar fine.[@mda]
+    sources:
+      - mda
   recreational:
     text: >-
       All recreational use is prohibited: consumption itself is an offence proved by urine test,

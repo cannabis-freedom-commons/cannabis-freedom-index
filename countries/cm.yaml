@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 120
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Growing cannabis is banned. The main offences allow 10 to 20 years in prison, a fine,
   or both; a small amount possessed, bought or grown for personal use falls under a
@@ -161,6 +161,30 @@ segments:
       - loi97
       - spm17
 context:
+  treatment:
+    text: >-
+      A court in Cameroon can ask a convicted person who is dependent on drugs to accept
+      treatment, instead of the sentence or on top of it.[@loi97] Avoiding the treatment
+      carries two to five years in prison, a fine, or both.[@loi97] That is more than the
+      maximum of one year for holding a small amount for personal use.[@loi97]
+    sources:
+      - loi97
+  paraphernalia:
+    text: >-
+      People who run a hotel, bar, restaurant, club, casino or other public place in Cameroon
+      and tolerate the use of drugs classed as high-risk, which include cannabis oil, face
+      five to ten years in prison, a fine, or both.[@loi97] Intent is presumed once the police
+      find drug use there a second time.[@loi97] The law also provides for closing the place
+      for six months to three years.[@loi97]
+    sources:
+      - loi97
+  youth:
+    text: >-
+      Penalties for supplying drugs and similar offences double in Cameroon when a minor is
+      offered drugs or takes part in the offence.[@loi97] They also double in or near schools
+      and other places where pupils and students learn, play sport or meet.[@loi97]
+    sources:
+      - loi97
   recreational:
     text: >-
       The justice ministry calls cannabis one of the most produced and consumed drugs in

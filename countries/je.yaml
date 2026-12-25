@@ -10,7 +10,7 @@ dependency:
     including under the UN drug conventions.
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is a Class B drug, but small amounts are usually settled at a Parish Hall enquiry
   with a written caution or a fine, neither of which appears on the person's criminal record.
@@ -119,6 +119,14 @@ context_not_applicable:
     sources:
       - mdl
 context:
+  paraphernalia:
+    text: >-
+      Letting someone smoke cannabis on premises you occupy or manage is an offence in Jersey,
+      if you know about it.[@mdl] So is owning a utensil for the purpose of committing a drug
+      offence.[@mdl] Under the law's penalty table, the utensil offence carries up to 14 years
+      in prison, a fine, or both.[@mdl]
+    sources:
+      - mdl
   recreational:
     text: >-
       Adults have no lawful general recreational supply or home-growing allowance.[@mdl]

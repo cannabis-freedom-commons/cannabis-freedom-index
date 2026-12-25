@@ -9,7 +9,7 @@ words:
     meaning: The word the French-language press uses for the drug — the Coast Guard seized $3.8 million worth of marijuana
     sources:
       - nouvelliste
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Holding or growing a small amount for personal use carries up to six months and a fine under the
   2001 drug law; trafficking carries up to thirty years. A new penal code due on 1 January
@@ -127,6 +127,29 @@ segments:
     sources:
       - loi2001
 context:
+  treatment:
+    text: >-
+      A court in Haiti can order detoxification or other care for someone caught with a small
+      amount of drugs for personal use, instead of the sentence or on top of it.[@loi2001]
+      Otherwise the offence carries up to six months in prison, a fine, or both.[@loi2001] The
+      judge decides what counts as a small amount.[@loi2001]
+    sources:
+      - loi2001
+  youth:
+    text: >-
+      Penalties for supplying drugs and other serious drug offences double in Haiti when a
+      minor is used in the offence or harmed by it.[@loi2001] They also double inside or near
+      schools and places where young people play sport or meet.[@loi2001]
+    sources:
+      - loi2001
+  paraphernalia:
+    text: >-
+      Running a place open to the public and tolerating drug use there carries up to five
+      years in prison in Haiti, a fine, or both.[@loi2001] The same penalty applies to people
+      who organise a party, show or meeting and take no steps against drug use they knew or
+      should have known was likely.[@loi2001]
+    sources:
+      - loi2001
   recreational:
     text: >-
       There is no legal recreational supply. Holding a small personal quantity brings up to six

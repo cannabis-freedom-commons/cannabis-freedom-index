@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 854
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis use is criminalised and drug users face jail. The 2018 Penal Code set shorter prison
   ranges for small personal possession and growing, alongside fines. Parliament adopted a further
@@ -118,6 +118,30 @@ segments:
       unauthorised production and supply.[@code99,code18]
     sources: [code99, code18]
 context:
+  treatment:
+    text: >-
+      A court in Burkina Faso can order treatment for a dependent person convicted of certain
+      drug offences, either in place of the sentence or on top of it.[@code18] The penal code
+      leaves the practical rules to a separate regulation, which has not been
+      checked.[@code18]
+    sources:
+      - code18
+  paraphernalia:
+    text: >-
+      People who run a hotel, bar, restaurant, club or other place in Burkina Faso and
+      tolerate the use of drugs classed as high-risk, which include cannabis oil, face five to
+      ten years in prison and a fine of 5 to 10 million CFA francs.[@code18] Intent is
+      presumed if the police find drug use there.[@code18] Courts can also confiscate the
+      equipment and furniture of the place.[@code18]
+    sources:
+      - code18
+  youth:
+    text: >-
+      The maximum penalties for many drug offences double in Burkina Faso when a minor is
+      offered drugs or takes part in the offence.[@code18] They also double in or right beside
+      schools and other places where pupils and students learn, play sport or meet.[@code18]
+    sources:
+      - code18
   recreational:
     text: >-
       There is no legal way to get cannabis. Small quantities for personal use carry shorter

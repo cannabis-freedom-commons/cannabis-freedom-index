@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 178
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 2025 law allows a fine alone for small personal possession, purchase or growing; cannabis
   derivatives other than oil carry a one-to-six-month prison range.
@@ -126,6 +126,32 @@ segments:
     sources:
       - loi2025
 context:
+  treatment:
+    text: >-
+      A court in the Republic of the Congo can order treatment for a dependent person
+      convicted of certain drug offences, instead of the sentence or on top of it.[@loi2025]
+      This comes from the 2025 drug law, which leaves the details to a regulation that has not
+      been checked.[@loi2025]
+    sources:
+      - loi2025
+  paraphernalia:
+    text: >-
+      The 2025 drug law of the Republic of the Congo punishes people who run hotels, bars,
+      clubs and other places open to the public if they tolerate drug use there.[@loi2025] The
+      same rule covers anyone who provides a place for others to use drugs, whether for money
+      or for free.[@loi2025] Courts can confiscate the equipment and furniture of the
+      place.[@loi2025]
+    sources:
+      - loi2025
+  youth:
+    text: >-
+      Knowingly giving or selling drugs to a minor carries five to ten years in prison in the
+      Republic of the Congo, a fine, or both.[@loi2025] The maximum for many other drug
+      offences doubles when a minor is offered drugs or takes part.[@loi2025] The same happens
+      in or near places where pupils and students meet for lessons, sport or social
+      activities.[@loi2025]
+    sources:
+      - loi2025
   recreational:
     text: >-
       There is no legal recreational supply. A small personal amount of cannabis oil can bring two

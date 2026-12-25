@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 478
 recreational: death
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-25'
 summary: >-
   The 1993 law treats possession of any amount as high-risk trafficking: 15–30 years and a large
   fine, with death on a repeat conviction. Simple use can bring up to two years. Executions have
@@ -132,6 +132,34 @@ answers:
     answer: no
     text: No legal source; only licensed medical and research handling is excepted
 context:
+  treatment:
+    text: >-
+      Mauritania's prosecutors can order someone who used drugs to take treatment or accept
+      medical supervision instead of being prosecuted.[@l9337] Those who follow the treatment
+      to the end are not prosecuted.[@l9337] A judge can also order treatment once a case has
+      started, and avoiding it is punished.[@l9337] Doctors and social workers can report a
+      user to the health authority, which can order treatment as well.[@l9337]
+    sources:
+      - l9337
+  paraphernalia:
+    text: >-
+      People who run a hotel, café, restaurant, club or other public place in Mauritania and
+      allow the use of high-risk drugs, cannabis included, face two to ten years in prison and
+      a fine.[@l9337,law2008] Intent is presumed once the police find drug use there a second
+      time.[@l9337] Courts can close the place for up to three years and withdraw its
+      licence.[@l9337]
+    sources:
+      - l9337
+      - law2008
+  youth:
+    text: >-
+      The penalties for trafficking and similar offences double in Mauritania when high-risk
+      drugs, cannabis included, are offered to minors, or when minors are used in the
+      offence.[@l9337,law2008] They also double when the drugs are passed on in
+      schools.[@l9337]
+    sources:
+      - l9337
+      - law2008
   recreational:
     text: >-
       All recreational use is prohibited. Possession of any amount is treated as trafficking under
