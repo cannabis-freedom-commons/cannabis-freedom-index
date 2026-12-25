@@ -170,9 +170,28 @@ Limits:
 - Northern Cyprus: no rule on minors was found in the drug law or the supervised-release law.
 - Georgia: no offence of having a pipe was seen in the articles read, but the whole code was not searched for one.
 
+## Ninth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | ae af ao bt dk gn kr lb nz |
+| `paraphernalia` | ae ao hk im kr lb lv mc nz tg |
+| `youth` | ae ao dk gn hk kr lb lv mc nz tg |
+
+New Zealand and Hong Kong were read on the official law sites, which only load in a real browser. Two new Danish
+sources; the rest come from laws the profiles already cited.
+
+Limits:
+
+- Eritrea was left out: its 2015 penal code covers these topics, but was still not in force in 2024.
+- South Korea: the English text sent to the WTO in 2019. Later changes were not checked.
+- Denmark: the 2024 rule on dropping charges names hard drugs only. § 191 b was read on a private legal site.
+- Lebanon: from the consolidated text of Law 673, a private legal site.
+- Togo: the 1998 law. Whether the 2015 penal code changes its penalties for places was not checked.
+- Bhutan: the small amount is the one in Schedule VII of the act.
+
 ## Next countries
 
 Laws already cited but not opened by the plain fetch: cy gm kw (refused), jo tz (address no longer works), me (criminal
-code copy gone). Not tried yet, with a law in the profile: af am az bg bi bj by cw er et fm gi gl gq gu gy hk hr is kg ki
-kr kz la lc lt lv ly md mh mp nr pa pf pw py ro sa sm sr ss st tj ua uz vi xs. Large countries without a readable
-copy: dk nz th.
+code copy gone). Not tried yet, with a law in the profile: af am az bg bi bj by cw er et fm gi gl gq gu gy hr is kg ki kz la lc lt lv ly md mh mp nr pa pf pw py ro sa sm sr ss st tj ua uz vi xs. Large countries without a readable
+copy: th.

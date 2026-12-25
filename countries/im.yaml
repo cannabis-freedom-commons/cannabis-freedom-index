@@ -10,7 +10,7 @@ dependency:
     internationally, including under the UN drug conventions.
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis remains a Class B drug. Small possession cases can bring a fine or a drug-education
   referral; home growing remains criminal. Private medical dispensing expanded beyond a
@@ -110,6 +110,14 @@ context_not_applicable:
     sources:
       - wikipdp
 context:
+  paraphernalia:
+    text: >-
+      Knowingly letting someone smoke cannabis in a place you live in or manage is an offence
+      on the Isle of Man, with up to 14 years in prison.[@act] Selling or giving someone an
+      item for taking drugs illegally carries up to six months.[@act] The offence of having a
+      pipe is written for opium, not cannabis.[@act]
+    sources:
+      - act
   recreational:
     text: >-
       Cannabis possession and home cultivation remain criminal offences, with [2024 court
@@ -320,7 +328,7 @@ sources:
     url: https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1976/1976-0021/1976-0021.pdf
     locator: >-
       Sections 4–6, 25 and Schedule 4: Class B possession and supply; cultivation. Full PDF
-      retrieval blocked; official indexed Schedule 4 text reviewed.
+      retrieval blocked; official indexed Schedule 4 text reviewed; sections 8 and 9A
   guidance:
     title: Gambling Supervision Commission — full cannabis licence guidance
     url: https://www.isleofmangsc.com/cannabis/licences-full-guidance/

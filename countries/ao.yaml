@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 24
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Holding or using cannabis (liamba) for personal use is a crime with up to three months in prison,
   or up to a year above three days' supply; a court can suspend the sentence for treatment.
@@ -101,6 +101,27 @@ context_not_applicable:
       a capital sentence.[@wikipdp]
     sources: [wikipdp]
 context:
+  treatment:
+    text: >-
+      A court in Angola can suspend the prison sentence of someone dependent on drugs if they
+      agree to treatment.[@lei3] Users who ask a health service for help are guaranteed
+      anonymity.[@lei3]
+    sources:
+      - lei3
+  paraphernalia:
+    text: >-
+      Owners and managers of hotels, restaurants, bars and clubs in Angola who let drugs be
+      used there face two to eight years in prison.[@lei3] Letting a building or vehicle be
+      used for it regularly is also an offence.[@lei3]
+    sources:
+      - lei3
+  youth:
+    text: >-
+      The minimum sentence for dealing in Angola goes up when the drugs were meant for minors
+      or when minors were used to help.[@lei3] Parents or guardians can ask for treatment for
+      a minor on the same anonymous terms as an adult.[@lei3]
+    sources:
+      - lei3
   recreational:
     text: >-
       There is no legal way to get cannabis. Using it, or holding, buying or growing it for
@@ -248,6 +269,8 @@ sources:
   lei3:
     title: Angolex — Lei sobre o Tráfico e Consumo de Estupefacientes, Substâncias Psicotrópicas e Precursores (Lei n.º 3/99)
     url: https://angolex.com/paginas/leis/lei-do-trafico-e-consumo-de-estupefaciente.html
+    locator: >-
+      Articles 7, 13, 23–26 and 31
   wiki:
     title: Wikipedia — Cannabis in Angola
     url: https://en.wikipedia.org/wiki/Cannabis_in_Angola

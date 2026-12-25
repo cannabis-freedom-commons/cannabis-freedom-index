@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 208
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession is punished with fines. The medical cannabis programme became permanent in 2026, and
   Denmark hosts licensed producers. Christiania's open market was shut down in 2024.
@@ -116,6 +116,20 @@ segments:
       - pusher
       - medical
 context:
+  treatment:
+    text: >-
+      Since July 2024, prosecutors in Denmark must drop a charge of having drugs for personal
+      use when it stems from a long, strong dependence on hard drugs and the person's social
+      situation calls for it.[@law667] This also applies to repeat cases.[@law667]
+    sources:
+      - law667
+  youth:
+    text: >-
+      In Denmark, an adult who has been to prison for a drug offence and helps draw someone
+      under 18 into drug crime faces up to four years in prison.[@cc191b] The rule stops
+      applying ten years after the earlier sentence.[@cc191b]
+    sources:
+      - cc191b
   research:
     status: licensed
     text: >-
@@ -270,6 +284,14 @@ context:
     sources:
       - unodc_crimes26
 sources:
+  law667:
+    type: law
+    title: "Denmark — Act No. 667 of 11 June 2024 amending the Act on Euphoriant Substances, § 1"
+    url: https://www.retsinformation.dk/eli/lta/2024/667
+  cc191b:
+    type: law
+    title: "Denmark — Criminal Code (straffeloven), § 191 b, reproduced by Danske Love"
+    url: https://danskelove.dk/straffeloven/191b
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

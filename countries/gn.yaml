@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 324
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession and use are offences. The 2016 Penal Code gives small personal possession,
   purchase and growing a separate one-to-three-year range, a value-based fine, or both.
@@ -107,6 +107,19 @@ context_not_applicable:
       under military law in 2017; no cannabis offence carries a capital sentence.[@hrw_gn]
     sources: [hrw_gn]
 context:
+  treatment:
+    text: >-
+      A court in Guinea can send a drug-dependent person who faces prison to a special health
+      institution for up to two years.[@cp16]
+    sources:
+      - cp16
+  youth:
+    text: >-
+      Offering or giving drugs to a minor in Guinea for their own use raises the prison term
+      to five years, from one to three.[@cp16] A minor caught with a small amount for personal
+      use can be spared the penalty.[@cp16]
+    sources:
+      - cp16
   recreational:
     text: >-
       There is no legal way to get cannabis. Small personal buying or possession brings one to
@@ -227,7 +240,8 @@ sources:
   cp16:
     title: Guinea — Penal Code promulgated on 26 October 2016, signed text held by UNODC
     url: https://www.unodc.org/cld/uploads/res/loi-n2016-059-an-portant-code-pnal_html/Code_penal_Guinee.pdf
-    locator: Articles 819–821, 831–832, 835, 839, 841 and 1011
+    locator: >-
+      Articles 819–821, 831–832, 835, 839, 841 and 1011; Article 190
   gn1:
     title: Guinéenews — Court report on the cannabis hearing at Dixinn, 17 January 2019
     url: https://guineenews.org/2019/01/17/justice-larticle-832-du-code-penal-pour-sauver-des-presumes-drogues/

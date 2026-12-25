@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 554
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Illegal, but since 2019 police must consider a health-based response before prosecuting. A
   legalisation referendum narrowly failed in 2020; the medical scheme has operated since.
@@ -133,6 +133,27 @@ segments:
       - ref
       - pmcsa
 context:
+  treatment:
+    text: >-
+      Before prosecuting someone in New Zealand for having or using drugs, the police must
+      consider whether a health-centred or therapeutic approach would do more good.[@mda] A
+      judge cannot normally send someone to prison for having or using cannabis.[@mda]
+    sources:
+      - mda
+  paraphernalia:
+    text: >-
+      Having a pipe or other utensil for using cannabis in New Zealand carries up to one year
+      in prison, a fine of up to NZ$500, or both.[@mda] Knowingly letting a home or vehicle be
+      used for a cannabis offence carries up to three years in prison.[@mda]
+    sources:
+      - mda
+  youth:
+    text: >-
+      Giving or selling cannabis to someone under 18 in New Zealand carries up to eight years
+      in prison.[@mda] Giving it to an adult for free carries up to three months or a fine of
+      up to NZ$500.[@mda]
+    sources:
+      - mda
   research:
     status: licensed
     text: >-
@@ -402,7 +423,9 @@ sources:
   mda:
     title: New Zealand Legislation — Misuse of Drugs Act 1975
     url: https://www.legislation.govt.nz/act/public/1975/116/en/latest/
-    locator: Sections 6(1)–(2), 6(6), 7 and Schedules 2, 3 and 5; plant/preparation/THC distinctions
+    locator: >-
+      Sections 6(1)–(2), 6(6), 7 and Schedules 2, 3 and 5; plant/preparation/THC distinctions;
+      sections 6(1)(d), 7(2), 12 and 13 on minors, prison, premises and pipes
   police_penalties:
     title: New Zealand Police — illicit drugs, offences and penalties
     url: https://www.police.govt.nz/advice/drugs-and-alcohol/illicit-drugs-offences-and-penalties

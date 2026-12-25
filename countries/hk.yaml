@@ -9,7 +9,7 @@ dependency:
     drug law, the Dangerous Drugs Ordinance, is separate from mainland China's.
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession and use carry up to seven years in prison; very small first-offence personal-use cases
   may receive a fine, probation or community service. Growing cannabis carries up to fifteen years.
@@ -168,6 +168,21 @@ context_not_applicable:
     sources:
       - wikipdp
 context:
+  paraphernalia:
+    text: >-
+      Having a pipe or other equipment meant for taking drugs in Hong Kong carries up to three
+      years in prison and a fine.[@law] An owner, tenant or person in charge who lets a place
+      be used as a drug den faces up to 15 years in prison and a fine of up to HK$5
+      million.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      Courts in Hong Kong can give an adult a heavier sentence for a serious drug offence if
+      it involved a minor.[@law] That includes supplying drugs or a pipe to a minor, or using
+      a minor to help.[@law]
+    sources:
+      - law
   research:
     status: restricted
     text: >-
@@ -381,7 +396,7 @@ sources:
     url: https://www.hklii.hk/en/legis/ord/134/
     locator: >-
       Sections 4, 8, 9, 22(6), 24 and 54A; First Schedule Part I paragraph 11; professional
-      authorities exclude cannabis and cannabis resin
+      authorities exclude cannabis and cannabis resin; sections 35–37 and 56A
   cbdbrief:
     type: report
     title: Hong Kong Security Bureau — legislative brief on CBD controls, 20 October 2022

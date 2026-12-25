@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 768
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Cannabis remains illegal. The 2015 code sets one to three years for small personal-use amounts, a
   fine, or both; judges can substitute treatment for a person with drug dependence.
@@ -130,6 +130,19 @@ segments:
     sources:
       - code15
 context:
+  paraphernalia:
+    text: >-
+      Providing a place for using cannabis in Togo carries five to ten years in prison, a fine
+      of 100,000 to 50 million CFA francs, or both.[@l98008] It also applies to owners and
+      managers of hotels, bars, restaurants and clubs who tolerate it.[@l98008]
+    sources:
+      - l98008
+  youth:
+    text: >-
+      A court in Togo can spare someone under the age of criminal majority the penalty for
+      having a small amount of cannabis for personal use.[@l98008]
+    sources:
+      - l98008
   recreational:
     text: >-
       Cannabis is prohibited, but small personal-use amounts fall under a lighter
@@ -238,6 +251,8 @@ sources:
   l98008:
     title: Togo — drug-control law of 18 March 1998, reproduced by UNODC SHERLOC
     url: https://sherloc.unodc.org/cld/uploads/res/document/tgo/loi-no--98-008_html/Togo-Loi_98-008.pdf
+    locator: >-
+      Articles 100 and 112
   code15:
     title: Togo Journal officiel — new criminal code of 24 November 2015
     url: https://jo.gouv.tg/sites/default/files/publications/LOI_2015_010.pdf

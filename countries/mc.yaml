@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 492
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal possession and use can bring six months to three years in prison or a fine. Group use,
   cultivation, supply and imports face higher statutory penalties; CBD retail products have also
@@ -127,6 +127,20 @@ segments:
     sources:
       - order
 context:
+  paraphernalia:
+    text: >-
+      Making drug use easier for others in Monaco, for example by providing a place, carries
+      five to ten years in prison and a fine.[@l890] Using drugs in a group carries the same
+      penalty.[@l890]
+    sources:
+      - l890
+  youth:
+    text: >-
+      When someone too young to be tried as an adult is caught using drugs in Monaco, a judge
+      can order a medical examination and then treatment.[@l890] Penalties for dealing are
+      doubled when a minor is given drugs or drawn into the offence.[@l890]
+    sources:
+      - l890
   production:
     text: >-
       Cannabis businesses need a specific legal exception to operate: the general rule prohibits
@@ -280,6 +294,8 @@ sources:
   l890:
     title: Loi n° 890 du 1er juillet 1970 sur les stupéfiants, consolidated (Legimonaco)
     url: https://legimonaco.mc/tnc/loi/1970/07-01-890/
+    locator: >-
+      Articles 2, 4 and 5-1
   wiki:
     title: Wikipedia — Cannabis in Monaco
     url: https://en.wikipedia.org/wiki/Cannabis_in_Monaco

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 422
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   A 2020 law legalised licensed cultivation for medical and industrial use, but no licence had been
   issued by August 2026. Recreational use remains illegal: a small quantity for personal use brings
@@ -162,6 +162,28 @@ segments:
       - idpc
       - beiruter26
 context:
+  treatment:
+    text: >-
+      In Lebanon, someone dependent on drugs who asks for treatment before being charged, and
+      completes it, is not prosecuted.[@law673] They can also ask during the investigation or
+      trial; the case is then paused, and closed for good once they are certified as
+      recovered.[@law673]
+    sources:
+      - law673
+  paraphernalia:
+    text: >-
+      Running a place for using cannabis in Lebanon, or knowingly allowing it in a hotel,
+      restaurant, bar or club, is punished like trafficking, with life in prison with hard
+      labour and a fine.[@law673]
+    sources:
+      - law673
+  youth:
+    text: >-
+      A court in Lebanon can suspend or waive the sentence of a minor convicted of having a
+      small amount of cannabis for personal use.[@law673] Supplying drugs to a minor doubles
+      the maximum sentence.[@law673]
+    sources:
+      - law673
   genetics:
     text: >-
       Lebanon's hashish plants are related to those of Morocco, Turkey, Greece and Armenia, a
@@ -332,7 +354,9 @@ sources:
       Lebanon — Law No. 673 of 16 March 1998 on narcotic drugs, psychotropic substances and
       precursors
     url: https://lebaneselegislation.com/law/243942
-    locator: Articles 5, 11, 13, 125–127, 143–144, 150, 152, 159 and 161; Table 1.
+    locator: >-
+      Articles 5, 11, 13, 125–127, 143–144, 150, 152, 159 and 161; Table 1; Articles 126–127,
+      150, 183–189 and 194–196
   law178:
     title: >-
       Lebanon — Law No. 178 of 28 May 2020 on licensing cannabis cultivation for medical and

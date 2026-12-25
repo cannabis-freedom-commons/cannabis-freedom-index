@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 64
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Cannabis grows wild across the country but possession is a criminal offence: up to 50 g of herbal
   cannabis is a misdemeanour carrying one to under three years, and larger amounts or trafficking
@@ -152,6 +152,15 @@ segments:
     sources:
       - act2018
 context:
+  treatment:
+    text: >-
+      In Bhutan, someone who tests positive and has no more than the small amount of cannabis
+      set by law is sent to treatment or counselling instead of prison.[@act2018] The first
+      time means at least three months of compulsory treatment for people assessed as
+      addicted, or one month of counselling for others.[@act2018] By the fourth time it is a
+      criminal offence, with at least a year of treatment and community service.[@act2018]
+    sources:
+      - act2018
   recreational:
     text: >-
       There is no legal recreational supply. Possession up to 50 g of herbal cannabis is a
@@ -281,7 +290,9 @@ sources:
       Bhutan — Narcotic Drugs, Psychotropic Substances and Substance Abuse Act 2015, as amended in
       2018 (BFDA consolidated PDF)
     url: https://bfda.gov.bt/wp-content/uploads/2025/08/NDPSSA-Act-2018.pdf
-    locator: Sections 2(9), 6, 18, 128–134, 141A, 152–154; Schedule I item 10; Schedule VII.
+    locator: >-
+      Sections 2(9), 6, 18, 128–134, 141A, 152–154; Schedule I item 10; Schedule VII; sections
+      40–45
   act2015:
     title: Bhutan — Narcotic Drugs, Psychotropic Substances and Substance Abuse Act 2015 (BFDA PDF)
     url: https://bfda.gov.bt/wp-content/uploads/2025/08/NDPSSA-Act-2015.pdf

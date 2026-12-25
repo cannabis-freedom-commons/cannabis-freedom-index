@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 428
 recreational: decriminalised
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The first-offence small-quantity tier depends on the product: up to 1 g dried cannabis, 5 g
   undried, 0.1 g hashish or 0.05 g resin/oil/extract. Above the relevant ceiling, or after a repeat
@@ -123,6 +123,19 @@ words:
   - { word: Kaņepe, lang: Latvian, meaning: "hemp, cannabis (the plant)", sources: [wiktionary-kanepe] }
   - { word: Marihuāna, lang: Latvian, meaning: "marijuana, the psychoactive substance", sources: [wiktionary-marihuana-lv] }
 context:
+  paraphernalia:
+    text: >-
+      Providing a place for using drugs in Latvia carries up to three years in prison, or a
+      lighter penalty such as a fine or community service.[@kl] Encouraging someone to use
+      drugs carries the same.[@kl]
+    sources:
+      - kl
+  youth:
+    text: >-
+      Encouraging a minor to use drugs in Latvia, or providing a place for it, carries up to
+      five years in prison, compared with three when only adults are involved.[@kl]
+    sources:
+      - kl
   genetics:
     text: >-
       Latvia has local hemp varieties of its own: the regional gene bank lists three, Pūriņi,
@@ -293,6 +306,8 @@ sources:
   kl:
     title: "Criminal Law of Latvia, sections 253–256, official English translation (Likumi.lv)"
     url: https://likumi.lv/ta/en/en/id/88966-criminal-law
+    locator: >-
+      section 251
   lvp14:
     title: LV portāls — Soda par jebkura narkotisko vielu daudzuma glabāšanu (20 February 2014)
     url: https://lvportals.lv/e-konsultacijas/3801-soda-par-jebkura-narkotisko-vielu-daudzuma-glabasanu-2014

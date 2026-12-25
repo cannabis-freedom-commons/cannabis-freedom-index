@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 784
 recreational: death
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   First-offence penalties were softened in 2022, but personal use remains one of the world's
   strictest regimes, with trace amounts enough and mandatory deportation for foreigners from 1
@@ -209,6 +209,29 @@ segments:
       - dl30
       - national26
 context:
+  treatment:
+    text: >-
+      For a first offence of using cannabis in the United Arab Emirates, a court can order a
+      stay in a treatment unit instead of prison or a fine.[@lexai] Someone who asks for
+      treatment before an arrest order is issued, or whose close family does, can be admitted
+      to a unit.[@lexai]
+    sources:
+      - lexai
+  paraphernalia:
+    text: >-
+      Running or providing a place for using cannabis in the United Arab Emirates carries at
+      least ten years in prison and a fine of at least AED 100,000.[@lexai] Anyone knowingly
+      found in such a place faces six months to one year in prison and a fine of AED 10,000 to
+      20,000, except close family of the person who runs it.[@lexai]
+    sources:
+      - lexai
+  youth:
+    text: >-
+      Encouraging or helping someone to use drugs in the United Arab Emirates carries at least
+      five years in prison and a fine of at least AED 50,000.[@lexai] It counts as more
+      serious when the person is a child or when it happens at a school.[@lexai]
+    sources:
+      - lexai
   recreational:
     text: >-
       There is no legal recreational supply. A first personal-use offence brings at least three
@@ -372,7 +395,8 @@ sources:
   lexai:
     title: Lexai — UAE Federal Decree-Law 30/2021, consolidated amended text (synced 19 October 2026)
     url: https://lexaidxb.com/en/legislations/uae-1540
-    locator: Articles 42, 48, 57 and 75; Schedule 10 quantity tiers.
+    locator: >-
+      Articles 42, 48, 57 and 75; Schedule 10 quantity tiers; Articles 45, 53–54 and 89–92
   res43:
     title: UAE Legislation — Cabinet Resolution 43/2024 implementing Article 42 bis on port fines
     url: https://www.uaelegislation.gov.ae/en/legislations/2369

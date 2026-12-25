@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 4
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Cannabis is banned, and the Taliban's 2026 Penal Code for Courts sets fixed terms of six months
   to seven years for use, possession, cultivation and trafficking. There is no death penalty for
@@ -158,6 +158,14 @@ segments:
       - cann
       - aan
 context:
+  treatment:
+    text: >-
+      Drug users in Afghanistan can be held in compulsory treatment camps.[@aan] The Taliban's
+      2026 penal code also sets six months in prison for using drugs, and tells judges to take
+      the condition of the user into account.[@code2026]
+    sources:
+      - aan
+      - code2026
   recreational:
     text: >-
       There is no legal way to get cannabis. Hashish remains widely used despite the bans:
