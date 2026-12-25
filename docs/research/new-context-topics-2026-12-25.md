@@ -315,3 +315,55 @@ Liberia: the 2014 law has clauses on treatment, places and minors, but the later
 Other copies tried for the fourteenth group: Cyprus (site blocks), Botswana (gone), Papua New Guinea and Puerto Rico
 (no answer), Venezuela (blocked), Kosovo (archive asks for a browser check; the ministry copy is gone). Moldova opened
 but the clauses were not found in the extracted text. Thailand: the copy found is the penal code, not the drug code.
+
+## Where this work stopped, 25 December 2026
+
+Fourteen groups are done and committed. Profiles with each topic: treatment 122, pipes and places 137, young people
+143. 45 have none of the three (list above).
+
+### Where to start again
+
+1. **No search result is recorded here** for Aruba, Azerbaijan, Curaçao, Ecuador, Equatorial Guinea, Kiribati, Saint
+   Lucia, Montenegro and Rwanda. Montenegro's law opened once but was not read through.
+2. **Leads found but not opened:**
+   - Ecuador: 2014 criminal code at
+     `cms.int/huemul/sites/default/files/document/cms_nlp_ecu_code_2014.pdf`. Articles 220 and 228 were reformed later,
+     so it needs a newer text beside it.
+   - Kosovo: the older 2012 code in English at `ecoi.net/en/file/local/1180338/1226_1362067565_kosovo-cc-2012-en.pdf`.
+     It was replaced in 2019, so it only helps to find the matching articles.
+   - Sri Lanka, for pipes, places and minors: `srilankalaw.lk/poisons-opium-and-dangerous-drugs-ordinance/`.
+   - Thailand: the Thai text of the Narcotics Code of 2021. No full English translation was found.
+3. **Partly covered profiles.** A missing topic often means that no clause was found, so check the limits of that
+   country's group before searching again. This lists the gaps:
+
+```sh
+for k in treatment paraphernalia youth; do echo "$k: $(for f in countries/*.yaml; do
+  sed '/^sources:$/,$d' "$f" | grep -q "^  $k:" || basename "$f" .yaml; done | tr '\n' ' ')"; done
+```
+
+### Which copies helped when the official page was closed
+
+- UNODC SHERLOC (`sherloc.unodc.org/cld/uploads/...`): full laws for Tunisia, Niger and Lithuania. Often an old version.
+- WTO import licensing library: Mauritius. Also the text as first passed.
+- The country's own parliament, health or interior ministry and medicines agency: Zambia, Mauritius, Romania, Chile.
+  The parliament of Mauritius names its files by act and year (`act1722.pdf` is Act 17 of 2022).
+- Arabic legal portals and law firms (`mohamah.net`, `jordan-lawyer.com`): Qatar, Yemen, Jordan.
+- `codes.droit.org`: complete French codes, updated in December 2026. Look in the overseas chapters to see whether an
+  article applies in a territory.
+
+An older copy needs its amendments read too. In Mauritius the 2000 act still had treatment ordered by a court; the 2022
+amendment had repealed it, and the profile's visitors text was out of date for the same reason.
+
+### Check again when the law moves
+
+- Tunisia: reform of the 1992 drug law, in committee in September 2026.
+- Romania: bills on possession for personal use, pending in 2026.
+- Norway: the 2025 act on small amounts, passed but not in force when read.
+- Fiji: the Counter Narcotics Act 2026, no confirmed start date when read.
+- Lithuania, Chile and Costa Rica: compare the sections with a current text once one opens.
+
+### Not checked
+
+- How often courts, police and prosecutors use these rules. The sections only say what the law provides.
+- Only the pages of the changed profiles were built and looked at. The full site build and the link audit were last run
+  at the first group, so run `npm run build` and `npm run seo:audit` before publishing.
