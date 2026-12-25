@@ -4,6 +4,8 @@
 
 [Accuracy results and primary sources](accuracy.md) · [Test design](accuracy-method.md) · [Answer sheet](accuracy.csv) · [Blind follow-up across 30 jurisdictions](blind-review/README.md)
 
+The [expanded directory](law-resources.md) adds 12 resources on 25 December. The sample and counts below preserve the original comparison.
+
 **Neither “world's largest” nor “most reliable” is established.** We reviewed 22 other
 resources. The Cannabis Freedom Index (CFI) had the largest count among the four
 international timelines we could count directly, including our own. Several other projects

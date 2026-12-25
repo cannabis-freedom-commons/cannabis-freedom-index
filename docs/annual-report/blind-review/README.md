@@ -8,6 +8,8 @@ A claim the annual report can support is **“We compared five cannabis law refe
 
 [Country evidence and source links](evidence.md) · [Answer sheet](answers.csv) · [Scoring script](score.py)
 
+**Correction on 25 December 2026.** We [corrected both penalty tables](https://github.com/cannabis-freedom-commons/cannabis-freedom-index/commit/e9d8a6e45433f4062c205347b68634abd4f294d3) and clarified the short answers in all five languages. The [Spain profile](https://cannabisfreedom.fyi/country/es/) now describes private personal growing as tolerated. The [Chile profile](https://cannabisfreedom.fyi/country/cl/) identifies public carrying for personal use as a minor criminal offence. We kept both disagreements in the original results. No second test has been conducted.
+
 ## What the readers found
 
 We checked 88 questions about possession, growing and retail, then added 10 questions about maximum prison terms. Each row below accounts for all 98 questions. A match means agreement with our legal interpretation. An unresolved answer means the reader could not determine a single answer from the material provided. This can reflect missing context, ambiguity or a gap in coverage.

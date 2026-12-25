@@ -2,7 +2,10 @@
 import Base from "../layouts/Base.astro";
 import answers from "../../docs/annual-report/blind-review/answers.csv?raw";
 import download from "../../docs/annual-report/blind-review/answers.csv?url";
-import audit from "../../docs/annual-report/competitor-audit.md?raw";
+import directory from "../../docs/annual-report/law-resources.md?raw";
+import evidence from "../../docs/annual-report/blind-review/evidence.md?raw";
+
+const base = import.meta.env.BASE_URL;
 
 const docs = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index/blob/main/docs/annual-report/";
 const review = docs + "blind-review/";
@@ -14,43 +17,22 @@ const sites = [
   ["qvapedia", "QVapedia"],
 ];
 
-// The dated audit uses one Markdown link at the start of each resource row.
-const links = new Map(Array.from(audit.matchAll(/^\| \[([^\]]+)\]\(([^)]+)\) \|/gm), m => [m[1], m[2]]));
-const groups = [
-  ["Worldwide guides and maps", [
-    ["CFI", "227 countries and territories, plus 72 subdivisions", "Profiles, scores and 4,130 dated history entries including culture, debate and enforcement."],
-    ["English Wikipedia", "World summary table and country articles", "We counted 130 items in the separate law timeline. Only the world table entered the accuracy test."],
-    ["ganja.global", "227 places mapped, 90 marked verified", "Country guides for verified places. Map coverage exceeds guide coverage."],
-    ["Public Habit", "200 places, 198 with verified possession status", "Legalisation tracker with country summaries and possession rules."],
-    ["QVapedia", "Six areas of law", "Country guides combine the six measures into a score out of 18."],
-    ["Lexi-Cann", "Over 195 countries and territories", "Law guides and a document archive of unknown size."],
-    ["CannabisRegulations.ai", "Over 200 countries, plus US states", "Cannabis and hemp regulations. Exact geographic count unconfirmed."],
-  ]],
-  ["History and timelines", [
-    ["Transnational Institute and Global Drug Policy Observatory", "83 dated records", "International prohibition and UN conventions."],
-    ["PatientsCann UK", "55 timeline pins, 24 tagged as law", "The atlas also covers 42 country histories, with some overlap."],
-    ["Historia del Cannabis", "Timeline and world map", "Spanish-language history. The underlying spreadsheet required access."],
-    ["PSA Global Drug Policy Tracker", "National and subnational timelines", "Covers multiple drugs. Sign-in required."],
-  ]],
-  ["Policy and legal research", [
-    ["UNODC Drug Control Repository", "Legislation by country and topic", "Laws implementing international drug conventions."],
-    ["EU Drugs Agency", "European penalty comparisons", "Downloadable data on offences and penalties across drugs."],
-    ["TalkingDrugs", "30 countries", "Decriminalisation models including subnational policies."],
-    ["SSDP International Policy Lab", "Possession and cultivation", "Separate measures with sources and review dates."],
-    ["Global Drug Policy Index", "30 countries in the first edition", "Scores for 2020 include how governments implement drug policy."],
-    ["Illicit Drugs Policy Index", "Seven countries, 1996–2016", "Annual measures of consumption, possession and trafficking."],
-  ]],
-  ["United States", [
-    ["California Local Laws Database", "539 cities and counties", "Over 170 variables per jurisdiction."],
-    ["US State Cannabis Policy Bundles", "1,500 state-years, 1994–2023", "36 components distinguish adoption from implementation."],
-    ["NCSL", "Enactments since May 2022", "State cannabis legislation that passed into law."],
-    ["LawAtlas", "Five early jurisdictions", "Recreational laws, with later updates directed to PDAPS."],
-    ["LegiScan", "Legislative datasets across topics", "Includes proposed bills, versions and votes."],
-    ["Dan K Reports", "665 bills on 10 December 2026", "Cannabis legislation tracker including proposals."],
-  ]],
-] as const;
-const names = groups.flatMap(([, rows]) => rows.map(([name]) => name));
-if (new Set(names).size !== 23 || names.some(name => !links.has(name))) throw Error("Check resource links against the December audit");
+// Each directory section has one table with a linked name and three plain-text columns.
+const groups = directory.split(/^## /m).slice(1).map(section => {
+  const [title, ...lines] = section.split("\n");
+  const rows = lines.filter(line => line.startsWith("| [")).map(line => {
+    const [, link, scope, note, topics] = line.split("|").map(cell => cell.trim());
+    const [, name, url] = link.match(/^\[(.+)\]\((https:\/\/.+)\)$/);
+    const tags = topics.split(", ");
+    if (sites.some(([, label]) => label === name)) tags.push("Accuracy tested");
+    return { name, url, scope, note, topics: tags };
+  });
+  return { title, rows };
+});
+const resources = groups.flatMap(group => group.rows);
+const topics = [...new Set(resources.flatMap(r => r.topics))].sort();
+if (resources.length !== 35 || new Set(resources.map(r => r.name)).size !== resources.length ||
+    resources.filter(r => r.topics.includes("Accuracy tested")).length !== sites.length) throw Error("Check December directory entries");
 
 // The answer sheet contains only unquoted codes. PGR is three answers, M a single number of months.
 const [header, ...lines] = answers.trim().split(/\r?\n/).map(line => line.split(","));
@@ -59,14 +41,15 @@ const checks = lines.flatMap(row => {
     const code = row[header.indexOf(field)];
     return row[1] === "M" ? [code] : [...code];
   };
-  return values("key").map((key, i) => ({ key, topic: row[1][i], read: field => values(field)[i] }));
-}).filter(c => c.key !== "?");
-if (checks.length !== 98) throw Error("Check December comparison sample");
+  return values("key").map((key, i) => ({ id: row[0], key, topic: row[1][i], read: field => values(field)[i] }));
+});
+const scored = checks.filter(c => c.key !== "?");
+if (scored.length !== 98) throw Error("Check December comparison sample");
 const views = [
   ["All questions", "PGRM"], ["Possession", "P"], ["Home growing", "G"], ["Retail", "R"], ["Maximum prison term", "M"],
 ];
 const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
-  const sample = checks.filter(c => codes.includes(c.topic));
+  const sample = scored.filter(c => codes.includes(c.topic));
   return {
     label: (prefix ? "Longer review" : "Blind reading") + " · " + topic,
     caption: (prefix ? "Longer review" : "Blind reading") + " · " + sample.length + " questions" + (codes === "PGRM" ? "" : " on " + topic.toLowerCase()),
@@ -77,18 +60,44 @@ const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
     }),
   };
 }));
+
+const countries = evidence.split(/^## /m).slice(1).map(section => {
+  const [, name, id] = section.match(/^(.+) \(([a-z]{2})\)/);
+  const href = review + "evidence.md#" + name.toLowerCase().replaceAll(" ", "-") + "-" + id;
+  const links = new Map(Array.from(section.matchAll(/\[([^\]]+)\]\((https:\/\/[^)]+)\)/g), m => [m[1], m[2]]));
+  links.set("Legal key", href);
+  links.set("Cannabis Freedom Index", links.get("CFI"));
+  links.set("English Wikipedia", resources.find(r => r.name === "English Wikipedia").url);
+  const questions = checks.filter(c => c.id === id).map(q => ({
+    ...q, label: views.find(([, code]) => code === q.topic)[0],
+  }));
+  if (questions.length < 3 || sites.some(([, label]) => !links.get(label))) throw Error("Check evidence for " + name);
+  return { id, name, questions, href, links };
+}).sort((a,b) => a.name.localeCompare(b.name));
+if (new Set(countries.map(c => c.id)).size !== 30) throw Error("Check audit country headings");
+function answer(topic, value) {
+  if (value === "?") return "Unclear";
+  if (topic === "M") return value + " months";
+  if (topic === "P") return { C: "Criminal", A: "Administrative", N: "No penalty" }[value];
+  return value === "Y" ? "Yes" : "No";
+}
 ---
-<Base title="Cannabis law resources compared" description="Explore 23 cannabis law databases, timelines and maps. Compare five references on 98 legal questions across 30 jurisdictions, with sources and results.">
+<Base title="Cannabis law resources compared" description={`Explore ${resources.length} cannabis law databases, timelines and maps. Compare five references on 98 legal questions across 30 jurisdictions, with sources and results.`}>
   <main class="changes-page">
     <section class="hero hero-sm">
-      <p class="eyebrow">Research · 23–24 December 2026</p>
+      <p class="eyebrow">Research · 23–25 December 2026</p>
       <h1>Cannabis law resources compared</h1>
-      <p class="lede">Which guides answer practical questions about cannabis law? We checked five references, including our own, against legal sources in 30 jurisdictions. We also looked at <a href="#collections">what 23 collections cover</a>.</p>
+      <p class="lede">We checked five guides, including our own, against legal sources in 30 jurisdictions. See where the answers differ or find a resource for your own research.</p>
+      <nav class="sources" aria-label="On this page">
+        <a href="#results">98 questions</a>
+        <a href="#countries">Compare by country</a>
+        <a href="#collections">Browse {resources.length} resources</a>
+      </nav>
     </section>
     <section class="section" aria-labelledby="results">
       <div class="section-head"><div>
-        <h2 id="results">How the answers compared</h2>
-        <p class="sub">Coverage shows how many questions we could answer. Agreement shows how many of those answers matched our reading of the law. We left unclear answers unresolved. A dash means we could assess no answers.</p>
+        <h2 id="results">How the guides compared</h2>
+        <p class="sub">Coverage counts clear answers. Agreement counts how many of those matched our reading of the law. A dash means there were no clear answers. We used only Wikipedia’s world table.</p>
       </div>
       <select aria-label="Reading and question type" id="reading" hidden>
         {tables.map(({ label }, i) => <option value={i}>{label}</option>)}
@@ -110,7 +119,11 @@ const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
           </table>
         ))}
       </div>
-      <p class="note">In the longer review, CFI and ganja.global both matched all 93 answers they had in common. CFI answered five additional questions. Two differed from the key, on growing in Spain and possession in Chile. We tested only Wikipedia’s world table.</p>
+      <p class="note">In the longer review of all 98 questions, CFI and ganja.global agreed with the legal sources on all 93 questions both answered. CFI answered five more and got two of them wrong.</p>
+      <aside>
+        <strong>Two corrections · 25 December</strong>
+        <p>We now classify private personal growing in <a href={base+"country/es/"}>Spain</a> as tolerated and carrying cannabis for personal use in public in <a href={base+"country/cl/"}>Chile</a> as a minor criminal offence. The tables preserve the <a href={review+"README.md#where-the-scores-changed"}>original findings</a>.</p>
+      </aside>
       <details>
         <summary>How we tested the guides</summary>
         <p>Seven AI agents used the same model in separate sessions. Four researched the law, two read shuffled excerpts with source names removed and one scored the first round. The coordinator knew the sources and reviewed longer passages separately. Excerpts sometimes omitted relevant text. This was an internal audit.</p>
@@ -119,17 +132,62 @@ const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
       </details>
       <p class="sources"><a href={review+"README.md"}>Method and findings</a> <a href={review+"evidence.md"}>Country evidence</a> <a href={download} download="answers.csv">Answers CSV</a></p>
     </section>
+    <section class="section" aria-labelledby="countries">
+      <div class="section-head"><div>
+        <h2 id="countries">Compare by country</h2>
+        <p class="sub">The 24 December review assumed a 30-year-old resident with no prescription or previous convictions. All questions concern personal, recreational use.</p>
+      </div>
+      <select id="place" aria-label="Jurisdiction" hidden>
+        {countries.map(({id,name}) => <option value={id} selected={id==="es"}>{name}</option>)}
+      </select></div>
+      <p class="sub">We tested carrying one gram in public, growing one plant at home and buying flower from a licensed shop. In ten places we also checked the maximum prison term for possessing one gram in private.</p>
+      <p class="note">An asterisk marks a disagreement with our reading of the law. We excluded questions where the law was unclear. Follow a reference to check its source. Live pages may have changed.</p>
+      <div aria-live="polite">
+        {countries.map(({id,name,questions,href,links}) => (
+          <div data-place={id} hidden={id !== "es"}>
+            <table class="src-table country">
+              <caption>{name}</caption>
+              <thead><tr><th>Reference</th>{questions.map(q => <th>{q.label}</th>)}</tr></thead>
+              <tbody>{[["key", "Legal key"], ...sites].map(([site, label]) => (
+                <tr>
+                  <th scope="row">
+                    <a href={links.get(label)}>{label}</a>
+                    {site === "cfi" && (id === "es" || id === "cl") && <small>Corrected 25 Dec</small>}
+                  </th>
+                  {questions.map(q => {
+                    const value = q.read(site === "key" ? site : "review_" + site);
+                    const differs = q.key !== "?" && value !== "?" && value !== q.key;
+                    return <td data-label={q.label} class:list={{differs}}>
+                      {q.key === "?" ? "Excluded" : answer(q.topic, value)}{differs && " *"}
+                    </td>;
+                  })}
+                </tr>
+              ))}</tbody>
+            </table>
+            <p class="sources"><a href={href}>Evidence for {name}</a><a href={base+"country/"+id+"/"}>Current CFI profile</a></p>
+          </div>
+        ))}
+      </div>
+    </section>
     <section class="section" aria-labelledby="collections">
       <div class="section-head"><div>
-        <h2 id="collections">What the 23 collections cover</h2>
-        <p class="sub">Counts come from publishers or our <a href={docs+"competitor-audit.md"}>December audit</a>. A map pin, a bill and a country profile each tell you something different. The other 18 collections received no accuracy score.</p>
+        <h2 id="collections">Find a resource</h2>
+        <p class="sub">Browse {resources.length} collections by topic or search their descriptions. Figures come from publishers and our <a href={docs+"competitor-audit.md"}>scope audit</a>. Only the five guides above took the accuracy test. See <a href={docs+"law-resources.md"}>how we chose the resources</a>.</p>
       </div></div>
-      {groups.map(([group, rows]) => (
+      <form id="filters" hidden>
+        <input type="search" aria-label="Search resources" placeholder="Search names or descriptions" />
+        <select aria-label="Filter by topic"><option value="">All topics</option>
+          {topics.map(topic => <option>{topic}</option>)}
+        </select>
+        <button type="reset">Clear filters</button>
+        <output></output>
+      </form>
+      {groups.map(({title, rows}) => (
         <table class="src-table resources">
-          <caption>{group}</caption>
+          <caption>{title}</caption>
           <thead><tr><th>Collection</th><th>Scope</th><th>What you’ll find</th></tr></thead>
-          <tbody>{rows.map(([name, scope, note]) => (
-            <tr><th scope="row"><a href={links.get(name)}>{name === "CFI" ? "Cannabis Freedom Index" : name}</a></th><td>{scope}</td><td>{note}</td></tr>
+          <tbody>{rows.map(({name,url,scope,note,topics}) => (
+            <tr data-topics={topics.join(", ")}><th scope="row"><a href={url}>{name}</a></th><td>{scope}</td><td>{note}</td></tr>
           ))}</tbody>
         </table>
       ))}
@@ -146,9 +204,56 @@ const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
   reading.hidden = false;
   reading.addEventListener("change", showReading);
   showReading();
+
+  const place = document.querySelector<HTMLSelectElement>("#place")!;
+  const panels = document.querySelectorAll<HTMLElement>("[data-place]");
+  function showPlace() {
+    panels.forEach(panel => panel.hidden = panel.dataset.place !== place.value);
+  }
+  place.hidden = false;
+  place.addEventListener("change", showPlace);
+  showPlace();
+
+  const filters = document.querySelector<HTMLFormElement>("#filters")!;
+  const search = filters.querySelector("input")!;
+  const topic = filters.querySelector("select")!;
+  const count = filters.querySelector("output")!;
+  const groups = document.querySelectorAll<HTMLTableElement>(".resources");
+  function filterResources() {
+    const query = search.value.toLowerCase().trim();
+    let matches = 0;
+    groups.forEach(group => {
+      const rows = Array.from(group.tBodies[0].rows);
+      for (const row of rows) {
+        const tags = row.dataset.topics!;
+        const text = [group.caption?.textContent, tags, ...Array.from(row.cells, cell => cell.textContent)].join(" ");
+        row.hidden = !text.toLowerCase().includes(query) || (!!topic.value && !tags.split(", ").includes(topic.value));
+        if (!row.hidden) matches++;
+      }
+      group.hidden = rows.every(row => row.hidden);
+    });
+    count.value = matches ? matches + (matches === 1 ? " resource" : " resources") : "No matches. Try another topic or clear the filters.";
+  }
+  filters.hidden = false;
+  filters.addEventListener("input", filterResources);
+  filters.addEventListener("submit", event => event.preventDefault());
+  filters.addEventListener("reset", () => requestAnimationFrame(filterResources));
+  filterResources();
 </script>
 
 <style>
+  [hidden] { display:none !important; }
+  main :is(h2, section) { scroll-margin-top:90px; }
+  aside { max-width:78ch; padding:16px 20px; background:var(--surface-2); font-size:15px; }
+  aside p { margin:6px 0 0; }
+  .country tbody tr:first-child { background:var(--surface-2); }
+  .country tbody th { padding-left:10px; }
+  .differs { font-weight:700; }
+  form { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:28px; }
+  form input[type=search] { width: min(100%, 300px); font-size:14px; padding:10px; }
+  form button { background:none; padding:10px; border:0; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer; font-size:14px; }
+  .country small { display:block; font-size:12px; color:var(--text-2); }
+  output { margin-left:auto; font:13px var(--mono); color:var(--text-2); }
   main a { text-decoration: underline; text-underline-offset: 3px; }
   caption { text-align: left; font: 400 21px/1.3 var(--display); padding-bottom: 12px; }
   .resources + .resources { margin-top: 32px; }
@@ -170,10 +275,12 @@ const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
     thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
     caption { padding-top:12px; }
     tr { display:grid; border-top:1px solid var(--border); padding:14px 0; gap:8px 20px; }
-    .results tr { grid-template-columns:1fr 1fr; }
+    .results tr, .country tr { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .country td::before { content:attr(data-label); }
+    output { margin:0; width:100%; }
     .src-table tbody :is(th,td):nth-child(n) { width:auto; padding:0; border:0; text-align:left; }
     .src-table tbody th { grid-column:1/-1; font-weight:600; }
-    .results td::before { display:block; font:11px/1.6 var(--mono); color:var(--text-2); }
+    .country td::before, .results td::before { display:block; font:11px/1.6 var(--mono); color:var(--text-2); }
     .results td:nth-child(2)::before { content:"Coverage"; }
     .results td:nth-child(3)::before { content:"Agreement"; }
     .results td:nth-child(4)::before { content:"Disagreements"; }

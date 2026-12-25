@@ -51,7 +51,7 @@ export function GET({ site }) {
     // the essentials in other languages
     ...Object.keys(LANGS).flatMap((l) => [[`${l}/`, latest], ...translatedPlaces.map((c) => [`${l}/country/${c.slug}/`, c.details.reviewed])]),
     // pages whose text is their own file
-    ["law-resources/", later(page("law-resources.astro"), lastChanged("docs/annual-report/blind-review/answers.csv"), lastChanged("docs/annual-report/competitor-audit.md"))],
+    ["law-resources/", lastChanged("src/pages/law-resources.astro", "docs/annual-report/blind-review/answers.csv", "docs/annual-report/blind-review/evidence.md", "docs/annual-report/law-resources.md")],
     ["about/", page("about.astro")],
     ["support/", page("support.astro")],
     ["embed/", page("embed.astro")],
