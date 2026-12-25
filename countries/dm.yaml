@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 212
 recreational: legal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 2020 reform exempts up to 28 g from ordinary possession penalties and permits three plants
   at a permanent home. School-premises possession can trigger a rebuttable trafficking
@@ -148,10 +148,15 @@ context:
     sources:
       - act1988
   medical:
-    text: The reviewed laws establish no medical programme or medical-use route.[@act2020,act1988]
+    text: >-
+      The reviewed laws establish no medical programme or medical-use route.[@act2020,act1988] The
+      government [promised one by 2023](/history/dominica-medical-cannabis-plan-2022/) and
+      [discussed a bill in July 2025](/history/dominica-medicinal-cannabis-bill-2025/) to license
+      growers and set up a regulator.[@symposium25]
     sources:
       - act2020
       - act1988
+      - symposium25
   consequences:
     text: The 2020 reform provided for existing convictions for small amounts to be expunged.
     sources:
@@ -225,6 +230,9 @@ context:
     sources:
       - caricomcrime
 sources:
+  symposium25:
+    title: Office of the Prime Minister, Dominica — National Cannabis Symposium to advance medicinal industry framework (2025)
+    url: https://pressroomopm.gov.dm/dominica-to-host-national-cannabis-symposium-to-advance-medicinal-industry-framework/
   caricomcrime:
     title: >-
       CARICOM Secretariat — Crime Statistics, CARICOM Member States and Associate Members:

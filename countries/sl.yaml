@@ -3,15 +3,16 @@ region: Africa
 iso_numeric: 694
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
-  Cannabis possession and use remain crimes. The Pharmacy Board has rules for licensed medical
+  Cannabis possession and use remain crimes. Since December 2025 the courts must jail everyone
+  convicted of a drug offence, for at least 30 years if they dealt. The Pharmacy Board has rules for licensed medical
   cultivation and processing for export; patient access through local pharmacies has not been
   established.
 scores:
   possession: 0
   cultivation: 0
-  enforcement: 1
+  enforcement: 0
   sharing: 0
   consumption: 0
   access: 0
@@ -24,16 +25,18 @@ segments:
       Cannabis possession has been prosecuted under the 2008 drug law, including a 2023 case in
       which two defendants were refused bail.[@court2023] The Act sets at least five years for
       unlawful drug possession but lets courts impose a shorter term or a fine when that penalty
-      would be harsh or unconscionable.[@act]
+      would be harsh or unconscionable.[@act] Since [an order to the courts in December
+      2025](/history/sierra-leone-thirty-year-minimum-2025/) everyone found guilty must go to prison.[@cj25]
     sources:
       - court2023
       - act
+      - cj25
     penalties:
       - label: Unlawful drug possession
         treatment: criminal
         term: Possession
         prison_min: 5 years
-        note: At least five years; courts may impose a shorter term or a fine where that would be harsh or unconscionable
+        note: The Act allows a shorter term or a fine where that would be harsh; since December 2025 courts are told to impose prison
   cultivation:
     text: >-
       Personal growers face criminal restrictions: growing a narcotic-producing plant requires
@@ -55,27 +58,43 @@ segments:
         note: Pharmacy Board guideline PBSL/GL/022; export only, no local patient supply verified
   enforcement:
     text: >-
-      In August 2023 a Freetown magistrate refused bail to two men accused of cannabis and kush
-      possession under the 2008 Act.[@court2023] The law allows prison terms for possession and
-      use, with discretion to impose a shorter term or a fine in some circumstances.[@act]
+      Since 1 December 2025 every drug case goes to the High Court, bail is largely ruled out and
+      everyone found guilty must be jailed, even for a first offence.[@cj25] [Making, moving or
+      selling drugs brings at least 30 years](/history/sierra-leone-thirty-year-minimum-2025/), with no reduction for a guilty plea.[@cj25]
+      Police records show how this falls on people caught with cannabis: in January 2026 a man
+      with a loose quantity got ten years and another with three parcels got forty.[@police26]
+      In June 2026 a mother of three with 600 grams got 30 years for dealing.[@munu26]
     sources:
-      - court2023
-      - act
+      - cj25
+      - police26
+      - munu26
   sharing:
     text: >-
       The pharmacy law prohibits supplying cannabis prepared for smoking, and its
       cannabis-specific penalty requires at least fifteen years in prison for an individual
-      convicted under the Act.[@pharmacy2001] The 2008 Act sets at least five years for
-      selling any listed drug and prevails where the laws conflict.[@act]
+      convicted under the Act.[@pharmacy2001] The 2008 Act, which prevails where the laws
+      conflict, sets at least five years for buying or selling any listed drug and up to life for
+      supplying or dealing in a prohibited drug.[@act] Since December 2025 the dealing offence
+      carries [at least 30 years](/history/sierra-leone-thirty-year-minimum-2025/).[@cj25] The Act lists cannabis separately from its
+      "prohibited drugs", but the High Court used the dealing offence in a cannabis case in June
+      2026.[@act,munu26]
     sources:
       - pharmacy2001
       - act
+      - cj25
+      - munu26
     penalties:
-      - label: Selling any listed drug (2008 Act)
+      - label: Supplying or dealing (2008 Act, section 7)
+        treatment: criminal
+        term: Dealing
+        prison_min: 30 years
+        life: possible
+        note: Thirty-year minimum set by the chief justice's order of 1 December 2025
+      - label: Buying or selling any listed drug (2008 Act, section 8)
         treatment: criminal
         term: Dealing
         prison_min: 5 years
-        note: Courts may impose a shorter term or a fine where that would be harsh
+        note: The Act allows a shorter term or a fine where that would be harsh; since December 2025 courts are told to impose prison
       - label: Cannabis offences (Pharmacy and Drugs Act)
         treatment: criminal
         term: Supply
@@ -100,8 +119,7 @@ segments:
 context:
   recreational:
     text: >-
-      There is no legal recreational supply: possession can bring at least five years (courts may
-      reduce it where harsh or unconscionable), and unlicensed cultivation at least fifteen
+      There is no legal recreational supply: possession can bring at least five years, and unlicensed cultivation at least fifteen
       years.[@act,pharmacy2001] The only licensed cannabis activity is medical cultivation and
       processing for export under Pharmacy Board guidelines; nothing is lawfully sold
       locally.[@medgrow] A 2023 case refused bail to two men accused of cannabis and kush
@@ -201,7 +219,9 @@ context:
       kush-related arrests and 189.7 kg seized, including 47 high-level
       traffickers.[@researchsquare25] In January 2026 the organised-crime unit reported 52
       convictions, most in the Western Area.[@tocu26] President Bio responded in November 2025
-      with a special drug court and a joint police-army security unit.[@telegraph25]
+      with a special drug court and a joint police-army security unit.[@telegraph25] By June 2026
+      the unit counted 123 convictions under the new court procedures, for drugs and other
+      organised crime.[@tocu26]
     sources:
       - researchsquare25
       - tocu26
@@ -236,6 +256,15 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  cj25:
+    title: Sierraloaded — Chief Justice issues new practice directives on drug-related cases (2 December 2025)
+    url: https://sierraloaded.sl/news/justice-kamanda-directives-drug-cases-court/
+  police26:
+    title: Sierra Leone Police, Transnational Organized Crime Unit — Convicted drug matters as at 29 January 2026 (PDF)
+    url: https://police.gov.sl/assets/notices/convicted-drug-matters-as-at-29-jan-2026-public-redacted.pdf
+  munu26:
+    title: Sierraloaded — 980 wraps of cannabis sativa leads single mother of three to 30 years imprisonment (22 June 2026)
+    url: https://sierraloaded.sl/local/cannabis-sativa-leads-single-mother-prison/
   duvall19:
     title: The African Roots of Marijuana
     authors: [Chris S. Duvall]

@@ -91875,3 +91875,341 @@
       title: "United Nations — Western Samoa: Samoa Dangerous Drugs Amendment Order, 1947, E/NL.1948/19"
       url: https://digitallibrary.un.org/record/1297545/files/e-nl-1948-19-e.pdf
       locator: "Serial number 1947/165; clauses 3, 5 and 7"
+
+- id: sierra-leone-thirty-year-minimum-2025
+  date: "2025-12-01"
+  category: tightening
+  tags:
+    - sentencing
+    - trafficking
+  country: sl
+  title: Sierra Leone orders at least 30 years in prison for dealing drugs
+  description: >-
+    Anyone convicted of making, growing, moving or selling illegal drugs must now get at least 30
+    years in prison, even after a guilty plea or for a first offence.[@1,2] Chief Justice Komba
+    Kamanda ordered it in a direction to the courts: every drug case goes to the High Court, bail is
+    largely ruled out, and everyone found guilty must go to prison.[@1] The [2008
+    law](/history/sierra-leone-drugs-control-act-2008/) had let judges suspend a first offender's
+    sentence, or fine someone caught with drugs.[@3] The order followed the [national emergency over
+    kush](/history/sierra-leone-drug-emergency-2024/), but courts apply it to cannabis too: in June
+    2026 a woman with 600 grams got 30 years.[@4] A lawyers' society and a rights group said the
+    chief justice had no power to override parliament.[@5]
+  before:
+    possession: 0
+    cultivation: 0
+    enforcement: 1
+    sharing: 0
+    consumption: 0
+    access: 0
+  checked: true
+  related:
+    - sierra-leone-drugs-control-act-2008
+    - sierra-leone-drug-emergency-2024
+  sources:
+    - title: >-
+        Sierraloaded — Chief Justice issues new practice directives on drug-related cases (2
+        December 2025)
+      url: https://sierraloaded.sl/news/justice-kamanda-directives-drug-cases-court/
+    - title: >-
+        TalkingDrugs — 30-Year Minimum: Sierra Leone new drug laws are some of the world's toughest
+        (11 February 2026)
+      url: https://www.talkingdrugs.org/30-year-minimum-sierra-leone-new-drug-laws-are-some-of-the-worlds-toughest/
+    - type: law
+      title: National Drugs Control Act, 2008, No. 10
+      url: https://www.sierra-leone.org/Laws/2008-10.pdf
+      locator: Sections 7, 8, 12(3) and 14
+    - title: >-
+        Sierraloaded — 980 wraps of cannabis sativa leads single mother of three to 30 years
+        imprisonment (22 June 2026)
+      url: https://sierraloaded.sl/local/cannabis-sativa-leads-single-mother-prison/
+    - title: >-
+        The Calabash Newspaper — Chief Justice's drug practice direction sparks national debate (5
+        December 2025)
+      url: https://thecalabashnewspaper.com/archives/56028
+
+- id: togo-decriminalisation-ruled-out-2021
+  date: "2021-10-11"
+  category: debate
+  tags:
+    - youth
+  country: tg
+  title: Togo's anti-drug committee rules out decriminalising cannabis
+  description: >-
+    Togo's national anti-drug committee said decriminalising the use of cannabis or any other drug
+    was out of the question.[@1] The government's news site reported that users, mostly young
+    people, would welcome a change and saw it as a way to fight traffickers.[@1] Close to five
+    tonnes of seized drugs had been destroyed over the previous year.[@1] Users still faced the [one
+    to three years in prison, or a fine,](/history/togo-personal-use-penalties-2015/) set in 2015.
+  checked: true
+  related:
+    - togo-personal-use-penalties-2015
+  sources:
+    - title: République Togolaise — Dépénaliser le cannabis ? Pas question (11 October 2021)
+      url: https://www.republicoftogo.com/toutes-les-rubriques/societe/depenaliser-le-cannabis-pas-question
+
+- id: togo-treatment-alternatives-training-2024
+  date: "2024-10-14"
+  category: debate
+  tags:
+    - treatment
+  country: tg
+  title: Togo trains officials to offer drug users treatment in place of a sentence
+  description: >-
+    About twenty people from different services met in Lomé for a week of training on alternatives
+    to prison.[@1] The pilot aims to offer treatment in place of a conviction to people with a drug
+    problem who end up in the justice system.[@1] The national anti-drug committee ran it with
+    support from the West African bloc ECOWAS.[@1] Judges could already order treatment under the
+    [2015 criminal code](/history/togo-personal-use-penalties-2015/).
+  checked: true
+  related:
+    - togo-personal-use-penalties-2015
+  sources:
+    - title: >-
+        ISSUP Togo — Promouvoir le traitement comme alternative à l'incarcération pour les usagers
+        de substances (October 2024)
+      url: https://www.issup.net/node/30096
+
+- id: togo-harm-reduction-guidelines-2026
+  date: "2026-08-21"
+  category: debate
+  tags:
+    - treatment
+  country: tg
+  title: Togo agrees its first national guidelines on reducing harm from drug use
+  description: >-
+    Health and justice officials, the anti-drug committee, aid groups and people who use drugs
+    agreed on common rules for harm-reduction services after three days of talks in Kpalimé.[@1] The
+    guidelines are meant to improve the services and link state clinics with community groups.[@1] A
+    year earlier the group Espoir Vie Togo had asked the government to stop relying on punishment
+    alone, saying the law draws too little distinction between users and dealers and fills the
+    prisons.[@2]
+  checked: true
+  related:
+    - togo-treatment-alternatives-training-2024
+  sources:
+    - title: >-
+        PF-OSC/VIH/Santé Togo — Vers un cadre de référence national en matière de réduction des
+        risques liés à l'usage de drogues au Togo (August 2026)
+      url: https://pfoscvihsantetogo.org/index.php/informations/actualites/263-vers-un-cadre-de-reference-national-en-matiere-de-reduction-des-risques-lies-a-l-usage-de-drogues-au-togo
+    - title: EVT — Note à l'attention des autorités de la République Togolaise (June 2025)
+      url: https://www.evt.tg/wp-content/uploads/2025/06/NOTE-PLAIDOYER-RDR-EVT-1.pdf
+
+- id: togo-cannabis-seizures-2025
+  date: "2025"
+  category: enforcement
+  country: tg
+  title: Togo reports seizing 50 tonnes of cannabis in a year
+  description: >-
+    Almost all the drugs seized in Togo in 2025 were cannabis: 50,291 kg out of 50,729
+    kg of drugs, all of it destroyed.[@1] The security ministry gave the figures on the UN's
+    anti-drug day in June 2026.[@1] It said traffickers use the country because of its position on
+    the Gulf of Guinea.[@1]
+  checked: true
+  sources:
+    - title: >-
+        Togo, Ministry of Security — Journée internationale contre l'abus et le trafic illicite des
+        drogues (27 June 2026)
+      url: https://securite.gouv.tg/journee-internationale-contre-labus-et-le-trafic-illicite-des-drogues-le-togo-renforce-son-dispositif-de-lutte-pour-proteger-sa-jeunesse-et-sa-securite/
+
+- id: gambia-non-custodial-bill-2020
+  date: "2020-03-03"
+  category: debate
+  tags:
+    - sentencing
+    - youth
+  country: gm
+  title: Gambia promises cannabis users alternatives to prison but opposes any UN easing
+  description: >-
+    The head of Gambia's drug agency told the UN drugs commission that a rewritten drug law would
+    let courts give cannabis users sentences other than prison, and would go to parliament that
+    year.[@1] In the same speech he declared "total opposition" to moving cannabis to a lighter UN
+    category, calling it the country's most problematic drug.[@1] The agency's [2019
+    plan](/history/gambia-drug-strategy-rehabilitation-2019/) had already called for community
+    service in place of prison for young and first-time offenders.
+  checked: true
+  related:
+    - gambia-drug-strategy-rehabilitation-2019
+    - gambia-first-offenders-2014
+  sources:
+    - title: >-
+        Statement by the Director General of the Drug Law Enforcement Agency, The Gambia, at the
+        63rd session of the UN Commission on Narcotic Drugs (3 March 2020)
+      url: https://www.unodc.org/documents/commissions/CND/CND_Sessions/CND_63/Statements63_02.03.2020/Country_03.03.2020/Gambia.pdf
+      locator: Pages 2–3
+
+- id: dominica-medical-cannabis-plan-2022
+  date: "2022-10-13"
+  category: debate
+  tags:
+    - patients
+    - trade
+  country: dm
+  title: Dominica's prime minister promises a medical cannabis industry by 2023
+  description: >-
+    Roosevelt Skerrit said on state radio that a law for a cannabis industry would reach
+    parliament before the end of the year and pass in 2023.[@1] Farmers would get certificates
+    to grow, and makers of cannabis oils, creams and soaps would get permits.[@1] He said many
+    Dominicans with cancer already used the oil for relief.[@1] Canada was helping to draft the
+    law, aimed at exports.[@1] [Home growing](/history/dominica-decriminalisation-2020/) had
+    been legal since 2020. The law was [still a draft in
+    2025](/history/dominica-medicinal-cannabis-bill-2025/).
+  checked: true
+  related:
+    - dominica-decriminalisation-2020
+    - dominica-medicinal-cannabis-bill-2025
+  sources:
+    - title: Nation News (CMC) — Dominica paving way for cannabis industry (14 October 2022)
+      url: https://nationnews.com/2022/10/14/dominica-paving-way-cannabis-industry/
+
+- id: dominica-medicinal-cannabis-bill-2025
+  date: "2025-07-09"
+  category: debate
+  tags:
+    - patients
+    - trade
+  country: dm
+  title: Dominica's government presents its plan for legal medical cannabis
+  description: >-
+    At a two-day national meeting in Roseau, ministers, doctors, researchers and community groups discussed a
+    bill to license medical cannabis and a body to oversee it.[@1,2] Acting Prime Minister Irving
+    McIntyre said neighbours such as Jamaica and St Vincent already had licensing and Dominica
+    should follow.[@3] The government had [promised such a law by
+    2023](/history/dominica-medical-cannabis-plan-2022/). Adults can already [keep 28 grams and grow
+    three plants at home](/history/dominica-decriminalisation-2020/), but patients have no legal
+    supply.
+  checked: true
+  related:
+    - dominica-medical-cannabis-plan-2022
+    - dominica-decriminalisation-2020
+  sources:
+    - title: Government of Dominica — Government hosts two-day National Cannabis Symposium (July 2025)
+      url: https://news.gov.dm/news/news-items/government-hosts-two-day-national-cannabis-symposium
+    - title: >-
+        Office of the Prime Minister, Dominica — Dominica to host National Cannabis Symposium to
+        advance medicinal industry framework (2025)
+      url: https://pressroomopm.gov.dm/dominica-to-host-national-cannabis-symposium-to-advance-medicinal-industry-framework/
+    - title: Hemp Gazette — Medical cannabis progress in Dominica (14 July 2025)
+      url: https://hempgazette.com/news/medical-cannabis-dominica-hg2513/
+
+- id: honduras-medical-cannabis-bill-2016
+  date: "2016-09-21"
+  category: debate
+  tags:
+    - patients
+  country: hn
+  title: A Honduran deputy proposes legal cannabidiol for patients
+  description: >-
+    Liberato Madrid of the Anti-Corruption Party announced an eleven-article bill to regulate
+    cannabidiol for chronic pain, severe epilepsy and multiple sclerosis.[@1] A Honduran researcher
+    backing the idea said a fifth of epilepsy patients did not respond to ordinary medicines, and
+    that desperate families were already using home-made cannabis products, with some
+    poisonings.[@1] Later proposals in [2020 and 2022](/history/honduras-cultivation-proposal-2022/)
+    went no further.
+  checked: true
+  related:
+    - honduras-cultivation-proposal-2022
+    - honduras-cbd-import-bill-2022
+  sources:
+    - title: >-
+        La Prensa — Hoy presentan proyecto para legalizar la marihuana medicinal en Honduras (21
+        September 2016)
+      url: https://www.laprensa.hn/honduras/hoy-presentan-proyecto-para-legalizar-la-marihuana-medicinal-en-honduras-JWLP1001787
+
+- id: honduras-cbd-import-bill-2022
+  date: "2022-04-26"
+  category: debate
+  tags:
+    - patients
+    - cbd
+  country: hn
+  title: A Honduran bill would let patients import cannabidiol medicines
+  description: >-
+    Deputy Luis Amador filed a bill to bring finished cannabidiol medicines into Honduras for
+    illnesses such as epilepsy and arthritis.[@1] He wanted imports only, saying the country lacked
+    the legal maturity to produce the drug safely itself.[@1] It was an answer to the
+    vice-president's [plan to grow cannabis for
+    export](/history/honduras-cultivation-proposal-2022/) two weeks earlier, which former president
+    Manuel Zelaya, husband of President Xiomara Castro, had rejected.[@1]
+  checked: true
+  related:
+    - honduras-cultivation-proposal-2022
+  sources:
+    - title: >-
+        tunota — Diputado presenta proyecto de ley para importar medicamento a base de cannabis (27
+        April 2022)
+      url: https://tunota.com/honduras-hoy/articulo/diputado-proyecto-importacion-cannabidiol-medicamentos-cannabis
+
+- id: venezuela-drug-law-reform-2021
+  date: "2021-03-02"
+  category: debate
+  tags:
+    - sentencing
+    - trafficking
+  country: ve
+  title: Venezuela's parliament backs a tougher drug law in a first vote
+  description: >-
+    Lawmakers approved the first reading of President Nicolás Maduro's rewrite of the [2010 drug
+    law](/history/venezuela-drug-law-2010/), meant to tighten controls on trafficking and prevent
+    drug use.[@1] It would create a special anti-drug task force and raise prison terms, with
+    small-scale dealing among its targets.[@1,2] The final vote was planned for June 2021.[@2] Five
+    years later officials were [collecting proposals for a reform
+    again](/history/venezuela-drug-law-consultation-2026/).
+  checked: true
+  related:
+    - venezuela-drug-law-2010
+    - venezuela-drug-law-consultation-2026
+  sources:
+    - title: >-
+        Sunad — Aprobado Proyecto de Reforma de la Ley de Drogas por la Asamblea Nacional en su
+        primera discusión (2 March 2021, archived)
+      url: https://web.archive.org/web/2021/https://www.sunad.gob.ve/aprobado-proyecto-de-reforma-de-la-ley-de-drogas-por-la-asamblea-nacional-en-su-primera-discusion/
+    - title: >-
+        Sunad — Sunad y AN inician consulta pública del Proyecto de Reforma de la LOD en el país
+        (2021)
+      url: https://www.sna.gob.ve/sunad-y-an-inician-consulta-publica-del-proyecto-de-reforma-de-la-lod-en-el-pais/
+
+- id: venezuela-drug-law-consultation-2026
+  date: "2026-06"
+  category: debate
+  tags:
+    - sentencing
+  country: ve
+  title: Venezuela starts collecting proposals for a new drug law
+  description: >-
+    The anti-drug office set up working groups with police, health services and judges to propose
+    changes to the drug law.[@1] Its head, Danny Ferrer Sandrea, said the reform was part of the
+    national anti-drug plan for 2026–2031.[@1] The groups looked at how the law defines acts such as
+    storing, processing and distributing drugs, and at prevention in schools and communities.[@1] An
+    [earlier rewrite](/history/venezuela-drug-law-reform-2021/) had passed a first vote in 2021.
+  checked: true
+  related:
+    - venezuela-drug-law-reform-2021
+  sources:
+    - title: Primicia — Activan consultas para reformar la Ley de Drogas (7 June 2026)
+      url: https://primicia.com.ve/nacion/activan-consultas-para-reformar-la-ley-de-drogas/
+
+- id: ivory-coast-treatment-rules-missing-2024
+  date: "2024-04"
+  category: debate
+  tags:
+    - treatment
+    - youth
+  country: ci
+  title: Ivory Coast's treatment route for drug users is still waiting for its rules
+  description: >-
+    Two children's rights groups told the UN that the decrees needed to apply the [2022 drug
+    law](/history/ivory-coast-drug-law-2022/) had not been issued.[@1] That law lets prosecutors
+    send users to treatment in place of court. The groups said care at the drug centre cost about
+    700,000 CFA francs a month, out of reach for many families.[@1] In June 2025 a Togolese health
+    group said the treatment decrees were being finalised and that prison remained possible.[@2]
+  checked: true
+  related:
+    - ivory-coast-drug-law-2022
+  sources:
+    - title: >-
+        BICE and DDE-CI — Joint submission on Côte d'Ivoire for the UN Universal Periodic Review,
+        47th session (April 2024)
+      url: https://bice.org/app/uploads/2024/04/EPU47_Soumission-Conjointe-BICE_DDE-CI_Cote-dIvoire_vf.pdf
+      locator: Paragraphs 23–25
+    - title: EVT — Note à l'attention des autorités de la République Togolaise (June 2025)
+      url: https://www.evt.tg/wp-content/uploads/2025/06/NOTE-PLAIDOYER-RDR-EVT-1.pdf
