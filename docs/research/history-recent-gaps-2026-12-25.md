@@ -221,3 +221,53 @@ Left as estimates for now:
 - Ethiopia: the proclamation of 1942 controls import and sale only. Next step: check whether the penal
   code of 1957 covered cannabis, so the drop can be split.
 - Bahrain: the 1954 ban is dated, but British regulations of 1931 are unchecked.
+
+## Ten more estimates replaced, Liberia narrowed
+
+Same rule as above: the earliest law found that clearly covers cannabis. 27 estimates remain. The ten
+old addresses redirect.
+
+- Monaco: `monaco-poisonous-substances-law-1918`. The full text (Journal de Monaco 3153, pp. 3–4) names
+  "haschich et ses préparations"; the old entry had said its coverage was unknown. Growing is not
+  mentioned. The older ordinances of 1867 and 1894 were not read.
+- Rwanda and Burundi: `rwanda-smoking-hemp-ban-1929`, `burundi-smoking-hemp-ban-1929`. A Belgian decree of
+  10 June 1929 applied the Congo ordinance of 22 January 1903. The decree itself was not seen; the date
+  comes from amateka.net (archived), which misprints the ordinance's year as 1923. A US cable of 1977
+  confirms the 1903 ordinance for Rwanda, an article in Afrique & histoire the ban in both. German rules
+  before 1916 were not looked at.
+- Paraguay: `paraguay-drug-law-357-1972` (Law 357). The date is that of Congress's approval; the
+  promulgation date was not seen. The historian Carlos Peris says marijuana was not prohibited before
+  laws 338 and 339 of 1971 and this one.
+- Bolivia: `bolivia-narcotics-law-1962` takes the drop, except part of the growing score, which moves with
+  `bolivia-cannabis-growing-ban-1973`. The 1962 law only punished breaking health rules on raw
+  materials (3–6 months' arrest).
+- Paraguay and Bolivia go against J. Bouquet's sentence of 1951 that all American states prohibited
+  keeping and using hemp. No law behind it was found for either; national sources point to 1972 and 1962.
+  The sentence still supports the windows for the Dominican Republic, Ecuador, Honduras and Venezuela.
+- Trust Territory (Micronesia, Palau, Northern Marianas, and now the Marshall Islands): Public Law 4-26,
+  "An act providing for control over the sale and use of certain drugs", approved 27 September 1968
+  (T/1705, p. 157). Its text was not found. The rules under it (Territorial Register, 15 August 1974,
+  p. 55) list marijuana; they are undated, so marijuana may have been added after 1968. They match the
+  law described in Bermudes. The Marshall Islands' drop moves from 1987 to 1968.
+- `palau-us-narcotics-extension-1953` corrected: Public Law 238 does not name marijuana.
+- Ethiopia: split between the proclamation of 1942 (import and sale) and the penal code in force from
+  May 1958. The code speaks of narcotic substances without listing them, so its reach over cannabis is
+  inferred from the 1942 list. The old 1900–1920 window came from a statement on colonies.
+- Bahrain: `bahrain-bhang-ban-1915`. Only the archive's description of the notice of 19 April 1915 was
+  read (IOR/R/15/2/1465); the page of the notice was not found, and the site began to answer with a bot
+  check. The 1931 British rules cover extract and tincture of Indian hemp only. The next step is now
+  scored in 1983, when prison became mandatory for possession.
+- Liberia: still an estimate, now 1965–1976. Chapter 41 of the 1976 law cites "L. 1965–66" as prior
+  legislation; that act was not found.
+
+Looked at and left:
+
+- Nauru: the ordinance of 1952 covers only extracts, tinctures and preparations of hemp; the herb is
+  defined but not listed. The 1968 act was not found.
+- Zimbabwe: the UN survey of 1955 and the act of 1952 (which repealed the Dangerous Drugs Act, Chapter
+  146) give no first date.
+- Jordan: Dangerous Drugs Law 4 of 1937 is cited in two UN filings, without its drug list.
+- Gambia: the 1960 filing shows hemp extracts in the ordinance (Cap. 111); the raw-hemp part was not seen.
+- Dominican Republic: order 161 of 1918, a law of 1959 and one of 1963 are cited; no text names marijuana.
+- Djibouti, Eritrea, Libya, Somalia, Somaliland, Equatorial Guinea, Cape Verde, Timor-Leste, Macau,
+  Andorra, Bermuda, Honduras, Ecuador and Venezuela: searches gave nothing earlier or firmer.

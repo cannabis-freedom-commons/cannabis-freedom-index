@@ -1112,16 +1112,17 @@ test("India's 2001 reform retains the original penalty, bail exceptions and appe
 });
 
 test("The 1974 Trust Territory Act is separate from Bermudes' predecessor law",()=>{
- for(const c of ['fm','pw','mp']){
-  const first=scored(c)[0];assert.equal(first.id,c+'-first-restriction-estimate');
-  assert.equal(first.estimate,true);assert.deepEqual(first.window,[1925,1974]);
+ // The predecessor is Public Law 4-26, approved 27 September 1968; it covered all four later countries.
+ for(const [c,name] of [['fm','micronesia'],['pw','palau'],['mp','cnmi'],['mh','marshall-islands']]){
+  const first=scored(c)[0];assert.equal(first.id,name+'-trust-territory-drug-law-1968');
+  assert.equal(first.date,'1968-09-27');assert.match(first.description,/The rules carry no date/);
  }
  for(const id of ['micronesia-controlled-substances-act-1974','palau-controlled-substances-act-1974','cnmi-controlled-substances-act-1974']){
   const e=byId[id];assert.equal(e.category,'other');assert.equal(e.before,undefined);
   assert.match(e.description,/reserves schedule changes to Congress/);
   assert.match(e.description,/sterilised seeds/);
   assert.doesNotMatch(e.description,/struck down days later|first time|first prohibition/);
-  assert.match(e.unscored,/not a verified first prohibition/);
+  assert.match(e.unscored,/replaced the 1968 drug law/);
  }
  const code=byId['micronesia-criminal-code-1980'];assert.match(code.description,/published in 1980/);
  assert.match(code.description,/More than one ounce but less than 2\.2 pounds.*three months/s);
