@@ -10,7 +10,7 @@ words:
     sources:
       - bigdrum
       - wiki
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Since February 2026 adults 21 and over may possess up to 56 g. Four plants at a household are
   outside the growing offence, and the agriculture ministry says a grower registers with the
@@ -182,6 +182,37 @@ segments:
       - vino
       - ng3
 context:
+  treatment:
+    text: >-
+      A court in Grenada can order a person convicted of a drug offence to be detained for
+      treatment for up to six months, in addition to the sentence or in its place.[@cap84a] It
+      needs a doctor's evidence that the person is addicted or likely to become so.[@cap84a]
+      Since the 2026 reform, people under 21 found with a small amount are referred for help
+      or counselling instead of being charged.[@act]
+    sources:
+      - cap84a
+      - act
+  paraphernalia:
+    text: >-
+      Since the 2026 reform, owning a pipe or other equipment for your own use of cannabis is
+      legal in Grenada, and old convictions for it can be cleared.[@act] Knowingly letting
+      people misuse drugs on premises you own, occupy or manage is still an offence, with up
+      to five years in prison from a magistrate or 20 years in the higher court.[@cap84a]
+      Smoking within five metres of the entrance or window of a public place, a workplace or
+      public transport brings a fixed penalty of 300 dollars.[@act]
+    sources:
+      - act
+      - cap84a
+  youth:
+    text: >-
+      Grenada treats people under 21 separately when they are found with a small amount of
+      cannabis.[@act] The police refer a child under 18 to the Child Protection Authority,
+      which can arrange counselling, education or rehabilitation.[@act] Those aged 18 to 20
+      are sent to a drug counselling programme.[@act] In both cases the cannabis is taken, and
+      there is no arrest, charge or criminal record.[@act] Smoking in or near a school during
+      its hours is an offence.[@act]
+    sources:
+      - act
   recreational:
     text: >-
       Since February 2026 adults aged 21 and over may possess up to 56 g of cannabis and 15 g of

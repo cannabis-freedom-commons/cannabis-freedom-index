@@ -86,7 +86,8 @@ sections well"):
 
 - **Required:** `recreational`, `medical`, `hemp`, `production`, `consequences`. Fold any old
   `products` section into them and delete it.
-- **When researched:** `clubs`, `planting`, `visitors`, `driving`, `black_market`, `arrests`.
+- **When researched:** `clubs`, `planting`, `visitors`, `driving`, `black_market`, `arrests`,
+  `treatment`, `paraphernalia`, `youth`.
 - **Where there is something real to say:** `culture` (connect every atlas entry of the country),
   `research` (science, not policy counting), `genetics` (real local plants only), `spotlights`
   (one to three things the scores do not show).

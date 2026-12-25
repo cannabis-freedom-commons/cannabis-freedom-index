@@ -11,20 +11,20 @@ const only = key => [[key, key]];
 test("the target includes every current category, excluding the retired Products section", () => {
   const schemaKeys = [...new Set(["death_penalty", "planting", "spotlights", ...CONTEXT_IDS, ...OPTIONAL_CONTEXT_IDS, ...Object.keys(STATUS_SECTIONS)])].filter(key => key !== "products");
   assert.deepEqual([...CONTEXT_RESEARCH_IDS].sort(), schemaKeys.sort());
-  assert.equal(CONTEXT_RESEARCH_IDS.length, 16);
+  assert.equal(CONTEXT_RESEARCH_IDS.length, 19);
 });
 
 test("missing sections remain gaps even where cannabis is banned", () => {
   const result = contextCoverage({ ...profile(), recreational: "illegal", medical: "none" });
   assert.equal(result.covered, 0);
-  assert.equal(result.missing, 16);
+  assert.equal(result.missing, 19);
   assert.equal(result.pct, 0);
 });
 
-test("all sixteen cited categories reach the coverage target", () => {
+test("all nineteen cited categories reach the coverage target", () => {
   const context = Object.fromEntries(CONTEXT_RESEARCH_IDS.map(key => [key, key === "spotlights" ? [{ title: "A local feature", ...block() }] : block()]));
   const result = contextCoverage(profile(context));
-  assert.equal(result.filled, 16);
+  assert.equal(result.filled, 19);
   assert.equal(result.notApplicable, 0);
   assert.equal(result.pct, 100);
 });

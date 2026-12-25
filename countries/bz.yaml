@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 84
 recreational: decriminalised
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Since 2017 adults may possess up to 10 g and use it on private premises. A regulated market law
   was shelved.
@@ -133,6 +133,36 @@ segments:
       - sps22
       - gbm25ref
 context:
+  treatment:
+    text: >-
+      Belize's drug law tells the courts to send a first-time offender who is proved to be
+      addicted to a rehabilitation centre, with the sentence suspended.[@act2000] Someone who
+      leaves early or misbehaves there has to serve the sentence after all.[@act2000]
+      Trafficking is excluded.[@act2000] These rules come from the 2000 edition of the law,
+      and later changes to them have not been checked.[@act2000]
+    sources:
+      - act2000
+  paraphernalia:
+    text: >-
+      Belize allows smoking and owning a pipe on private premises, as long as the person holds
+      no more than 10 grams.[@act] That covers your own home and yard, and someone else's home
+      or a hotel room if the owner or manager agrees.[@act] The host is not punished either
+      within that limit.[@act] Outside these limits the drug law makes it an offence to own a
+      used pipe, or to let people smoke on premises you occupy or manage.[@act2000,act]
+    sources:
+      - act
+      - act2000
+  youth:
+    text: >-
+      Up to 10 grams found at a school or college brings a police warning the first time, and
+      after that a ticket with a fine set at 100 Belize dollars in the 2017 law.[@act] The
+      ticket does not go on a criminal record.[@act] A person under 18 must also join a
+      treatment or counselling programme approved by the minister, and the family can be asked
+      to help pay for it.[@act] In the 2000 edition of the law, larger amounts found at a
+      school count as meant for trafficking unless the person proves otherwise.[@act2000,act]
+    sources:
+      - act
+      - act2000
   recreational:
     text: >-
       There is no legal recreational supply: up to 10 g may be possessed and used on private

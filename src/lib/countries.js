@@ -46,6 +46,9 @@ export const CONTEXT = [
   ["visitors", "Visitors and foreigners", "Whether someone who does not live here can get cannabis legally, and what happens to a foreigner who is caught"],
   ["driving", "Driving", "What the law needs to convict a driver who has used cannabis"],
   ["arrests", "Arrests and prisoners", "Published counts of arrests, offences, convictions and prisoners"],
+  ["treatment", "Treatment", "Whether someone caught with cannabis can be sent to treatment, and whether that replaces the punishment or is forced on them"],
+  ["paraphernalia", "Pipes and places", "Whether owning a pipe or other smoking gear is an offence, and whether letting someone use cannabis in your home, bar or car is one"],
+  ["youth", "Young people", "What happens to someone under age who is caught, and whether penalties rise near schools or for supplying a minor"],
   ["consequences", "Beyond the penalty", "What follows a person beyond the punishment itself: records, drug registers, lost licences, jobs, deportation"],
   ["culture", "Culture and traditions", "How cannabis sits in the country's life: customs, faith, words, music and film, festivals and attitudes, and what prohibition did to them"],
   ["genetics", "Genetics and heritage", "Local cannabis plants, the people who keep them, and what bans and new laws did to them"],
@@ -60,6 +63,7 @@ export const CONTEXT_ICONS = {
   clubs: "iconoir:community", planting: "iconoir:flower", products: "iconoir:package", hemp: "iconoir:leaf",
   production: "iconoir:industry", black_market: "iconoir:cash", visitors: "iconoir:airplane", driving: "iconoir:car",
   arrests: "iconoir:lock", consequences: "iconoir:user-xmark", culture: "iconoir:palette", genetics: "iconoir:dna",
+  treatment: "iconoir:healthcare", paraphernalia: "iconoir:smoking", youth: "iconoir:graduation-cap",
   research: "iconoir:flask", spotlights: "iconoir:sparks", border: "iconoir:suitcase",
 };
 

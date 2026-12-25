@@ -16,7 +16,7 @@ words:
     meaning: The word the 1969 inquiry into the 1968 disturbances used for the drug when it found search powers interpreted too widely in marijuana policing
     sources:
       - wooding69
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Simple possession of seven grams of cannabis or less has been decriminalised since 20 December
   2017, while police may seize it and unauthorised use, growing and supply remain offences.
@@ -130,6 +130,31 @@ segments:
       - drugs
       - blocked
 context:
+  treatment:
+    text: >-
+      A Bermuda court can order someone convicted of a drug offence to be detained for
+      treatment for up to six months, on top of the sentence or in place of it.[@drugs] It
+      applies to people the court finds addicted, or likely to become so.[@drugs] The court
+      can add up to six more months if a doctor recommends it.[@drugs]
+    sources:
+      - drugs
+  paraphernalia:
+    text: >-
+      Bermuda no longer punishes holding up to 7 grams of cannabis, but its drug law still
+      makes it an offence to own a pipe or other equipment meant for using it.[@drugs] Owners,
+      tenants and managers also commit an offence if they knowingly let someone use cannabis
+      on their premises, which includes boats and vehicles.[@drugs] On paper, both offences
+      carry up to ten years in prison from a magistrate, and life in the higher court.[@drugs]
+    sources:
+      - drugs
+  youth:
+    text: >-
+      Bermuda adds extra punishment for drug offences committed in or near places used by
+      young people.[@drugs] The zones cover schools, day care centres, playgrounds and Bermuda
+      College, and reach 300 metres around them.[@drugs] A prison sentence of under seven
+      years grows by one to three years there.[@drugs]
+    sources:
+      - drugs
   recreational:
     text: >-
       There is no legal recreational market. Simple possession of seven grams or less is exempt

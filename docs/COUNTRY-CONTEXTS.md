@@ -47,6 +47,9 @@ about the country.
 | 9 | `visitors` | Visitors and foreigners | Unchanged |
 | 10 | `driving` | Driving | Unchanged |
 | 11 | `arrests` | Arrests and prisoners | Unchanged |
+| — | `treatment` (added December 2026) | Treatment | Whether someone caught can be sent to treatment, and whether it replaces the punishment or is compulsory |
+| — | `paraphernalia` (added December 2026) | Pipes and places | Owning a pipe or smoking gear, and letting others use cannabis on your premises |
+| — | `youth` (added December 2026) | Young people | What happens to someone under age, and higher penalties near schools or for supplying a minor |
 | 12 | `consequences` | Beyond the penalty | Renamed: records, drug registers, lost licences, tests at work, deportation |
 | — | `culture` (new, optional) | Culture and traditions | How cannabis sits in the country's life; links the Culture entries |
 | 13 | `genetics` (new, optional) | Genetics and heritage | Local plants and who keeps them |

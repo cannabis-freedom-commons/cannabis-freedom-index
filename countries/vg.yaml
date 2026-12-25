@@ -17,7 +17,7 @@ words:
     meaning: The word the local press uses for the drug — a USVI visitor brought weed in to help him relax
     sources:
       - fine
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession, supply, cultivation and use are offences. The House passed
   medical-licensing and record-clearing bills in 2020, but an official July 2026 review still
@@ -136,6 +136,23 @@ segments:
       - lrc
       - bill
 context:
+  paraphernalia:
+    text: >-
+      Owning a pipe that has been used for cannabis, or is meant to be, is an offence in the
+      British Virgin Islands.[@law] It carries up to two years in prison and a fine of $75,000
+      from a magistrate, or 14 years and $200,000 in the higher court.[@law] Knowingly letting
+      someone smoke cannabis on premises you occupy or manage is a separate offence, with up
+      to 14 years in the higher court.[@law] Regularly going to a place where drugs are used
+      is an offence too.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      Any amount of cannabis found on someone at a school in the British Virgin Islands counts
+      as meant for trafficking, unless the person can prove otherwise.[@law] School premises
+      include playing fields and other grounds used by the pupils.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       There is no legal recreational market. Possessing cannabis is an offence, with a rebuttable

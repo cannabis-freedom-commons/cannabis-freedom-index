@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 704
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   A first detection of use brings administrative monitoring; repeat detection can lead to addiction
   assessment. Criminal use penalties depend on specified rehabilitation-related statuses. Illegal
@@ -180,6 +180,24 @@ segments:
       - l120
       - decree28
 context:
+  treatment:
+    text: >-
+      In Vietnam, treatment can be compulsory and take place in a closed centre.[@l120] A
+      person confirmed as addicted has to sign up for voluntary rehabilitation; refusing it,
+      dropping out or using drugs again leads to compulsory rehabilitation ordered by a
+      court.[@l120] It lasts 24 months the first time and 36 months after that.[@l120]
+      Pregnant women and people caring for a child under three are exempt.[@l120]
+    sources:
+      - l120
+  youth:
+    text: >-
+      Compulsory rehabilitation for people confirmed as addicted applies in Vietnam from the
+      age of 12.[@l120] Young people aged 12 to 17 are sent to a reformatory or a public
+      centre qualified for minors.[@l120] It happens if they refuse voluntary rehabilitation,
+      leave it, or are caught using drugs during it.[@l120] Their parents or guardians have to
+      register them for the voluntary programme.[@l120]
+    sources:
+      - l120
   research:
     status: restricted
     text: >-

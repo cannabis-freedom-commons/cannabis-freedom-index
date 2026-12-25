@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 242
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession remains criminalised, with court guidelines favouring non-custodial sentences for
   up to 100 g. A separate hemp exemption was approved in 2022. A drug-law rewrite signed in October 2026
@@ -122,6 +122,26 @@ segments:
     sources:
       - act2004
 context:
+  treatment:
+    text: >-
+      Fiji's court guidelines already list counselling as one outcome for possession of up to
+      100 grams.[@seru] The Counter Narcotics Act, signed in October 2026, goes further:
+      officers and prosecutors could divert people away from court.[@act2026] The person must
+      admit responsibility and agree to a plan, which can include counselling or a stay in a
+      rehabilitation centre.[@act2026] The act starts on a date set by the minister.[@act2026]
+    sources:
+      - seru
+      - act2026
+  youth:
+    text: >-
+      Fiji's Counter Narcotics Act, signed in October 2026, creates separate offences to
+      protect children.[@act2026] An adult who gives or sells cannabis plant material to a
+      child would face up to 15 years in prison, a fine of up to 15 million Fiji dollars, or
+      both.[@act2026] The same maximum applies to a parent or teacher who has cannabis on
+      premises they control and does not try to stop a child using it.[@act2026] The act
+      starts on a date set by the minister.[@act2026]
+    sources:
+      - act2026
   recreational:
     text: >-
       Recreational possession, cultivation and supply are criminal offences with no legal

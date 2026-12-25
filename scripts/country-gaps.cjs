@@ -15,7 +15,7 @@ const fs = require("fs"), path = require("path"), y = require("js-yaml"), { exec
 
 const REQUIRED = ["recreational", "medical", "hemp", "production", "consequences"];
 const RESEARCHED = ["clubs", "planting", "visitors", "driving", "black_market", "arrests"];
-const OPTIONAL = ["culture", "research", "spotlights", "genetics"];
+const OPTIONAL = ["culture", "research", "spotlights", "genetics", "treatment", "paraphernalia", "youth"];
 const fileOf = (id) => (fs.existsSync(`countries/${id}.yaml`) ? `countries/${id}.yaml` : `countries/${id}/index.yaml`);
 
 // loaded once: the history, the articles, the atlas entries by country, the populations

@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 470
 recreational: legal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   First EU country to legalise (2021): 7 g in public, 50 g at home, four plants per household,
   and licensed non-profit associations. Public consumption remains prohibited.
@@ -167,6 +167,26 @@ segments:
       - cap537
       - processing2026
 context:
+  treatment:
+    text: >-
+      Malta can send people convicted a second time of holding drugs for their own use to a
+      rehabilitation board, which can order treatment.[@cap537] For cannabis this happens only
+      if there are grounds to believe the person also misuses other drugs.[@cap537] Ignoring
+      the board or its order is an offence, with a fine of 100 to 500 euros among the
+      penalties.[@cap537]
+    sources:
+      - cap537
+  youth:
+    text: >-
+      Malta's right to carry 7 grams of cannabis is only for adults.[@cap537] Someone under 18
+      found with that amount is called before the Commissioner for Justice, who may propose a
+      care plan or treatment.[@cap537] Anyone who knowingly uses cannabis in front of a person
+      under 18, even at home, faces a penalty of 300 to 500 euros.[@cap537] Punishments for
+      supplying drugs also go up when the buyer is a minor, or within 100 metres of a school
+      or youth club.[@cap101]
+    sources:
+      - cap537
+      - cap101
   recreational:
     text: >-
       Malta was the first EU country to legalise, under the [December 2021

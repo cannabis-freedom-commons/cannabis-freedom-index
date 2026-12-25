@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 148
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Chad prohibits cannabis. Its 2000 pharmacy law provides prison and fine alternatives for
   narcotics offences and compulsory treatment powers. The full 1995 drug law and a current
@@ -104,6 +104,23 @@ context_not_applicable:
       no cannabis offence carries a capital sentence.[@ohchr]
     sources: [ohchr]
 context:
+  treatment:
+    text: >-
+      A judge in Chad can order a person prosecuted for a drug offence, and recognised as a
+      user, to be treated in a specialised centre.[@pharmacy2000] Avoiding the treatment
+      carries six days to two months in prison and a fine, on top of any other
+      sentence.[@pharmacy2000] It has not been confirmed that these rules of the 2000 pharmacy
+      law are applied today.[@pharmacy2000]
+    sources:
+      - pharmacy2000
+  paraphernalia:
+    text: >-
+      Providing a place for others to use drugs carries one to six years in prison in Chad's
+      2000 pharmacy law, a fine, or both.[@pharmacy2000] The court must also ban the person
+      from living in certain places for five to twenty years.[@pharmacy2000] Using drugs in
+      company is punished in the same way as providing the place.[@pharmacy2000]
+    sources:
+      - pharmacy2000
   recreational:
     text: >-
       There is no legal way to get cannabis. Possessing narcotics without a legitimate reason

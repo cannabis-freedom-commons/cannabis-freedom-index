@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 462
 recreational: death
 medical: none
-updated: 2026-10-24
+updated: '2026-12-25'
 summary: >-
   Someone who is not drug-dependent is presumed to be dealing even with 5 g or less, and dealing is
   fifteen years. Use by a dependent person is three years. Trafficking is life, and bringing in more
@@ -128,6 +128,22 @@ segments:
     sources:
       - mi
 context:
+  treatment:
+    text: >-
+      The Maldives has a Drug Court that can send dependent people to compulsory
+      treatment.[@da] It is open to people who use or peddle drugs and plead guilty, but not
+      to those charged with trafficking.[@da] The court first passes a sentence, which is
+      cancelled when the programme is completed; it then releases the person or sets a new
+      outcome.[@da] People can also volunteer for treatment.[@da]
+    sources:
+      - da
+  paraphernalia:
+    text: >-
+      Someone who owns, rents or runs a place that is not a home in the Maldives and lets
+      people use cannabis there faces two years in prison.[@da] The same applies to
+      vehicles.[@da] For homes, the law punishes letting them be used for dealing.[@da]
+    sources:
+      - da
   death_penalty:
     text: >-
       The Third Amendment, ratified on 6 December 2025, provides the death penalty where more than

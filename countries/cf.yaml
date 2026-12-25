@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 140
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is prohibited. The 2001 drug law distinguishes small personal possession and
   growing from ordinary production and trafficking, with a fine alone possible for small personal quantities.
@@ -139,6 +139,24 @@ segments:
     sources:
       - law2001
 context:
+  treatment:
+    text: >-
+      A court in the Central African Republic can ask a convicted person who is dependent on
+      drugs to accept treatment, either instead of the sentence or on top of it.[@law2001]
+      Avoiding the treatment carries two to five years in prison, a fine, or both.[@law2001]
+      That is far more than the maximum of one year for holding a small personal
+      amount.[@law2001]
+    sources:
+      - law2001
+  paraphernalia:
+    text: >-
+      People who run a hotel, bar, restaurant, club or other public place in the Central
+      African Republic and tolerate the use of drugs classed as high-risk, which include cannabis oil, face five to ten years in
+      prison, a fine, or both.[@law2001] Intent is presumed once the police find drug use
+      there a second time.[@law2001] The law also provides for confiscating the equipment and
+      furniture, and for closing the place for six months to three years.[@law2001]
+    sources:
+      - law2001
   recreational:
     text: >-
       Cannabis is prohibited: the 2001 law bans growing, supply and trafficking, and

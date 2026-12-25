@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 548
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession, supply and unlicensed growing are crimes. Court guidance distinguishes
   small personal grows from commercial cultivation. Medical-cannabis licences authorise
@@ -104,6 +104,13 @@ segments:
       - hemp
       - clarification
 context:
+  paraphernalia:
+    text: >-
+      Vanuatu's drug law forbids anyone who occupies or manages a place to let it be used for
+      smoking or selling cannabis.[@law] The law sets no separate penalty, so the general
+      maximum applies: 20 years in prison, a fine of 100 million vatu, or both.[@law]
+    sources:
+      - law
   production:
     status: medical
     text: >-

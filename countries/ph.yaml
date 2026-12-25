@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 608
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession carries prison at any amount. Life imprisonment can apply from 300 g of marijuana or 5 g of resin, and applies from 500 g or 10 g respectively.
   Unauthorised importation carries life regardless of quantity; possession at gatherings or with at
@@ -140,6 +140,32 @@ context_not_applicable:
       passed; the Palace said on 20 October 2026 that the proposal needed study.[@pna_death]
     sources: [death, ra_primary, pna_death]
 context:
+  treatment:
+    text: >-
+      A person in the Philippines who tests positive for a drug, cannabis included, is sent to
+      a government rehabilitation centre for at least six months the first time.[@ra] A second
+      time means six to twelve years in prison.[@ra] People found with the drug on them are
+      punished for possession instead.[@ra] A court can also confine a dependent person who
+      does not seek treatment, at the request of the Dangerous Drugs Board.[@ra]
+    sources:
+      - ra
+  paraphernalia:
+    text: >-
+      Owning a pipe or anything else meant for smoking drugs carries six months to four years
+      in prison in the Philippines.[@ra] Courts must give the maximum if it is found at a
+      party or other gathering.[@ra] Running a place where drugs are used or sold can bring
+      life in prison.[@ra] Knowingly visiting such a place carries 12 to 20 years.[@ra]
+    sources:
+      - ra
+  youth:
+    text: >-
+      The Philippine drug law lets courts suspend the sentence of a first-time offender for
+      use or possession, if they were over 15 at the time and are no older than 18 at
+      judgment.[@ra] It is possible only once, and breaking the conditions brings the sentence
+      back.[@ra] Selling cannabis within 100 metres of a school, or using minors as runners,
+      brings the maximum penalty.[@ra]
+    sources:
+      - ra
   research:
     status: restricted
     text: >-

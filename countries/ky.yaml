@@ -16,7 +16,7 @@ words:
     meaning: The Law Reform Commission's word for the drug in police statistics — 73 ganja-possession and 15 ganja-supply offences recorded in 2023
     sources:
       - lrc
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession, use, growing and supply remain criminal offences. A doctor may prescribe
   extracts and tinctures through the medical route introduced in 2016. Voters backed decriminalising
@@ -146,6 +146,15 @@ segments:
     sources:
       - law
 context:
+  paraphernalia:
+    text: >-
+      The Cayman drug law bans having a pipe or other item used to consume drugs if it is
+      meant to be supplied to someone else.[@law] A pipe found on a person or in a house can
+      be used as evidence of a drug offence, and the court can confiscate it.[@law] People who
+      occupy or manage a place commit an offence if they let others use cannabis there.[@law]
+      Going regularly to a place used for taking drugs is an offence as well.[@law]
+    sources:
+      - law
   research:
     status: licensed
     text: >-

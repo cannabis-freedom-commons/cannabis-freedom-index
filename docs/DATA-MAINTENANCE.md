@@ -381,6 +381,9 @@ and Germany are written this way and can serve as models.
 | `visitors` | Visitors and foreigners | Whether a non-resident can get cannabis legally, and what happens to a foreigner caught | When researched |
 | `driving` | Driving | What the law needs to convict a driver, with a `status` | When researched |
 | `arrests` | Arrests and prisoners | Published counts, with year and who counted | When researched |
+| `treatment` | Treatment | Whether someone caught with cannabis can be sent to treatment, who decides, and whether it replaces the punishment or is compulsory | When researched |
+| `paraphernalia` | Pipes and places | Whether owning a pipe or other smoking gear is an offence, and the rule for owners and tenants who let others use cannabis on their premises | When researched |
+| `youth` | Young people | What happens to someone under age who is caught, and higher penalties near schools or for supplying a minor | When researched |
 | `consequences` | Beyond the penalty | What follows a person beyond the punishment: records, registers, licences, jobs, deportation | Yes |
 | `culture` | Culture and traditions | How cannabis sits in the country's life: customs, faith, words, music and film, festivals, famous figures, attitudes (polls), and what prohibition did to them | Recommended wherever a tradition or Culture entry exists |
 | `genetics` | Genetics and heritage | Local cannabis plants, who keeps them, what the law did to them | Only where a real account exists |
@@ -392,7 +395,7 @@ move its content and delete the section. The schema accepts both during the move
 
 ### Context coverage on Research progress
 
-The completion target on `/research/` is all sixteen current context categories for
+The completion target on `/research/` is all nineteen current context categories for
 every country. Each category needs cited content, or a sourced explanation of why
 it does not apply. This is a research target: partially researched profiles remain
 publishable. It does not change the cannabis freedom score.
@@ -424,7 +427,7 @@ context section instead. Missing statistics, an undocumented landrace or a study
 not yet found are research gaps, not proof that a category is inapplicable. Do not
 invent spotlights or traditions to make the percentage rise.
 
-Context now contributes its own sixteen points to the research percentage, beside
+Context now contributes its own nineteen points to the research percentage, beside
 the profile and history checks. The existing manual sign-off is still required
 for overall 100%; full context coverage alone is insufficient. Run
 `npm run research:test` when changing coverage rules.
