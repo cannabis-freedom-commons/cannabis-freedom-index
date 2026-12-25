@@ -310,15 +310,19 @@ context:
       average of 26 a year in 2018–2020.[@ecpm] Only three of the 795 were announced by the
       authorities.[@ecpm] In October 2025 a parliamentary commission spokesperson proposed removing
       death from eight drug offences, but no text or timetable was published.[@ecpm]
-      Hashish cases still end in executions: a man was [hanged in Bandar Abbas](/history/iran-bandar-abbas-hashish-execution-2026/)
-      in November 2026 for selling 75 kg.[@hrana26]
+      Hashish cases still end in executions: in November 2026 men were executed in [Ferdows](/history/iran-ferdows-hashish-execution-2026/),
+      [Bandar Abbas](/history/iran-bandar-abbas-hashish-execution-2026/) and
+      [Babolsar](/history/iran-babolsar-hashish-execution-2026/) for selling between 63 and 75
+      kg.[@hranafer26,hrana26,hranabab26]
       The threshold is contested: article 4 says more than 5 kg, the note to article 4 says more than 20 kg applies “under any circumstances”, and article 45 uses 50 kg. A 2019 judicial meeting in Golestan treated quantity alone as sufficient; no binding national ruling resolves the conflict.[@anl,reform2017,meeting19]
     sources:
       - anl
       - reform2017
       - meeting19
       - ecpm
+      - hranafer26
       - hrana26
+      - hranabab26
   recreational:
     text: >-
       Adults have no legal way to buy cannabis.[@anl] Possession up to 50 g is punished with a fine
@@ -511,6 +515,12 @@ sources:
       Babaei & Torkamaneh — Genetic architecture of phenological, morphological, and
       phytochemical traits in Cannabis landraces, The Plant Genome (2026)
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13155046/
+  hranafer26:
+    title: HRANA — Report on the execution of five prisoners in different prisons (17 November 2026, in Persian)
+    url: https://www.hra-news.org/2026/hranews/a-b6c35490/
+  hranabab26:
+    title: HRANA — A prisoner is executed in Babolsar prison (6 December 2026, in Persian)
+    url: https://www.hra-news.org/2026/hranews/a-58509/
   hrana26:
     title: HRANA — Two prisoners executed in Bandar Abbas prison (20 November 2026)
     url: https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/

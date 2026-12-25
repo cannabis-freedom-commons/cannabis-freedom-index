@@ -344,8 +344,10 @@
     Amin Bisivand, 63, was hanged at Dezful prison on 6 December 2026 for selling and
     distributing 70 kilograms of hashish.[@1] He had been arrested about nine years earlier.[@1]
     The authorities did not announce the execution; a prisoners' rights group reported it.[@1]
-    It came less than three weeks after [another hashish execution in Bandar
-    Abbas](/history/iran-bandar-abbas-hashish-execution-2026/).
+    It was the fourth hashish execution we found in Iran in three weeks, after men were executed in
+    [Ferdows](/history/iran-ferdows-hashish-execution-2026/), [Bandar
+    Abbas](/history/iran-bandar-abbas-hashish-execution-2026/) and
+    [Babolsar](/history/iran-babolsar-hashish-execution-2026/).
   unscored: An execution under the existing death penalty for drug dealing; the penalty scale is unchanged.
   checked: true
   related:
@@ -500,6 +502,26 @@
       url: https://www.greenark.io/articles/sahpra-says-no-blanket-ban-on-section-21-cannabis-applications-and-no-route-to-retail
       locator: Communication S2101-2026/27 dated 23 November 2026, posted 26 November
 
+- id: iran-babolsar-hashish-execution-2026
+  date: "2026-11-26"
+  category: death
+  tags: [trafficking]
+  country: ir
+  title: Iran executes a man over selling 63 kg of hashish
+  description: >-
+    Amir Pour-Asghar Azizi, 57 and a father of two, was executed at Babolsar prison on 26 November
+    2026 for selling and distributing 63 kilograms of hashish.[@1] He had been held since
+    2018 or early 2019.[@1] The authorities had not announced the execution when the rights group HRANA reported
+    it.[@1]
+  unscored: An execution under the existing death penalty for drug dealing; the penalty scale is unchanged.
+  checked: true
+  related:
+    - iran-bandar-abbas-hashish-execution-2026
+    - iran-dezful-bisivand-hashish-execution-2026
+  sources:
+    - title: HRANA — A prisoner is executed in Babolsar prison (6 December 2026, in Persian)
+      url: https://www.hra-news.org/2026/hranews/a-58509/
+
 - id: iran-bandar-abbas-hashish-execution-2026
   date: "2026-11-19"
   category: death
@@ -519,6 +541,25 @@
   sources:
     - title: Hrana — Two prisoners executed in Bandar Abbas prison, 20 November 2026
       url: https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/
+
+- id: iran-ferdows-hashish-execution-2026
+  date: "2026-11-16"
+  category: death
+  tags: [trafficking]
+  country: ir
+  title: Iran executes a man over selling 65 kg of hashish
+  description: >-
+    Esmail Pouramshal, 57, was executed at Ferdows prison in eastern Iran on 16 November 2026 for
+    selling and distributing 65 kilograms of hashish.[@1] He had been held since 2018 or early 2019.[@1] Four
+    other men were executed in other prisons the same day, two of them in methamphetamine cases and
+    two for murder.[@1]
+  unscored: An execution under the existing death penalty for drug dealing; the penalty scale is unchanged.
+  checked: true
+  related:
+    - iran-bandar-abbas-hashish-execution-2026
+  sources:
+    - title: HRANA — Report on the execution of five prisoners in different prisons (17 November 2026, in Persian)
+      url: https://www.hra-news.org/2026/hranews/a-b6c35490/
 
 - id: nsw-adult-use-bill-defeated-2026
   date: "2026-11-18"
@@ -90433,24 +90474,57 @@
         for hashish; 63 at Khamis Mushait at risk; 356 executions in 2025.
 
 - id: saudi-arabia-citizen-hashish-execution-2026
-  date: "2026-08-16"
+  date: "2026-09-06"
   category: death
+  tags: [trafficking]
   country: sa
-  title: Saudi Arabia executes a citizen for hashish trafficking
+  title: Saudi Arabia executes five citizens and an Omani in hashish cases
   description: >-
-    The Interior Ministry announced that Abdulaziz bin Turabi bin Laheq Al-Jabri was executed in
-    Madinah on 16 August 2026 for trafficking hashish and restricted pills. It said the death
-    sentence was a discretionary punishment, upheld on appeal and approved by royal order. The
-    statement warned that drug traffickers would face the harshest penalties.
-  unscored: An execution under the existing law; the score is already at the floor.
+    Between June and September 2026 Saudi Arabia put five of its own citizens and a man from Oman
+    to death over hashish. Three of the Saudis had been convicted of dealing for a second time: one
+    was executed in Madinah on 17 June,[@1] one in Jazan on 22 August[@4] and one in Madinah on
+    29 August.[@5] Another was executed in Madinah on 16 August for dealing in hashish and
+    restricted pills.[@3] The fifth Saudi, on 10 August, and the Omani, on 6 September, had been
+    convicted of smuggling hashish and were executed in the Eastern Province.[@2,6]
+  unscored: Executions under the existing law; the score is already at the floor.
   checked: true
+  related:
+    - saudi-arabia-hashish-executions-april-august-2026
+    - saudi-arabia-somali-hashish-executions-january-2026
   sources:
+    - title: Ajel — Man executed in Madinah for dealing in hashish (17 June 2026, in Arabic)
+      url: https://ajel.sa/local/2kd5y7iosr
+    - title: Ajel — Saudi Arabia executes drug trafficker in Eastern Province after legal process (10 August 2026)
+      url: https://english.ajel.sa/saudi-arabia/zpjcf3dp9
     - title: Ajel — Saudi man executed in Madinah for drug trafficking (16 August 2026)
       url: https://english.ajel.sa/saudi-arabia/mr6gzsu7a
-      locator: >-
-        Interior Ministry statement; Abdulaziz bin Turabi bin Laheq Al-Jabri; Madinah, 16 August
-        2026; hashish and restricted pills; ta'zir sentence upheld on appeal and approved by royal
-        order.
+    - title: Ajel — Saudi national executed in Jazan for drug trafficking (22 August 2026)
+      url: https://english.ajel.sa/saudi-arabia/dygbngs1m
+    - title: Ajel — Saudi man executed in Madinah for repeat hashish trafficking (29 August 2026)
+      url: https://english.ajel.sa/saudi-arabia/r3g2vnzf9
+    - title: Ajel — Omani executed in Eastern Province for drug smuggling (6 September 2026)
+      url: https://english.ajel.sa/saudi-arabia/allnpw7rm
+
+- id: saudi-arabia-somali-hashish-executions-january-2026
+  date: "2026-01-08"
+  category: death
+  tags: [race, trafficking]
+  country: sa
+  title: Saudi Arabia executes three Somalis for smuggling hashish
+  description: >-
+    Three Somali men were put to death in Najran, near the border with Yemen, on 8 January 2026 for
+    smuggling hashish into the country.[@1] They are the first hashish executions we found that
+    year. [Three more Somalis](/history/saudi-arabia-hashish-executions-april-august-2026/) were
+    executed in the same region in June.[@2]
+  unscored: Executions under the existing discretionary death penalty for smuggling; the score is already at the floor.
+  checked: true
+  related:
+    - saudi-arabia-hashish-executions-april-august-2026
+  sources:
+    - title: Ajel — Three Somalis executed in Najran for smuggling hashish (8 January 2026, in Arabic)
+      url: https://ajel.sa/local/c8v0s2742d
+    - title: Ajel — Three Somalis executed in Najran for smuggling hashish (28 June 2026, in Arabic)
+      url: https://ajel.sa/local/zojpx9iuh
 
 - id: iraq-drug-law-amendment-cabinet-2024
   date: "2024-09-17"
