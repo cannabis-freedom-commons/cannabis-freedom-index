@@ -117,3 +117,25 @@ For the enforcement tracker, not added there yet:
 - Kiribati: the fines for selling, [2025] KIHC 31 and 81. The tracker already has KIHC 79.
 - Central African Republic: Bangui police reported 25 kg of cannabis among seizures from January to
   July 2026.
+
+## Continued: recent weeks, open cases and first-ban articles (same day)
+
+News from 18 to 25 December 2026 was already covered, so only one missing law was added:
+`us-washington-ryans-law-2026` (hospitals must comply by 1 January 2027).
+
+Articles written for four first bans from the backlog: `haiti-indian-hemp-pharmacy-law-1923`,
+`namibia-german-hemp-ban-1912` (the entry gained the 1910 import duty),
+`french-cameroon-hemp-ban-1917` and `el-salvador-cannabis-growing-ban-1939`.
+
+Open cases:
+
+- Haiti: no decision to delay the penal code again was found by 25 December. Magistrates' and
+  lawyers' groups want a delay; one magistrates' collective opposes it. The revised text of June 2025
+  was not found. Check in the first days of January 2027 and score the 2020 entry if the code starts.
+- Mongolia: no vote after 4 June 2026 found.
+- Burkina Faso: the penal code's drug articles are still not found.
+- Mauritania: no sign that the drug law passed on 3 November 2026 has been signed.
+- Cayman Islands: the law reform commission's final report was not found.
+- Namibia: the governor's 1910 letter is known from a German chronology that cites the federal
+  archive; the letter and the 1912 ordinance were not seen.
+- Cameroon: a French annual report on Gallica that also mentions the August 1917 order was blocked.

@@ -39311,10 +39311,11 @@
   title: German South West Africa bans growing, trading and smoking hemp
   description: >-
     An ordinance of the German colonial governor dated 25 May 1912 dealt with importing, growing,
-    trading and smoking hemp, the plant known locally as dagga.[@1] It stayed on the books after South
-    Africa took the territory from Germany, until a South African drug law replaced it in January
-    1929.[@1] The text of the 1912 ordinance and its penalties were not found; the later law names it
-    in the list of laws it repealed.[@1]
+    trading and smoking hemp, the plant known locally as dagga.[@1] In 1910 he had reported an
+    import duty meant to keep it out, though some was grown inside the colony.[@2] The ordinance
+    stayed on the books after South Africa took the territory from Germany, until a South African
+    drug law replaced it in January 1929.[@1] The text of the 1912 ordinance and its penalties were
+    not found; the later law names it in the list of laws it repealed.[@1]
   before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
   checked: true
   sources:
@@ -39322,6 +39323,8 @@
       title: Official Gazette Extraordinary of South West Africa, No. 301, 4 January 1929 — Proclamation 3 of 1929
       url: http://www.lac.org.na/laws/1929/og301.pdf
       locator: "Schedule of laws repealed: ordinance of the Imperial Governor of German South West Africa, 25 May 1912"
+    - title: suchtmittel.de — chronology of drug policy, quoting the governor's letter of 23 October 1910 (in German)
+      url: https://www.suchtmittel.de/info/illegale-drogen/000281.php
 
 - id: rw-first-restriction-estimate
   date: "1900"
@@ -92722,3 +92725,32 @@
         Radio Tamazuj — Yei bans illicit drugs, unlicensed alcohol in anti-crime crackdown (June
         2026)
       url: https://www.radiotamazuj.org/en/news/article/yei-bans-illicit-drugs-unlicensed-alcohol-in-anti-crime-crackdown
+
+- id: us-washington-ryans-law-2026
+  date: "2026-03-11"
+  category: medical
+  tags:
+    - patients
+  country: us
+  subunit: wa
+  title: Washington State lets dying patients use cannabis in hospital
+  description: >-
+    Hospitals, nursing homes and hospice centres must let patients with a terminal condition use
+    medical cannabis on their premises, and have until 1 January 2027 to comply.[@1,2] Smoking and
+    vaping stay banned, and staff may not give the cannabis: the patient or a chosen helper brings,
+    stores and takes it.[@1] Emergency departments are exempt.[@1] Washington has allowed medical
+    cannabis since 1998, but patients had no right to use it in care.[@1,3] The law is named after
+    Ryan Bartell, a cancer patient first refused cannabis by a California hospital.[@4]
+  checked: true
+  sources:
+    - type: law
+      title: Washington State Legislature — Final Bill Report, SHB 2152 (chapter 20, Laws of 2026)
+      url: https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2152-S%20HBR%20FBR%2026.pdf
+    - title: Washington State Department of Health — Medical cannabis information for patients
+      url: https://doh.wa.gov/you-and-your-family/cannabis/medical-cannabis/patient-information
+    - title: Washington State House Democrats — Legislature passes Ryan's Law (5 March 2026)
+      url: https://housedemocrats.wa.gov/blog/2026/03/05/legislature-passes-ryans-law-expanding-compassionate-end-of-life-care-in-washington/
+    - title: >-
+        Marijuana Moment — Washington bill to let seriously ill patients use medical cannabis in
+        hospitals advances (2026)
+      url: https://www.marijuanamoment.net/washington-bill-to-let-seriously-ill-patients-use-medical-cannabis-in-hospitals-advances/

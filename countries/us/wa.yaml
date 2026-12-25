@@ -1,7 +1,7 @@
 name: Washington
 recreational: legal
 medical: legal
-updated: 2026-10-23
+updated: 2026-12-25
 summary: >-
   1 ounce of useable cannabis is legal for a person 21 or older, and shops have operated since
   2014. A qualifying patient may grow at home, including four plants with a valid authorization and
@@ -50,6 +50,13 @@ context:
       first licensed shops opened on 8 July 2014.[@9]
       [Colorado and Washington legalised in 2012.](/history/us-colorado-washington-2012/)
     sources: [9]
+  medical:
+    text: >-
+      By 1 January 2027 hospitals, nursing homes and hospice centres must [let patients with a
+      terminal condition use medical cannabis](/history/us-washington-ryans-law-2026/) on their
+      premises.[@11] Smoking and vaping are not allowed there, and emergency departments are
+      exempt.[@11]
+    sources: [11]
   culture:
     text: >-
       Seattle's Hempfest has drawn the legalization movement together since 1991, growing from a
@@ -77,6 +84,8 @@ sources:
     url: https://doi.org/10.1111/add.13247
   - title: Wikipedia — Hempfest
     url: https://en.wikipedia.org/wiki/Hempfest
+  - title: Washington State Legislature — Final Bill Report, SHB 2152 (chapter 20, Laws of 2026)
+    url: https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2152-S%20HBR%20FBR%2026.pdf
 use:
   note: Includes vaping; a model-based estimate.
   share: 28.5
