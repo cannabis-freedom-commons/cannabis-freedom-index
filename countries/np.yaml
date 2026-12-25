@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 524
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Illegal since 1976 but widely tolerated, notably during Maha Shivaratri. Legalisation bills
   resurface regularly.
@@ -171,6 +171,21 @@ segments:
       - wiki
       - ktm07
 context:
+  treatment:
+    text: >-
+      Using cannabis in Nepal carries up to one month in prison or a fine of up to 2,000
+      rupees.[@ndca] The official in charge of the case can waive this if a person or
+      organisation takes the user in for up to a month of treatment at an approved centre and
+      reports on it every 15 days.[@ndca]
+    sources:
+      - ndca
+  paraphernalia:
+    text: >-
+      Knowingly letting a house, land or vehicle be used for a drug offence in Nepal carries
+      six months to five years in prison or a fine of up to 10,000 rupees.[@ndca] The property
+      itself can be confiscated.[@ndca]
+    sources:
+      - ndca
   genetics:
     text: >-
       Nepal's old local cannabis has hardly been studied.[@baral26] A genetic study placed a
@@ -375,7 +390,7 @@ sources:
     title: Nepal — Narcotic Drugs (Control) Act, 2033 (1976), government consolidation (PDF)
     url: https://giwmscdnone.gov.np/media/files/Narcotoic%20Drug%20Control%20Act%202033_k5fjwnu.pdf
     locator: >-
-      Section 14(1). Use is up to one month or 2,000 rupees. Storage and sale: up to 50 g,
+      Sections 14(1) and 15. Use is up to one month or 2,000 rupees. Storage and sale: up to 50 g,
       up to three months or 3,000 rupees; 50 g to 500 g, one month to one year and a fine.
       The consolidation lists amendments through 2072.
   ok:

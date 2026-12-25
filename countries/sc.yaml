@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 690
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   CBD medicine rules introduced in 2020 require specialist assessment and public-health approval;
   recreational cannabis remains illegal.
@@ -102,6 +102,28 @@ segments:
     sources:
       - reg
 context:
+  treatment:
+    text: >-
+      Courts in Seychelles may not send a drug user to prison unless there is no reasonable
+      alternative.[@act16] The alternatives include a formal caution, probation and a
+      residential programme.[@act16] Time in such a programme agreed during sentencing counts
+      as time served in prison.[@act16]
+    sources:
+      - act16
+  paraphernalia:
+    text: >-
+      Having or buying a pipe or other item meant for using drugs is an offence in Seychelles,
+      with up to five years in prison.[@act16] Owners and managers who let a place be used for
+      taking cannabis face up to ten years and a fine of 200,000 rupees.[@act16]
+    sources:
+      - act16
+  youth:
+    text: >-
+      Courts in Seychelles can treat a drug offence as more serious when it targets, involves
+      or uses children.[@act16] The same applies to offences in or right beside schools and
+      places for sport or social activities.[@act16]
+    sources:
+      - act16
   recreational:
     text: >-
       There is no adult-use supply. Use is an offence, though the 2016 Act allows
@@ -227,7 +249,7 @@ sources:
     url: >-
       https://web.archive.org/web/20251225061551/https://seylii.org/akn/sc/act/2016/5/eng@2016-04-20/source.pdf
     locator: >-
-      Sections 2, 6–9, 12, 19, 38, 41, 42, 47 and 50; First Schedule, Part II, item 1.3; Second
+      Sections 2, 6–9, 11, 12, 19, 38, 41, 42, 45, 47, 48 and 50; First Schedule, Part II, item 1.3; Second
       Schedule. Text as enacted; later amendments not checked
   deas26:
     title: Seychelles Nation — National Assembly approves creation of Drug Enforcement Agency Seychelles (19 June 2026)

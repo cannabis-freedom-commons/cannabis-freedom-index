@@ -137,6 +137,26 @@ context_not_applicable:
     sources:
       - amnesty
 context:
+  treatment:
+    text: >-
+      A person dependent on drugs in Mongolia can ask for treatment like any other
+      patient.[@l2002] If a medical institution has confirmed the dependence and the person
+      avoids treatment, a court can order it.[@l2002]
+    sources:
+      - l2002
+  paraphernalia:
+    text: >-
+      Providing a place for drug use in Mongolia is a crime.[@cc_mn] The penalty is a fine,
+      limits on movement for one to five years, or one to five years in prison.[@cc_mn]
+    sources:
+      - cc_mn
+  youth:
+    text: >-
+      Drawing a child into regular drug use in Mongolia carries a fine, limits on movement for
+      one to five years, or one to five years in prison.[@cc_mn] If the child dies or suffers
+      serious harm, it is five to twelve years in prison.[@cc_mn]
+    sources:
+      - cc_mn
   genetics:
     text: >-
       Mongolia's wild cannabis belongs to two different families.[@balant24] In a genetic
@@ -314,8 +334,8 @@ sources:
     url: https://data.unodc.org/datareport/drug-seizure
   cc_mn:
     title: >-
-      Mongolia — Criminal Code, Mongolian consolidated text, Articles 20.7–20.10, including 2020
-      amendments
+      Mongolia — Criminal Code, Mongolian consolidated text, Articles 16.2 and
+      20.7–20.10, including 2020 amendments
     url: https://legalinfo.mn/mn/detail/11634
   amnesty:
     title: >-

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 364
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession is punished with fines and lashes, and trafficking more than 5 kg of cannabis can carry
   death; 795 people were executed for drug offences in 2025. A 2017 amendment narrowed the capital
@@ -282,6 +282,31 @@ segments:
       - plos
       - hemp
 context:
+  treatment:
+    text: >-
+      People dependent on drugs in Iran must go to an approved treatment centre.[@law1403]
+      Those who hold a certificate that they are in treatment, and are not openly intoxicated,
+      are exempt from prosecution; those who seek no treatment are treated as
+      offenders.[@law1403] A judge can have someone without the certificate held in a centre
+      for one to three months, which can be extended by three months.[@law1403]
+    sources:
+      - law1403
+  paraphernalia:
+    text: >-
+      Having or carrying a pipe or other gear for using drugs in Iran is punished, for each
+      item, by a fine of 10 to 50 million rials or five to twenty lashes.[@law1403] Making,
+      importing or trading in such gear carries a fine of 50 to 230 million rials and ten to
+      fifty lashes.[@law1403] Running a place for drug use carries one to two years in prison,
+      lashes and a fine; antiques are exempt from the rule on gear.[@law1403]
+    sources:
+      - law1403
+  youth:
+    text: >-
+      Anyone in Iran who makes a person under 18 use drugs or take part in a drug offence
+      faces one and a half times the maximum penalty for that offence.[@law1403] Where that
+      maximum is life in prison, the penalty becomes death.[@law1403]
+    sources:
+      - law1403
   research:
     status: licensed
     text: >-
@@ -490,6 +515,10 @@ context:
       - dehnavi25
       - babaei26
 sources:
+  law1403:
+    type: law
+    title: "Iran — Law for Combating Drugs, Persian text with the 2010 changes and the 2024 fines, reproduced by lawyer Mehdi Davoudabadi, articles 14–16, 20 and 35"
+    url: https://davoudabadi.ir/p/5679023
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

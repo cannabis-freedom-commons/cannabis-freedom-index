@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 729
 recreational: death
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal use and possession for use carry up to five years under the published narcotics statute.
   Unpaid supply carries at least ten years; aggravated trafficking can carry death. Current wartime
@@ -96,6 +96,25 @@ segments:
     sources:
       - actfull
 context:
+  treatment:
+    text: >-
+      In Sudan, a person dependent on drugs is not prosecuted for using them if they ask for
+      treatment themselves before being brought to trial.[@act1994] Otherwise, using drugs
+      carries up to five years in prison and a fine.[@act1994]
+    sources:
+      - act1994
+  paraphernalia:
+    text: >-
+      Preparing or running a house or other place for drug use in Sudan is punished like
+      supplying drugs, with at least ten years in prison and a fine.[@act1994]
+    sources:
+      - act1994
+  youth:
+    text: >-
+      Supplying drugs to a minor in Sudan, using a minor to do it, or supplying school pupils
+      carries the death penalty or life in prison.[@act1994]
+    sources:
+      - act1994
   recreational:
     text: >-
       All recreational use is prohibited. Personal use carries up to five years plus a court-set

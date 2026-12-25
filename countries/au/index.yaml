@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 36
 recreational: partial
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   In the ACT an adult is outside the local small-possession and one-or-two-plant offences, within
   the limits ACT Policing states. Elsewhere, infringement notices, expiation fees, cautions and
@@ -186,6 +186,34 @@ segments:
     sources:
       - actpolice
 context:
+  treatment:
+    text: >-
+      Treatment instead of punishment depends on the state in Australia.[@qldDma,saCsa] In
+      Queensland, a court can order an eligible person who pleads guilty to a minor cannabis
+      offence to complete a drug diversion programme.[@qldDma] If they complete it, the court
+      must drop the charge.[@qldDma]
+    sources:
+      - qldDma
+      - saCsa
+  paraphernalia:
+    text: >-
+      Australian states set their own rules on pipes and bongs.[@saCsa,qldDma] In South
+      Australia, having gear for smoking cannabis carries a fine of up to $2,000, and selling
+      it up to three years in prison.[@saCsa] In Queensland, having it carries up to two years
+      in prison.[@qldDma]
+    sources:
+      - saCsa
+      - qldDma
+  youth:
+    text: >-
+      Federal law in Australia punishes supplying drugs to someone under 18 with up to 15
+      years in prison.[@cc1995] The limit is 25 years for using a child to deal, or supplying
+      a child who is expected to sell the drugs on.[@cc1995] States have their own offences:
+      in South Australia, selling a pipe or similar gear to a child carries up to five
+      years.[@saCsa]
+    sources:
+      - cc1995
+      - saCsa
   genetics:
     text: >-
       Australia has one of the world's known cannabis seed collections, held in Queensland by
@@ -362,6 +390,18 @@ context:
     sources:
       - unodc_szr
 sources:
+  cc1995:
+    type: law
+    title: "Australia — Criminal Code Act 1995, compilation of 6 December 2026, sections 309.2, 309.4 and 309.8"
+    url: https://www.legislation.gov.au/C2004A04868/2026-12-06/2026-12-06/text/original/epub/OEBPS/document_2/document_2.html
+  saCsa:
+    type: law
+    title: "South Australia — Controlled Substances Act 1984, version of 1 July 2026, sections 33D, 33GA and 33L"
+    url: https://www.legislation.sa.gov.au/__legislation/lz/c/a/controlled%20substances%20act%201984/current/1984.52.auth.pdf
+  qldDma:
+    type: law
+    title: "Queensland — Drugs Misuse Act 1986, current text, sections 10, 122A and 122C"
+    url: https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1986-036
   welling16:
     type: journal
     title: "Welling et al. — A belated green revolution for Cannabis: virtual genetic resources to fast-track cultivar development, Frontiers in Plant Science (2016)"

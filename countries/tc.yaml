@@ -9,7 +9,7 @@ dependency:
     laws; cannabis is controlled by the territory's Control of Drugs Ordinance, not by UK law.
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possessing cannabis can bring up to seven years in prison, growing it ten and supplying it
   fifteen. There is no medical
@@ -105,6 +105,23 @@ segments:
     sources:
       - laws
 context:
+  paraphernalia:
+    text: >-
+      In the Turks and Caicos Islands, anyone who manages or occupies premises and knowingly
+      lets people smoke cannabis there commits an offence.[@laws] The limit is four years in
+      prison and a fine of $50,000 in the lower court, or 15 years and an unlimited fine in
+      the Supreme Court.[@laws] The offence of having a pipe is written for opium, not
+      cannabis.[@laws]
+    sources:
+      - laws
+  youth:
+    text: >-
+      A law passed in 2024 in the Turks and Caicos Islands tells courts to treat drug supply
+      by an adult as more serious if it happens near a school while pupils are
+      there.[@amend24] The same goes for using someone under 18 to
+      deliver drugs or payment.[@amend24] The law starts on a date set by the Governor.[@amend24]
+    sources:
+      - amend24
   recreational:
     text: >-
       There is no legal way to use cannabis in the Turks and Caicos Islands. Having any
@@ -230,7 +247,7 @@ sources:
     type: law
     title: Turks and Caicos Islands — Control of Drugs Ordinance, chapter 3.14, revised to 31 March 2018
     url: https://gov.tc/agc/component/edocman/03-14-control-of-drugs-ordinance-2/viewdocument/1831?Itemid=
-    locator: Sections 5, 6, 9, 10 and 31; schedules 2 and 4
+    locator: Sections 5, 6, 9, 10, 11 and 31; schedules 1, 2 and 4
   amend24:
     type: law
     title: Turks and Caicos Islands — Control of Drugs (Amendment) Ordinance 2024 (Ordinance 19 of 2024)

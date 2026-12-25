@@ -122,12 +122,32 @@ Limits:
   unit is not described.
 - Singapore: only the Central Narcotics Bureau's summary; the act shows an empty page.
 
+## Seventh group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | au ir mn np sc sd |
+| `paraphernalia` | au ir mn np sc sd tc |
+| `youth` | au ir mn sc sd tc |
+
+Readable copies: Iran `davoudabadi.ir/p/5679023` (Persian, marks each article with its last change); Turks and
+Caicos `.../fdocument?Itemid=9999` after the document's address on gov.tc; Australia's Criminal Code as
+`document_2.html` under the dated compilation.
+
+Limits:
+
+- Iran: the English translation cited as `anl` stops at 1997. Articles 14–16, 20 and 35 were changed or added
+  in 2010, so the new sections use the Persian text, which is a lawyer's copy and not an official site.
+- Seychelles: the scan of the act as passed in 2016, read page by page; later changes were not checked.
+- Turks and Caicos: the ordinance as revised to 31 March 2018. The 2024 amendment starts on a day the Governor
+  sets by notice; no such notice was looked up.
+- Sudan: the Arabic text on UNODC's site; whether courts work during the war is not covered.
+- Mongolia: the treatment rule comes from an unofficial translation with changes to 2011.
+- Nepal: nothing on minors was used. The law counts using them among the factors that raise a sentence, but the
+  part of the penalty list it belongs to was not settled.
+- Australia: federal law for minors; only Queensland and South Australia were read for the other two topics.
+
 ## Next countries
 
-Clauses found by a text search, each still to be read. Treatment: ir np. Pipes and places: sc tc.
-Young people: au mn sd. Large countries still without any of the topics:
-
-- au: drug law is state law; the Queensland and South Australian acts open, New South Wales and Western
-  Australia show a robot check.
-- dk: the consolidated drug act does not open; the English criminal code found is from 2005.
-- nz th: no readable copy found.
+Large countries still without any of the topics: dk nz th. The consolidated Danish drug act does not open, and
+no readable copy was found for New Zealand or Thailand.
