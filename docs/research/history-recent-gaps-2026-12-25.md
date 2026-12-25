@@ -191,3 +191,33 @@ prescription.
   not possession. So the 1956 order is now a scored ban: it added buying and possession.
 - Open: whether the Danish law of 1930 applied in the Faroes as well (no source found either way),
   and the day the 1936 law was announced on the islands; the date used is that of the Danish law.
+
+## Four more estimates replaced: Guernsey, Comoros, Togo, Guinea-Bissau
+
+Each now rests on the earliest law found that clearly names cannabis. An older rule may still turn up.
+All four old addresses redirect.
+
+- Guernsey: `guernsey-cannabis-licensing-law-1931` takes the first drop. It replaced drug laws
+  registered in 1924 and 1927; no cannabis rule was found in the older texts seen.
+- Comoros: `comoros-rongony-ban-1915`. The French decree of 9 October 1915 covered Madagascar "et
+  dépendances". The islands were attached to that government by the decree of 9 April 1908 and the law
+  of 25 July 1912 (article 2, repealed on 9 May 1946). Not seen: a separate promulgation on the
+  islands. The decree names preparing, peddling, selling and consuming only, as in the Madagascar
+  entry, so having and growing keep their score until the French law of 1970, which is now scored. No
+  sign was found that Madagascar's 1958 ban on growing and possession applied there.
+- Togo: `togo-hashish-ban-1922` (decree of 18 August 1922, promulgated in Lomé on 30 September;
+  read as a scan) and `togo-poisons-decree-1928` (unscored; hashish in Table B, and the Indian hemp
+  plant, resin, extract and tincture from 1932). The 1928 decree repeals one "of 2 November 1922" that
+  was not found. The 1922 text bans hashish but does not mention growing hemp, which the law of 1998
+  names. German rules before 1914 and those of British Togoland were not looked at.
+- Guinea-Bissau: `portuguese-guinea-cannabis-ban-1948` takes the drop. Order 1:422 (articles 49 and
+  72, E/NL.1958/31) repeals Order 1:377-B of 30 December 1946, not seen, which may already have
+  covered cannabis.
+
+Left as estimates for now:
+
+- Djibouti: the 1932 rules replaced a list of 1923, and local acts cite a decree of November 1916
+  extending the French law of 1916. If either named hashish, the date is 1916 or 1923.
+- Ethiopia: the proclamation of 1942 controls import and sale only. Next step: check whether the penal
+  code of 1957 covered cannabis, so the drop can be split.
+- Bahrain: the 1954 ban is dated, but British regulations of 1931 are unchecked.
