@@ -136,8 +136,11 @@ Caicos `.../fdocument?Itemid=9999` after the document's address on gov.tc; Austr
 
 Limits:
 
-- Iran: the English translation cited as `anl` stops at 1997. Articles 14–16, 20 and 35 were changed or added
-  in 2010, so the new sections use the Persian text, which is a lawyer's copy and not an official site.
+- Iran: rechecked the same day. The whole profile now uses the Persian text (`law1403`); the English translation
+  that stops at 1997 is gone. That translation is wrong on two points, checked against the FAO's Persian copy
+  (`faolex.fao.org/docs/pdf/ira167838.pdf`): article 5(5) refers to paragraph 4, not article 4, so a first
+  offence of 20–100 kg is not capital; and article 3 names cannabis seed, not flowering tops. The Persian text is
+  a lawyer's copy and not an official site.
 - Seychelles: the scan of the act as passed in 2016, read page by page; later changes were not checked.
 - Turks and Caicos: the ordinance as revised to 31 March 2018. The 2024 amendment starts on a day the Governor
   sets by notice; no such notice was looked up.
