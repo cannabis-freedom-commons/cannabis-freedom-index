@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 643
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The administrative tier is product-specific: up to 6 g of marijuana plant material, 2 g of hashish
   or 0.4 g of cannabis oil. Above the relevant threshold, criminal penalties apply. Drug propaganda
@@ -185,6 +185,25 @@ segments:
       - uk2281
       - schedule
 context:
+  treatment:
+    text: >-
+      Someone in Russia who seeks medical treatment for drug use on their own is not punished
+      for having used drugs.[@koap69] A person diagnosed with drug dependence can also avoid
+      the penalty by agreeing to rehabilitation.[@koap69]
+    sources:
+      - koap69
+  paraphernalia:
+    text: >-
+      Running a place for drug use in Russia carries up to four years in prison.[@uk232] The
+      same applies to letting others use premises for it more than twice.[@uk232]
+    sources:
+      - uk232
+  youth:
+    text: >-
+      Persuading a minor to use drugs in Russia carries ten to fifteen years in prison,
+      compared with up to five for a single adult.[@uk230]
+    sources:
+      - uk230
   research:
     status: licensed
     text: >-
@@ -351,6 +370,14 @@ context:
       - vir98
       - thiry25
 sources:
+  uk230:
+    type: law
+    title: "Russia — Criminal Code, Article 230 (text at zakonrf.info)"
+    url: https://www.zakonrf.info/uk/230/
+  uk232:
+    type: law
+    title: "Russia — Criminal Code, Article 232 (text at zakonrf.info)"
+    url: https://www.zakonrf.info/uk/232/
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 705
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession for personal use is a minor offence punished by a fine. Voters backed medical and
   personal use in 2024 referendums, and a 2025 law set up a full medical cannabis system.
@@ -176,6 +176,18 @@ words:
     sources:
       - nijz2012
 context:
+  paraphernalia:
+    text: >-
+      Providing someone with a place to use drugs in Slovenia carries six months to eight
+      years in prison.[@kz1] Items for using the drugs are confiscated in such a case.[@kz1]
+    sources:
+      - kz1
+  youth:
+    text: >-
+      Giving drugs to a minor in Slovenia, or persuading a minor to use them, carries one to
+      twelve years in prison.[@kz1] The same applies in schools and close to them.[@kz1]
+    sources:
+      - kz1
   recreational:
     text: >-
       There is no legal recreational supply. A smaller quantity for one-time personal use is a

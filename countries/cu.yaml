@@ -109,6 +109,19 @@ segments:
     sources:
       - oncuba
 context:
+  paraphernalia:
+    text: >-
+      Running premises where people gather to use drugs in Cuba carries four to ten years in
+      prison, the same as dealing.[@ley151]
+    sources:
+      - ley151
+  youth:
+    text: >-
+      Using someone under 18 in a drug dealing offence in Cuba carries ten to thirty years in
+      prison, life in prison or death.[@ley151] A parent who knows that their child uses drugs
+      and does not stop it or tell the authorities faces two to five years.[@ley151]
+    sources:
+      - ley151
   death_penalty:
     text: >-
       Law 87 of 1999 provided fifteen to thirty years or death for specified aggravated drug
@@ -275,6 +288,8 @@ sources:
   ley151:
     title: Cuba — Law 151, Penal Code, Gaceta Oficial No. 93 (1 September 2022), articles 235–238
     url: https://bwcimplementation.org/sites/default/files/resource/Cuba_PenalCode_2022_0.pdf
+    locator: >-
+      Article 403(a) on parents
   ley87:
     title: Ley No. 87, modificativa del Código Penal (Gaceta Oficial, 15 March 1999)
     url: https://oig.cepal.org/sites/default/files/1999_cub_ley87.pdf

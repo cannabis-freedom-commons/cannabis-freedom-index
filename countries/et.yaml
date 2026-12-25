@@ -106,6 +106,20 @@ segments:
     sources:
       - leaf
 context:
+  paraphernalia:
+    text: >-
+      Allowing drugs to be taken on your premises in Ethiopia for gain or another improper
+      motive carries at least ten years in prison and a fine of up to 200,000
+      birr.[@et525wipo]
+    sources:
+      - et525wipo
+  youth:
+    text: >-
+      Supplying drugs to a child or young person in Ethiopia, or using a child to commit the
+      offence, carries at least ten years in prison and a fine of up to 200,000
+      birr.[@et525wipo] The same applies to offences in schools.[@et525wipo]
+    sources:
+      - et525wipo
   recreational:
     text: >-
       There is no legal way to get cannabis. Personal use can bring rigorous imprisonment of up
@@ -256,7 +270,8 @@ sources:
   et525wipo:
     title: WIPO Lex — Criminal Code of Ethiopia, Proclamation No. 414/2004, Article 525
     url: https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.html
-    locator: Article 525(1)–(4)
+    locator: >-
+      Article 525(1)–(4); Article 525(2)(b)–(d) on premises and young people
   leaf:
     title: Leafwell — Is marijuana legal in Ethiopia?
     url: https://leafwell.com/blog/is-marijuana-legal-in-ethiopia

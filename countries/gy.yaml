@@ -73,6 +73,28 @@ segments:
     sources:
       - pi
 context:
+  treatment:
+    text: >-
+      Someone in Guyana caught with 15 grams of cannabis or less is sent to counselling
+      instead of prison.[@dpi] For larger amounts, a court can order that an addicted person
+      who had the cannabis only for personal use spends part of the prison term in a
+      rehabilitation centre.[@cap1010]
+    sources:
+      - dpi
+      - cap1010
+  paraphernalia:
+    text: >-
+      The 2012 edition of Guyana's drug law makes it an offence to have a pipe for smoking
+      cannabis or to let a building be used for it.[@cap1010] The penalty is one to three
+      years in prison and a fine of 6,000 to 15,000 dollars in a lower court.[@cap1010]
+    sources:
+      - cap1010
+  youth:
+    text: >-
+      Being under 18 at the time of the offence can be a reason for a court in Guyana to go
+      below the minimum sentence.[@cap1010]
+    sources:
+      - cap1010
   death_penalty:
     text: >-
       Section 6 provides death on indictment for unlawfully supplying or administering a narcotic to
@@ -238,7 +260,9 @@ sources:
     title: "GOV.UK (FCDO) — Foreign travel advice: Guyana, safety and security"
     url: https://www.gov.uk/foreign-travel-advice/guyana/safety-and-security
   cap1010:
-    locator: Sections 2–6 and 8; First Schedule cannabis and cannabis resin; section 6 fatal supply to minors
+    locator: >-
+      Sections 2–6 and 8; First Schedule cannabis and cannabis resin; section 6 fatal supply to
+      minors; sections 12, 72 and 73 on pipes, premises, rehabilitation and young offenders
     title: Narcotic Drugs and Psychotropic Substances (Control) Act, Chapter 10:10, Laws of Guyana (Ministry of Legal Affairs, PDF)
     url: https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf
   dpi:

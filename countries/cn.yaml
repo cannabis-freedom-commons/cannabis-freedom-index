@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 156
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Use brings administrative detention and possible compulsory rehabilitation; trafficking can carry
   the death penalty. China is nonetheless a leading industrial hemp producer.
@@ -168,6 +168,31 @@ segments:
       - cms
       - cmsg
 context:
+  treatment:
+    text: >-
+      Police in China can order people addicted to drugs into three years of treatment in the
+      community.[@ncl08] Those who refuse, relapse or are severely addicted can be held in
+      compulsory treatment for two years, which can be extended by one.[@ncl08] Users who
+      register with the police or enter treatment on their own are not punished for
+      using.[@ncl08]
+    sources:
+      - ncl08
+  paraphernalia:
+    text: >-
+      Letting others use drugs on your premises in China brings ten to fifteen days of
+      detention, and a fine of up to 3,000 yuan can be added.[@psapl25] Minor cases bring up
+      to five days or a smaller fine.[@psapl25] Items for using drugs are
+      confiscated.[@psapl25]
+    sources:
+      - psapl25
+  youth:
+    text: >-
+      People aged 14 to 17 in China get a lighter penalty for minor offences such as drug use,
+      and children under 14 are not punished.[@psapl25] Compulsory treatment in a closed
+      centre need not be used for anyone under 16.[@ncl08]
+    sources:
+      - psapl25
+      - ncl08
   research:
     status: licensed
     text: >-

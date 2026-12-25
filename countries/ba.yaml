@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 70
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Illegal. In the Federation, unauthorized possession of a narcotic drug is a criminal offence
   with up to one year in prison, including for personal use. Republika Srpska's criminal code
@@ -188,6 +188,22 @@ segments:
     sources:
       - mcpsep26
 context:
+  paraphernalia:
+    text: >-
+      Providing a place for using drugs carries three months to five years in prison in the
+      Federation of Bosnia and Herzegovina.[@fbihcc] In Republika Srpska it carries one to
+      eight years.[@rscc]
+    sources:
+      - fbihcc
+      - rscc
+  youth:
+    text: >-
+      Giving drugs to a child, or persuading a child to use them, carries one to ten years in
+      prison in the Federation of Bosnia and Herzegovina.[@fbihcc] In Republika Srpska it
+      carries two to twelve years, and the same applies in or near schools.[@rscc]
+    sources:
+      - fbihcc
+      - rscc
   recreational:
     text: >-
       There is no general recreational authorisation under the state law.[@state] Possession is

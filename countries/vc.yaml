@@ -78,6 +78,27 @@ segments:
       - jo22
       - wiki
 context:
+  treatment:
+    text: >-
+      In Saint Vincent and the Grenadines, police who offer someone with 56 grams of cannabis
+      or less a way to avoid conviction can refer them for counselling or rehabilitative care
+      if they may be dependent.[@drugs_amend]
+    sources:
+      - drugs_amend
+  paraphernalia:
+    text: >-
+      Smoking cannabis in a public place in Saint Vincent and the Grenadines carries a fine of
+      up to EC$500.[@drugs_amend] Police cannot arrest someone for it, but they face a fixed
+      penalty.[@drugs_amend]
+    sources:
+      - drugs_amend
+  youth:
+    text: >-
+      Someone under 18 found with 56 grams of cannabis or less in Saint Vincent and the
+      Grenadines is referred for counselling or rehabilitative care.[@drugs_amend] Accepting
+      these measures means they are not prosecuted.[@drugs_amend]
+    sources:
+      - drugs_amend
   research:
     status: licensed
     text: >-

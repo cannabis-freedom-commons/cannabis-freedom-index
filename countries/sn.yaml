@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 686
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal possession carries two months to one year in prison; trafficking ten to twenty years
   since 2007.
@@ -117,6 +117,13 @@ segments:
     sources:
       - cdd97
 context:
+  paraphernalia:
+    text: >-
+      Providing a place for illegal drug use in Senegal carries two to five years in prison
+      and a fine of one to five million francs.[@cdd97] This also covers owners and managers
+      of hotels, bars, restaurants and clubs who tolerate drug use there.[@cdd97]
+    sources:
+      - cdd97
   recreational:
     text: >-
       Cannabis is prohibited: growing is banned everywhere, Table I handling is

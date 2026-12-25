@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 583
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis penalties vary by state. The national code’s $50 small-possession provision is not a
   nationwide ceiling: published state laws also allow custody, and the available Chuuk drug-law
@@ -155,6 +155,15 @@ segments:
       - pohnpei2012
       - yapdrugs
 context:
+  youth:
+    text: >-
+      Under the national law of Micronesia, an adult who gives or sells cannabis to someone
+      under 18 and at least three years younger faces up to twice the ordinary maximum prison
+      term.[@code] Yap state doubles the maximum penalty for supplying anyone under
+      18.[@yapdrugs]
+    sources:
+      - code
+      - yapdrugs
   recreational:
     text: >-
       There is no legal recreational supply in any state. Penalties vary: the national one-ounce
@@ -311,7 +320,7 @@ sources:
     url: https://fsmlaw.org/fsm/code/code2014/FSMCode2014Tit11Chap11.html
     locator: >-
       Full chapter, including registration, penalties and conditional discharge; replaces the
-      narrower Schedule I page
+      narrower Schedule I page; section 1147 on people under 18
   pl2108:
     type: law
     title: "FSM — Public Law 21-08 (5 July 2019), restoring the 1997 drug-trafficking amendments"
@@ -340,7 +349,7 @@ sources:
     url: https://fsmlaw.org/yap/code/title11/T11_Ch10.htm
     locator: >-
       Sections 1003–1008; website edition updated through YSL 5-23, not certified as a 2026
-      consolidation.
+      consolidation; section 1009 on people under 18
   kosraedrugs:
     title: Kosrae State Code, unofficial legislative-counsel edition — Title 13 chapter 5
     url: https://www.fsmlaw.org/kosrae/code/title13/t13p01c05.htm

@@ -209,8 +209,32 @@ Limits:
 - Kenya: the act names no separate penalty for owning a pipe; only confiscation was found.
 - Egypt was read but left out: the readable text is the law of 1960, before the changes of 1989.
 
+## Eleventh group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | ad cn gy ru vc |
+| `paraphernalia` | ad ba bg ci cn cu et gy ru si sn st vc ws |
+| `youth` | ad ba bg ci cn cu et fm gy ru si st vc |
+
+Two new sources: articles 230 and 232 of Russia's criminal code.
+
+Limits:
+
+- Guyana: the pipe offence is from the 2012 edition. The 2022 amendment is a scan without text, so whether it
+  touched that section was not checked.
+- Senegal: the copy of the law stops at article 108. The articles on treatment and on minors come after that.
+- Slovenia: the English translation of the code. Later amendments to article 187 were not checked.
+- China: the public security law only. Letting others use drugs can also be a crime under the criminal code.
+- Saint Vincent: the 2019 amendment, read from a scan with errors in the text layer.
+
 ## Next countries
 
-Laws already cited but not opened by the plain fetch: cy gm kw (refused), jo tz (address no longer works), me (criminal
-code copy gone). Not tried yet, with a law in the profile: af am az bg bi bj by cw er et fm gi gl gq gu gy hr is kg ki kz la lc lt lv ly md mh mp nr pa pf pw py ro sa sm sr ss st tj ua uz vi xs. Large countries without a readable
-copy: th.
+Ninety profiles have none of these three topics yet: al am aw az bi bj bs bw cd cl cr cv cw cy do ec eg eh er fo gf
+gg gl gm gp gq hn il is jo ki kn kp kw la lc li lk lr lt lu ly ma md me mk mm mp mq mu mw mz nc ne ng nr om pe pf pg
+pk pr ps pw qa re ro rw sa sb sm so sr ss sx sy th tn to tv tw tz ve vi xa xk xs xt ye zm.
+
+Searched, with no usable clause found: Eritrea (the 2015 code is not in force), Tuvalu, Malawi, Tonga, Zambia, Sint
+Maarten, Kosovo, DR Congo, Greenland, San Marino, Somaliland, Saint Kitts and Nevis and Egypt (only the 1960 text).
+The cited copy did not open or has no text: Cyprus, Gambia, Guernsey, Kuwait, Lithuania, Mauritius, Moldova, Palau,
+Papua New Guinea, Romania and Venezuela.

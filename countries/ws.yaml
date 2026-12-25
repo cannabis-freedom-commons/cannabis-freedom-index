@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 882
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession, use and supply carry up to 14 years; a 2017 recommendation to regulate medicinal use
   was not adopted. There is no medical, hemp or CBD exemption.
@@ -91,6 +91,13 @@ segments:
     sources:
       - ag2023
 context:
+  paraphernalia:
+    text: >-
+      Having a pipe for using cannabis in Samoa, or letting a home or vehicle be used for a
+      cannabis offence, carries up to seven years in prison, a fine of up to 200 penalty
+      units, or both.[@ag2023]
+    sources:
+      - ag2023
   recreational:
     text: >-
       All recreational use is prohibited. Possession, use and supply each carry up to 14 years
@@ -202,7 +209,9 @@ sources:
   ag2023:
     title: "Samoa Attorney General — Narcotics Act 1967, 2023 consolidation (PDF)"
     url: https://www.ag.gov.ws/wp-content/uploads/2024/02/Narcotics-Act-1967.pdf
-    locator: "Sections 2, 6, 7, 17–18; Second Schedule, Class B, items 1 and 40–41."
+    locator: >-
+      Sections 2, 6, 7, 17–18; Second Schedule, Class B, items 1 and 40–41; section 13 on pipes
+      and premises
   lrc17:
     title: "Samoa Law Reform Commission — Review of the Narcotics Act 1967 (Drugs Reform), Final Report 21/17, December 2017 (PDF)"
     url: https://samoalawreform.gov.ws/wp-content/uploads/2023/10/Final-Report-Eng-21.pdf

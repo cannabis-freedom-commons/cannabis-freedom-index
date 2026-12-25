@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 384
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Possession for personal use carries one to three months with treatment as the default
   response; supply and cultivation carry five to ten years. A licensing regime for
@@ -117,6 +117,18 @@ segments:
     sources:
       - l407
 context:
+  paraphernalia:
+    text: >-
+      Helping others use drugs in Côte d'Ivoire, for example by providing a place to smoke,
+      carries two to five years in prison and a fine of 250,000 to 50 million francs.[@l407]
+    sources:
+      - l407
+  youth:
+    text: >-
+      Knowingly supplying drugs to a minor in Côte d'Ivoire carries five to ten years in
+      prison and a fine of 500,000 to five million francs.[@l407]
+    sources:
+      - l407
   recreational:
     text: >-
       Cannabis is prohibited, but the 2022 law treats users as patients first:

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 678
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis use, possession and personal growing are crimes. The Penal Code allows a fine instead
   of prison for a small personal quantity, and courts may excuse an occasional consumer. Giving
@@ -101,6 +101,19 @@ segments:
     sources:
       - code2021
 context:
+  paraphernalia:
+    text: >-
+      The owner or manager of a bar, restaurant, club or hotel in São Tomé and Príncipe who
+      allows drug use there faces one to six years in prison.[@code2021] For other buildings
+      and vehicles regularly used this way, it is one to five years.[@code2021]
+    sources:
+      - code2021
+  youth:
+    text: >-
+      Penalties for dealing drugs in São Tomé and Príncipe rise by a quarter when the drugs
+      are meant for minors or when a minor is used to help.[@code2021]
+    sources:
+      - code2021
   recreational:
     text: >-
       There is no legal recreational market. Acquiring or holding up to a three-day personal
@@ -213,7 +226,9 @@ sources:
     title: São Tomé and Príncipe — Penal Code republished with the 2021 amendment
     url: https://faolex.fao.org/docs/pdf/sao209843.pdf
     year: 2021
-    locator: Gazette No. 61, 10 August 2021; articles 279, 281–284, 287, 291, 293–294 and table I-C
+    locator: >-
+      Gazette No. 61, 10 August 2021; articles 279, 281–284, 287, 291, 293–294 and table I-C;
+      Article 289 on premises and Article 287 on aggravation
   cej:
     type: report
     title: CEJ/Camões — Manual de Formação de Formadores, drug-law chapter

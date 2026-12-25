@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 100
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   A high-risk drug: ordinary possession carries one to six years and a fine. Minor cases carry
   a fine up to €511.29; qualifying first offenders can receive administrative release.
@@ -156,6 +156,19 @@ words:
   - { word: Марихуана, lang: Bulgarian, meaning: "synonym of the colloquial sense", sources: [wiktionary-treva] }
   - { word: Коноп, lang: Bulgarian, meaning: "hemp; the standard fibre word", sources: [wiktionary-konop] }
 context:
+  paraphernalia:
+    text: >-
+      Regularly providing premises where people can use drugs in Bulgaria, or organising their
+      use, carries one to ten years in prison and a fine.[@code]
+    sources:
+      - code
+  youth:
+    text: >-
+      Persuading or helping someone under 18 to use drugs in Bulgaria carries three to ten
+      years in prison and a fine.[@code] When the person is an adult the usual range is one to
+      eight years.[@code]
+    sources:
+      - code
   recreational:
     text: >-
       There is no legal recreational supply. Cannabis is a class A high-risk drug with heroin and
@@ -404,8 +417,9 @@ sources:
     title: Bulgaria — Penal Code, current consolidation reproduced by Lex.bg
     url: https://lex.bg/laws/ldoc/1589654529
     locator: >-
-      Articles 78a, 354a and 354c: administrative release, possession, distribution and cultivation;
-      legacy lev fines read with Euro Introduction Act
+      Articles 78a, 354a and 354c: administrative release, possession, distribution and
+      cultivation; legacy lev fines read with Euro Introduction Act; Article 354b on persuading
+      others and providing premises
   wiktionary-treva:
     title: "Wiktionary — трева (Bulgarian colloquial: weed, marijuana)"
     url: https://en.wiktionary.org/wiki/%D1%82%D1%80%D0%B5%D0%B2%D0%B0
