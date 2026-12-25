@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 840
 recreational: partial
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Adult-use cannabis is still federally illegal, yet about half the states run licensed markets and
   40 allow medical use; in April 2026 state-licensed medical cannabis was moved to Schedule III.
@@ -148,6 +148,27 @@ words:
   - { word: Dope, lang: American English, meaning: "from Dutch doop; never cannabis alone", atlas: dope, sources: [etymdope] }
   - { word: Marijuana, lang: Mexican Spanish, meaning: "the law's word since the 1930s", atlas: marijuana, sources: [etymmarj] }
 context:
+  paraphernalia:
+    text: >-
+      US federal law bans selling, mailing, importing and exporting pipes and other gear meant
+      for drugs, with up to three years in prison.[@usc863] The section does not list simply
+      owning one, and it exempts people authorised by state law and items traditionally used
+      with tobacco.[@usc863] Knowingly running a place where drugs are used can bring up to 20
+      years in prison under federal law.[@usc856] 
+    sources:
+      - usc863
+      - usc856
+  youth:
+    text: >-
+      Federal law doubles the maximum penalty when an adult supplies cannabis to someone under
+      21.[@usc859] The same doubling applies to dealing or growing within 1,000 feet of a
+      school, college or playground.[@usc860] A person convicted of a first federal possession
+      offence can get probation without a conviction being recorded, and can have the record
+      erased if they were under 21 at the time.[@usc3607] 
+    sources:
+      - usc859
+      - usc860
+      - usc3607
   recreational:
     text: >-
       Two systems in one country. Roughly half the states let adults 21+ buy capped amounts
@@ -383,6 +404,26 @@ context:
       - filter25
       - pl117215
 sources:
+  usc863:
+    type: law
+    title: "US Code — 21 USC 863, drug paraphernalia"
+    url: https://www.law.cornell.edu/uscode/text/21/863
+  usc856:
+    type: law
+    title: "US Code — 21 USC 856, maintaining drug-involved premises"
+    url: https://www.law.cornell.edu/uscode/text/21/856
+  usc859:
+    type: law
+    title: "US Code — 21 USC 859, distribution to persons under 21"
+    url: https://www.law.cornell.edu/uscode/text/21/859
+  usc860:
+    type: law
+    title: "US Code — 21 USC 860, distribution in or near schools"
+    url: https://www.law.cornell.edu/uscode/text/21/860
+  usc3607:
+    type: law
+    title: "US Code — 18 USC 3607, first possession offences"
+    url: https://www.law.cornell.edu/uscode/text/18/3607
   aina25:
     title: >-
       Aina et al. — Genetic diversity, population structure, and cannabinoid variation in

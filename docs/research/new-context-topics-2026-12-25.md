@@ -37,7 +37,27 @@ context sections, and wrote a first group of 14 profiles from the text of their 
 - Liberia was left out: the 2023 law is a scan without readable text, and it replaced the 2014 law.
 - Solomon Islands was left out: its rules on pipes and premises cover opium only.
 
+## Third group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | de ga gb gh id ie km |
+| `paraphernalia` | gb gh ie km my ni us |
+| `youth` | de ga gb id km my ni us |
+
+- Malaysia: read in the 2006 reprint; the newer edition cited in the profile could not be opened.
+- Indonesia: read in the 2009 law. The 2026 penalty law was not compared for offences against minors.
+- Comoros: the premises rule covers "high-risk" drugs; the code passage does not say whether cannabis is one.
+- United States: federal law only; each state's rules on pipes and minors were not read.
+- United Kingdom: the treatment rule is for England and Wales; Scotland and Northern Ireland were not read.
+- Iran was left out: the English text is the 1997 version, and later changes to its rules on treatment and
+  users have to be read first.
+- Canada, the Netherlands, New Zealand and Singapore were left out: their official law sites did not
+  return the text (browser checks or empty pages).
+- Burundi, Nauru, Eritrea, Malawi: the texts at hand gave no clear rule on the three topics.
+
 ## Next countries
 
-Clauses found by a text search, each still to be read. Treatment: ga gh ir km ni np. Pipes and
-places: bi ga gh km ni nr sc tc. Young people: au bi er ga km mn mw ni sd.
+Clauses found by a text search, each still to be read. Treatment: ir np. Pipes and places: sc tc.
+Young people: au mn sd. Large countries still without the topics: au br ca es fr in it jp mx nl nz pl sg
+th tr za.

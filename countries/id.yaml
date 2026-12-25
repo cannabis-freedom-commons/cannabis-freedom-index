@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 360
 recreational: death
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Class I narcotic. Since 2 January 2026, possessing plant material is up to twelve years and
   possessing dried cannabis over 5 g can bring life or twenty years. Aggravated sale or production
@@ -159,6 +159,25 @@ segments:
     sources:
       - tempo
 context:
+  treatment:
+    text: >-
+      Indonesian law says people addicted to drugs must go through medical and social
+      rehabilitation.[@uu35] A judge can order it whether or not the person is found guilty,
+      and after a conviction the time in treatment counts as time served.[@uu35] Adults must
+      report their addiction to a health centre or approved clinic, and those already in
+      treatment there are not prosecuted for up to two rounds of care.[@uu35]
+    sources:
+      - uu35
+  youth:
+    text: >-
+      Parents in Indonesia must report a child under 18 who is addicted to drugs to a health
+      centre or rehabilitation clinic.[@uu35] A child who has been reported is not
+      prosecuted.[@uu35] Persuading or forcing a minor to commit a drug offence is punished
+      far more heavily: the 2009 law allows death, life or five to 20 years in prison.[@uu35]
+      A law of January 2026 changed other drug penalties; this one was not compared with it.[@uu2026]
+    sources:
+      - uu35
+      - uu2026
   death_penalty:
     text: >-
       Since 2 January 2026, aggravated sale or delivery under Article 114 can bring death, life

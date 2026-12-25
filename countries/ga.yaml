@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 266
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is prohibited. The 2020 Penal Code separates illicit use, carrying up to one year
   and a fine, from general possession and direct supply, which carry longer prison terms.
@@ -92,6 +92,23 @@ segments:
       special prescriptions for authorised narcotics.[@health26]
     sources: [code20, health26]
 context:
+  treatment:
+    text: >-
+      A court in Gabon can order someone who used drugs unlawfully into medical supervision or
+      a detox programme, if they need treatment.[@code20] It can then decide not to impose the
+      normal penalty for use.[@code20] Avoiding the treatment carries up to three years in
+      prison and a fine of up to 2 million CFA francs.[@code20]
+    sources:
+      - code20
+  youth:
+    text: >-
+      Making drug use easier for someone under 18 carries up to ten years in prison in Gabon,
+      twice the limit for adults.[@code20] Encouraging a minor to use drugs carries up to
+      three years, or five if it happens in or around a school.[@code20] Offering or passing
+      drugs to a minor for personal use, or doing so in a school, carries up to seven
+      years.[@code20]
+    sources:
+      - code20
   recreational:
     text: >-
       Cannabis is prohibited, but the penalties are tiered: illicit use carries up to one

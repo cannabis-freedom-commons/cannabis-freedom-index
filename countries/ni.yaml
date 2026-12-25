@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 558
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Under 5 g is a minor offence punished with day-fines and community service. Between 5 and 20 g, or
   one to five plants, brings up to three years in prison; more than that brings up to eight.
@@ -135,6 +135,20 @@ context_not_applicable:
       capital sentence.[@wcadp]
     sources: [wcadp]
 context:
+  paraphernalia:
+    text: >-
+      Owners, managers and staff in Nicaragua who allow drug dealing on their premises face
+      the same penalty as the dealer.[@cp641] That is five to 15 years in prison and a
+      fine.[@cp641] The rule is about dealing, not about a customer who smokes.[@cp641]
+    sources:
+      - cp641
+  youth:
+    text: >-
+      Nicaragua raises both the minimum and the maximum penalty for drug offences by a third
+      when the victim is under 18 or a minor is used to commit the offence.[@cp641] The same
+      increase applies when it happens in a school, sports ground or cultural centre.[@cp641]
+    sources:
+      - cp641
   recreational:
     text: >-
       There is no legal way to get cannabis. Under 5 g is a minor offence punished with

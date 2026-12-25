@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 276
 recreational: legal
 medical: legal
-updated: '2026-12-20'
+updated: '2026-12-25'
 summary: >-
   Since April 2024 any adult may carry 25 g. People who have lived in Germany for six months may keep
   50 g at home, grow three plants and join a non-profit growing association. There are no shops, but
@@ -126,6 +126,30 @@ words:
   - { word: Hanf, lang: German, meaning: "the standard word; same ancient root as English hemp", atlas: cannabis, sources: [duden-hanf] }
   - { word: Joint, lang: German, meaning: "a hand-rolled cannabis cigarette", sources: [duden-joint] }
 context:
+  treatment:
+    text: >-
+      German courts and prosecutors can put treatment ahead of prison for people whose offence
+      came from cannabis dependency.[@kcangfull,btmg35] A sentence of up to two years can be
+      put on hold for treatment, if the person has started it or a place is assured.[@btmg35]
+      Prosecutors can also hold back a charge, with the court's consent, when no more than two
+      years in prison is expected and the person proves they are in treatment.[@btmg37]
+    sources:
+      - kcangfull
+      - btmg35
+      - btmg37
+  youth:
+    text: >-
+      Germany allows cannabis only from the age of 18.[@kcang3] When police find a minor with
+      an amount that is not a crime, they must tell the parents, and the youth office too if
+      the child seems at risk.[@kcang7] The youth office then works towards an early help
+      programme.[@kcang7] Using cannabis right next to a minor is banned, as is using it at or
+      within sight of schools and playgrounds.[@kcang5] Someone over 21 who gives cannabis to
+      a minor usually faces three months to five years in prison.[@kcang34]
+    sources:
+      - kcang3
+      - kcang7
+      - kcang5
+      - kcang34
   recreational:
     text: >-
       Adults may [carry and use cannabis](/history/germany-cannabis-act-2024/), but there is still no shop to buy it in. The legal routes
@@ -380,6 +404,26 @@ context:
         - hj26
 
 sources:
+  kcang5:
+    type: law
+    title: "Konsumcannabisgesetz § 5 — where consumption is banned"
+    url: https://www.gesetze-im-internet.de/kcang/__5.html
+  kcang7:
+    type: law
+    title: "Konsumcannabisgesetz § 7 — early intervention for minors"
+    url: https://www.gesetze-im-internet.de/kcang/__7.html
+  kcangfull:
+    type: law
+    title: "Konsumcannabisgesetz — full text, with § 39 on cannabis dependency"
+    url: https://www.gesetze-im-internet.de/kcang/BJNR06D0B0024.html
+  btmg35:
+    type: law
+    title: "Betäubungsmittelgesetz § 35 — treatment instead of serving a sentence"
+    url: https://www.gesetze-im-internet.de/btmg_1981/__35.html
+  btmg37:
+    type: law
+    title: "Betäubungsmittelgesetz § 37 — treatment instead of a charge"
+    url: https://www.gesetze-im-internet.de/btmg_1981/__37.html
   fkgII:
     title: "FinanzKommission Gesundheit — Second report, recommendation 12"
     url: "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/F/FinanzKommission_Gesundheit/20261215_FKG_Bericht_II_Endfassung.pdf"

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 174
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 2021 Penal Code punishes holding, buying or using narcotics with 10 to 15 years in prison and
   production with 10 to 20 years. Cannabis was briefly legal here from 1975 to 1978.
@@ -101,6 +101,30 @@ segments:
     sources:
       - pc2020
 context:
+  treatment:
+    text: >-
+      A court in the Comoros can call on a person with a drug addiction to accept treatment,
+      in addition to the sentence.[@pc2020] Avoiding it carries two to five years in prison, a
+      fine of up to 5 million Comorian francs, or both.[@pc2020]
+    sources:
+      - pc2020
+  paraphernalia:
+    text: >-
+      Owners and managers of hotels, bars, restaurants, clubs and other public places in the
+      Comoros face five to ten years in prison if they tolerate the use of what the penal code
+      calls high-risk drugs.[@pc2020] The passage does not say whether cannabis is one of them.[@pc2020] A second positive police check is enough for the court
+      to presume intent.[@pc2020]
+    sources:
+      - pc2020
+  youth:
+    text: >-
+      Selling or offering drugs for personal use carries seven to ten years in prison in the
+      Comoros when the buyer is a minor or the deal takes place in a school.[@pc2020] The
+      usual minimum is five years.[@pc2020] For drug offences in general, the maximum can
+      double when a minor receives the drug or takes part, or when it happens in or right
+      beside a school.[@pc2020]
+    sources:
+      - pc2020
   recreational:
     text: >-
       There is no legal recreational market. Holding or using narcotics carries ten to fifteen

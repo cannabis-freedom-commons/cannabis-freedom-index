@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 288
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 2020 Narcotics Control Commission Act fines possession for personal use. Buying a narcotic
   drug or plant for personal use is a separate offence, and the Second Schedule allows a fine of
@@ -113,6 +113,21 @@ segments:
       - graphic
       - acttext
 context:
+  treatment:
+    text: >-
+      A Ghanaian court that convicts someone of buying drugs for personal use can order them
+      into treatment at an approved centre.[@acttext] The order can come on top of the
+      fine.[@acttext] The 2020 law also set up a fund to pay for the rehabilitation of people
+      certified as having a substance use disorder.[@acttext]
+    sources:
+      - acttext
+  paraphernalia:
+    text: >-
+      Having a tool or utensil for using cannabis without authority is an offence under
+      Ghana's 2020 drug law.[@acttext] Using property to help or promote any offence under
+      that law is an offence too.[@acttext]
+    sources:
+      - acttext
   research:
     status: licensed
     text: >-

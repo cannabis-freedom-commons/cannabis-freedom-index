@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 372
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Since September 2026, eligible first-time possession cases can receive a health referral. The
   Medical Cannabis Access Programme covers only a few conditions.
@@ -116,6 +116,24 @@ segments:
       - hrs2026
 
 context:
+  treatment:
+    text: >-
+      An Irish court can ask for a medical and social report on someone convicted of having or
+      supplying drugs.[@mda28] If the person's welfare calls for it, the court can then set
+      conditions such as treatment, supervision or a training course in place of the usual
+      penalty.[@mda28] It can also order detention in a treatment centre for up to a
+      year.[@mda28]
+    sources:
+      - mda28
+  paraphernalia:
+    text: >-
+      The Irish ban on owning pipes covers opium only.[@mda77] Knowingly letting someone smoke
+      cannabis on land, in a vehicle or on a boat that you occupy or manage is an
+      offence.[@mda19] If it is proved that it happened there, the court assumes you knew
+      unless you show otherwise.[@mda19]
+    sources:
+      - mda77
+      - mda19
   recreational:
     text: >-
       There is no legal way to buy cannabis. Adults buy illegally and use in private: possession
@@ -260,6 +278,14 @@ context:
       sources:
         - hrs2026
 sources:
+  mda28:
+    type: law
+    title: "Law Reform Commission — Misuse of Drugs Act 1977, revised section 28 (treatment)"
+    url: https://revisedacts.lawreform.ie/eli/1977/act/12/section/28/revised/en/html
+  mda19:
+    type: law
+    title: "Law Reform Commission — Misuse of Drugs Act 1977, revised section 19 (occupiers)"
+    url: https://revisedacts.lawreform.ie/eli/1977/act/12/section/19/revised/en/html
   hhc25:
     title: "The Irish Times — Semi-synthetic cannabinoid HHC reclassified as an illegal drug (29 July 2025)"
     url: https://www.irishtimes.com/crime-law/2025/07/29/semi-synthetic-cannabinoid-hhc-reclassified-as-an-illegal-drug

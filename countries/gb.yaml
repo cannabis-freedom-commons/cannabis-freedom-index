@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 826
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-25'
 summary: >-
   A Class B drug; small amounts often end in a warning or community resolution. Medical cannabis is
   legal since 2018 but almost exclusively through private clinics.
@@ -103,6 +103,35 @@ words:
   - { word: Draw, lang: British English, meaning: "slang for cannabis or a bag of it", sources: [wiktionary-draw] }
   - { word: Dope, lang: British English, meaning: "old slang for intoxicants, cannabis among them", atlas: dope, sources: [wiktionary-dope] }
 context:
+  treatment:
+    text: >-
+      A court in England and Wales can make drug treatment and testing part of a community
+      order or suspended sentence.[@sadrr] The court must be satisfied that the person depends
+      on drugs or tends to misuse them, and that treatment may help.[@sadrr] The person has to
+      agree to it.[@sadrr]
+    sources:
+      - sadrr
+  paraphernalia:
+    text: >-
+      The UK ban on owning pipes covers opium smoking, not cannabis.[@mda9] Selling an article
+      is an offence if the seller believes it will be used to take a drug unlawfully, with up
+      to six months in prison.[@mda9a,mdas4] Occupiers and managers who knowingly let people
+      smoke cannabis on their premises face up to 14 years in prison and an unlimited
+      fine.[@mda8,mdas4]
+    sources:
+      - mda9
+      - mda9a
+      - mdas4
+      - mda8
+  youth:
+    text: >-
+      Courts across the UK must treat supplying drugs as more serious when an adult does it in
+      or near a school that under-18s are using, or within an hour before or
+      after.[@sa71,mda4a] The same applies when an adult uses someone under 18 as a
+      courier.[@sa71,mda4a]
+    sources:
+      - sa71
+      - mda4a
   recreational:
     text: >-
       There is no legal way to buy cannabis for adult use: all of it is supplied illegally,
@@ -285,6 +314,34 @@ context:
     sources:
       - cbd2026
 sources:
+  mda8:
+    type: law
+    title: "Misuse of Drugs Act 1971, section 8 (occupiers and managers of premises)"
+    url: https://www.legislation.gov.uk/ukpga/1971/38/section/8
+  mda9:
+    type: law
+    title: "Misuse of Drugs Act 1971, section 9 (opium pipes and utensils)"
+    url: https://www.legislation.gov.uk/ukpga/1971/38/section/9
+  mda9a:
+    type: law
+    title: "Misuse of Drugs Act 1971, section 9A (articles for taking drugs)"
+    url: https://www.legislation.gov.uk/ukpga/1971/38/section/9A
+  mda4a:
+    type: law
+    title: "Misuse of Drugs Act 1971, section 4A (supply near schools, Scotland and Northern Ireland)"
+    url: https://www.legislation.gov.uk/ukpga/1971/38/section/4A
+  mdas4:
+    type: law
+    title: "Misuse of Drugs Act 1971, Schedule 4 (penalties)"
+    url: https://www.legislation.gov.uk/ukpga/1971/38/schedule/4
+  sa71:
+    type: law
+    title: "Sentencing Act 2020, section 71 (supply near schools, England and Wales)"
+    url: https://www.legislation.gov.uk/ukpga/2020/17/section/71
+  sadrr:
+    type: law
+    title: "Sentencing Act 2020, Schedule 9, Part 10 (drug rehabilitation requirement)"
+    url: https://www.legislation.gov.uk/ukpga/2020/17/schedule/9/part/10
   boots26:
     title: "Boots UK — Boots Online Doctor launches SureLeaf, 16 November 2026"
     url: "https://www.boots-uk.com/newsroom/news-item/boots-online-doctor-launches-new-specialist-medical-cannabis-service-to-support-patients-living-with-long-term-health-conditions"

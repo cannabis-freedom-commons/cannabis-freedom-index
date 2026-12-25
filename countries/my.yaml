@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 458
 recreational: death
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Possession of 200 g or more is presumed trafficking, which can carry death (no longer mandatory
   since 2023). No cannabis medicine is registered for patients.
@@ -133,6 +133,23 @@ segments:
     sources:
       - dda
 context:
+  paraphernalia:
+    text: >-
+      Owning a pipe or other utensil for smoking cannabis carries up to two years in prison, a
+      fine of up to 5,000 ringgit, or both in Malaysia.[@dda52] Going regularly to a place
+      where it is smoked brings the same penalty.[@dda52] Owners and managers who let their
+      premises be used for it face up to three years, a fine of up to 10,000 ringgit, or
+      both.[@dda52] These figures come from the 2006 edition of the law.[@dda52]
+    sources:
+      - dda52
+  youth:
+    text: >-
+      A Malaysian court can send a person under 18 into a treatment programme instead of
+      punishing them, if a doctor certifies that they depend on drugs.[@dda52] This does not
+      cover trafficking, growing cannabis or offences with the heaviest possession
+      penalties.[@dda52] The rule was read in the 2006 edition of the law.[@dda52]
+    sources:
+      - dda52
   recreational:
     text: >-
       All recreational use is prohibited. Possession starts at up to five years, weight bands add
