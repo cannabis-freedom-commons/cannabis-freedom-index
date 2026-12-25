@@ -58,6 +58,7 @@ const datasetFigures = datasetPages.reduce((n, p) => n + p.rows.length, 0);
 const cards = {
   index: page("How free is cannabis in every country?", "Every country scored from 0 to 100 for how free you are to carry, grow, share and use cannabis.", indexFacts),
   history: page("A history of cannabis", "Laws, rulings and treaties, raids, campaigns, trade and culture, country by country, and how each change moved a country's score.", historyFacts),
+  "law-resources": page("Cannabis law resources compared", "What 23 collections cover and how five references answered 98 questions about cannabis law in 30 jurisdictions."),
   about: page("What this is, and what it is for", "The law in every country, its history and the lives lived under it: sourced, open and corrected in public.", indexFacts, `ABOUT · ${BRAND}`),
   "can-i": page("Can I?", "Pick a country and get plain answers: can I carry it, grow it, buy it, use it in public, and what happens if I am caught?"),
   compare: page("Compare countries", "Up to six countries side by side: their scores, exact rules and sources in one table."),

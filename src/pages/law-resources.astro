@@ -1,0 +1,182 @@
+---
+import Base from "../layouts/Base.astro";
+import answers from "../../docs/annual-report/blind-review/answers.csv?raw";
+import download from "../../docs/annual-report/blind-review/answers.csv?url";
+import audit from "../../docs/annual-report/competitor-audit.md?raw";
+
+const docs = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index/blob/main/docs/annual-report/";
+const review = docs + "blind-review/";
+const sites = [
+  ["cfi", "Cannabis Freedom Index"],
+  ["wiki", "English Wikipedia"],
+  ["ganja", "ganja.global"],
+  ["habit", "Public Habit"],
+  ["qvapedia", "QVapedia"],
+];
+
+// The dated audit uses one Markdown link at the start of each resource row.
+const links = new Map(Array.from(audit.matchAll(/^\| \[([^\]]+)\]\(([^)]+)\) \|/gm), m => [m[1], m[2]]));
+const groups = [
+  ["Worldwide guides and maps", [
+    ["CFI", "227 countries and territories, plus 72 subdivisions", "Profiles, scores and 4,130 dated history entries including culture, debate and enforcement."],
+    ["English Wikipedia", "World summary table and country articles", "We counted 130 items in the separate law timeline. Only the world table entered the accuracy test."],
+    ["ganja.global", "227 places mapped, 90 marked verified", "Country guides for verified places. Map coverage exceeds guide coverage."],
+    ["Public Habit", "200 places, 198 with verified possession status", "Legalisation tracker with country summaries and possession rules."],
+    ["QVapedia", "Six areas of law", "Country guides combine the six measures into a score out of 18."],
+    ["Lexi-Cann", "Over 195 countries and territories", "Law guides and a document archive of unknown size."],
+    ["CannabisRegulations.ai", "Over 200 countries, plus US states", "Cannabis and hemp regulations. Exact geographic count unconfirmed."],
+  ]],
+  ["History and timelines", [
+    ["Transnational Institute and Global Drug Policy Observatory", "83 dated records", "International prohibition and UN conventions."],
+    ["PatientsCann UK", "55 timeline pins, 24 tagged as law", "The atlas also covers 42 country histories, with some overlap."],
+    ["Historia del Cannabis", "Timeline and world map", "Spanish-language history. The underlying spreadsheet required access."],
+    ["PSA Global Drug Policy Tracker", "National and subnational timelines", "Covers multiple drugs. Sign-in required."],
+  ]],
+  ["Policy and legal research", [
+    ["UNODC Drug Control Repository", "Legislation by country and topic", "Laws implementing international drug conventions."],
+    ["EU Drugs Agency", "European penalty comparisons", "Downloadable data on offences and penalties across drugs."],
+    ["TalkingDrugs", "30 countries", "Decriminalisation models including subnational policies."],
+    ["SSDP International Policy Lab", "Possession and cultivation", "Separate measures with sources and review dates."],
+    ["Global Drug Policy Index", "30 countries in the first edition", "Scores for 2020 include how governments implement drug policy."],
+    ["Illicit Drugs Policy Index", "Seven countries, 1996–2016", "Annual measures of consumption, possession and trafficking."],
+  ]],
+  ["United States", [
+    ["California Local Laws Database", "539 cities and counties", "Over 170 variables per jurisdiction."],
+    ["US State Cannabis Policy Bundles", "1,500 state-years, 1994–2023", "36 components distinguish adoption from implementation."],
+    ["NCSL", "Enactments since May 2022", "State cannabis legislation that passed into law."],
+    ["LawAtlas", "Five early jurisdictions", "Recreational laws, with later updates directed to PDAPS."],
+    ["LegiScan", "Legislative datasets across topics", "Includes proposed bills, versions and votes."],
+    ["Dan K Reports", "665 bills on 10 December 2026", "Cannabis legislation tracker including proposals."],
+  ]],
+] as const;
+const names = groups.flatMap(([, rows]) => rows.map(([name]) => name));
+if (new Set(names).size !== 23 || names.some(name => !links.has(name))) throw Error("Check resource links against the December audit");
+
+// The answer sheet contains only unquoted codes. PGR is three answers, M a single number of months.
+const [header, ...lines] = answers.trim().split(/\r?\n/).map(line => line.split(","));
+const checks = lines.flatMap(row => {
+  const values = (field) => {
+    const code = row[header.indexOf(field)];
+    return row[1] === "M" ? [code] : [...code];
+  };
+  return values("key").map((key, i) => ({ key, topic: row[1][i], read: field => values(field)[i] }));
+}).filter(c => c.key !== "?");
+if (checks.length !== 98) throw Error("Check December comparison sample");
+const views = [
+  ["All questions", "PGRM"], ["Possession", "P"], ["Home growing", "G"], ["Retail", "R"], ["Maximum prison term", "M"],
+];
+const tables = ["review_", ""].flatMap(prefix => views.map(([topic, codes]) => {
+  const sample = checks.filter(c => codes.includes(c.topic));
+  return {
+    label: (prefix ? "Longer review" : "Blind reading") + " · " + topic,
+    caption: (prefix ? "Longer review" : "Blind reading") + " · " + sample.length + " questions" + (codes === "PGRM" ? "" : " on " + topic.toLowerCase()),
+    rows: sites.map(([id, name]) => {
+      const known = sample.filter(c => c.read(prefix + id) !== "?");
+      const matches = known.filter(c => c.read(prefix + id) === c.key).length;
+      return { name, total: sample.length, answered: known.length, matches };
+    }),
+  };
+}));
+---
+<Base title="Cannabis law resources compared" description="Explore 23 cannabis law databases, timelines and maps. Compare five references on 98 legal questions across 30 jurisdictions, with sources and results.">
+  <main class="changes-page">
+    <section class="hero hero-sm">
+      <p class="eyebrow">Research · 23–24 December 2026</p>
+      <h1>Cannabis law resources compared</h1>
+      <p class="lede">Which guides answer practical questions about cannabis law? We checked five references, including our own, against legal sources in 30 jurisdictions. We also looked at <a href="#collections">what 23 collections cover</a>.</p>
+    </section>
+    <section class="section" aria-labelledby="results">
+      <div class="section-head"><div>
+        <h2 id="results">How the answers compared</h2>
+        <p class="sub">Coverage shows how many questions we could answer. Agreement shows how many of those answers matched our reading of the law. We left unclear answers unresolved. A dash means we could assess no answers.</p>
+      </div>
+      <select aria-label="Reading and question type" id="reading" hidden>
+        {tables.map(({ label }, i) => <option value={i}>{label}</option>)}
+      </select></div>
+      <div aria-live="polite">
+        {tables.map(({caption, rows}, i) => (
+          <table class="src-table results" hidden={i !== 0}>
+            <caption>{caption}</caption>
+            <thead><tr><th>Reference</th><th>Coverage</th><th>Agreement</th><th>Disagreements</th><th>Unresolved</th></tr></thead>
+            <tbody>{rows.map(({name, answered, total, matches}) => (
+              <tr>
+                <th scope="row">{name}</th>
+                {[[answered,total], [matches,answered]].map(([n,d]) => (
+                  <td>{d ? <>{n} / {d}<span class="track" aria-hidden="true"><span style={{width: n/d*100+"%"}}></span></span></> : "—"}</td>
+                ))}
+                <td>{answered - matches}</td><td>{total - answered}</td>
+              </tr>
+            ))}</tbody>
+          </table>
+        ))}
+      </div>
+      <p class="note">In the longer review, CFI and ganja.global both matched all 93 answers they had in common. CFI answered five additional questions. Two differed from the key, on growing in Spain and possession in Chile. We tested only Wikipedia’s world table.</p>
+      <details>
+        <summary>How we tested the guides</summary>
+        <p>Seven AI agents used the same model in separate sessions. Four researched the law, two read shuffled excerpts with source names removed and one scored the first round. The coordinator knew the sources and reviewed longer passages separately. Excerpts sometimes omitted relevant text. This was an internal audit.</p>
+        <p>We asked about carrying one gram in public, growing one plant at home and buying flower in a licensed shop for recreational use. Two growing questions lacked a clear legal answer. We then added ten checks of maximum prison terms for private possession.</p>
+        <p>The sample favoured prohibitions. All 30 retail answers were no. We did not test historical accuracy or how quickly sites update. These results cannot establish a worldwide reliability ranking.</p>
+      </details>
+      <p class="sources"><a href={review+"README.md"}>Method and findings</a> <a href={review+"evidence.md"}>Country evidence</a> <a href={download} download="answers.csv">Answers CSV</a></p>
+    </section>
+    <section class="section" aria-labelledby="collections">
+      <div class="section-head"><div>
+        <h2 id="collections">What the 23 collections cover</h2>
+        <p class="sub">Counts come from publishers or our <a href={docs+"competitor-audit.md"}>December audit</a>. A map pin, a bill and a country profile each tell you something different. The other 18 collections received no accuracy score.</p>
+      </div></div>
+      {groups.map(([group, rows]) => (
+        <table class="src-table resources">
+          <caption>{group}</caption>
+          <thead><tr><th>Collection</th><th>Scope</th><th>What you’ll find</th></tr></thead>
+          <tbody>{rows.map(([name, scope, note]) => (
+            <tr><th scope="row"><a href={links.get(name)}>{name === "CFI" ? "Cannabis Freedom Index" : name}</a></th><td>{scope}</td><td>{note}</td></tr>
+          ))}</tbody>
+        </table>
+      ))}
+    </section>
+  </main>
+</Base>
+
+<script>
+  const reading = document.querySelector<HTMLSelectElement>("#reading")!;
+  const tables = document.querySelectorAll("table.results");
+  function showReading() {
+    tables.forEach((table, i) => table.toggleAttribute("hidden", i !== reading.selectedIndex));
+  }
+  reading.hidden = false;
+  reading.addEventListener("change", showReading);
+  showReading();
+</script>
+
+<style>
+  main a { text-decoration: underline; text-underline-offset: 3px; }
+  caption { text-align: left; font: 400 21px/1.3 var(--display); padding-bottom: 12px; }
+  .resources + .resources { margin-top: 32px; }
+  .src-table tbody th { white-space: normal; width: 26%; overflow-wrap: anywhere; }
+  .src-table :is(td, th) { padding-block: 15px; }
+  .resources td:nth-child(2) { width: 29%; }
+  .resources td:last-child, .note, details p { color: var(--text-2); }
+  .results td { font: 14px var(--mono); }
+  .results :is(td, th):nth-child(n+4) { text-align:right; padding-right: 0; }
+  .track { display:block; height:4px; background:var(--border); margin-top:7px; }
+  .track span { display:block; height:100%; background:var(--text); }
+  select { max-width:100%; padding:10px; background:var(--surface); color:var(--text); border:1px solid var(--border); font:inherit; font-size:14px; }
+  .note, details, .sources { max-width:78ch; margin-top:20px; font-size:15px; }
+  .sources { display:flex; flex-wrap:wrap; gap:8px 24px; }
+  summary { cursor:pointer; }
+  @media(max-width: 800px) {
+    .section-head { flex-direction:column; align-items:start; gap:16px; }
+    .src-table:not([hidden]), caption, tbody { display:block; }
+    thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+    caption { padding-top:12px; }
+    tr { display:grid; border-top:1px solid var(--border); padding:14px 0; gap:8px 20px; }
+    .results tr { grid-template-columns:1fr 1fr; }
+    .src-table tbody :is(th,td):nth-child(n) { width:auto; padding:0; border:0; text-align:left; }
+    .src-table tbody th { grid-column:1/-1; font-weight:600; }
+    .results td::before { display:block; font:11px/1.6 var(--mono); color:var(--text-2); }
+    .results td:nth-child(2)::before { content:"Coverage"; }
+    .results td:nth-child(3)::before { content:"Agreement"; }
+    .results td:nth-child(4)::before { content:"Disagreements"; }
+    .results td:nth-child(5)::before { content:"Unresolved"; }
+  }
+</style>
