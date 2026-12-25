@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 800
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession carries up to twenty years with no lesser tier for personal use; a handful of
   licences exist for medical cultivation for export.
@@ -162,10 +162,13 @@ context:
       The health minister may license cultivation or gathering of prohibited plants, with
       procedures set by regulation; the drug authority licenses medical production and
       exports.[@gaz24] Licensed growers serve the export market, which ministers promote as
-      export diversification while warning against diversion.[@mmj26]
+      export diversification while [warning against
+      diversion](/history/uganda-growers-diversion-warning-2026/).[@mmj26] A cooperative of licensed
+      medical cannabis and hemp growers was formed in 2026.[@coop26]
     sources:
       - gaz24
       - mmj26
+      - coop26
   consequences:
     text: >-
       A conviction brings a criminal record, and the Act orders conveyances, equipment and
@@ -240,6 +243,9 @@ context:
       - ml
       - gaz24
 sources:
+  coop26:
+    title: CannaReporter — Uganda launches cooperative to organise medicinal cannabis and hemp farmers (12 October 2026)
+    url: https://cannareporter.eu/en/2026/10/12/uganda-lanca-cooperativa-para-organizar-agricultores-de-canabis-medicinal-e-canhamo/
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

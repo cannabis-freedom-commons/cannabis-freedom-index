@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 496
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Unauthorised acquisition or storage without a selling purpose can bring one to five years of
   travel restriction or imprisonment. Sale-related conduct carries two to eight years; organised
@@ -113,11 +113,14 @@ segments:
       its title mentions illegal use, but the operative list does not make consumption itself a
       separate crime.[@cc_mn] The Law on Infringement punishes public intoxication with a MNT
       100,000 fine or compulsory training and 7–30 days' detention; a person found with drugs can
-      also face Article 20.7(1).[@infringement]
+      also face Article 20.7(1).[@infringement] A [bill parliament took up in June
+      2026](/history/mongolia-parliament-takes-up-drug-law-2026/) would drop the fine and set 30
+      days' detention with training for everyone caught intoxicated.[@drafts26]
     sources:
       - l2002
       - cc_mn
       - infringement
+      - drafts26
   access:
     text: >-
       No legal source for adults. Narcotic drugs are restricted by the 2002 narcotics law and the
@@ -256,6 +259,10 @@ context:
       - l2002
       - xinhua24
 sources:
+  drafts26:
+    title: Parliament of Mongolia, law forum — draft amendments to the Criminal Code and the Law on Infringement accompanying the narcotics bill (2026, in Mongolian)
+    url: https://lawforum.parliament.mn/files/16538/?d=1
+    locator: Draft Law on Infringement article 5.1(4)
   balant24:
     type: journal
     title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"

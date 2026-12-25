@@ -12386,14 +12386,15 @@
   country: ug
   title: Uganda grants an experimental growing licence
   description: >-
-    The government licensed one company to grow, process and export medicinal cannabis in
-    Nakasongola and Luweero districts under police supervision.
+    The government gave Bright Sparks Farm an experimental licence to grow, process and export
+    medicinal cannabis in Nakasongola and Luweero districts.[@1] Police supervise the farm, and the
+    licence cannot be sold on or moved to another place.[@1]
   unscored: >-
     Single export-only licence; no domestic access change.
   checked: true
   sources:
-    - title: Wikipedia — Cannabis in Uganda
-      url: https://en.wikipedia.org/wiki/Cannabis_in_Uganda
+    - title: Eagle Online — Govt grants Bright Sparks Farm license to grow and export medicinal cannabis (22 July 2025)
+      url: https://eagle.co.ug/2025/07/22/govt-grants-bright-sparks-farm-license-to-grow-and-export-medicinal-cannabis
 
 - id: andorra-cbd-ruling-2025
   date: "2025-07"
@@ -92524,3 +92525,143 @@
         Cannabiz Africa — Malawi has issued 55 cannabis licenses this year, hopes to double that by
         December (2026)
       url: https://cannabiz-africa.com/malawi-has-issued-55-cannabis-licenses-this-year-hopes-to-double-that-by-december/
+
+- id: zimbabwe-first-licences-expire-2026
+  date: "2026-01"
+  category: medical
+  tags:
+    - trade
+  country: zw
+  title: Zimbabwe's first cannabis growers must pay US$20,000 to renew
+  description: >-
+    The medicines regulator warned licensed medical cannabis growers that the five-year permits
+    issued in 2021 run out during 2026.[@1,2] Renewal costs US$20,000, and an application that comes
+    in after a licence has lapsed cannot be accepted.[@1] Growers who apply in time may carry on
+    until the health minister decides.[@1] The licences cover medicine and research only.
+  unscored: Renewal of existing production licences; no change for adults or patients.
+  checked: true
+  related:
+    - zimbabwe-medical-2018
+    - zimbabwe-permits-unused-2022
+    - zimbabwe-medical-producer-controls-2026
+  sources:
+    - title: >-
+        Bulawayo24 — report on the medicines regulator's renewal notice to medicinal cannabis
+        producers (28 January 2026)
+      url: https://bulawayo24.com/index-id-news-sc-national-byo-261570.html
+    - title: HealthTimes Zimbabwe — report on the same renewal notice (2026)
+      url: https://healthtimes.co.zw/?p=29951
+
+- id: mongolia-parliament-takes-up-drug-law-2026
+  date: "2026-06-04"
+  category: debate
+  tags:
+    - sentencing
+  country: mn
+  title: Mongolia's parliament takes up a bill to detain drug users for 30 days
+  description: >-
+    MPs voted to start work on the government's [new narcotics
+    law](/history/mongolia-narcotics-law-revision-2026/), with 66 of the 97 who voted in favour.[@1]
+    A linked bill would give anyone caught intoxicated 30 days in detention and compulsory
+    training.[@1,2] Today the penalty can be a [fine](/country/mn/). The justice minister told
+    parliament that people who come forward for addiction treatment would not be punished.[@3] No
+    later vote was found by December 2026.
+  unscored: A bill; the 2002 law and the current penalties still apply. Score it if it passes.
+  checked: true
+  related:
+    - mongolia-narcotics-law-revision-2026
+    - mongolia-draft-prison-for-users-2025
+    - mongolia-drug-amendment-2020
+  sources:
+    - title: >-
+        iKon.mn — Parliament backs discussing the bill on control of narcotic drugs and psychotropic
+        substances (4 June 2026, in Mongolian)
+      url: https://ikon.mn/n/3nzx
+    - type: law
+      locator: Draft Law on Infringement article 5.1(4); draft Criminal Code articles 20.20 and 20.25
+      title: >-
+        Parliament of Mongolia, law forum — draft amendments to the Criminal Code and the Law on
+        Infringement accompanying the narcotics bill (2026, in Mongolian)
+      url: https://lawforum.parliament.mn/files/16538/?d=1
+    - title: >-
+        iKon.mn — Justice minister D. Munkh-Erdene on penalties and voluntary treatment (4 June
+        2026, in Mongolian)
+      url: https://ikon.mn/n/3o06
+
+- id: rwanda-therapeutic-crops-concession-2026
+  date: "2026-07-24"
+  category: medical
+  tags:
+    - trade
+  country: rw
+  title: Rwanda signs off a new medicinal crops deal as its first cannabis farm stalls
+  description: >-
+    The cabinet approved a concession with a company called InipasvalleyRw for a “high-value
+    therapeutic crops” project.[@1] Medical cannabis is the only such crop known to be allowed in
+    Rwanda, but the government did not say whether the deal covers it.[@1] The first licensed
+    grower, King Kong Organics, said its project in Musanze had stalled over funding and land
+    titles. It blamed the development board for not keeping its commitments.[@1]
+  unscored: A company concession under the existing export scheme; no change for adults or patients.
+  checked: true
+  related:
+    - rwanda-medical-2021
+    - rwanda-medical-cannabis-site-2025
+  sources:
+    - title: >-
+        The New Times via allAfrica — Cabinet approves concession agreement for high-value
+        therapeutic crops project (27 July 2026)
+      url: https://allafrica.com/stories/202607270442.html
+
+- id: mozambique-drug-law-review-2026
+  date: "2026-09-30"
+  category: debate
+  country: mz
+  title: Mozambique says the rewrite of its 1997 drug law is almost done
+  description: >-
+    The government's drug office said the review of the [1997 drug law](/country/mz/) was about 90%
+    complete, with help from the United Nations drug office.[@1] It is aimed at synthetic drugs and
+    organised trafficking.[@1] When the review was presented in October 2025, the office's director
+    said the new law should punish those who profit and offer people with addiction a way back.[@2]
+    No draft text was found, so what it would mean for cannabis users is not known.
+  unscored: A review in progress; the 1997 law still applies.
+  checked: true
+  related:
+    - mozambique-nyusi-legalisation-studies-2024
+    - mozambique-maputo-declaration-cannabis-2026
+  sources:
+    - title: >-
+        Mozambique News Agency (AIM) via allAfrica — Drug control legislation under review (1
+        October 2026)
+      url: https://allafrica.com/stories/202610010234.html
+    - title: >-
+        Lusa via Correio da Manhã — Moçambique quer lei de combate à droga mais eficaz, justa e
+        humana (8 October 2025)
+      url: https://www.cmjornal.pt/mundo/amp/mocambique-quer-lei-de-combate-a-droga-mais-eficaz-justa-e-humana
+
+- id: uganda-growers-diversion-warning-2026
+  date: "2026-10"
+  category: medical
+  tags:
+    - trade
+  country: ug
+  title: Uganda backs licensed cannabis growers but warns against street sales
+  description: >-
+    The state minister for internal affairs told a new cooperative of medical cannabis and hemp
+    growers that the government welcomes investors.[@1] He said anyone who abuses a licence,
+    falsifies records or lets cannabis reach the illegal market would face legal action.[@1] He
+    added that licensed growing must not be mistaken for legalisation.[@1] The cooperative wants to
+    help licensed farmers find buyers and trace their crop.[@2]
+  unscored: A statement of policy under the existing licensing law; no legal change.
+  checked: true
+  related:
+    - uganda-experimental-licence-2025
+    - uganda-narcotics-commencement-2025
+  sources:
+    - title: >-
+        Nile Post — Govt backs medical cannabis investment, warns against illicit diversion (2
+        October 2026)
+      url: https://nilepost.co.ug/health-2/375145/govt-backs-medical-cannabis-investment-warns-against-illicit-diversion
+    - title: >-
+        CannaReporter — Uganda launches cooperative to organise medicinal cannabis and hemp farmers
+        (12 October 2026)
+      url: https://cannareporter.eu/en/2026/10/12/uganda-lanca-cooperativa-para-organizar-agricultores-de-canabis-medicinal-e-canhamo/

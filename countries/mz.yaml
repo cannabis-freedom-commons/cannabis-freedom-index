@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 508
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Use and personal possession carry up to two years plus a fine, with possible waivers for
   occasional users. More than three days' personal supply brings a one-year minimum.
@@ -136,10 +136,13 @@ context:
       treatment for people with dependence.[@law97]
       The [Maputo declaration](/history/mozambique-maputo-declaration-cannabis-2026/) in October 2026
       called for controlled cultivation, sale and use for medical, scientific and economic
-      purposes.[@maputo26]
+      purposes.[@maputo26] A [rewrite of the 1997 drug
+      law](/history/mozambique-drug-law-review-2026/) was about 90% complete in September 2026; no
+      draft text was found.[@review26]
     sources:
       - maputo26
       - law97
+      - review26
   hemp:
     status: none
     text: >-
@@ -240,6 +243,9 @@ context:
       - codest
       - lusa26
 sources:
+  review26:
+    title: Mozambique News Agency (AIM) via allAfrica — Drug control legislation under review (1 October 2026)
+    url: https://allafrica.com/stories/202610010234.html
   palopdrug:
     title: >-
       PACED — Quadro jurídico, 3rd edition: drug and crime laws of the Portuguese-speaking

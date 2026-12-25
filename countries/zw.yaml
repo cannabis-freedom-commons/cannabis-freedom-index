@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 716
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Recreational cannabis remains criminalised. The criminal code provides a fine, up to five years in
   prison, or both for unlawful possession, use or personal cultivation. Medical production and industrial
@@ -167,13 +167,16 @@ context:
       inspectorate, accredited-laboratory contaminant tests and regulatory testing before
       export.[@si108] Indoor or greenhouse cultivation is the default; justified outdoor exemptions
       require separation and security conditions.[@si108] Unexported stock remaining twelve months
-      after harvest triggers notification, inspection and destruction.[@si108]
+      after harvest triggers notification, inspection and destruction.[@si108] The first licences,
+      from 2021, [ran out in 2026](/history/zimbabwe-first-licences-expire-2026/), and renewing one
+      costs US$20,000.[@renew26]
     sources:
       - si62
       - mcaz2022
       - hemp19
       - hemp20
       - si108
+      - renew26
   consequences:
     text: >-
       Unlawful possession, use and personal cultivation can bring a fine, imprisonment or both.[@code]
@@ -263,6 +266,9 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  renew26:
+    title: Bulawayo24 — report on the medicines regulator's renewal notice to medicinal cannabis producers (28 January 2026)
+    url: https://bulawayo24.com/index-id-news-sc-national-byo-261570.html
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 646
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis sits in the highest drug category. Caught use or possession carries one to
   two years or community service; supply, transport, storage and production carry life
@@ -159,10 +159,14 @@ context:
       for the Musanze project [83% complete](/history/rwanda-medical-cannabis-site-2025/), with fencing still
       outstanding; reporting
       described the licensed private producer's plans as aimed mainly at cannabis oils for
-      export.[@site25]
+      export.[@site25] By July 2026 that producer said the project had stalled over funding and
+      land titles, as the cabinet [approved another crop
+      concession](/history/rwanda-therapeutic-crops-concession-2026/) without saying whether it
+      covers cannabis.[@conc26]
     sources:
       - og24
       - site25
+      - conc26
   consequences:
     text: >-
       Community service is a criminal sentence.[@law23] Under the 2023 general rules,
@@ -240,6 +244,9 @@ context:
     sources:
       - road26
 sources:
+  conc26:
+    title: The New Times via allAfrica — Cabinet approves concession agreement for high-value therapeutic crops project (27 July 2026)
+    url: https://allafrica.com/stories/202607270442.html
   road26:
     title: >-
       Rwanda — Law No. 014/2026 of 6 March 2026 governing road traffic, Official Gazette of

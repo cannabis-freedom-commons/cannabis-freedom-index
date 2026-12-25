@@ -51,3 +51,31 @@ Caveats:
 - Puerto Rico: House Bill 651 was last seen before the Senate in July 2026. Check its outcome.
 - Cuba: the court's ruling was read in a copy of the official gazette hosted by CiberCuba; the
   gazette's own site refused the download.
+
+## Third batch (same day)
+
+Same method, for the remaining thin countries: Uganda, Zimbabwe, Nepal, Rwanda, Tanzania,
+Mozambique, North Korea, Timor-Leste, Burundi, Libya, Dominican Republic, Haiti, Comoros, Mongolia,
+Eritrea, Somaliland, DR Congo, Burkina Faso, Gabon, Namibia, Chad, Congo, Qatar, Transnistria, New
+Caledonia, Macau, Aruba, Saint Lucia, Cook Islands, Turks and Caicos and Nicaragua.
+
+Added: `mongolia-parliament-takes-up-drug-law-2026` (with article),
+`rwanda-therapeutic-crops-concession-2026`, `mozambique-drug-law-review-2026`,
+`zimbabwe-first-licences-expire-2026`, `uganda-growers-diversion-warning-2026`. The entry
+`uganda-experimental-licence-2025` now cites a news report instead of Wikipedia. No score changed.
+
+Already covered, nothing newer found: Nepal, Tanzania, Haiti, Namibia, Chad, Congo, Burkina Faso, New
+Caledonia, Macau, Saint Lucia, Dominican Republic, DR Congo. Nothing usable found: North Korea,
+Timor-Leste, Burundi, Libya, Comoros, Eritrea, Somaliland, Gabon, Qatar, Transnistria, Aruba, Cook
+Islands, Turks and Caicos, Nicaragua. One to three web searches each, so this is not proof that
+nothing happened.
+
+To check again:
+
+- Mongolia: the penalties come from the draft on parliament's law forum; committees may have changed
+  it since. The last sign of the bill found is the vote of 4 June 2026.
+- Rwanda: nobody has confirmed that the InipasvalleyRw concession covers cannabis.
+- Mozambique: no draft of the new drug law was found.
+- Haiti: the new penal code is due on 1 January 2027, and judges have asked for another delay.
+- Burkina Faso: the drug articles of the penal code adopted on 20 October 2026 were not found.
+- Qatar: a ministerial decision of early 2026 added alkyl nitrites to the drug schedules, not cannabis.
