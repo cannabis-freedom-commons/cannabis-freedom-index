@@ -108,7 +108,7 @@
 #chart(
   [Six countries and Macau put HHC on their drug lists in 2026],
   alt: "A line for the year 2026. The rule took effect in the Netherlands in January, Portugal and Kuwait in May and Macau in August. It was adopted in Kazakhstan in February, Czechia in March and Kyrgyzstan in August.",
-  note: [Our history records the day a rule was adopted for some countries and the day it took effect for others. #link("https://mzd.gov.cz/wp-content/uploads/2026/12/Zprava-o-nelegalnich-drogach-v-CR-2026_web261215.pdf#page=154", underline(offset: 2.2pt, stroke: 0.4pt + rgb("#b9b7ae"))[Czechia had controlled HHC since March 2024]) and moved it to its main drug list this year. We may have missed some countries.],
+  note: [Our history records the day a rule was adopted for some countries and the day it took effect for others. Czechia #ev("czechia-hhc-banned-2024")[first banned HHC in March 2024] and moved it back to its main drug list this year. We may have missed some countries.],
   layout(s => {
     let day(m, d) = (s.width - 4mm) * ((m - 1) * 30.4 + d) / 365
     let rows = (("Netherlands", 1, 28, 0, true, "netherlands-hhc-banned-2026"), ("Kazakhstan", 2, 24, 1, false, "kazakhstan-hhc-scheduled-2026"), ("Czechia", 3, 16, 0, false, "czechia-hhc-banned-2026"), ("Portugal", 5, 9, 1, true, "portugal-hhc-control-2026"), ("Kuwait", 5, 31, 0, true, "kuwait-hhc-scheduled-2026"), ("Kyrgyzstan", 8, 14, 1, false, "kyrgyzstan-hhc-controls-2026"), ("Macau", 8, 18, 0, true, "macau-hhc-control-2026"))
