@@ -99,7 +99,35 @@ Limits:
   dealing to minors for profit are not stated.
 - Canada: federal law only; the provinces' rules for minors and places of use were not read.
 
+## Sixth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | gr it mx no sg |
+| `paraphernalia` | be it mx |
+| `youth` | be gr it mx no |
+
+Readable copies: Italy `normattiva.it/uri-res/N2Ls?urn:nir:...~art79` (one article at a time); Mexico
+`ordenjuridico.gob.mx/Documentos/Federal/html/wo11037.html`; Belgium `ejustice.just.fgov.be/eli/.../justel`;
+Norway Lovdata by chapter (`/KAPITTEL_2-5`).
+
+Limits:
+
+- Italy: article 79 names prison terms by drug table. Its wording changed around the Constitutional Court
+  ruling 32/2014, so the term for cannabis is not stated.
+- Greece: the consolidated copy of Law 4139/2013 includes changes up to 2015 at least, but carries no date.
+  Later changes were not compared.
+- Mexico: text with reforms to 7 June 2024; the current text at `diputados.gob.mx` did not open.
+- Norway: Law 83 of 20 June 2025 on small amounts is passed but not in force; its referral to an advisory
+  unit is not described.
+- Singapore: only the Central Narcotics Bureau's summary; the act shows an empty page.
+
 ## Next countries
 
 Clauses found by a text search, each still to be read. Treatment: ir np. Pipes and places: sc tc.
-Young people: au mn sd. Large countries still without any of the topics: au be dk gr it mx no nz sg th.
+Young people: au mn sd. Large countries still without any of the topics:
+
+- au: drug law is state law; the Queensland and South Australian acts open, New South Wales and Western
+  Australia show a robot check.
+- dk: the consolidated drug act does not open; the English criminal code found is from 2005.
+- nz th: no readable copy found.

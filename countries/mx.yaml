@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 484
 recreational: partial
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The Supreme Court struck down the ban on personal use in 2021, but Congress never passed a
   regulatory law. Adults can seek a permit to grow and consume; there is no legal market.
@@ -105,6 +105,29 @@ segments:
       - cms
       - yuc
 context:
+  treatment:
+    text: >-
+      When Mexican prosecutors close a case because the amount was within the personal limit,
+      they must tell the person where to find treatment or advice.[@lgs] They also report the
+      decision to the state health authority, which offers guidance and must keep the
+      information private.[@lgs]
+    sources:
+      - lgs
+  paraphernalia:
+    text: >-
+      If an owner or tenant in Mexico uses a business for small-scale drug dealing or
+      possession offences, or lets others do so, prosecutors must ask the authorities to close
+      it.[@lgs]
+    sources:
+      - lgs
+  youth:
+    text: >-
+      Supplying a small amount of drugs to a minor in Mexico, or using a minor to do it,
+      carries seven to fifteen years in prison.[@lgs] The usual range for small-scale supply
+      is four to eight years.[@lgs] Penalties rise by half when it happens in a school, or
+      within 300 metres of one with the people who go there.[@lgs]
+    sources:
+      - lgs
   research:
     status: licensed
     text: >-
@@ -282,6 +305,10 @@ context:
       - santa
       - salazar
 sources:
+  lgs:
+    type: law
+    title: "Mexico Interior Ministry — General Health Law, text with reforms to 7 June 2024, articles 475, 478 and 482"
+    url: https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo11037.html
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

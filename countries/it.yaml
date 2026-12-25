@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 380
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal possession brings administrative sanctions such as licence suspension. Courts have
   tolerated minimal home growing. Medical cannabis is legal since 2013; a 2025 decree banned the
@@ -106,6 +106,30 @@ segments:
       - giq
       - ilpost26
 context:
+  treatment:
+    text: >-
+      People caught with cannabis for personal use in Italy can be invited to follow a
+      treatment or education programme.[@dpr309] If they complete it successfully, the
+      penalties, such as a suspended driving licence, are lifted.[@dpr309] Someone dependent
+      on drugs who has up to six years of prison left to serve can ask to spend that time in
+      treatment under supervision; for some serious crimes the limit is four years.[@dpr309]
+    sources:
+      - dpr309
+  paraphernalia:
+    text: >-
+      Letting a bar, a private club or another venue be used as a meeting place for drug use
+      is a crime in Italy.[@dpr309] So is letting a home or vehicle be used regularly that
+      way.[@dpr309] A convicted owner's bar or shop is closed for two to five years.[@dpr309]
+    sources:
+      - dpr309
+  youth:
+    text: >-
+      Italian penalties for supplying drugs rise by a third to a half when the drugs go to a
+      minor, or are offered in or near a school.[@dpr309] When a minor is caught with cannabis
+      for personal use, the prefect normally calls in the parents and tells them where to find
+      help.[@dpr309]
+    sources:
+      - dpr309
   recreational:
     text: >-
       There is no legal recreational supply. Personal-use possession is administrative, not
@@ -250,6 +274,10 @@ context:
       - clubs
       - rasta
 sources:
+  dpr309:
+    type: law
+    title: "Normattiva — Presidential Decree 309 of 1990 on drugs, current text, articles 75, 79, 80 and 94"
+    url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1990-10-09;309
   hhc23:
     title: "Italy — Health Ministry decree of 13 July 2023 adding HHC, HHC acetate and HHC-P to Table I (23A04164)"
     url: https://www.gazzettaufficiale.it/eli/id/2023/07/25/23A04164/sg

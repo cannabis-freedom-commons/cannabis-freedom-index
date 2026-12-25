@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 578
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession is fined. After 2022 Supreme Court rulings, people with dependency are generally not
   punished for small amounts.
@@ -103,6 +103,20 @@ segments:
       - strl
       - dmp
 context:
+  treatment:
+    text: >-
+      Norwegian courts can suspend a prison sentence on condition that the person completes a
+      drug programme supervised by the court.[@strl6] The person must agree to it.[@strl6] A
+      court can also require treatment for drug misuse as a condition.[@strl6]
+    sources:
+      - strl6
+  youth:
+    text: >-
+      Since July 2026, involving a minor in a drug offence in Norway has been a crime in
+      itself, with a fine or up to three years in prison.[@strl20] In serious cases the limit
+      is six years, and courts look at whether the minor was under 15.[@strl20]
+    sources:
+      - strl20
   research:
     status: licensed
     text: >-
@@ -257,6 +271,14 @@ context:
         - hr22
         - ra22
 sources:
+  strl20:
+    type: law
+    title: "Straffeloven (Penal Code) §§ 200 and 200 a, involving minors in crime (Lovdata)"
+    url: https://lovdata.no/dokument/NL/lov/2005-05-20-28/KAPITTEL_2-5
+  strl6:
+    type: law
+    title: "Straffeloven (Penal Code) §§ 37 and 38, conditions of a suspended sentence (Lovdata)"
+    url: https://lovdata.no/dokument/NL/lov/2005-05-20-28/KAPITTEL_1-6
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

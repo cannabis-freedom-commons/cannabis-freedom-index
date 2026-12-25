@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 56
 recreational: decriminalised
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   For adults, up to 3 g or one plant is the lowest prosecution priority — usually a simple police
   record. Medical access is confined to a few pharmaceutical products.
@@ -138,6 +138,24 @@ segments:
       - products26
       - druglaw26
 context:
+  paraphernalia:
+    text: >-
+      Knowingly helping others use drugs in Belgium, for example by providing a room, is
+      punished like supplying them.[@law1921] A judge can also order the place where a drug
+      offence happened to be closed.[@law1921] Officially recognised safer-use rooms are
+      exempt.[@law1921]
+    sources:
+      - law1921
+  youth:
+    text: >-
+      Belgian penalties for drug offences rise with the youth of the child involved.[@law1921]
+      If the child is between 12 and 16, the range is more than five and up to ten years in
+      prison; under 12, it is more than ten and up to fifteen.[@law1921,penal26] For those
+      aged 16 or 17, the judge must take their age into account when choosing the
+      penalty.[@law1921] Mitigating circumstances can lower all of these.[@penal26]
+    sources:
+      - law1921
+      - penal26
   research:
     status: licensed
     text: >-
@@ -289,6 +307,10 @@ words:
   - { word: marihuana, lang: Dutch, meaning: herbal cannabis, sources: [druglijn] }
   - { word: hasj, lang: Dutch, meaning: cannabis resin, sources: [druglijn] }
 sources:
+  law1921:
+    type: law
+    title: "Belgium — Drug Law of 24 February 1921, consolidated text with the changes of 1 September 2026, articles 2bis, 3 and 9"
+    url: https://www.ejustice.just.fgov.be/eli/loi/1921/02/24/1921022450/justel
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

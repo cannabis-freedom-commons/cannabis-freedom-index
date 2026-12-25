@@ -129,6 +129,23 @@ segments:
       - launch2024
       - patient2024
 context:
+  treatment:
+    text: >-
+      In Greece, a person found to be dependent on drugs goes unpunished for using them, or
+      for having or growing an amount for personal use.[@n4139] For many other offences,
+      prosecutors can hold back charges while someone follows an approved treatment
+      programme.[@n4139] The case can be dropped for good once the programme is completed, but
+      only once per person.[@n4139]
+    sources:
+      - n4139
+  youth:
+    text: >-
+      Dealing drugs in Greek schools, sports grounds or places where pupils gather carries at
+      least ten years in prison.[@n4139] An adult who uses a minor in dealing faces from ten
+      years up to life.[@n4139] Minors who are themselves dependent can be sent to a treatment
+      programme for young people instead of being punished.[@n4139]
+    sources:
+      - n4139
   genetics:
     text: >-
       Wild cannabis from Greece is related to the plants of Turkey, Armenia, Lebanon and
@@ -311,7 +328,7 @@ sources:
     url: https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/13104286.pdf
     locator: "Page 3; article 46 and Joint Ministerial Decision 2500/15/135-i of 6 September 2011, Gazette B2077"
   n4139:
-    title: Νόμος 4139/2013 περί εξαρτησιογόνων ουσιών, κωδικοποιημένος — άρθρα 1, 2Α, 20–23, 29 (PDF)
+    title: Νόμος 4139/2013 περί εξαρτησιογόνων ουσιών, κωδικοποιημένος — άρθρα 1, 2Α, 20–23, 29, 30, 32, 39 (PDF)
     url: https://www.oenet.gr/media/k2/attachments/N._4139-2013.pdf
   bark26:
     title: "Barkagiannis law office, Athens — Criminal penalties for drugs: possession and trafficking (Greek, updated 29 November 2026)"

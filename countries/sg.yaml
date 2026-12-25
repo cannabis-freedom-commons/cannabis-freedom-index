@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 702
 recreational: death
 medical: limited
-updated: "2026-10-29"
+updated: '2026-12-25'
 summary: >-
   Death for trafficking more than 500 g of cannabis, more than 200 g of cannabis resin, or more than
   1,000 g of cannabis mixture, with narrow exceptions. Larger possession amounts bring mandatory
@@ -202,6 +202,13 @@ segments:
       - mha2019
       - st2019
 context:
+  treatment:
+    text: >-
+      Singapore's Central Narcotics Bureau can send a person who uses drugs to a
+      rehabilitation centre for compulsory treatment.[@cnbmda] Those who are prosecuted for
+      using cannabis instead face one to ten years in prison.[@cnbmda]
+    sources:
+      - cnbmda
   death_penalty:
     text: >-
       Trafficking, importing or exporting more than 500 g of cannabis, more than 200 g of cannabis
@@ -376,6 +383,10 @@ context:
     sources:
       - transit2026
 sources:
+  cnbmda:
+    type: law
+    title: "Central Narcotics Bureau — Misuse of Drugs Act"
+    url: https://www.cnb.gov.sg/drug-information/misuse-of-drugs-act
   mda17:
     type: law
     title: Singapore — Misuse of Drugs Act 1973, section 17
