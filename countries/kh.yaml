@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 116
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is controlled under the 2012 drug law. Unlawful possession carries prison terms; the law
   retains limited discretion for customary consumption and cultivation and provides both voluntary
@@ -224,6 +224,29 @@ words:
     sources:
       - cann
 context:
+  treatment:
+    text: >-
+      Before prosecuting someone in Cambodia for using drugs, a prosecutor can advise
+      treatment if a doctor has certified that the person is dependent.[@law] The case is
+      paused if they agree and can be left there once they finish.[@law] Treatment can be
+      forced only in cases of severe dependence with an immediate danger, or when the person
+      is unable to give consent.[@law]
+    sources:
+      - law
+  paraphernalia:
+    text: >-
+      Keeping, making or selling equipment for illegal drug use in Cambodia carries one to
+      five years in prison and a possible fine of 2 to 10 million riel.[@law] Renting out or
+      providing a place for drug use carries the same.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      Providing a place for drug use in Cambodia carries five to ten years in prison when
+      minors are involved, instead of one to five.[@law] A minor can enter drug treatment only
+      with the consent of their legal representative.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       No legal recreational supply exists, though 'happy pizza' restaurants and street sellers
@@ -386,7 +409,8 @@ sources:
       - Kingdom of Cambodia
     publisher: National Authority for Combating Drugs
     year: 2012
-    locator: Articles 10–14, 27–28, 38, 40, 45, 100–110 and 125; Table I
+    locator: >-
+      Articles 10–14, 27–28, 38, 40, 45, 100–110 and 125; Table I; Articles 44 and 56
     url: http://nacd.gov.kh/upload/legaldocs/1/1778341557legal.pdf
   khmertimes26:
     title: Khmer Times — PM says no to cannabis cultivation in Cambodia (8 October 2026)

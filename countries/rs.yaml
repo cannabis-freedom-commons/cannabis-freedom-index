@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 688
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   A small amount for personal use carries a fine or up to three years, with possible waiver or
   deferred prosecution. Cannabis growing carries two to eight years; a large stock carries three to
@@ -128,6 +128,27 @@ words:
   - { word: Džoint, lang: Serbian, meaning: "slang for a marijuana cigarette", sources: [wiktionary-dzoint] }
   - { word: Kanabis, lang: Serbian, meaning: "cannabis", sources: [wiktionary-kanabis] }
 context:
+  treatment:
+    text: >-
+      Courts in Serbia must order treatment for someone who committed a crime because of drug
+      dependence and is seriously at risk of offending again.[@code] It can last up to three
+      years, and time spent in a treatment institution counts towards a prison
+      sentence.[@code]
+    sources:
+      - code
+  paraphernalia:
+    text: >-
+      Providing a room for drug use in Serbia carries six months to five years in
+      prison.[@code] It rises to two to ten years if the offence takes place in premises open
+      to the public, or in or right beside a school.[@code]
+    sources:
+      - code
+  youth:
+    text: >-
+      Giving a minor drugs to use in Serbia carries two to ten years in prison.[@code] Selling
+      drugs to a minor, or using a minor to sell them, carries five to fifteen years.[@code]
+    sources:
+      - code
   recreational:
     text: >-
       There is no legal recreational supply. Small-amount personal possession brings a fine or
@@ -292,8 +313,8 @@ sources:
     title: Serbia — Criminal Code, current consolidated text reproduced by Paragraf
     url: https://www.paragraf.rs/propisi/krivicni-zakonik-2019.html
     locator: >-
-      Articles 246, 246a and 247: production/supply, cultivation, personal and large possession, and
-      facilitating another person’s consumption
+      Articles 246, 246a and 247: production/supply, cultivation, personal and large possession,
+      and facilitating another person’s consumption; Article 83 on treatment
   amendment19:
     type: law
     title: Serbia National Assembly — Criminal Code amendment, Gazette 35/2019

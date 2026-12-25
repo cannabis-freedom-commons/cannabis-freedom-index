@@ -9,7 +9,7 @@ dependency:
     Portuguese law. Its drug law, Law 17/2009, is separate from mainland China's.
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis use, personal possession and home growing carry three months to a year in prison or a
   fine. Larger personal stocks can trigger production or trafficking penalties, including a
@@ -130,6 +130,27 @@ context_not_applicable:
       capital punishment; no cannabis offence carries a capital sentence.[@amnestyhk]
     sources: [amnestyhk]
 context:
+  treatment:
+    text: >-
+      Courts in Macau must suspend the prison sentence of a dependent person convicted of
+      using drugs if they agree to treatment.[@law] If an earlier sentence for this was
+      already suspended, the court can choose whether to do so again.[@law]
+    sources:
+      - law
+  paraphernalia:
+    text: >-
+      Having a pipe or other item with the intention of using it for drugs is an offence in
+      Macau.[@law] It carries three months to one year in prison or a fine, the same as using
+      drugs.[@law] Owners and managers of bars, restaurants and similar places who let drugs
+      be used there face two to eight years.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      Supplying drugs to a minor in Macau raises the penalty by a third.[@law] For cannabis
+      the normal range is 5 to 15 years in prison.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       There is no legal way to get cannabis. Personal acquisition or possession brings three
@@ -264,7 +285,9 @@ sources:
     type: law
     title: Law 17/2009 — consolidated drug offences and schedules
     url: https://bo.dsaj.gov.mo/bo/i/2009/32/lei17.asp
-    locator: Articles 5, 7–8, 11, 14; Table I-C; daily-reference annex and potency notes
+    locator: >-
+      Articles 5, 7–8, 11, 14; Table I-C; daily-reference annex and potency notes; Articles 10,
+      15, 16 and 19
   med:
     type: law
     title: Decree-Law 34/99/M — consolidated lawful controlled-drug rules

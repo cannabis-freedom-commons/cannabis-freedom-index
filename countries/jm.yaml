@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 388
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Since 2015 up to 2 oz is a petty offence with no record, five plants per household are allowed,
   and Rastafari sacramental use is legal. Licensed herb houses serve patients and visitors.
@@ -148,6 +148,28 @@ segments:
     sources:
       - moj15
 context:
+  treatment:
+    text: >-
+      In Jamaica, an adult who is found with up to 2 ounces of ganja and appears to be
+      dependent on it is referred to the National Council on Drug Abuse for
+      counselling.[@fact] They must still pay the J$500 ticket.[@fact]
+    sources:
+      - fact
+  paraphernalia:
+    text: >-
+      Jamaica's offence of having a pipe is written for opium, not ganja.[@dda] Smoking ganja
+      is lawful in private homes that are not used for business, but not in public places or
+      within five metres of them.[@fact]
+    sources:
+      - dda
+      - fact
+  youth:
+    text: >-
+      Someone under 18 found with up to 2 ounces of ganja in Jamaica gets the same J$500
+      ticket as an adult.[@fact] They are also referred to the National Council on Drug Abuse
+      for counselling.[@fact]
+    sources:
+      - fact
   genetics:
     text: >-
       Jamaica built its name in the 1950s, 60s and 70s on its own tall local ganja.[@afp19] In
@@ -355,7 +377,9 @@ sources:
     type: law
     title: Dangerous Drugs Act, section 7B (Ministry of Justice, Jamaica)
     url: https://laws.moj.gov.jm/library/statute/the-dangerous-drugs-act/download
-    locator: Consolidated print with 1994 penalties; the 2015 amendment added exemptions to section 7B
+    locator: >-
+      Consolidated print with 1994 penalties; the 2015 amendment added exemptions to section 7B;
+      opium offences for pipes
   cjm:
     title: Wikipedia — Cannabis in Jamaica
     url: https://en.wikipedia.org/wiki/Cannabis_in_Jamaica

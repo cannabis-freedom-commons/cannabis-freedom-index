@@ -104,6 +104,27 @@ segments:
       - si62
       - mcaz2022
 context:
+  treatment:
+    text: >-
+      When a court in Zimbabwe convicts someone of having or using cannabis and finds that
+      they are addicted, it can order treatment.[@code] The order can replace the prison term
+      or fine, or be added to it.[@code]
+    sources:
+      - code
+  paraphernalia:
+    text: >-
+      Letting premises be used for dealing in or using drugs in Zimbabwe carries a fine, up to
+      ten years in prison, or both.[@code] This applies to occupiers and to anyone involved in
+      managing the place.[@code]
+    sources:
+      - code
+  youth:
+    text: >-
+      Zimbabwe's longer minimum sentence for adults who draw a minor into using or dealing
+      drugs does not apply to cannabis.[@code] Encouraging anyone to use cannabis, whatever
+      their age, counts as dealing and carries up to 15 years in prison.[@code]
+    sources:
+      - code
   research:
     status: licensed
     text: >-

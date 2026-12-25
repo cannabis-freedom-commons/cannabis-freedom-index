@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 320
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Acquiring or possessing cannabis for personal consumption carries four months to two years in
   prison plus a fine. A reasonable amount for immediate use and the circumstances determine personal
@@ -109,6 +109,29 @@ segments:
       - rejection2016
       - rejection2017
 context:
+  treatment:
+    text: >-
+      Guatemala's drug law makes the state responsible for funding the treatment and
+      rehabilitation of people dependent on drugs.[@law] Having drugs for personal use still
+      carries four months to two years in prison and a fine.[@law]
+    sources:
+      - law
+  paraphernalia:
+    text: >-
+      Having or distributing equipment in Guatemala while knowing that it will be used for a
+      drug offence carries five to ten years in prison and a fine of 10,000 to 100,000
+      quetzales.[@law] Providing a place for drug use carries the same, and a business used
+      for it is closed.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      Courts in Guatemala must treat a drug offence as more serious if it affects or could
+      affect minors, or if it made drug use easier in a school.[@law] Giving drugs to someone
+      under 18 without a medical reason carries three to six years in prison, even if they
+      agreed.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       Fully illegal with no decriminalisation. A 2016 bill would have let adults use cannabis
@@ -268,7 +291,7 @@ sources:
       https://mingob.gob.gt/wp-content/uploads/2024/01/Decreto-48-92-Ley-contra-la-Narcoactividad-y-sus-Reformas.pdf
     locator: >-
       Articles 2–3, 36–39, 41 and 80; executive approval formula, 24 September 1992; article 3
-      marked as amended in 1999
+      marked as amended in 1999; Articles 5, 21 and 42
   unodc_szr:
     title: >-
       UNODC Data Portal — Drug seizures, reported seizures in kilogram equivalents (World Drug

@@ -9,7 +9,7 @@ disputed:
 flag: 🏳️
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession and use remain criminal offences, but eligible people can accept supervised
   treatment before sentence. Successful completion avoids a sentence and a conviction entry. Growing
@@ -125,6 +125,21 @@ segments:
     sources:
       - druglaw
 context:
+  treatment:
+    text: >-
+      Courts in Northern Cyprus must offer supervised release to people convicted of using or
+      having drugs.[@treatment] It lasts one to three years and can include treatment; those
+      who complete it get no sentence and no criminal record.[@treatment] It is not open to
+      people convicted of selling or growing drugs.[@treatment]
+    sources:
+      - treatment
+  paraphernalia:
+    text: >-
+      Letting a building be used for smoking or trading cannabis is an offence in Northern
+      Cyprus.[@druglaw] The general limit under the drug law is 15 years in prison.[@druglaw]
+      The offence of having a pipe is written for opium, not cannabis.[@druglaw]
+    sources:
+      - druglaw
   production:
     status: none
     text: >-
@@ -266,7 +281,7 @@ sources:
     url: https://basimevi.gov.ct.tr/Portals/6/2016/68.pdf?ver=2021-04-03-144848-443
     locator: >-
       Official Gazette 68, 27 May 2016, printed pp. 361–368 (PDF pp. 21–28); sections 5–7, 14,
-      temporary section and First Schedule
+      temporary section and First Schedule; exclusions and completion in section 5(3)–(4)
   court2025:
     title: >-
       Kamalı Haber via MYKıbrıs — Nicosia court closing session hears prison and supervised-release

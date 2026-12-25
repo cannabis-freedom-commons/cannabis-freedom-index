@@ -150,7 +150,29 @@ Limits:
   part of the penalty list it belongs to was not settled.
 - Australia: federal law for minors; only Queensland and South Australia were read for the other two topics.
 
+## Eighth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | bd ge gt iq jm kh mo rs tl ug xn zw |
+| `paraphernalia` | ag bd ge gt iq jm kh mo rs tl ug xn zw |
+| `youth` | ag bd ge gt iq jm kh mo rs tl ug zw |
+
+All come from laws the profiles already cited; only their locators grew.
+
+Limits:
+
+- Uganda: read in the text parliament passed in 2023. The gazetted Act 2 of 2024 (`gaz24`) did not open; the
+  profile already gives the same penalty for utensils from it.
+- Jamaica: the pipe offence comes from the consolidated act before the 2015 changes; the other sentences come from
+  the Ministry of Justice's fact sheet on the 2015 act.
+- Cambodia: an English translation. Iraq: the 2017 act as gazetted, with the 2018 correction to article 39.
+- Northern Cyprus: no rule on minors was found in the drug law or the supervised-release law.
+- Georgia: no offence of having a pipe was seen in the articles read, but the whole code was not searched for one.
+
 ## Next countries
 
-Large countries still without any of the topics: dk nz th. The consolidated Danish drug act does not open, and
-no readable copy was found for New Zealand or Thailand.
+Laws already cited but not opened by the plain fetch: cy gm kw (refused), jo tz (address no longer works), me (criminal
+code copy gone). Not tried yet, with a law in the profile: af am az bg bi bj by cw er et fm gi gl gq gu gy hk hr is kg ki
+kr kz la lc lt lv ly md mh mp nr pa pf pw py ro sa sm sr ss st tj ua uz vi xs. Large countries without a readable
+copy: dk nz th.

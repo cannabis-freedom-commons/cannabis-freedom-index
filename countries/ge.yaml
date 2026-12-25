@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 268
 recreational: partial
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Private cannabis consumption is legal, while possession, growing and sale remain restricted.
   Parliament restored prison for possessing more than 5 g of dried cannabis in July 2025. In June
@@ -205,6 +205,29 @@ segments:
       - idpc
       - nlaw
 context:
+  treatment:
+    text: >-
+      People dependent on drugs in Georgia can ask to be treated anonymously.[@nlaw] Someone
+      who goes to a clinic for help on their own is not fined for having a small amount of
+      cannabis or for using it where that is banned.[@admin]
+    sources:
+      - nlaw
+      - admin
+  paraphernalia:
+    text: >-
+      Providing a home or other premises for illegal drug use in Georgia carries a fine or up
+      to three years in prison.[@criminal] Setting up a special place for it carries three to
+      six years.[@criminal]
+    sources:
+      - criminal
+  youth:
+    text: >-
+      Using cannabis is an offence for anyone under 18 in Georgia, with a fine of 500 to 1,000
+      lari.[@admin] Persuading anyone under 21 to use drugs carries six to ten years in
+      prison.[@criminal]
+    sources:
+      - admin
+      - criminal
   research:
     status: licensed
     text: >-
@@ -349,14 +372,16 @@ sources:
     url: https://matsne.gov.ge/en/document/view/28216
     locator: >-
       Article 45¹(1)–(15): small purchase/storage GEL 500; use in buildings, public places, near
-      minors, at work and repeats.
+      minors, at work and repeats; note 6 on seeking help
   criminal:
     type: law
     title: >-
       Georgia — Criminal Code, Articles 260, 260¹, 260³, 265¹ and 273 (Legislative Herald, English
       consolidated text)
     url: https://matsne.gov.ge/en/document/view/16426
-    locator: Current text including Law No. 922 of 2 July 2025; Articles 260, 260¹, 260³, 265¹ and 273.
+    locator: >-
+      Current text including Law No. 922 of 2 July 2025; Articles 260, 260¹, 260³, 265¹ and 273;
+      Articles 271 and 272
   nlaw:
     type: law
     title: >-
@@ -364,8 +389,8 @@ sources:
       Assistance, English consolidated text
     url: https://matsne.gov.ge/en/document/download/1670322/21/en/pdf
     locator: >-
-      Cannabis definition, Schedule I, and Annex 2 thresholds: dried 5/70/250 g, fresh 10/140/500 g,
-      plant 10/155/750 g, resin 0.05/0.5/5 g.
+      Cannabis definition, Schedule I, and Annex 2 thresholds: dried 5/70/250 g, fresh
+      10/140/500 g, plant 10/155/750 g, resin 0.05/0.5/5 g; Article 37 on treatment
   civil:
     title: Civil.ge — Georgian Dream Criminalizes Small Marijuana Possession (2 July 2025)
     url: https://civil.ge/archives/689664

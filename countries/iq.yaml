@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 368
 recreational: death
 medical: none
-updated: "2026-10-29"
+updated: '2026-12-25'
 summary: >-
   Personal use carries one to three years and a fine; trafficking can bring life imprisonment or
   death. The 2017 law has no quantity thresholds and divides use from dealing by intent. A first
@@ -160,6 +160,29 @@ segments:
       - law2017
       - pharma
 context:
+  treatment:
+    text: >-
+      A court in Iraq can order treatment instead of punishing someone for having drugs for
+      personal use.[@law2017,corr2018] That can mean a stay in a health institution or visits
+      to a clinic once or twice a week.[@law2017] People who come forward for treatment on
+      their own are not prosecuted.[@law2017]
+    sources:
+      - law2017
+      - corr2018
+  paraphernalia:
+    text: >-
+      Running or preparing a place for drug use in Iraq carries a long prison term, up to
+      life, and a fine of 10 to 30 million dinars.[@law2017] Letting others use drugs in a
+      place one owns carries six months to two years and a fine of 3 to 5 million dinars, even
+      if no money changes hands.[@law2017]
+    sources:
+      - law2017
+  youth:
+    text: >-
+      Luring a minor into using drugs in Iraq carries a long prison term, up to life, and a
+      fine of 10 to 30 million dinars.[@law2017]
+    sources:
+      - law2017
   death_penalty:
     text: >-
       The 2017 law makes death or life the penalty for importing, exporting, producing or

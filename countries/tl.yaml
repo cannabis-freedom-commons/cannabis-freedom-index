@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 626
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis use, possession and growing solely for personal consumption carry up to one year or a
   fine; above 5 g of herb, 2.5 g of resin or 1.25 g of oil the ceiling is two years. Trafficking
@@ -116,6 +116,28 @@ segments:
       - law
       - pharma
 context:
+  treatment:
+    text: >-
+      In Timor-Leste, a court can suspend the prison sentence of someone dependent on drugs if
+      they agree to treatment.[@law] Anyone who asks a doctor or health centre for help is
+      guaranteed anonymity.[@law]
+    sources:
+      - law
+  paraphernalia:
+    text: >-
+      Having a pipe or other item with the intention of using it for drugs in Timor-Leste
+      carries up to three months in prison or a fine.[@law] Owners and managers of bars,
+      restaurants and similar places who let drugs be used there face two to eight
+      years.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      Dealing penalties in Timor-Leste rise by two thirds when drugs are supplied to minors or
+      minors are used to help.[@law] A minor's legal representatives can ask for treatment on
+      the same anonymous terms as an adult.[@law]
+    sources:
+      - law
   production:
     status: none
     text: >-
@@ -241,7 +263,9 @@ sources:
     type: law
     title: Timor-Leste — Law 2/2017, final text in Jornal da República, 25 January 2017
     url: https://www.mj.gov.tl/jornal/public/docs/2017/serie_1/SERIE_I_NO_4.pdf
-    locator: Printed pp. 60–82; articles 6–7, 11–17, 22, 26–29 and 50; Annex I and Table I-C
+    locator: >-
+      Printed pp. 60–82; articles 6–7, 11–17, 22, 26–29 and 50; Annex I and Table I-C; Article 9
+      on minors
   conviction:
     title: Lusa via RTP — Australian sentenced to three and a half years in Timor-Leste, 20 October 2017
     url: >-

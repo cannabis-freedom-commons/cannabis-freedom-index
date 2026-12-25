@@ -112,6 +112,27 @@ segments:
       - ugstd23
       - mmj26
 context:
+  treatment:
+    text: >-
+      When a court in Uganda convicts someone dependent on drugs, it can order part of the
+      prison term to be spent in a treatment centre.[@act23] If the treatment succeeds, the
+      court can cancel some or all of the remaining term.[@act23] Adults can also enter
+      treatment on their own.[@act23]
+    sources:
+      - act23
+  paraphernalia:
+    text: >-
+      Having or making a pipe or other tool for using drugs in Uganda carries up to ten years
+      in prison, a fine of up to 50,000 currency points, or both.[@act23] The same penalty
+      applies to owners and managers who let a place be used for taking drugs.[@act23]
+    sources:
+      - act23
+  youth:
+    text: >-
+      Knowingly giving or supplying drugs to someone under 18 in Uganda, other than for
+      medical treatment, carries up to life in prison.[@act23]
+    sources:
+      - act23
   research:
     status: licensed
     text: >-
@@ -253,7 +274,9 @@ sources:
     type: law
     title: "Uganda — Narcotic Drugs and Psychotropic Substances (Control) Act, 2023 (Parliament of Uganda)"
     url: https://bills.parliament.ug/attachments/Narcotic%20Drugs%20and%20Psychotropic%20Substances%20(Control)%20Act,%202023.pdf
-    locator: "Definition of medical purpose; possession; section 11, licence to cultivate"
+    locator: >-
+      Definition of medical purpose; possession; section 11, licence to cultivate; sections 6,
+      10 and 51–52 (utensils and premises, children, treatment)
   trafficact:
     title: "ULII — Traffic and Road Safety Act 1998, consolidated through the 2020 amendment"
     url: https://ulii.org/en/akn/ug/act/1998/15/eng%402020-05-22
