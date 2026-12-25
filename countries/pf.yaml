@@ -11,7 +11,7 @@ dependency:
     internationally. Any step towards recreational cannabis would need the State's agreement.
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis, known locally as paka, is widely grown and banned. Cases go to the court in Papeete and
   usually end in fines. A 2023 medical cannabis law was repealed that November without ever being
@@ -115,6 +115,27 @@ context_not_applicable:
       cannabis offence carries a capital sentence.[@wikipdp]
     sources: [wikipdp]
 context:
+  treatment:
+    text: >-
+      French law applies in French Polynesia, and a prosecutor can order someone caught using
+      drugs to accept medical care or monitoring for six months, renewable up to three
+      times.[@cspfull] Someone who completes it is not prosecuted.[@cspfull]
+    sources:
+      - cspfull
+  paraphernalia:
+    text: >-
+      Making drug use easier for others in French Polynesia, by any means, carries up to ten
+      years in prison.[@cpfull] The rule does not name pipes, bars or homes.[@cpfull]
+    sources:
+      - cpfull
+  youth:
+    text: >-
+      Selling or offering cannabis for personal use in French Polynesia carries up to five
+      years in prison, or ten when the buyer is a minor or it happens in or around a
+      school.[@cpfull] Directly encouraging a minor to use drugs carries up to five years, or
+      seven if the child is under 15 or it happens at a school.[@cpfull]
+    sources:
+      - cpfull
   recreational:
     text: >-
       There is no lawful source for adults: cannabis, known locally as paka, is widely grown
@@ -246,6 +267,14 @@ context:
       - bilan25
       - matai25
 sources:
+  cspfull:
+    type: law
+    title: "Code de la santé publique — full text as of 24 December 2026, reproduced by codes.droit.org, articles L3423-1, L3842-1 and L3842-4"
+    url: https://codes.droit.org/PDF/Code%20de%20la%20sant%C3%A9%20publique.pdf
+  cpfull:
+    type: law
+    title: "Code pénal — full text as of 18 December 2026, reproduced by codes.droit.org, articles 222-37, 222-39, 227-18 and 711-1"
+    url: https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf
   escapad23:
     type: report
     title: OFDT — Usages de substances psychoactives à 17 ans dans les outre-mer (ESCAPAD 2023), 2025

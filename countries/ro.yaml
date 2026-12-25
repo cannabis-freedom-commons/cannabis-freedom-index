@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 642
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Possession for personal use carries prison of three months to two years or a fine. Medical
   access is largely theoretical.
@@ -164,6 +164,27 @@ words:
     sources:
       - dex-hasis
 context:
+  treatment:
+    text: >-
+      A prosecutor in Romania can have someone caught with drugs for their own use assessed
+      and, if the person agrees, placed in a support programme.[@law143anm] If the person
+      follows it until the verdict, the court can drop or postpone the penalty.[@law143anm]
+    sources:
+      - law143anm
+  paraphernalia:
+    text: >-
+      Knowingly providing a home or a place open to the public for drug use in Romania, or
+      tolerating drug use there, carries two to seven years in prison.[@law143anm]
+    sources:
+      - law143anm
+  youth:
+    text: >-
+      Offering drugs to a minor in Romania, using minors to commit a drug crime, or committing
+      it in or near a school counts as an aggravating circumstance.[@law143anm] When a minor
+      is caught with drugs for their own use, an assessment for the support programme is
+      mandatory.[@law143anm]
+    sources:
+      - law143anm
   recreational:
     text: >-
       Personal-use cannabis possession and growing carry three months to two years or a fine,
@@ -302,6 +323,10 @@ context:
     sources:
       - diicot2025
 sources:
+  law143anm:
+    type: law
+    title: "Legea 143/2000 — full text with changes to March 2025, Romanian medicines agency (ANMDMR), articles 5, 13, 19 and 20"
+    url: https://www.anm.ro/_/LEGI%20ORDONANTE/Legea%20143-2000.pdf
   court596:
     type: law
     title: Romanian Constitutional Court — Decision 596 of 11 November 2025

@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 480
 recreational: illegal
 medical: limited
-updated: 2026-10-14
+updated: '2026-12-25'
 summary: >-
   Strict prohibition, but since 2022 medical cannabis can be approved by specialist committees in
   public hospitals.
@@ -106,6 +106,27 @@ segments:
     sources:
       - mondaq
 context:
+  treatment:
+    text: >-
+      Someone caught with drugs for their own use in Mauritius can be sent to a panel for
+      rehabilitation instead of being prosecuted.[@dda22] The Director of Public Prosecutions
+      decides this after a recommendation from the police.[@dda22] A person who breaks the
+      panel's conditions can still be prosecuted.[@dda22]
+    sources:
+      - dda22
+  paraphernalia:
+    text: >-
+      Having a pipe or other tool for using drugs is an offence in Mauritius.[@dda2000]
+      Managers of hotels, restaurants, clubs and other public places who allow drug use there
+      face up to ten years in prison and a fine of up to 500,000 rupees.[@dda2000]
+    sources:
+      - dda2000
+  youth:
+    text: >-
+      Offering drugs to someone under 18 in Mauritius, involving them in a drug offence or
+      committing it in a school counts as an aggravating circumstance.[@dda2000]
+    sources:
+      - dda2000
   recreational:
     text: >-
       There is no legal recreational market.[@leaf] Use is an offence, with a rehabilitation
@@ -162,10 +183,11 @@ context:
     text: >-
       There is no legal recreational supply for anyone.[@dda] Under section 34 of the
       Dangerous Drugs Act, using or possessing any dangerous drug carries a fine of up to 50,000
-      rupees and up to two years in prison, although the court may order treatment instead of
-      prison for a person who undertakes to be cured of addiction.[@dda]
+      rupees and up to two years in prison.[@dda] Since the 2022 amendment, prosecutors can have
+      a person sent to a rehabilitation panel instead.[@dda22]
     sources:
       - dda
+      - dda22
   clubs:
     status: none
     text: >-
@@ -220,6 +242,14 @@ context:
       - traffic_performance
       - ndo24
 sources:
+  dda2000:
+    type: law
+    title: "Dangerous Drugs Act 2000 — text as passed, WTO import licensing library, sections 34, 36 and 41"
+    url: https://www.importlicensing.wto.org/sites/default/files/members/96/Dangerous%20Drugs%20Act%202000_29.12.2000.pdf
+  dda22:
+    type: law
+    title: "Dangerous Drugs (Amendment) Act 2022 (Act 17 of 2022), Government Gazette of Mauritius, sections 10, 13 and 21"
+    url: https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/act1722.pdf
   traffic_performance:
     title: "Mauritius Prime Minister's Office — Annual Report on Performance 2024–25, Forensic Science Laboratory"
     url: https://mroiti.govmu.org/AnnualReports/Annual%20Report%20on%20Performance%20FY%202024-25_Rodrigues%20%26%20Outer%20Islands%20Division.pdf

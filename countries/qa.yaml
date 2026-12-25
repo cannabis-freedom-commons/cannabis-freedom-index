@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 634
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession for personal use carries six months to three years and a fine. Non-residents are
   deported.
@@ -143,6 +143,27 @@ segments:
       - l9
       - cann
 context:
+  treatment:
+    text: >-
+      People who use drugs in Qatar and come forward for treatment on their own are not
+      prosecuted.[@l9full] A court can also send a person dependent on drugs to a clinic
+      instead of prison, for three months to one year.[@l9full]
+    sources:
+      - l9full
+  paraphernalia:
+    text: >-
+      Running or preparing a place for drug use in Qatar for payment carries seven to fifteen
+      years in prison and a fine.[@l9full] Without payment, it is three to seven
+      years.[@l9full] Knowingly being in such a place while drugs are used carries six months
+      to one year and a fine.[@l9full]
+    sources:
+      - l9full
+  youth:
+    text: >-
+      Dealing drugs to someone aged 18 or younger in Qatar, or together with them, carries ten
+      to twenty years in prison and a fine.[@l9full]
+    sources:
+      - l9full
   recreational:
     text: >-
       There is no legal recreational supply. Personal possession or growing brings six months
@@ -282,6 +303,10 @@ context:
     sources:
       - l9
 sources:
+  l9full:
+    type: law
+    title: "Law 9 of 1987 on narcotic drugs, with later changes — full Arabic text, Mohamah, articles 35, 37, 38 and 42"
+    url: https://www.mohamah.net/law/%D9%86%D8%B5%D9%88%D8%B5-%D9%88-%D9%85%D9%88%D8%A7%D8%AF-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88-%D8%A7%D9%84-2/
   law2006:
     title: "Qatar — Law No. 1 of 2006 amending Law No. 9 of 1987 (Al Meezan)"
     url: https://www.almeezan.qa/legislations/law/2006/1/general

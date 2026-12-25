@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 682
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Prison for possession and use; long terms or death for trafficking. Discretionary flogging ended
   in 2020, but drug executions resumed in 2022 and continued in hashish cases through 2026.
@@ -133,6 +133,29 @@ segments:
     sources:
       - schedule
 context:
+  treatment:
+    text: >-
+      Someone in Saudi Arabia who asks for treatment for drug use is not prosecuted, and
+      neither is someone whose close relative asks for them.[@lawfull] They must hand over any
+      drugs they have.[@lawfull] A person dependent on drugs can also be sent to a clinic
+      instead of being punished.[@lawfull]
+    sources:
+      - lawfull
+  paraphernalia:
+    text: >-
+      Running a place for drug use in Saudi Arabia, or providing one for payment, brings a
+      heavier penalty than the usual five to fifteen years in prison for dealing.[@lawfull]
+      Being caught using drugs in such a place carries up to three months in prison.[@lawfull]
+    sources:
+      - lawfull
+  youth:
+    text: >-
+      Penalties for dealing in Saudi Arabia are raised when drugs are given or sold to a
+      minor, when a minor is used to commit the crime, or when it happens in a
+      school.[@lawfull] For a first case of drug use, the investigation can be closed if the
+      person is 20 or younger and meets other conditions.[@lawfull]
+    sources:
+      - lawfull
   recreational:
     text: >-
       There is no legal recreational supply. Possessing, buying or obtaining cannabis for personal
@@ -271,6 +294,10 @@ context:
     sources:
       - law
 sources:
+  lawfull:
+    type: law
+    title: "Saudi law on narcotic drugs and psychotropic substances (1426 AH) — full Arabic text, King Saud University faculty page, articles 38, 42, 43 and 46"
+    url: https://faculty.ksu.edu.sa/salissa/blog/321264
   ajel26:
     title: Ajel News — Three Ethiopians executed in Asir for smuggling hashish (7 October 2026)
     url: https://english.ajel.sa/saudi-arabia/dcs20ydm4

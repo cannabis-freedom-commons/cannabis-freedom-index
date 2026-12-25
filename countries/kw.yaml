@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 414
 recreational: death
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-25'
 summary: >-
   Personal consumption or possession can bring up to five years, or ten in listed places. Unpaid
   sharing carries five to ten years. Trafficking, import, production or cultivation for trade can
@@ -170,6 +170,29 @@ segments:
       - law25
       - research26
 context:
+  treatment:
+    text: >-
+      A person dependent on drugs in Kuwait who goes to a treatment centre on their own,
+      before any complaint, is not prosecuted.[@kw_sched] Prosecutors can also send someone
+      caught with drugs for their own use to a rehabilitation centre for up to three months
+      instead of charging them.[@kw_sched]
+    sources:
+      - kw_sched
+  paraphernalia:
+    text: >-
+      Running or preparing a place for drug use in Kuwait carries up to ten years in prison
+      and a fine, or fifteen years if it is done for payment.[@kw_sched] Knowingly staying in
+      such a place while others use drugs carries up to three years, a fine, or
+      both.[@kw_sched]
+    sources:
+      - kw_sched
+  youth:
+    text: >-
+      In Kuwait, dealing in drugs carries the death penalty when the drugs are given to a
+      minor to use, when a minor is used to commit the crime, or when it happens in a
+      school.[@kw_sched]
+    sources:
+      - kw_sched
   recreational:
     text: >-
       There is no legal recreational supply. Personal consumption, possession and purchase carry up
@@ -385,7 +408,9 @@ sources:
   kw_sched:
     title: Kuwait Al-Youm No. 1767 — Decree-Law 159/2025 schedules
     url: https://mesferlaw.com/wp-content/uploads/2025/11/ilovepdf_merged-6-1.pdf
-    locator: Group 1 table 1 N1-16 القنب (الحشيش); N1-17 cannabis resin.
+    locator: >-
+      Group 1 table 1 N1-16 القنب (الحشيش); N1-17 cannabis resin; Articles 44, 49, 50, 61 and 63
+      of the decree-law
   moi_types:
     title: Kuwait Ministry of Interior — Common types of drugs
     url: https://www.moi.gov.kw/main/content/docs/antidrug/ar/common-types-of-drugs.pdf

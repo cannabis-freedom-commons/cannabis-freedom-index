@@ -130,6 +130,27 @@ words:
   - { word: Mota, lang: Chilean Spanish, meaning: "Latin American slang for marijuana", sources: [wiktionary-mota] }
   - { word: Yerba, lang: Chilean Spanish, meaning: "literally grass; slang for marijuana", sources: [wiktionary-yerba] }
 context:
+  treatment:
+    text: >-
+      Someone caught using cannabis in a public place in Chile can be fined, or sent to a
+      prevention programme for up to 60 days or to treatment for up to 180 days.[@leyfull]
+    sources:
+      - leyfull
+  paraphernalia:
+    text: >-
+      Anyone in charge of a shop, hotel, bar, school or other place open to the public in
+      Chile who allows drug use there faces prison and a fine.[@leyfull] The court can also
+      close the place.[@leyfull]
+    sources:
+      - leyfull
+  youth:
+    text: >-
+      Penalties for drug crimes in Chile are raised when drugs are supplied to someone under
+      18 or when the crime happens in or near a school.[@leyfull] Since 2023, using children
+      or teenagers to commit the crime raises them too.[@ley21575]
+    sources:
+      - leyfull
+      - ley21575
   research:
     status: licensed
     text: >-
@@ -250,6 +271,14 @@ context:
     sources:
       - uchile25
 sources:
+  leyfull:
+    type: law
+    title: "Ley 20.000 — text as of April 2014, Chilean Interior Ministry, articles 12, 19 and 50"
+    url: https://divdecar.interior.gob.cl/media/2021/04/LEY-20000.pdf
+  ley21575:
+    type: law
+    title: "Ley 21.575 — Diario Oficial, 23 May 2023, changes to article 19 of Ley 20.000"
+    url: https://www.diariooficial.interior.gob.cl/publicaciones/2023/05/23/43558-B/01/2319485.pdf
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

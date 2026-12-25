@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 562
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is a high-risk drug under the 1999 ordinance. Small personal possession and growing
   have shorter prison ranges, a fine, or both; a fine alone is expressly possible.
@@ -101,6 +101,26 @@ segments:
     sources:
       - law
 context:
+  treatment:
+    text: >-
+      A court in Niger can ask a convicted person who is dependent on drugs to accept
+      treatment, instead of the sentence or on top of it.[@law] Refusing it carries one to
+      five years in prison, a fine, or both.[@law]
+    sources:
+      - law
+  paraphernalia:
+    text: >-
+      Providing a place for the use of high-risk drugs in Niger carries five to ten years in
+      prison, a fine, or both.[@law] The same applies to people who run hotels, bars,
+      restaurants or clubs and tolerate it there.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      The maximum penalty for drug crimes in Niger is doubled when drugs are offered to a
+      minor, when a minor takes part, or when it happens in a school.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       There is no legal way to get cannabis. Small quantities for personal consumption carry
@@ -196,6 +216,8 @@ sources:
     title: UNODC SHERLOC — Niger, Ordonnance n° 99-42 relative à la lutte contre la drogue (PDF)
     url: >-
       https://sherloc.unodc.org/cld/uploads/res/document/ner/ordonnance-no--99-42_html/ORDONNANCE_No99-42.pdf
+    locator: >-
+      Articles 97, 107 and 115 on places, minors and treatment
   compilation:
     title: Niger pharmaceutical regulator — Legislative and regulatory compilation, 2019 edition
     url: https://anrp.ne/wp-content/uploads/2024/08/recueil_textes_legislatifs-reglementaires-edition-2019.pdf

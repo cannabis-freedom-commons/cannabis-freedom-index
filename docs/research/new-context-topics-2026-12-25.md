@@ -268,20 +268,50 @@ Limits:
 - North Macedonia: the criminal code as consolidated to 2018; the 2023 amendment read here changes only article 215.
 - San Marino: the 1997 law on minors is also printed as an annex to the 2026 edition of the criminal code.
 
+## Fourteenth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | cl cr jo kw lk lt mu nc ne pf qa ro sa tn ye zm |
+| `paraphernalia` | cl cr jo kw mu nc ne pf qa ro sa tn ye zm |
+| `youth` | cl cr hn jo kw lt mu nc ne pf qa ro sa tn zm |
+
+Laws whose usual page did not open, read in another copy. Each copy is cited as its own source.
+
+Limits:
+
+- Mauritius: the 2000 act as passed, with the 2022 amendment. That amendment repealed treatment ordered by a court
+  and replaced it with the panel. Changes between 2000 and 2022 were not read, so the fine for a pipe is left out.
+  The visitors text still described the repealed court treatment and was corrected.
+- Chile: text of April 2014. The 2023 and 2026 amendments were read for articles 12, 19 and 50; other changes between
+  2014 and 2023 were not checked.
+- Lithuania: English translation, version valid until 30 September 2018. The current articles did not open.
+- Tunisia: the 1992 text. A reform was still in committee in September 2026; no vote was found.
+- Romania: text with changes to March 2025. Bills to change the law were pending in 2026; no adoption was found.
+- Costa Rica: the copy carries no date for its last change.
+- Saudi Arabia, Qatar, Yemen and Jordan: Arabic copies on a university page, a legal portal and a law firm's page, not
+  the official gazettes. The Saudi text also lists flogging, which is left out of the sentences.
+- Yemen: no rule on minors was found. Lithuania and Honduras: no rule on places was found in the articles read.
+- Sri Lanka: only the treatment act; the drugs ordinance did not open, so pipes, places and minors stay open.
+- Honduras: the code as gazetted in 2019; later changes to article 312 were not checked.
+- New Caledonia and French Polynesia: the French codes state that these articles apply there.
+
 ## Next countries
 
-62 profiles have none of these three topics yet: al aw az bj bw cd cl cr cw cy ec eh er fo gg gl gm gq hn jo ki
-kn kp kw lc lk lr lt ly md me mm mu mw nc ne nr pf pg pr pw qa ro rw sa sb so sr ss sx sy th tn to tv ve vi xk
-xs xt ye zm.
+45 profiles have none of these three topics yet: al aw az bj bw cd cw cy ec eh er fo gg gl gm gq ki kn kp lc lr
+ly md me mm mw nr pg pr pw rw sb so sr ss sx sy th to tv ve vi xk xs xt.
 
-Searched, with no usable clause found: Eritrea (the 2015 code is not in force), Tuvalu, Malawi, Tonga, Zambia, Sint
+Searched, with no usable clause found: Eritrea (the 2015 code is not in force), Tuvalu, Malawi, Tonga, Sint
 Maarten, Kosovo, DR Congo, Greenland, Somaliland, Saint Kitts and Nevis.
-The cited copy did not open or has no text: Cyprus, Gambia, Guernsey, Kuwait, Lithuania, Mauritius, Moldova, Palau,
-Papua New Guinea, Romania and Venezuela.
-Also closed on this check: Albania (new code), Botswana, Costa Rica, Jordan, Qatar, Saudi Arabia, Sri Lanka and Yemen.
+The cited copy did not open or has no text: Cyprus, Gambia, Guernsey, Moldova, Palau, Papua New Guinea
+and Venezuela.
+Also closed on this check: Albania (new code) and Botswana.
 
 Read for the thirteenth group with nothing usable: Nauru, Solomon Islands, Tuvalu and Tonga (pipes and places only for
 opium, or tools for making drugs), Suriname, South Sudan, Benin, Faroe Islands, Libya, Syria (text does not extract),
 Transnistria (contents list only) and Kosovo (the 2019 code is a title page).
-Closed again: Chile, Costa Rica, Honduras, Puerto Rico, Romania and Tunisia (invalid certificate).
+Closed again: Puerto Rico.
 Liberia: the 2014 law has clauses on treatment, places and minors, but the later 2023 law did not open.
+Other copies tried for the fourteenth group: Cyprus (site blocks), Botswana (gone), Papua New Guinea and Puerto Rico
+(no answer), Venezuela (blocked), Kosovo (archive asks for a browser check; the ministry copy is gone). Moldova opened
+but the clauses were not found in the extracted text. Thailand: the copy found is the penal code, not the drug code.

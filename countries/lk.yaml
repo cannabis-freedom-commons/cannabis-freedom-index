@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 144
 recreational: illegal
 medical: limited
-updated: '2026-12-20'
+updated: '2026-12-25'
 summary: >-
   Illegal, but licensed Ayurvedic practitioners may dispense cannabis preparations. A separate
   export-only cultivation scheme began licensing foreign investors in 2025.
@@ -207,6 +207,15 @@ segments:
       - ord2024
       - morning24
 context:
+  treatment:
+    text: >-
+      People in Sri Lanka can ask to enter a drug treatment centre themselves, and parents can
+      ask for a minor.[@treat07] Police can also have a person medically examined and brought
+      before a magistrate, who orders compulsory treatment if the person is dependent on
+      drugs.[@treat07] A court can send someone convicted of a drug offence to a centre
+      too.[@treat07]
+    sources:
+      - treat07
   recreational:
     text: >-
       All recreational use is prohibited: the Ordinance bans possessing, consuming or using any
@@ -369,6 +378,10 @@ context:
       - ord2024
       - nddcb24
 sources:
+  treat07:
+    type: law
+    title: "Drug Dependant Persons (Treatment and Rehabilitation) Act — full text, SriLankaLaw, sections 9 and 10"
+    url: https://www.srilankalaw.lk/drug-dependant-persons-treatment-and-rehabilitation-act/
   act27:
     title: "Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act No. 27 of 2026"
     url: "https://documents.gov.lk/api/content-file-proxy?file=%2Fact-content%2FPl+15932%5BE%5D_1793879018.pdf"

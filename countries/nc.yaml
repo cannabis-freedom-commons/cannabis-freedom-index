@@ -12,7 +12,7 @@ words:
   - { word: paka, lang: New Caledonian French, meaning: "cannabis, the local slang name", sources: [lnc26] }
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis, locally called paka, is illegal and grown illicitly, and even CBD is still listed as a
   narcotic, unlike in mainland France. In June 2026 the Congress adopted a 2026–2030 plan to build
@@ -70,6 +70,27 @@ segments:
       - la1ere24
       - delib26
 context:
+  treatment:
+    text: >-
+      French law applies in New Caledonia, and a prosecutor can order someone caught using
+      drugs to accept medical care or monitoring for six months, renewable up to three
+      times.[@cspfull] Someone who completes it is not prosecuted.[@cspfull]
+    sources:
+      - cspfull
+  paraphernalia:
+    text: >-
+      Making drug use easier for others in New Caledonia, by any means, carries up to ten
+      years in prison.[@cpfull] The rule does not name pipes, bars or homes.[@cpfull]
+    sources:
+      - cpfull
+  youth:
+    text: >-
+      Selling or offering cannabis for personal use in New Caledonia carries up to five years
+      in prison, or ten when the buyer is a minor or it happens in or around a
+      school.[@cpfull] Directly encouraging a minor to use drugs carries up to five years, or
+      seven if the child is under 15 or it happens at a school.[@cpfull]
+    sources:
+      - cpfull
   recreational:
     text: >-
       There is no legal way to get cannabis, and even CBD is banned.[@lnc24] It is still widely used:
@@ -167,6 +188,14 @@ context:
       - delib26
       - lnc26
 sources:
+  cspfull:
+    type: law
+    title: "Code de la santé publique — full text as of 24 December 2026, reproduced by codes.droit.org, articles L3423-1, L3842-1 and L3842-4"
+    url: https://codes.droit.org/PDF/Code%20de%20la%20sant%C3%A9%20publique.pdf
+  cpfull:
+    type: law
+    title: "Code pénal — full text as of 18 December 2026, reproduced by codes.droit.org, articles 222-37, 222-39, 227-18 and 711-1"
+    url: https://codes.droit.org/PDF/Code%20p%C3%A9nal.pdf
   nc17:
     title: >-
       Gouvernement de la Nouvelle-Calédonie — Sécurité routière, communiqué (26 December

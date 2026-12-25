@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 887
 recreational: death
 medical: none
-updated: 2026-10-25
+updated: '2026-12-25'
 summary: >-
   Holding or growing cannabis for personal use carries five years in prison, with residential
   treatment possible instead. Unpaid supply can bring death or twenty-five years.
@@ -108,6 +108,20 @@ segments:
     sources:
       - law93
 context:
+  treatment:
+    text: >-
+      People who use drugs in Yemen and go to a clinic for treatment on their own are not
+      prosecuted, but must stay for six months to two years.[@l3full] A court can also send a
+      person dependent on drugs to a clinic instead of prison.[@l3full]
+    sources:
+      - l3full
+  paraphernalia:
+    text: >-
+      Running or preparing a place for drug use in Yemen carries the death penalty or 25 years
+      in prison.[@l3full] Knowingly being in such a place while drugs are used carries up to
+      one year.[@l3full]
+    sources:
+      - l3full
   recreational:
     text: >-
       All recreational use is prohibited. Personal use carries five years with a treatment
@@ -223,6 +237,10 @@ context:
       - ym26
       - ydn26
 sources:
+  l3full:
+    type: law
+    title: "Law 3 of 1993 on narcotic drugs — full Arabic text, Mohamah, articles 34, 38 and 40"
+    url: https://www.mohamah.net/law/?p=63436
   wb2007:
     title: "World Bank — Yemen: Towards Qat Demand Reduction (2007)"
     url: https://documents1.worldbank.org/curated/en/500871468183253500/pdf/397380YE.pdf

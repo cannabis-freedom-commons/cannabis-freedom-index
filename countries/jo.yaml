@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 400
 recreational: death
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Cannabis remains criminal: personal plant possession can bring one to six months, a JOD200–500
   fine, or both; resin carries one to three years plus a fine. First personal-use offences leave no
@@ -155,6 +155,25 @@ segments:
       - l23
       - cbd23
 context:
+  treatment:
+    text: >-
+      Someone in Jordan who asks for treatment before being caught, or whose relative asks for
+      them, is not prosecuted for using drugs.[@l23full] A court can also order treatment in a
+      clinic or regular visits to one instead of a sentence.[@l23full]
+    sources:
+      - l23full
+  paraphernalia:
+    text: >-
+      Preparing or running a place for drug use in Jordan carries at least five years in
+      prison with labour and a fine of 3,000 to 15,000 dinars.[@l23full]
+    sources:
+      - l23full
+  youth:
+    text: >-
+      Supplying drugs to a minor in Jordan, or using a minor to do it, carries at least ten
+      years in prison with labour and a fine, instead of at least five.[@l23full]
+    sources:
+      - l23full
   recreational:
     text: >-
       There is no legal recreational supply. Plant possession for personal use brings one to six
@@ -289,6 +308,10 @@ context:
       - l23
       - openalex
 sources:
+  l23full:
+    type: law
+    title: "Law 23 of 2016 on narcotic drugs, with changes to 2026 — full Arabic text, Hamat al-Haq law firm, articles 9, 15 and 18"
+    url: https://jordan-lawyer.com/2021/09/28/narcotic-drugs-and-psychotropic-substances-law/
   l23:
     type: law
     title: >-

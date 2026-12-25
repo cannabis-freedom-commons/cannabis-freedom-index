@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 440
 recreational: illegal
 medical: limited
-updated: '2026-10-27'
+updated: '2026-12-25'
 summary: >-
   Possession of any amount has been a criminal offence since 2017; decriminalisation has been
   repeatedly debated. Cannabinoid medicines are permitted.
@@ -164,6 +164,19 @@ segments:
     sources:
       - vapris
 context:
+  treatment:
+    text: >-
+      Someone in Lithuania who voluntarily asks a health centre for medical help is not held
+      criminally liable for having had drugs for their own use.[@ccen]
+    sources:
+      - ccen
+  youth:
+    text: >-
+      Distributing drugs to minors in Lithuania carries three to twelve years in
+      prison.[@ccen] Persuading a minor to use drugs, or helping them get drugs for use,
+      carries three to ten years.[@ccen]
+    sources:
+      - ccen
   production:
     status: medical
     text: >-
@@ -297,6 +310,10 @@ context:
       - klaipeda
       - hempguide
 sources:
+  ccen:
+    type: law
+    title: "Criminal Code of Lithuania — English translation, version valid until 30 September 2018, articles 259, 261 and 264"
+    url: https://e-seimas.lrs.lt/rs/legalact/TAD/28b18041843311e89188e16a6495e98c
   hempcurrent:
     title: Lithuanian Food and Veterinary Service — hemp plant and finished-food THC limits
     url: >-

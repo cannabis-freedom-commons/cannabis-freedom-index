@@ -9,7 +9,7 @@ words:
     meaning: The word army seizure reports and the press use for the drug, from field-eradication communiqués to the marijuana boom
     sources:
       - pl25
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Since 25 June 2020 the criminal code punishes cannabis trafficking, cultivation and possession
   for those purposes with four to seven years, or one to three when the case is of lesser
@@ -112,6 +112,12 @@ context_not_applicable:
       sentence.[@wikipdp]
     sources: [wikipdp]
 context:
+  youth:
+    text: >-
+      Supplying drugs to someone under 18 in Honduras, or using them to deal, carries ten to
+      fifteen years in prison and a fine.[@penalgaceta]
+    sources:
+      - penalgaceta
   recreational:
     text: >-
       There is no legal way to get cannabis. The 1989 personal-use rule was repealed in 2020,
@@ -228,6 +234,10 @@ context:
       - cp323
       - hrn26
 sources:
+  penalgaceta:
+    type: law
+    title: "Código Penal, Decreto 130-2017 — La Gaceta No. 34,940, 10 May 2019, articles 311 and 312"
+    url: https://www.icnl.org/wp-content/uploads/2Codigo-Penal-de-Honduras-2019-Gaceta-34940.pdf
   cp323:
     title: >-
       Honduras — Criminal Code, Decreto 130-2017, article 323, La Gaceta no. 34,940 (copy of

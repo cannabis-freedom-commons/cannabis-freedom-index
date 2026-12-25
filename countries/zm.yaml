@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 894
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The Cannabis Act of 2021 would license medicinal growing, but it has not come into force.
   Industrial hemp has been under licence since 3 January 2025. Possession without lawful
@@ -88,6 +88,27 @@ segments:
     sources:
       - hemp
 context:
+  treatment:
+    text: >-
+      A court in Zambia can send a convicted person who is addicted to a drug to a treatment
+      centre.[@ndpsfull] When the treatment ends, the court looks at the sentence again and
+      can discharge the person.[@ndpsfull] People can also go to a centre on their
+      own.[@ndpsfull]
+    sources:
+      - ndpsfull
+  paraphernalia:
+    text: >-
+      Having a tool for using drugs without permission in Zambia carries up to ten years in
+      prison.[@ndpsfull] Allowing drug use on premises you occupy or control carries up to
+      five years.[@ndpsfull]
+    sources:
+      - ndpsfull
+  youth:
+    text: >-
+      Courts in Zambia must take into account, when sentencing, whether drugs were offered to
+      a child, a child was used in the crime, or it happened in or near a school.[@ndpsfull]
+    sources:
+      - ndpsfull
   research:
     status: licensed
     text: >-
@@ -212,6 +233,10 @@ context:
     sources:
       - unodc_szr
 sources:
+  ndpsfull:
+    type: law
+    title: "Narcotic Drugs and Psychotropic Substances Act No. 35 of 2021 — Parliament of Zambia, sections 25, 26, 77, 79 and 80"
+    url: https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2035%20OF%202021%2C%20THE%20NARCOTIC%20DRUGS%20AND%20PSYCHOTROPIC%20SUBSTANCE%20ACT%2C%202021.pdf
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/

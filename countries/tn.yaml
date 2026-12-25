@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 788
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Law 52 still makes use or possession of any amount a crime with one to five years, though since
   2017 judges may go below the minimum. A full rewrite has been in committee since 2025.
@@ -160,6 +160,28 @@ answers:
     answer: no
     text: No legal source; only authorised medicine and research are excepted
 context:
+  treatment:
+    text: >-
+      A person dependent on drugs in Tunisia can ask for treatment once, before being caught,
+      and is then not prosecuted.[@l52full] Prosecution resumes if they leave the treatment
+      without their doctors' agreement.[@l52full] A court can also order a convicted user to
+      undergo detoxification.[@l52full]
+    sources:
+      - l52full
+  paraphernalia:
+    text: >-
+      Setting up or using a place for drug use in Tunisia carries ten to twenty years in
+      prison and a fine, even without payment.[@l52full] Knowingly visiting such a place
+      carries six months to three years and a fine.[@l52full] Close family of the person who
+      set it up, and people who live there, are exempt from the rule on visiting.[@l52full]
+    sources:
+      - l52full
+  youth:
+    text: >-
+      In Tunisia, a drug offence brings the maximum penalty when it is committed in a school
+      against or through someone under 18.[@l52full]
+    sources:
+      - l52full
   research:
     status: licensed
     text: >-
@@ -286,6 +308,10 @@ context:
     sources:
       - zatla_word
 sources:
+  l52full:
+    type: law
+    title: "Loi n° 92-52 du 18 mai 1992 — full text, UNODC SHERLOC, articles 7, 8, 11 and 18–20"
+    url: https://sherloc.unodc.org/cld/uploads/res/document/tun/loi-no--92-52_html/Loi_n_92-52_du_18_mai_1992fr.pdf
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/
