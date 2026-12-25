@@ -9,7 +9,7 @@ words:
     meaning: The law's word for the plant — growing marihuana without authorisation is treated as trafficking
     sources:
       - fc
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal possession of up to 20 g of marijuana can mean six months to two years in prison. An
   intent to distribute or sell can mean three to ten years at any amount, including below 20 g.
@@ -126,6 +126,20 @@ segments:
     sources:
       - fc
 context:
+  treatment:
+    text: >-
+      A commission of doctors in the Dominican Republic checks whether someone charged with
+      simple possession is dependent on drugs.[@l5088] If so, it can recommend treatment in a
+      public or private centre.[@l5088] The time spent there counts towards the
+      sentence.[@l5088]
+    sources:
+      - l5088
+  youth:
+    text: >-
+      Using minors to deal drugs in the Dominican Republic counts as an aggravating
+      circumstance.[@l5088] So does using a school or the area within 25 metres of it.[@l5088]
+    sources:
+      - l5088
   recreational:
     text: >-
       There is no legal recreational supply. Personal possession up to 20 g of marijuana (5 g
@@ -257,6 +271,8 @@ sources:
   l5088:
     title: Ley No. 50-88 sobre Drogas y Sustancias Controladas, as notified to the WTO (PDF)
     url: https://www.importlicensing.wto.org/sites/default/files/members/44/Ley%20No.50%20-%20Drogas%20y%20sustancias%20controladas_30.05.1988.pdf
+    locator: >-
+      Articles 53–55 on treatment; Article 85 on minors and schools
   wiki:
     title: Wikipedia — Cannabis in the Dominican Republic
     url: https://en.wikipedia.org/wiki/Cannabis_in_the_Dominican_Republic

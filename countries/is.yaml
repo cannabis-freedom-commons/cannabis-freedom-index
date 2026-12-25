@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 352
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: Possession of small amounts is punished with a fine.
 scores:
   possession: 2
@@ -75,6 +75,14 @@ segments:
     sources:
       - ima
 context:
+  paraphernalia:
+    text: >-
+      Iceland allows licensed rooms where people aged 18 and over can use drugs under the
+      supervision of staff.[@act65] Users may carry the amount they plan to use there.[@act65]
+      Only municipalities, health institutions and non-profit groups can get a
+      licence.[@act65]
+    sources:
+      - act65
   recreational:
     text: >-
       There is no legal way to get cannabis. Adults buy hashish from dealers and use in private:
@@ -207,6 +215,8 @@ sources:
   act65:
     title: Lög um ávana- og fíkniefni, nr. 65/1974 (Alþingi, current text)
     url: https://www.althingi.is/lagas/nuna/1974065.html
+    locator: >-
+      Article 2a on supervised rooms
   nsfk:
     title: >-
       Nordic Research Council for Criminology — Retreat or entrenchment? Drug policies in Iceland

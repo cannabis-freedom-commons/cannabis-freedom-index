@@ -247,14 +247,41 @@ Limits:
 - Mozambique and Cabo Verde: the third edition of the collection of Portuguese-language drug laws.
 - Myanmar was read but left out: the 2018 amendment that changed the rules for users did not open.
 
+## Thirteenth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | do gf gp la li mq pk re sm tz xa |
+| `paraphernalia` | eg gf gp is mk mp mq re sm tz xa |
+| `youth` | bs do eg gf gp la mk mp mq pk re sm tz xa |
+
+New sources: the French health code and criminal code, already used for France, for French Guiana, Guadeloupe,
+Martinique and Réunion. French national law applies there directly, and the articles used name no exception for them.
+
+Limits:
+
+- Pakistan: federal law. Punjab and Sindh have their own drug laws; only Sindh's school rule was found.
+- Tanzania: the mainland law as revised in 2019. The 2026 act changes only a few words in the sections used; changes
+  between the two were not checked. Zanzibar has its own law.
+- Egypt: articles 34 and 35 as quoted by Parlmany in 2024, not the official gazette.
+- Liechtenstein: the consolidated text of 2015.
+- North Macedonia: the criminal code as consolidated to 2018; the 2023 amendment read here changes only article 215.
+- San Marino: the 1997 law on minors is also printed as an annex to the 2026 edition of the criminal code.
+
 ## Next countries
 
-78 profiles have none of these three topics yet: al aw az bj bs bw cd cl cr cw cy do ec eg eh er fo gf gg gl gm
-gp gq hn is jo ki kn kp kw la lc li lk lr lt ly md me mk mm mp mq mu mw nc ne nr pf pg pk pr pw qa re ro rw sa
-sb sm so sr ss sx sy th tn to tv tz ve vi xa xk xs xt ye zm.
+62 profiles have none of these three topics yet: al aw az bj bw cd cl cr cw cy ec eh er fo gg gl gm gq hn jo ki
+kn kp kw lc lk lr lt ly md me mm mu mw nc ne nr pf pg pr pw qa ro rw sa sb so sr ss sx sy th tn to tv ve vi xk
+xs xt ye zm.
 
 Searched, with no usable clause found: Eritrea (the 2015 code is not in force), Tuvalu, Malawi, Tonga, Zambia, Sint
-Maarten, Kosovo, DR Congo, Greenland, San Marino, Somaliland, Saint Kitts and Nevis and Egypt (only the 1960 text).
+Maarten, Kosovo, DR Congo, Greenland, Somaliland, Saint Kitts and Nevis.
 The cited copy did not open or has no text: Cyprus, Gambia, Guernsey, Kuwait, Lithuania, Mauritius, Moldova, Palau,
 Papua New Guinea, Romania and Venezuela.
 Also closed on this check: Albania (new code), Botswana, Costa Rica, Jordan, Qatar, Saudi Arabia, Sri Lanka and Yemen.
+
+Read for the thirteenth group with nothing usable: Nauru, Solomon Islands, Tuvalu and Tonga (pipes and places only for
+opium, or tools for making drugs), Suriname, South Sudan, Benin, Faroe Islands, Libya, Syria (text does not extract),
+Transnistria (contents list only) and Kosovo (the 2019 code is a title page).
+Closed again: Chile, Costa Rica, Honduras, Puerto Rico, Romania and Tunisia (invalid certificate).
+Liberia: the 2014 law has clauses on treatment, places and minors, but the later 2023 law did not open.

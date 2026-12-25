@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 807
 recreational: decriminalised
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Since February 2023, the Criminal Code expressly excludes possession for personal use from
   punishment. Drug use still brings a separate misdemeanour fine, and unauthorised production and
@@ -139,6 +139,19 @@ words:
   - { word: Марихуана, lang: Macedonian, meaning: "marijuana", sources: [wiktionary-marihuana-mk] }
   - { word: Хашиш, lang: Macedonian, meaning: "hashish", sources: [wiktionary-hasis-mk] }
 context:
+  paraphernalia:
+    text: >-
+      Providing a room for drug use in North Macedonia, giving someone drugs to use, or
+      persuading them to do so carries one to five years in prison.[@code]
+    sources:
+      - code
+  youth:
+    text: >-
+      Persuading or helping a child aged 14 or over to use drugs in North Macedonia carries
+      one to ten years in prison.[@code] If the child is under 14, it is at least four
+      years.[@code]
+    sources:
+      - code
   research:
     status: licensed
     text: >-

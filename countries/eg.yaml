@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 818
 recreational: death
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-25'
 summary: >-
   Hashish and bango are widely used, but the law is harsh: prison for possession, and large-scale
   trafficking can carry the death penalty.
@@ -99,6 +99,18 @@ segments:
     sources:
       - law
 context:
+  paraphernalia:
+    text: >-
+      Running or preparing a place for drug use in Egypt for payment carries life imprisonment
+      or death.[@parl24] Without payment, it carries life imprisonment.[@parl24]
+    sources:
+      - parl24
+  youth:
+    text: >-
+      In Egypt, dealing in drugs carries the death penalty when the drugs are given or sold to
+      someone under 21, or when someone under 21 is used to commit the crime.[@parl24]
+    sources:
+      - parl24
   death_penalty:
     text: >-
       Cultivation is punished with life imprisonment, or death where an intent to traffic is
@@ -242,6 +254,8 @@ sources:
   parl24:
     title: "Parlmany — report on the penalties of the narcotics law as amended by Law 122 of 1989, 4 September 2024"
     url: https://www.parlmany.com/News/7/556264/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%AA%D8%B9%D8%A7%D8%B7%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D8%AA%D8%AC%D8%A7%D8%B1-%D9%81%D9%8A%D9%87%D8%A7-%D8%A8%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B5%D8%A7%D8%B1%D9%85%D8%A9-%D8%AA%D8%B5%D9%84-%D9%84%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85
+    locator: >-
+      Articles 34 and 35 as quoted
   watan19:
     title: "Al-Watan (Tarek Abbas) — penalties under the narcotics law from use to smuggling and trafficking, 3 May 2019"
     url: https://www.elwatannews.com/news/details/4142554

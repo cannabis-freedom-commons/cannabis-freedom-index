@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 418
 recreational: illegal
 medical: limited
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Cannabis possession can lead to treatment or prison; licensed low-THC hemp medicines are
   permitted.
@@ -199,6 +199,20 @@ segments:
       - hemp
       - penal
 context:
+  treatment:
+    text: >-
+      In Laos, someone caught with less than five grams of cannabis for their own use is
+      treated as a victim and sent for treatment.[@penal] A person who becomes dependent again
+      after a first treatment is criticised in public and fined.[@penal] After a second
+      treatment, the penalty is three months to one year in prison.[@penal]
+    sources:
+      - penal
+  youth:
+    text: >-
+      Forcing or tempting a child to use drugs in Laos carries five to ten years in prison and
+      a fine.[@penal]
+    sources:
+      - penal
   recreational:
     text: >-
       All recreational use is prohibited: under five grams for consumption leads to treatment, five

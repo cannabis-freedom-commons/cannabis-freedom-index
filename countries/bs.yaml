@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 44
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis remains criminal. The 2024 Act created a Cannabis Authority, but its possession,
   medical-use and licensing provisions have not been brought into force.
@@ -101,6 +101,12 @@ segments:
       - appointed_day
       - trib26
 context:
+  youth:
+    text: >-
+      Holding drugs in the Bahamas to supply them to a child or young person carries up to 40
+      years in prison, a fine of $750,000, or both.[@dda]
+    sources:
+      - dda
   hemp:
     status: none
     text: >-
@@ -242,6 +248,8 @@ sources:
   dda:
     title: Bahamas Laws Online — Dangerous Drugs Act (Chapter 228)
     url: https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2000/2000-0043/2000-0043.pdf
+    locator: >-
+      Section 22 on supply to children
   not_in_force:
     title: Bahamas Laws Online — Amending Acts Not in Force
     url: https://laws.bahamas.gov.bs/cms/legislation/acts_only/amending-acts-not-in-force.html

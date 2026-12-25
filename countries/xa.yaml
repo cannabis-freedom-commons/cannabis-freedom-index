@@ -8,7 +8,7 @@ disputed:
 flag: 🏳️
 recreational: death
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Cannabis use brings three days’ administrative arrest; possession and growing carry prison terms.
   The highest supply tiers allow life or death on paper, but the death penalty has been under a
@@ -150,6 +150,23 @@ segments:
       - court
       - admin
 context:
+  treatment:
+    text: >-
+      People in Abkhazia who go to a medical institution for help with their drug use are not
+      punished for using drugs.[@admin]
+    sources:
+      - admin
+  paraphernalia:
+    text: >-
+      Running a place for drug use in Abkhazia carries six to eight years in prison.[@code]
+    sources:
+      - code
+  youth:
+    text: >-
+      Persuading someone to use drugs in Abkhazia carries six to eight years in prison, or
+      eight to ten if the person is a minor.[@code]
+    sources:
+      - code
   death_penalty:
     text: >-
       The highest supply/import tiers allow life or death where mitigating circumstances are absent;

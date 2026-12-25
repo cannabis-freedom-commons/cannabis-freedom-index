@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 834
 recreational: illegal
 medical: none
-updated: "2026-12-23"
+updated: '2026-12-25'
 summary: >-
   Mainland Tanzania provides at least thirty years for unlawful cannabis cultivation. A separate
   small-personal-use tier allows a fine, prison or both; trafficking penalties can reach life
@@ -125,6 +125,27 @@ segments:
     sources:
       - uk
 context:
+  treatment:
+    text: >-
+      In mainland Tanzania, a court can send someone convicted of using drugs to a hospital
+      for treatment instead of prison.[@dcea] The person must be dependent on drugs, agree to
+      it and be examined by a medical expert.[@dcea]
+    sources:
+      - dcea
+  paraphernalia:
+    text: >-
+      Having a pipe or other tool for using drugs in mainland Tanzania, or being in a place
+      used for it, carries a fine of at least one million shillings, three years in prison, or
+      both.[@dcea] Owners and managers who allow drug use on their premises face at least
+      three years, a fine of at least five million shillings, or both.[@dcea]
+    sources:
+      - dcea
+  youth:
+    text: >-
+      Giving drugs to someone under 18 in mainland Tanzania carries at least 30 years in
+      prison.[@dcea]
+    sources:
+      - dcea
   recreational:
     text: >-
       There is no legal recreational supply, and CBD is treated as cannabis — nothing is lawfully
@@ -302,6 +323,8 @@ sources:
       Drug Control and Enforcement Act, Chapter 95, section 2 (Tanzania Legal Information
       Institute)
     url: https://tanzlii.org/akn/tz/act/2015/5/eng@2019-11-30
+    locator: >-
+      Sections 18–20 and 31
   wiki:
     title: Wikipedia — Cannabis in Tanzania
     url: https://en.wikipedia.org/wiki/Cannabis_in_Tanzania

@@ -16,7 +16,7 @@ words:
     meaning: The Code's defined term — marijuana includes seeds, while usable marijuana excludes them
     sources:
       - codeHome
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   The Northern Mariana Islands legalised adult and medical use in September 2018. Adults 21 and over
   may carry an ounce, keep eight at home and grow their own. Licensed shops and lounges opened in
@@ -167,6 +167,21 @@ segments:
       - abtc26
       - ccr25
 context:
+  paraphernalia:
+    text: >-
+      Using cannabis in a public place in the Northern Mariana Islands carries a fine of $250,
+      or $1,000 for repeat offences.[@law18] It may not be used or carried in government
+      buildings, schools or places licensed to serve alcohol.[@law18,law19]
+    sources:
+      - law18
+      - law19
+  youth:
+    text: >-
+      Using cannabis in front of anyone under 21 in the Northern Mariana Islands carries a
+      fine of $250, or $1,000 for repeat offences.[@law18,law19]
+    sources:
+      - law18
+      - law19
   recreational:
     text: >-
       Adults 21 and over may possess up to one ounce in public and eight ounces at home, plus solid

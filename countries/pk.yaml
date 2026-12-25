@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 586
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Illegal, yet charas is widely used and largely tolerated in parts of the country. The cannabis
   regulator publishes licence categories and application requirements for medicinal cultivation,
@@ -223,6 +223,21 @@ segments:
       - cnsa23
       - ccra_scope
 context:
+  treatment:
+    text: >-
+      Pakistan's federal drug law tells the provinces to register people dependent on drugs
+      and to set up treatment centres.[@cnsa23] The federal government pays for a person's
+      first compulsory detoxification.[@cnsa23]
+    sources:
+      - cnsa23
+  youth:
+    text: >-
+      Under Pakistan's federal drug law, an offence in or near a school, college or university
+      brings the maximum penalty for that offence.[@cnsa23] Sindh province has the same rule
+      within 300 metres of a school.[@sindh24]
+    sources:
+      - cnsa23
+      - sindh24
   research:
     status: licensed
     text: >-

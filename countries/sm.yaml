@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 674
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession and use are still offences, but since December 2023 an adult with less than three grams
   faces a fine instead of prison. Larger amounts carry six months to three years, growing and
@@ -135,6 +135,27 @@ segments:
       - amend2023
       - asccfaq
 context:
+  treatment:
+    text: >-
+      In cases about drugs for personal use, a judge in San Marino can order treatment,
+      including a stay in a hospital or a treatment community.[@druglaw] If it goes well, the
+      time spent there can count as part of the sentence.[@druglaw]
+    sources:
+      - druglaw
+  paraphernalia:
+    text: >-
+      Setting up a place in San Marino where people meet to use drugs carries three months to
+      one year in prison.[@code2026] The same penalty applies to anyone who goes there to use
+      them.[@code2026]
+    sources:
+      - code2026
+  youth:
+    text: >-
+      Penalties for supplying drugs in San Marino are raised when the person who receives them
+      is 21 or younger.[@druglaw,code2026]
+    sources:
+      - druglaw
+      - code2026
   production:
     text: >-
       Businesses can seek authorisation for medical cannabis cultivation, processing and wholesale

@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 438
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Personal possession, use and growing for one’s own consumption are criminal contraventions
   usually punishable by a fine. Cannabis-type narcotics at or above 1% THC are controlled;
@@ -134,6 +134,14 @@ segments:
       - report25
       - betmg
 context:
+  treatment:
+    text: >-
+      A court in Liechtenstein can postpone a prison sentence of up to five years, or a fine,
+      when the crime was caused by drug dependence and the person goes into treatment.[@law]
+      The sentence is carried out after all if they do not start the treatment or break it
+      off.[@law]
+    sources:
+      - law
   production:
     status: medical
     text: >-
@@ -319,6 +327,8 @@ sources:
   law:
     title: Betäubungsmittelgesetz (BMG) — consolidated text (gesetze.li, PDF)
     url: https://www.gesetze.li/konso/pdf/1983038000?version=13
+    locator: >-
+      Article 22 on treatment
   govt_drug_policy:
     title: Liechtenstein Government — Drug Policy Principles 2020
     url: >-
