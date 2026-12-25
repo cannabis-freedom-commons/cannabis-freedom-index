@@ -15,7 +15,7 @@ sources:
   - type: report
     title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
     url: https://krim.dk/?mdocs-file=477
-    locator: "Chapter I; pp. 23 and 26"
+    locator: "pp. 8, 24, 27 and 56"
   - type: report
     title: "Aarhus University, Department of Psychology — Legalisering af cannabis: En gennemgang af forskningslitteratur (2024, in Danish)"
     url: https://psy.au.dk/fileadmin/site_files/filer_rusmiddelforskning/dokumenter/rapporter/2024/Legalisering_af_cannabis_En_gennemgang_af_forskningslitteratur_Rapport_2024.pdf
@@ -32,7 +32,7 @@ For Greenland, the law allowed "such modifications as arise out of the special l
 
 ## Cannabis came in through an older list
 
-The act does not mention cannabis. It let a minister decide which drugs were covered. Until a new list came out, the drugs in Denmark's opium law of 1936 still counted.[@1]
+The act does not mention cannabis. It let a minister decide which drugs were covered. Until a new list came out, the drugs in [Denmark's opium law of 1936](/history/denmark-opium-act-1936/) still counted.[@1]
 
 Marijuana was among them. A Danish government report of 1953 mentions a few smuggled marijuana cigarettes and says that the opium law covered them.[@4] So cannabis was part of the new law from the start, in Denmark and in Greenland.
 

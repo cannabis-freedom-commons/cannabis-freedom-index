@@ -32,7 +32,9 @@ drugs, including amphetamine preparations.
 
 The parliamentary summary records unanimous approval at the third reading. The
 measure emerged from an existing system of drug regulation rather than creating
-every Danish restriction on intoxicants from nothing.
+every Danish restriction on intoxicants from nothing. Cannabis had been under the
+opium law [since 1930](/history/denmark-opium-act-1930/), which punished dealing and
+supply but not possession.
 
 ## Permission and prohibition
 

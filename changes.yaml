@@ -30738,6 +30738,65 @@
     - title: Dangerous Drugs Act 1952 — current consolidated text and legislative history
       url: https://vlex.com/vid/dangerous-drugs-act-chapter-923861310
 
+- id: denmark-opium-act-1930
+  date: "1930-03-31"
+  category: ban
+  tags: [trade]
+  country: dk
+  title: Denmark puts cannabis under its opium law
+  description: >-
+    Denmark passed a new opium law to meet the 1925 Geneva drug treaty, which had added Indian hemp
+    to the drugs under international control.[@1,2] It joined the treaty three weeks later.[@3] This
+    was the first Danish control on cannabis, and it covered import and trade but not having the
+    drug for your own use.[@4] Selling or handing out a covered drug without permission was an
+    offence.[@2] Officials said at the time that the stricter rules hardly mattered for conditions
+    in Denmark.[@2] Possession became a crime [in 1955](/history/denmark-euphoriants-act-1955/).
+  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
+  checked: true
+  related: [geneva-opium-convention-1925, denmark-opium-act-1936, denmark-euphoriants-act-1955]
+  sources:
+    - title: "Svensk Juristtidning — Dansk lovgivning 1929–30, by Johannes Faurholt (1930, in Danish)"
+      url: https://svjt.se/svjt/1930/592
+    - type: report
+      title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+      url: https://krim.dk/?mdocs-file=477
+      locator: "pp. 13 and 24, on the 1925 convention and the law of 31 March 1930"
+    - type: law
+      title: "United Nations Treaty Collection — International Opium Convention, Geneva, 19 February 1925"
+      url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-6-a&chapter=6&clang=_en
+      locator: "Participants: Denmark, 23 April 1930"
+    - type: report
+      title: "Aarhus University, Department of Psychology — Legalisering af cannabis: En gennemgang af forskningslitteratur (2024, in Danish)"
+      url: https://psy.au.dk/fileadmin/site_files/filer_rusmiddelforskning/dokumenter/rapporter/2024/Legalisering_af_cannabis_En_gennemgang_af_forskningslitteratur_Rapport_2024.pdf
+      locator: "Section 3.0, Cannabispolitik i Danmark"
+
+- id: denmark-opium-act-1936
+  date: "1936-03-06"
+  category: other
+  tags: [trade, sentencing]
+  country: dk
+  title: Denmark renews its opium law, and marijuana stays covered
+  description: >-
+    A new opium law replaced [the one of 1930](/history/denmark-opium-act-1930/) after Denmark
+    joined the drug treaty of 1931.[@1] Only pharmacies and firms with a permit could import, make
+    or trade in the covered drugs, and patients needed a prescription.[@1] Illegal sale or supply
+    could bring up to six months in prison.[@1] Buying or having the drugs was not a crime.[@1] A
+    government report of 1953 says the law covered marijuana, but knew of only a few smuggled
+    cigarettes.[@1] The law lasted until [the drug act of
+    1955](/history/denmark-euphoriants-act-1955/).[@2]
+  unscored: "It carried on the 1930 controls on trade; no change in how cannabis was treated is documented."
+  checked: true
+  related: [denmark-opium-act-1930, denmark-opium-convention-protocol-1949, denmark-euphoriants-act-1955]
+  sources:
+    - type: report
+      title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
+      url: https://krim.dk/?mdocs-file=477
+      locator: "pp. 24, 27, 49 and 56"
+    - type: law
+      title: "United Nations — Denmark: Act No. 169 of 24 May 1955, Narcotic Substances Act, E/NL.1955/99"
+      url: https://digitallibrary.un.org/record/1296485/files/e-nl-1955-99-e.pdf
+      locator: "Article 4"
+
 - id: denmark-euphoriants-act-1955
   date: "1955-05-24"
   category: ban
@@ -30745,11 +30804,12 @@
   title: Denmark passes the Euphoriant Substances Act
   description: >-
     The act made it a crime to possess cannabis without permission, with up to two years in
-    prison.[@1,2] The opium law of 1936 had covered marijuana too, but punished only dealing and
-    supply, not possession.[@2] Patients could still have controlled drugs on prescription.[@1] The act is
-    still the basis of Danish drug law.[@3]
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
+    prison.[@1,2] [The opium law of 1936](/history/denmark-opium-act-1936/) had covered marijuana
+    too, but punished only dealing and supply, not possession.[@2] Patients could still have
+    controlled drugs on prescription.[@1] The act is still the basis of Danish drug law.[@3]
+  before: {possession: 10, cultivation: 10, enforcement: 8, sharing: 1, consumption: 10, access: 3}
   checked: true
+  related: [denmark-opium-act-1930, denmark-opium-act-1936]
   sources:
     - type: law
       title: "United Nations — Denmark: Act No. 169 of 24 May 1955, Narcotic Substances Act, E/NL.1955/99"
@@ -30758,7 +30818,7 @@
     - type: report
       title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
       url: https://krim.dk/?mdocs-file=477
-      locator: "pp. 23 and 26, on the opium laws of 1922, 1930 and 1936"
+      locator: "pp. 24, 27 and 56, on the opium laws of 1922, 1930 and 1936"
     - title: "Transnational Institute — Cannabis Regulation in Europe: Country Report Denmark"
       url: https://www.tni.org/files/publication-downloads/cr_denmark_02052019.pdf
 
@@ -63439,10 +63499,10 @@
     Denmark’s [Euphoriant Substances Act](/history/denmark-euphoriants-act-1955/) banned importing,
     making, selling, buying and possessing listed drugs without permission, with up to two years in
     prison.[@1] It said it applied to Greenland, then still called a colony, with changes needed to
-    fit the special laws there.[@1] It kept the drugs of Denmark’s opium law of 1936 on the list,
-    and a government report of 1953 says that law covered marijuana.[@1,3] The act stayed in force
-    until [Greenland’s own drug law](/history/greenland-local-drug-law-2023/) replaced it in January
-    2023.[@2]
+    fit the special laws there.[@1] It kept the drugs of Denmark’s [opium law of
+    1936](/history/denmark-opium-act-1936/) on the list, and a government report of 1953 says that
+    law covered marijuana.[@1,3] The act stayed in force until [Greenland’s own drug
+    law](/history/greenland-local-drug-law-2023/) replaced it in January 2023.[@2]
   before: { possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10 }
   checked: true
   related: [denmark-euphoriants-act-1955, greenland-drug-law-competence-1992, greenland-local-drug-law-2023]
@@ -63456,7 +63516,7 @@
     - type: report
       title: "Betænkning om misbrug af euforiserende stoffer (Danish government committee report on drug misuse, 1953, in Danish)"
       url: https://krim.dk/?mdocs-file=477
-      locator: "p. 26, on smuggled marijuana cigarettes"
+      locator: "p. 27, on smuggled marijuana cigarettes"
 
 - id: xs-first-restriction-estimate
   date: "1900"

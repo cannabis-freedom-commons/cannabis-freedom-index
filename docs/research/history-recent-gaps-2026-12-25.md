@@ -153,10 +153,10 @@ Written: `samoa-dangerous-drugs-order-1930`, `cayman-jamaican-ganja-law-1948`,
   text was not found, so hemp is unproven and the ban was not moved to 1936. Customs lists of
   1931–1935 named Indian hemp, with $500 an ounce due on drugs without a permit; the 1936 tariff has
   no such line. Still to find: Brunei's enactments of 1936, for example in the UK National Archives.
-- Greenland: traced the same day. Denmark's 1953 committee report on drug misuse (p. 26) says the
+- Greenland: traced the same day. Denmark's 1953 committee report on drug misuse (p. 27) says the
   opium law of 1936 covered marijuana. The 1955 act carried that list over, so cannabis was covered
   in Greenland from the start of the act; the date stands. The older laws of 1922, 1930 and 1936
-  punished dealing, not possession (p. 23), and no sign was found that they applied in Greenland.
+  punished dealing, not possession (p. 24), and no sign was found that they applied in Greenland.
   Still to find: the 1936 order's own list, and whether the Danish order of 1963, which banned
   cannabis completely, also applied in Greenland. The Danish entry now has the date 24 May 1955.
 - Samoa: the 1930 order (New Zealand Gazette, 3 July 1930, p. 2085) was not found. Papers Past, which
@@ -164,3 +164,19 @@ Written: `samoa-dangerous-drugs-order-1930`, `cayman-jamaican-ganja-law-1948`,
 - Cayman: 15 April 1948 is the date printed on the consolidated Jamaican law. Its clause on the
   dependencies refers to Law 45 of 1948; earlier coverage is possible.
 - Guam: the commission report behind the 1956 act and any older local rule were not found.
+
+## Denmark's opium laws of 1930 and 1936
+
+Added `denmark-opium-act-1930` (first control, now carries the first drop) and
+`denmark-opium-act-1936` (unscored). The 1955 act now starts from 10/10/8/1/10/3: having and using
+cannabis were free until then, while supply without a permit was punished and patients needed a
+prescription.
+
+- Read: Svensk Juristtidning 1930 p. 592 (the law was made to meet the 1925 convention); the 1953
+  committee report, pp. 13, 24, 27, 49 and 56; the UN treaty page (Denmark, 23 April 1930); Aarhus
+  University 2024, section 3.0 (cannabis first regulated in 1930, import and trade, not possession).
+- Lead only: Lovguiden's history page quotes section 2 of the 1936 law, naming "indisk hamp" and
+  limiting it to medical or scientific use. The page is written by an AI, so it is not cited.
+- Not seen: the two laws themselves. Folketingstidende and the genealogists' library
+  (bibliotek.dis-danmark.dk) are behind bot checks. Open: the penalties under the 1930 law, whether
+  growing hemp was covered, and whether either law applied in the Faroe Islands or Greenland.
