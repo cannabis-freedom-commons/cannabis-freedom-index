@@ -39391,18 +39391,82 @@
   country: lr
   title: Liberia first restricts cannabis
   description: >-
-    The first dated Liberian law read here that names cannabis is [the public-health law of
-    1976](/history/liberia-public-health-drug-controls-1976/).[@1] Its notes trace the chapter on
-    narcotic drugs to an act of the 1965–66 session, whose text has not been found.[@1] The first
-    ban is therefore placed between 1965 and 1976.
-  before: {possession: 10, cultivation: 10, enforcement: 10, sharing: 10, consumption: 10, access: 10}
+    Liberia told the United Nations in 1962 that cannabis was its main drug problem, and that taxi
+    drivers seemed most prone to addiction.[@1] The first ban probably came with a drug act of the
+    1965–66 session, which later law names as the origin of its rules on narcotics; the text of
+    that act has not been found.[@2] By [July 1975](/history/liberia-marijuana-emergency-trials-1975/)
+    people could be tried for growing cannabis.[@3] A US summary of 1977 gives the older penalty
+    for having it: one to two years in prison and a fine of $250 an ounce.[@4]
+  before:
+    possession: 10
+    cultivation: 10
+    enforcement: 10
+    sharing: 10
+    consumption: 10
+    access: 10
   estimate: true
-  window: [1965, 1976]
+  window:
+    - 1965
+    - 1975
+  related:
+    - liberia-marijuana-emergency-trials-1975
+    - liberia-public-health-drug-controls-1976
+  sources:
+    - type: report
+      title: United Nations — Commission on Narcotic Drugs, report of the seventeenth session (1962)
+      url: https://www.unodc.org/documents/commissions/CND/CND_Sessions/CND_Reports_before_2000/1962_report_on_the_17th_session.pdf
+      locator: Paragraph 146, statement of the observer for Liberia
+    - type: law
+      title: Liberia — Public Health Law, Title 33
+      url: https://faolex.fao.org/docs/pdf/lbr174510.pdf
+      locator: >-
+        Chapter 41, heading note “Prior legislation: L. 1965–66”; sections 41.1 and 41.22–41.24
+    - type: law
+      title: Supreme Court of Liberia — Thomas v Toe, 25 LLR 37, 23 April 1976
+      url: http://www.liberlii.org/lr/cases/LRSC/1976/27.html
+      locator: Printed pp. 39–41, proclamation of 14 July 1975
+    - type: report
+      title: >-
+        United States House of Representatives — Decriminalization of Marihuana, hearings of
+        14–16 March 1977
+      url: https://hdl.handle.net/2027/mdp.39015083082902
+      locator: Printed p. 34, Liberia
+
+- id: liberia-marijuana-emergency-trials-1975
+  date: "1975-07-14"
+  category: tightening
+  tags:
+    - enforcement
+    - home-growing
+    - trafficking
+  country: lr
+  title: Liberia's president orders marijuana suspects held without bail or warrant
+  description: >-
+    President William Tolbert used emergency powers to have people accused of dealing in drugs
+    arrested without a warrant and held without bail.[@1] A special commission tried those accused
+    of growing marijuana or of having, buying or selling drugs, and only the president could change
+    its decisions.[@1] He said marijuana was grown and used across the country and blamed drugs for
+    rising crime.[@1] The Supreme Court accepted these powers in April 1976, but said people
+    arrested must be told the charge in writing as soon as possible.[@1] US officials reported in
+    1977 that the commission still existed, and called enforcement “at best spotty”.[@2]
+  unscored: >-
+    Temporary emergency procedure for arrest and trial; the offences and their penalties came from
+    earlier law.
+  checked: true
+  related:
+    - lr-first-restriction-estimate
+    - liberia-public-health-drug-controls-1976
   sources:
     - type: law
-      title: "Liberia — Public Health Law, Title 33"
-      url: https://faolex.fao.org/docs/pdf/lbr174510.pdf
-      locator: "Chapter 41, heading note “Prior legislation: L. 1965–66”; sections 41.1 and 41.22–41.24"
+      title: Supreme Court of Liberia — Thomas v Toe, 25 LLR 37, 23 April 1976
+      url: http://www.liberlii.org/lr/cases/LRSC/1976/27.html
+      locator: Syllabus points 3–6; printed pp. 39–41, text of the proclamation
+    - type: report
+      title: >-
+        United States House of Representatives — Decriminalization of Marihuana, hearings of
+        14–16 March 1977
+      url: https://hdl.handle.net/2027/mdp.39015083082902
+      locator: Printed p. 34, Liberia
 
 - id: ly-first-restriction-estimate
   date: "1900"

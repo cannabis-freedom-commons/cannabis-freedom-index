@@ -271,3 +271,27 @@ Looked at and left:
 - Dominican Republic: order 161 of 1918, a law of 1959 and one of 1963 are cited; no text names marijuana.
 - Djibouti, Eritrea, Libya, Somalia, Somaliland, Equatorial Guinea, Cape Verde, Timor-Leste, Macau,
   Andorra, Bermuda, Honduras, Ecuador and Venezuela: searches gave nothing earlier or firmer.
+
+## Liberia: the act of 1965–66
+
+The act was not found, so the estimate stays, now 1965–1975 (was 1965–1976). New entry:
+`liberia-marijuana-emergency-trials-1975`.
+
+- What ties the first ban to 1965–66: the narcotics chapter of the 1976 law (which bans growing and
+  having cannabis) names only "L. 1965–66" as prior legislation, with no title or chapter number and no
+  reference to the 1956 code. That the act named cannabis is therefore likely, not shown.
+- An act "to amend the Penal Law, etc.", approved 25 March 1970, is cited only for the chapter on
+  hallucinogens. That chapter lists "concentrated cannabis"; whether the 1970 act did is unknown.
+- US hearings of March 1977, printed p. 34, give one to two years and $250 an ounce for possession, and
+  seven to twenty years for trafficking, under the "Public Health and Safety Law". This does not match
+  the 1976 law (second-degree misdemeanor for possession), so it is read here as the older law. The
+  hearings do not say when those penalties were set.
+- The proclamation of 14 July 1975 is quoted in full in Thomas v Toe, 25 LLR 37 (23 April 1976). That
+  case was about people held for theft, not cannabis. No figures on people tried by the commission.
+- UN commission report of 1962, paragraph 146: Liberia's observer on cannabis. He did not say whether it
+  was banned.
+- Searched without result: LiberLII (acts start in 1972), liblaw.org, UN Digital Library, UN commission
+  reports 1963–1969, HathiTrust, archive.org. The printed session laws of 1965–66 would settle it.
+- Lead for other estimates: the same US hearings summarise foreign cannabis laws country by country
+  around printed pp. 25–50 (Libya is on p. 34). HathiTrust showed a bot check after a few pages, so the
+  rest was not read.
