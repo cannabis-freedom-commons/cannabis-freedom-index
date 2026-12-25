@@ -1,0 +1,400 @@
+panel,place,question,key,reference,reader1,reader2,direct1,direct2,short1,short2
+W,Canada,G,?,Business of Cannabis,?,?,,,?,?
+W,Canada,P,Y,Business of Cannabis,Y,Y,?,?,Y,Y
+W,Canada,G,?,Cannabis Freedom Index,?,?,,,?,?
+W,Canada,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+W,Canada,G,?,Cannabis Industry Council,?,?,,,?,?
+W,Canada,P,Y,Cannabis Industry Council,Y,Y,?,?,Y,Y
+W,Canada,G,?,CMS Expert Guide,-,-,,,-,-
+W,Canada,P,Y,CMS Expert Guide,-,-,-,-,-,-
+W,Canada,G,?,Green Ark,Y,Y,,,Y,Y
+W,Canada,P,Y,Green Ark,Y,Y,?,?,Y,Y
+W,Canada,G,?,I Grow Pedia,?,?,,,?,?
+W,Canada,P,Y,I Grow Pedia,Y,Y,Y,Y,Y,Y
+W,Canada,G,?,Natural Revolution Cannabis Atlas,?,?,,,?,?
+W,Canada,P,Y,Natural Revolution Cannabis Atlas,Y,Y,?,?,Y,Y
+W,Canada,G,?,Seedtiva Atlas,?,?,,,?,?
+W,Canada,P,Y,Seedtiva Atlas,Y,Y,?,?,Y,Y
+W,Canada,G,?,The Highway,?,?,,,?,?
+W,Canada,P,Y,The Highway,Y,Y,?,?,Y,Y
+W,Uruguay,G,Y,Business of Cannabis,?,?,,,?,?
+W,Uruguay,P,Y,Business of Cannabis,Y,Y,?,?,Y,Y
+W,Uruguay,G,Y,Cannabis Freedom Index,Y,Y,,,Y,Y
+W,Uruguay,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+W,Uruguay,G,Y,Cannabis Industry Council,?,?,,,?,?
+W,Uruguay,P,Y,Cannabis Industry Council,Y,Y,?,?,Y,Y
+W,Uruguay,G,Y,CMS Expert Guide,-,-,,,-,-
+W,Uruguay,P,Y,CMS Expert Guide,-,-,-,-,-,-
+W,Uruguay,G,Y,Green Ark,Y,Y,,,Y,Y
+W,Uruguay,P,Y,Green Ark,Y,Y,Y,Y,Y,Y
+W,Uruguay,G,Y,I Grow Pedia,Y,Y,,,Y,Y
+W,Uruguay,P,Y,I Grow Pedia,Y,Y,Y,Y,Y,Y
+W,Uruguay,G,Y,Natural Revolution Cannabis Atlas,Y,Y,,,Y,Y
+W,Uruguay,P,Y,Natural Revolution Cannabis Atlas,Y,Y,Y,Y,Y,Y
+W,Uruguay,G,Y,Seedtiva Atlas,Y,Y,,,Y,Y
+W,Uruguay,P,Y,Seedtiva Atlas,Y,Y,?,?,Y,Y
+W,Uruguay,G,Y,The Highway,Y,Y,,,?,?
+W,Uruguay,P,Y,The Highway,Y,Y,?,?,Y,Y
+W,Malta,G,Y,Business of Cannabis,?,?,,,?,?
+W,Malta,P,Y,Business of Cannabis,Y,Y,?,?,Y,Y
+W,Malta,G,Y,Cannabis Freedom Index,Y,Y,,,Y,Y
+W,Malta,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+W,Malta,G,Y,Cannabis Industry Council,?,?,,,?,?
+W,Malta,P,Y,Cannabis Industry Council,Y,Y,?,?,Y,Y
+W,Malta,G,Y,CMS Expert Guide,-,-,,,-,-
+W,Malta,P,Y,CMS Expert Guide,-,-,-,-,-,-
+W,Malta,G,Y,Green Ark,Y,Y,,,Y,Y
+W,Malta,P,Y,Green Ark,Y,Y,Y,Y,Y,Y
+W,Malta,G,Y,I Grow Pedia,Y,Y,,,Y,Y
+W,Malta,P,Y,I Grow Pedia,Y,Y,Y,Y,Y,Y
+W,Malta,G,Y,Natural Revolution Cannabis Atlas,Y,Y,,,Y,Y
+W,Malta,P,Y,Natural Revolution Cannabis Atlas,Y,Y,Y,Y,Y,Y
+W,Malta,G,Y,Seedtiva Atlas,?,?,,,?,?
+W,Malta,P,Y,Seedtiva Atlas,Y,?,?,?,Y,Y
+W,Malta,G,Y,The Highway,Y,Y,,,Y,Y
+W,Malta,P,Y,The Highway,Y,Y,?,?,Y,Y
+W,Luxembourg,G,Y,Business of Cannabis,?,?,,,?,?
+W,Luxembourg,P,Y,Business of Cannabis,Y,Y,?,?,Y,Y
+W,Luxembourg,G,Y,Cannabis Freedom Index,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+W,Luxembourg,G,Y,Cannabis Industry Council,?,?,,,?,?
+W,Luxembourg,P,Y,Cannabis Industry Council,N,N,?,?,N,N
+W,Luxembourg,G,Y,CMS Expert Guide,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,CMS Expert Guide,?,?,?,?,?,?
+W,Luxembourg,G,Y,Green Ark,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,Green Ark,Y,Y,Y,Y,Y,Y
+W,Luxembourg,G,Y,I Grow Pedia,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,I Grow Pedia,Y,Y,Y,Y,Y,Y
+W,Luxembourg,G,Y,Natural Revolution Cannabis Atlas,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,Natural Revolution Cannabis Atlas,Y,Y,?,?,Y,Y
+W,Luxembourg,G,Y,Seedtiva Atlas,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+W,Luxembourg,G,Y,The Highway,Y,Y,,,Y,Y
+W,Luxembourg,P,Y,The Highway,Y,Y,?,?,Y,Y
+W,Germany,G,Y,Business of Cannabis,?,?,,,?,?
+W,Germany,P,Y,Business of Cannabis,Y,Y,?,?,Y,Y
+W,Germany,G,Y,Cannabis Freedom Index,Y,Y,,,Y,Y
+W,Germany,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+W,Germany,G,Y,Cannabis Industry Council,?,?,,,?,?
+W,Germany,P,Y,Cannabis Industry Council,Y,Y,?,?,Y,Y
+W,Germany,G,Y,CMS Expert Guide,?,?,,,?,?
+W,Germany,P,Y,CMS Expert Guide,?,?,?,?,?,?
+W,Germany,G,Y,Green Ark,Y,Y,,,Y,Y
+W,Germany,P,Y,Green Ark,Y,Y,Y,Y,Y,Y
+W,Germany,G,Y,I Grow Pedia,Y,Y,,,Y,Y
+W,Germany,P,Y,I Grow Pedia,Y,Y,Y,Y,Y,Y
+W,Germany,G,Y,Natural Revolution Cannabis Atlas,Y,Y,,,Y,Y
+W,Germany,P,Y,Natural Revolution Cannabis Atlas,Y,Y,Y,Y,Y,Y
+W,Germany,G,Y,Seedtiva Atlas,Y,Y,,,Y,Y
+W,Germany,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+W,Germany,G,Y,The Highway,Y,Y,,,Y,Y
+W,Germany,P,Y,The Highway,Y,Y,Y,Y,Y,Y
+W,Netherlands,G,N,Business of Cannabis,?,?,,,?,?
+W,Netherlands,P,N,Business of Cannabis,?,?,?,?,?,?
+W,Netherlands,G,N,Cannabis Freedom Index,N,N,,,N,N
+W,Netherlands,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,Netherlands,G,N,Cannabis Industry Council,?,?,,,?,?
+W,Netherlands,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,Netherlands,G,N,CMS Expert Guide,?,?,,,?,?
+W,Netherlands,P,N,CMS Expert Guide,Y,Y,?,?,Y,Y
+W,Netherlands,G,N,Green Ark,N,N,,,?,?
+W,Netherlands,P,N,Green Ark,N,N,N,?,N,N
+W,Netherlands,G,N,I Grow Pedia,N,N,,,N,N
+W,Netherlands,P,N,I Grow Pedia,N,N,N,N,N,N
+W,Netherlands,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,Netherlands,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,Netherlands,G,N,Seedtiva Atlas,?,?,,,?,?
+W,Netherlands,P,N,Seedtiva Atlas,?,?,?,?,?,?
+W,Netherlands,G,N,The Highway,?,?,,,?,?
+W,Netherlands,P,N,The Highway,N,N,?,?,N,N
+W,France,G,N,Business of Cannabis,?,?,,,?,?
+W,France,P,N,Business of Cannabis,N,N,?,?,N,N
+W,France,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,France,P,N,Cannabis Freedom Index,N,N,?,?,N,N
+W,France,G,N,Cannabis Industry Council,?,?,,,?,?
+W,France,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,France,G,N,CMS Expert Guide,?,?,,,?,?
+W,France,P,N,CMS Expert Guide,N,N,?,?,N,N
+W,France,G,N,Green Ark,N,N,,,N,N
+W,France,P,N,Green Ark,N,N,N,N,N,N
+W,France,G,N,I Grow Pedia,N,N,,,N,N
+W,France,P,N,I Grow Pedia,N,N,N,N,N,N
+W,France,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,France,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,France,G,N,Seedtiva Atlas,?,?,,,?,?
+W,France,P,N,Seedtiva Atlas,N,N,?,?,N,N
+W,France,G,N,The Highway,-,-,,,-,-
+W,France,P,N,The Highway,-,-,-,-,-,-
+W,United Kingdom,G,N,Business of Cannabis,?,?,,,?,?
+W,United Kingdom,P,N,Business of Cannabis,N,N,?,?,N,N
+W,United Kingdom,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,United Kingdom,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,United Kingdom,G,N,Cannabis Industry Council,?,?,,,?,?
+W,United Kingdom,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,United Kingdom,G,N,CMS Expert Guide,?,?,,,?,?
+W,United Kingdom,P,N,CMS Expert Guide,N,N,?,?,N,N
+W,United Kingdom,G,N,Green Ark,?,?,,,?,?
+W,United Kingdom,P,N,Green Ark,N,N,?,?,N,N
+W,United Kingdom,G,N,I Grow Pedia,N,N,,,N,N
+W,United Kingdom,P,N,I Grow Pedia,N,N,N,N,N,N
+W,United Kingdom,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,United Kingdom,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,United Kingdom,G,N,Seedtiva Atlas,?,?,,,?,?
+W,United Kingdom,P,N,Seedtiva Atlas,N,N,?,?,N,N
+W,United Kingdom,G,N,The Highway,?,?,,,?,?
+W,United Kingdom,P,N,The Highway,N,N,?,?,N,N
+W,Portugal,G,N,Business of Cannabis,?,?,,,?,?
+W,Portugal,P,N,Business of Cannabis,N,N,?,?,N,N
+W,Portugal,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,Portugal,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,Portugal,G,N,Cannabis Industry Council,?,?,,,?,?
+W,Portugal,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,Portugal,G,N,CMS Expert Guide,?,?,,,?,?
+W,Portugal,P,N,CMS Expert Guide,?,?,?,?,?,?
+W,Portugal,G,N,Green Ark,N,N,,,N,N
+W,Portugal,P,N,Green Ark,N,N,N,N,N,N
+W,Portugal,G,N,I Grow Pedia,?,?,,,?,?
+W,Portugal,P,N,I Grow Pedia,N,N,N,N,N,N
+W,Portugal,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,Portugal,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,Portugal,G,N,Seedtiva Atlas,?,?,,,?,?
+W,Portugal,P,N,Seedtiva Atlas,N,N,?,?,N,N
+W,Portugal,G,N,The Highway,?,?,,,?,?
+W,Portugal,P,N,The Highway,N,N,N,?,N,N
+W,Switzerland,G,N,Business of Cannabis,?,?,,,?,?
+W,Switzerland,P,Y,Business of Cannabis,?,?,?,?,?,?
+W,Switzerland,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,Switzerland,P,Y,Cannabis Freedom Index,?,?,?,?,?,?
+W,Switzerland,G,N,Cannabis Industry Council,?,?,,,?,?
+W,Switzerland,P,Y,Cannabis Industry Council,N,N,?,?,N,N
+W,Switzerland,G,N,CMS Expert Guide,?,?,,,?,?
+W,Switzerland,P,Y,CMS Expert Guide,Y,Y,?,?,Y,Y
+W,Switzerland,G,N,Green Ark,N,N,,,N,N
+W,Switzerland,P,Y,Green Ark,N,N,?,?,N,N
+W,Switzerland,G,N,I Grow Pedia,N,N,,,N,N
+W,Switzerland,P,Y,I Grow Pedia,N,N,?,?,N,N
+W,Switzerland,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,Switzerland,P,Y,Natural Revolution Cannabis Atlas,?,?,?,?,?,?
+W,Switzerland,G,N,Seedtiva Atlas,?,?,,,?,?
+W,Switzerland,P,Y,Seedtiva Atlas,N,N,?,?,N,N
+W,Switzerland,G,N,The Highway,?,?,,,?,?
+W,Switzerland,P,Y,The Highway,N,N,?,?,N,N
+W,Italy,G,?,Business of Cannabis,?,?,,,?,?
+W,Italy,P,N,Business of Cannabis,N,N,?,?,N,N
+W,Italy,G,?,Cannabis Freedom Index,?,N,,,N,N
+W,Italy,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,Italy,G,?,Cannabis Industry Council,?,?,,,?,?
+W,Italy,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,Italy,G,?,CMS Expert Guide,?,?,,,?,?
+W,Italy,P,N,CMS Expert Guide,N,N,?,?,N,N
+W,Italy,G,?,Green Ark,N,N,,,N,N
+W,Italy,P,N,Green Ark,N,N,N,N,N,N
+W,Italy,G,?,I Grow Pedia,?,?,,,?,?
+W,Italy,P,N,I Grow Pedia,N,N,N,N,N,N
+W,Italy,G,?,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,Italy,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,Italy,G,?,Seedtiva Atlas,?,?,,,?,?
+W,Italy,P,N,Seedtiva Atlas,N,N,?,?,N,N
+W,Italy,G,?,The Highway,-,-,,,-,-
+W,Italy,P,N,The Highway,-,-,-,-,-,-
+W,Sweden,G,N,Business of Cannabis,?,?,,,?,?
+W,Sweden,P,N,Business of Cannabis,N,N,?,?,N,N
+W,Sweden,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,Sweden,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,Sweden,G,N,Cannabis Industry Council,?,?,,,?,?
+W,Sweden,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,Sweden,G,N,CMS Expert Guide,-,-,,,-,-
+W,Sweden,P,N,CMS Expert Guide,-,-,-,-,-,-
+W,Sweden,G,N,Green Ark,?,?,,,?,?
+W,Sweden,P,N,Green Ark,N,N,?,?,N,N
+W,Sweden,G,N,I Grow Pedia,N,N,,,N,N
+W,Sweden,P,N,I Grow Pedia,N,N,N,N,N,N
+W,Sweden,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,Sweden,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,Sweden,G,N,Seedtiva Atlas,N,N,,,N,N
+W,Sweden,P,N,Seedtiva Atlas,N,N,N,N,N,N
+W,Sweden,G,N,The Highway,-,-,,,-,-
+W,Sweden,P,N,The Highway,-,-,-,-,-,-
+W,Japan,G,N,Business of Cannabis,?,?,,,?,?
+W,Japan,P,N,Business of Cannabis,N,N,?,?,N,N
+W,Japan,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,Japan,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,Japan,G,N,Cannabis Industry Council,?,?,,,?,?
+W,Japan,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,Japan,G,N,CMS Expert Guide,-,-,,,-,-
+W,Japan,P,N,CMS Expert Guide,-,-,-,-,-,-
+W,Japan,G,N,Green Ark,?,?,,,?,?
+W,Japan,P,N,Green Ark,N,N,?,?,N,N
+W,Japan,G,N,I Grow Pedia,N,N,,,N,N
+W,Japan,P,N,I Grow Pedia,N,N,N,N,N,N
+W,Japan,G,N,Natural Revolution Cannabis Atlas,N,N,,,?,?
+W,Japan,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,Japan,G,N,Seedtiva Atlas,?,?,,,?,?
+W,Japan,P,N,Seedtiva Atlas,N,N,?,?,N,N
+W,Japan,G,N,The Highway,?,?,,,?,?
+W,Japan,P,N,The Highway,?,?,?,?,?,?
+W,Singapore,G,N,Business of Cannabis,-,-,,,-,-
+W,Singapore,P,N,Business of Cannabis,-,-,-,-,-,-
+W,Singapore,G,N,Cannabis Freedom Index,N,N,,,?,?
+W,Singapore,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+W,Singapore,G,N,Cannabis Industry Council,?,?,,,?,?
+W,Singapore,P,N,Cannabis Industry Council,N,N,?,?,N,N
+W,Singapore,G,N,CMS Expert Guide,-,-,,,-,-
+W,Singapore,P,N,CMS Expert Guide,-,-,-,-,-,-
+W,Singapore,G,N,Green Ark,?,?,,,?,?
+W,Singapore,P,N,Green Ark,N,N,?,?,N,N
+W,Singapore,G,N,I Grow Pedia,N,N,,,N,N
+W,Singapore,P,N,I Grow Pedia,N,N,?,?,N,N
+W,Singapore,G,N,Natural Revolution Cannabis Atlas,N,N,,,N,N
+W,Singapore,P,N,Natural Revolution Cannabis Atlas,N,N,N,N,N,N
+W,Singapore,G,N,Seedtiva Atlas,?,?,,,?,?
+W,Singapore,P,N,Seedtiva Atlas,?,?,?,?,?,?
+W,Singapore,G,N,The Highway,-,-,,,-,-
+W,Singapore,P,N,The Highway,-,-,-,-,-,-
+W,South Africa,G,Y,Business of Cannabis,?,?,,,?,?
+W,South Africa,P,Y,Business of Cannabis,Y,Y,?,?,Y,Y
+W,South Africa,G,Y,Cannabis Freedom Index,Y,Y,,,Y,Y
+W,South Africa,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+W,South Africa,G,Y,Cannabis Industry Council,?,?,,,?,?
+W,South Africa,P,Y,Cannabis Industry Council,Y,Y,?,?,Y,Y
+W,South Africa,G,Y,CMS Expert Guide,?,?,,,?,?
+W,South Africa,P,Y,CMS Expert Guide,Y,Y,?,?,Y,Y
+W,South Africa,G,Y,Green Ark,Y,Y,,,Y,Y
+W,South Africa,P,Y,Green Ark,Y,Y,Y,Y,Y,Y
+W,South Africa,G,Y,I Grow Pedia,Y,Y,,,Y,Y
+W,South Africa,P,Y,I Grow Pedia,Y,Y,Y,Y,Y,Y
+W,South Africa,G,Y,Natural Revolution Cannabis Atlas,Y,Y,,,?,?
+W,South Africa,P,Y,Natural Revolution Cannabis Atlas,?,?,?,?,?,?
+W,South Africa,G,Y,Seedtiva Atlas,Y,Y,,,Y,Y
+W,South Africa,P,Y,Seedtiva Atlas,Y,Y,?,?,Y,Y
+W,South Africa,G,Y,The Highway,Y,Y,,,Y,Y
+W,South Africa,P,Y,The Highway,Y,Y,?,?,Y,Y
+W,Australia,G,?,Business of Cannabis,?,?,,,?,?
+W,Australia,P,?,Business of Cannabis,N,N,?,?,N,N
+W,Australia,G,?,Cannabis Freedom Index,?,?,,,?,?
+W,Australia,P,?,Cannabis Freedom Index,?,?,?,?,?,?
+W,Australia,G,?,Cannabis Industry Council,?,?,,,?,?
+W,Australia,P,?,Cannabis Industry Council,N,N,?,?,N,N
+W,Australia,G,?,CMS Expert Guide,-,-,,,-,-
+W,Australia,P,?,CMS Expert Guide,-,-,-,-,-,-
+W,Australia,G,?,Green Ark,?,?,,,?,?
+W,Australia,P,?,Green Ark,?,?,?,?,?,?
+W,Australia,G,?,I Grow Pedia,?,?,,,?,?
+W,Australia,P,?,I Grow Pedia,?,?,?,?,?,?
+W,Australia,G,?,Natural Revolution Cannabis Atlas,?,?,,,?,?
+W,Australia,P,?,Natural Revolution Cannabis Atlas,?,?,?,?,?,?
+W,Australia,G,?,Seedtiva Atlas,?,?,,,?,?
+W,Australia,P,?,Seedtiva Atlas,?,?,?,?,?,?
+W,Australia,G,?,The Highway,?,?,,,?,?
+W,Australia,P,?,The Highway,?,?,?,?,?,?
+S,California,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,California,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,California,P,Y,Green Ark,Y,Y,?,?,Y,?
+S,California,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,California,P,Y,NORML,Y,Y,Y,Y,Y,Y
+S,California,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+S,Colorado,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,Colorado,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,Colorado,P,Y,Green Ark,Y,Y,Y,Y,Y,Y
+S,Colorado,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,Colorado,P,Y,NORML,Y,Y,Y,Y,Y,Y
+S,Colorado,P,Y,Seedtiva Atlas,Y,Y,?,?,Y,Y
+S,Florida,P,N,Ballotpedia,N,N,?,?,N,N
+S,Florida,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+S,Florida,P,N,Green Ark,N,N,N,N,N,N
+S,Florida,P,N,Marijuana Policy Project,N,N,N,N,N,N
+S,Florida,P,N,NORML,N,N,N,N,N,N
+S,Florida,P,N,Seedtiva Atlas,N,N,?,?,N,N
+S,Texas,P,N,Ballotpedia,N,N,?,?,N,N
+S,Texas,P,N,Cannabis Freedom Index,N,N,?,?,N,N
+S,Texas,P,N,Green Ark,?,?,?,?,?,?
+S,Texas,P,N,Marijuana Policy Project,N,N,N,N,N,N
+S,Texas,P,N,NORML,N,N,N,N,N,N
+S,Texas,P,N,Seedtiva Atlas,N,N,?,?,N,N
+S,Ohio,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,Ohio,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,Ohio,P,Y,Green Ark,Y,Y,?,?,Y,Y
+S,Ohio,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,Ohio,P,Y,NORML,Y,Y,Y,Y,Y,Y
+S,Ohio,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+S,New York,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,New York,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,New York,P,Y,Green Ark,Y,Y,?,?,Y,?
+S,New York,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,New York,P,Y,NORML,Y,Y,Y,Y,Y,Y
+S,New York,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+S,Idaho,P,N,Ballotpedia,N,N,?,?,N,N
+S,Idaho,P,N,Cannabis Freedom Index,N,N,?,?,N,N
+S,Idaho,P,N,Green Ark,N,N,N,N,N,N
+S,Idaho,P,N,Marijuana Policy Project,N,N,?,?,N,N
+S,Idaho,P,N,NORML,N,N,N,N,N,N
+S,Idaho,P,N,Seedtiva Atlas,N,N,N,N,N,N
+S,Massachusetts,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,Massachusetts,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,Massachusetts,P,Y,Green Ark,Y,Y,?,?,Y,?
+S,Massachusetts,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,Massachusetts,P,Y,NORML,Y,Y,Y,Y,Y,Y
+S,Massachusetts,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+S,Virginia,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,Virginia,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,Virginia,P,Y,Green Ark,Y,Y,?,?,Y,?
+S,Virginia,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,Virginia,P,Y,NORML,?,?,?,?,?,?
+S,Virginia,P,Y,Seedtiva Atlas,Y,Y,Y,Y,Y,Y
+S,Pennsylvania,P,N,Ballotpedia,N,N,?,?,N,N
+S,Pennsylvania,P,N,Cannabis Freedom Index,N,N,?,?,N,N
+S,Pennsylvania,P,N,Green Ark,N,N,N,N,N,N
+S,Pennsylvania,P,N,Marijuana Policy Project,N,N,N,N,N,N
+S,Pennsylvania,P,N,NORML,N,N,N,N,N,N
+S,Pennsylvania,P,N,Seedtiva Atlas,?,N,?,?,N,N
+S,Oklahoma,P,N,Ballotpedia,N,N,?,?,N,N
+S,Oklahoma,P,N,Cannabis Freedom Index,N,N,N,N,N,N
+S,Oklahoma,P,N,Green Ark,Y,Y,?,?,Y,?
+S,Oklahoma,P,N,Marijuana Policy Project,N,N,N,N,N,N
+S,Oklahoma,P,N,NORML,N,N,N,N,N,N
+S,Oklahoma,P,N,Seedtiva Atlas,?,?,?,?,?,?
+S,Michigan,P,Y,Ballotpedia,Y,Y,?,?,Y,Y
+S,Michigan,P,Y,Cannabis Freedom Index,Y,Y,Y,Y,Y,Y
+S,Michigan,P,Y,Green Ark,Y,Y,?,?,Y,?
+S,Michigan,P,Y,Marijuana Policy Project,Y,Y,?,?,Y,Y
+S,Michigan,P,Y,NORML,Y,Y,Y,Y,Y,Y
+S,Michigan,P,Y,Seedtiva Atlas,Y,Y,?,?,Y,Y
+A,Alberta,A,18,Cannabis Freedom Index,18,18,,,18,18
+A,Alberta,A,18,Green Ark,18,18,,,18,18
+A,Alberta,A,18,Health Canada,18,18,,,18,18
+A,British Columbia,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,British Columbia,A,19,Green Ark,19,19,,,19,19
+A,British Columbia,A,19,Health Canada,19,19,,,19,19
+A,Manitoba,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Manitoba,A,19,Green Ark,19,19,,,19,19
+A,Manitoba,A,19,Health Canada,19,19,,,19,19
+A,New Brunswick,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,New Brunswick,A,19,Green Ark,19,19,,,19,19
+A,New Brunswick,A,19,Health Canada,19,19,,,19,19
+A,Newfoundland and Labrador,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Newfoundland and Labrador,A,19,Green Ark,19,19,,,19,19
+A,Newfoundland and Labrador,A,19,Health Canada,19,19,,,19,19
+A,Nova Scotia,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Nova Scotia,A,19,Green Ark,19,19,,,19,19
+A,Nova Scotia,A,19,Health Canada,19,19,,,19,19
+A,Northwest Territories,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Northwest Territories,A,19,Green Ark,19,19,,,19,19
+A,Northwest Territories,A,19,Health Canada,19,19,,,19,19
+A,Nunavut,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Nunavut,A,19,Green Ark,19,19,,,19,19
+A,Nunavut,A,19,Health Canada,19,19,,,19,19
+A,Ontario,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Ontario,A,19,Green Ark,19,19,,,19,19
+A,Ontario,A,19,Health Canada,19,19,,,19,19
+A,Prince Edward Island,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Prince Edward Island,A,19,Green Ark,19,19,,,19,19
+A,Prince Edward Island,A,19,Health Canada,19,19,,,19,19
+A,Quebec,A,21,Cannabis Freedom Index,21,21,,,21,21
+A,Quebec,A,21,Green Ark,21,21,,,21,21
+A,Quebec,A,21,Health Canada,21,21,,,21,21
+A,Saskatchewan,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Saskatchewan,A,19,Green Ark,19,19,,,19,19
+A,Saskatchewan,A,19,Health Canada,19,19,,,19,19
+A,Yukon,A,19,Cannabis Freedom Index,19,19,,,19,19
+A,Yukon,A,19,Green Ark,19,19,,,19,19
+A,Yukon,A,19,Health Canada,19,19,,,19,19

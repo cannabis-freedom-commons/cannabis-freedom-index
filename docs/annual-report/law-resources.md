@@ -4,7 +4,7 @@
 
 The [comparison page](https://cannabisfreedom.fyi/law-resources/) uses these tables. Each name links to the resource reviewed. The 23 December counts remain snapshots. The 12 additions on 25 December came from searches in English and French for worldwide cannabis law maps, legal guides, state laws, retail rules and ballot histories. We included sources with a distinct comparison or research use. Scope figures for additions come from publishers. The list is selective.
 
-The additions are Green Ark, Natural Revolution, Seedtiva, I Grow Pedia, Business of Cannabis, The Highway, Cannabis Industry Council, CMS, Health Canada, NORML, Marijuana Policy Project and Ballotpedia. None entered the 24 December accuracy test. We group LawAtlas with its [PDAPS retail dataset](https://pdaps.org/datasets/retail-marijuana-laws), which covers the 50 US states and Washington DC as of March 2024.
+The additions are Green Ark, Natural Revolution, Seedtiva, I Grow Pedia, Business of Cannabis, The Highway, Cannabis Industry Council, CMS, Health Canada, NORML, Marijuana Policy Project and Ballotpedia. All 12 joined the [25 December blind comparison](blind-extension/README.md) with CFI. Its national and regional questions differ from the 24 December test. We group LawAtlas with its [PDAPS retail dataset](https://pdaps.org/datasets/retail-marijuana-laws), which covers the 50 US states and Washington DC as of March 2024.
 
 Topics suggest starting points. Absence of a tag does not establish a gap. Downloads include public files and those requiring registration. Check reuse terms separately. We counted timeline items separately from places, state-years and bills. These figures cannot establish a global ranking.
 

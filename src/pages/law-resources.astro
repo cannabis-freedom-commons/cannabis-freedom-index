@@ -5,9 +5,15 @@ import download from "../../docs/annual-report/blind-review/answers.csv?url";
 import directory from "../../docs/annual-report/law-resources.md?raw";
 import evidence from "../../docs/annual-report/blind-review/evidence.md?raw";
 
+import extension from "../../docs/annual-report/blind-extension/answers.csv?raw";
+import extensionCSV from "../../docs/annual-report/blind-extension/answers.csv?url";
+import { compare } from "../../docs/annual-report/blind-extension/score.mjs";
+
+const rounds = compare(extension);
 const base = import.meta.env.BASE_URL;
 
 const docs = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index/blob/main/docs/annual-report/";
+const followup = docs + "blind-extension/";
 const review = docs + "blind-review/";
 const sites = [
   ["cfi", "Cannabis Freedom Index"],
@@ -17,6 +23,8 @@ const sites = [
   ["qvapedia", "QVapedia"],
 ];
 
+const tested = new Set([...sites.map(([, name]) => name), ...rounds.flatMap(t => t.rows.map(r => r.name))]);
+
 // Each directory section has one table with a linked name and three plain-text columns.
 const groups = directory.split(/^## /m).slice(1).map(section => {
   const [title, ...lines] = section.split("\n");
@@ -24,7 +32,7 @@ const groups = directory.split(/^## /m).slice(1).map(section => {
     const [, link, scope, note, topics] = line.split("|").map(cell => cell.trim());
     const [, name, url] = link.match(/^\[(.+)\]\((https:\/\/.+)\)$/);
     const tags = topics.split(", ");
-    if (sites.some(([, label]) => label === name)) tags.push("Accuracy tested");
+    if (tested.has(name)) tags.push("Accuracy tested");
     return { name, url, scope, note, topics: tags };
   });
   return { title, rows };
@@ -32,7 +40,7 @@ const groups = directory.split(/^## /m).slice(1).map(section => {
 const resources = groups.flatMap(group => group.rows);
 const topics = [...new Set(resources.flatMap(r => r.topics))].sort();
 if (resources.length !== 35 || new Set(resources.map(r => r.name)).size !== resources.length ||
-    resources.filter(r => r.topics.includes("Accuracy tested")).length !== sites.length) throw Error("Check December directory entries");
+    resources.filter(r => r.topics.includes("Accuracy tested")).length !== tested.size) throw Error("Check December directory entries");
 
 // The answer sheet contains only unquoted codes. PGR is three answers, M a single number of months.
 const [header, ...lines] = answers.trim().split(/\r?\n/).map(line => line.split(","));
@@ -82,21 +90,80 @@ function answer(topic, value) {
   return value === "Y" ? "Yes" : "No";
 }
 ---
-<Base title="Cannabis law resources compared" description={`Explore ${resources.length} cannabis law databases, timelines and maps. Compare five references on 98 legal questions across 30 jurisdictions, with sources and results.`}>
+<Base title="Cannabis law resources compared" description={`Explore ${resources.length} cannabis law databases, timelines and maps. See two blind comparisons of cannabis guides with legal sources, questions and results.`}>
   <main class="changes-page">
     <section class="hero hero-sm">
       <p class="eyebrow">Research · 23–25 December 2026</p>
       <h1>Cannabis law resources compared</h1>
-      <p class="lede">We checked five guides, including our own, against legal sources in 30 jurisdictions. See where the answers differ or find a resource for your own research.</p>
+      <p class="lede">How often can you find a clear answer, and does it agree with the law? We tested {tested.size} references across two studies. Each includes the Cannabis Freedom Index.</p>
       <nav class="sources" aria-label="On this page">
-        <a href="#results">98 questions</a>
-        <a href="#countries">Compare by country</a>
+        <a href="#followup">New blind test</a>
+        <a href="#results">Original 98 questions</a>
+        <a href="#countries">Original country results</a>
         <a href="#collections">Browse {resources.length} resources</a>
       </nav>
     </section>
+    <section class="section" aria-labelledby="followup">
+      <div class="section-head"><div>
+        <h2 id="followup">Blind test · 25 December</h2>
+        <p class="sub">We compared 12 more resources with CFI. Two readers saw the same excerpts in different orders, without source labels. An answer counted only when both gave the same clear response. Switch samples to see US state rules, Canadian purchase ages or the effect of shorter excerpts.</p>
+      </div>
+      <select aria-label="Sample and scoring rule" id="sample" hidden>
+        {rounds.map(({title}, i) => <option value={i}>{title}</option>)}
+      </select></div>
+      <p class="sub">Coverage counts clear answers. Agreement counts those matching our legal key. The first reading allowed readers to infer possession from adult-use labels. A dash means no clear answer. Gaps in the excerpts count as unresolved.</p>
+      {rounds.map(({title, panel, rule, total, rows, questions}, i) => (
+        <div class="round" hidden={i !== 0}>
+          <table class="src-table results">
+            <caption>{title} · {total} questions</caption>
+            <thead><tr><th>Reference</th><th>Coverage</th><th>Agreement</th><th>Disagreements</th><th>Unresolved</th></tr></thead>
+            <tbody>{rows.map(({name, answered, matched}) => (
+              <tr>
+                <th scope="row"><a href={resources.find(r => r.name === name).url}>{name}</a></th>
+                {[[answered,total], [matched,answered]].map(([n,d]) => (
+                  <td>{d ? <>{n} / {d}<span class="track" aria-hidden="true"><span style={{width: n/d*100+"%"}}></span></span></> : "—"}</td>
+                ))}
+                <td>{answered - matched}</td><td>{total - answered}</td>
+              </tr>
+            ))}</tbody>
+          </table>
+          <p class="note">
+            {title === "National laws" ? "CFI matched 27 of 28 questions and left one unresolved. With excerpts capped at 50 words, CFI matched 20 and I Grow Pedia matched 26. Five of the seven disagreements in the original excerpts involved Swiss possession rules."
+            : rule === "short" ? "A new pair of readers saw at most the first 50 words of each original excerpt. A missing detail here can simply fall beyond the cutoff."
+            : panel === "A" ? "All three references agreed with local minimum purchase ages across Canada’s 13 provinces and territories."
+            : title === "Home growing" ? "We asked whether a resident could legally grow one plant at home. General adult-use labels could not answer this question."
+            : rule === "direct" ? "Two fresh readers required explicit possession rules. Every clear answer matched, but fewer questions could be answered."
+            : panel === "S" ? "We tested private possession of one gram under state law. Both readers took an Oklahoma quantity limit to apply to adults generally. That limit applies to medical patients."
+            : "Readers could infer possession from adult-use labels. Five disagreements came from Switzerland, where holding a small amount can be lawful even though using it is prohibited. Choose direct answers to see what changes when a guide must address possession explicitly."}
+          </p>
+          <details>
+            <summary>Check individual answers</summary>
+            <p>We asked about legally keeping one gram at home, growing one plant at home or the age for buying cannabis in a shop. Each row gives the legal key and the guides that differed or left the question open. All other guides matched. Unresolved includes missing excerpts and reader disagreements.</p>
+            <table class="src-table individual">
+              <thead><tr><th>Question</th><th>Legal key</th><th>Disagreed</th><th>Unresolved</th></tr></thead>
+              <tbody>{questions.map(({id,key,answers}) => (
+                <tr>
+                  <th scope="row">{id}</th>
+                  <td data-label="Legal key">{key === "Y" ? "Yes" : key === "N" ? "No" : key + " years"}</td>
+                  <td data-label="Disagreed">{rows.filter(r => r.misses.includes(id)).map(r => r.name).join(", ") || "None"}</td>
+                  <td data-label="Unresolved">{rows.filter(r => ["?","-"].includes(answers[r.name])).map(r => r.name).join(", ") || "None"}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </details>
+        </div>
+      ))}
+      <details>
+        <summary>How we tested the new references</summary>
+        <p>We sampled 16 countries for private possession of one gram and home growing of one plant. We excluded four questions because rules varied or depended on additional facts. We also tested possession in 12 US states and minimum retail purchase ages across Canada. Each sample has its own comparison.</p>
+        <p>The possession and growing questions assume a 30-year-old resident with no medical exemption. Separate AI agents researched official sources and read the excerpts. After seeing how broad labels affected the results, we repeated the possession test with two new readers. We also tested a 50-word limit because some sources, including CFI, had much longer excerpts. All agents used the same model.</p>
+        <p>This internal study measures what readers could infer from selected passages. A disagreement can come from our interpretation or missing context. These samples cannot establish a global reliability ranking.</p>
+      </details>
+      <p class="sources"><a href={followup+"README.md"}>Methods and results</a> <a href={followup+"evidence.md"}>Legal sources</a> <a href={extensionCSV} download="blind-extension.csv">New answers CSV</a></p>
+    </section>
     <section class="section" aria-labelledby="results">
       <div class="section-head"><div>
-        <h2 id="results">How the guides compared</h2>
+        <h2 id="results">Original test · 24 December</h2>
         <p class="sub">Coverage counts clear answers. Agreement counts how many of those matched our reading of the law. A dash means there were no clear answers. We used only Wikipedia’s world table.</p>
       </div>
       <select aria-label="Reading and question type" id="reading" hidden>
@@ -120,10 +187,6 @@ function answer(topic, value) {
         ))}
       </div>
       <p class="note">In the longer review of all 98 questions, CFI and ganja.global agreed with the legal sources on all 93 questions both answered. CFI answered five more and got two of them wrong.</p>
-      <aside>
-        <strong>Two corrections · 25 December</strong>
-        <p>We now classify private personal growing in <a href={base+"country/es/"}>Spain</a> as tolerated and carrying cannabis for personal use in public in <a href={base+"country/cl/"}>Chile</a> as a minor criminal offence. The tables preserve the <a href={review+"README.md#where-the-scores-changed"}>original findings</a>.</p>
-      </aside>
       <details>
         <summary>How we tested the guides</summary>
         <p>Seven AI agents used the same model in separate sessions. Four researched the law, two read shuffled excerpts with source names removed and one scored the first round. The coordinator knew the sources and reviewed longer passages separately. Excerpts sometimes omitted relevant text. This was an internal audit.</p>
@@ -172,7 +235,7 @@ function answer(topic, value) {
     <section class="section" aria-labelledby="collections">
       <div class="section-head"><div>
         <h2 id="collections">Find a resource</h2>
-        <p class="sub">Browse {resources.length} collections by topic or search their descriptions. Figures come from publishers and our <a href={docs+"competitor-audit.md"}>scope audit</a>. Only the five guides above took the accuracy test. See <a href={docs+"law-resources.md"}>how we chose the resources</a>.</p>
+        <p class="sub">Browse {resources.length} collections by topic or search their descriptions. Figures come from publishers and our <a href={docs+"competitor-audit.md"}>scope audit</a>. Use the “Accuracy tested” filter to see the {tested.size} sources included in either study. See <a href={docs+"law-resources.md"}>how we chose the resources</a>.</p>
       </div></div>
       <form id="filters" hidden>
         <input type="search" aria-label="Search resources" placeholder="Search names or descriptions" />
@@ -197,7 +260,16 @@ function answer(topic, value) {
 
 <script>
   const reading = document.querySelector<HTMLSelectElement>("#reading")!;
-  const tables = document.querySelectorAll("table.results");
+  const sample = document.querySelector<HTMLSelectElement>("#sample")!;
+  const rounds = document.querySelectorAll<HTMLElement>(".round");
+  function showRound() {
+    rounds.forEach((round, i) => round.hidden = i !== sample.selectedIndex);
+  }
+  sample.hidden = false;
+  sample.addEventListener("change", showRound);
+  showRound();
+
+  const tables = document.querySelectorAll('[aria-labelledby="results"] table.results');
   function showReading() {
     tables.forEach((table, i) => table.toggleAttribute("hidden", i !== reading.selectedIndex));
   }
@@ -244,8 +316,12 @@ function answer(topic, value) {
 <style>
   [hidden] { display:none !important; }
   main :is(h2, section) { scroll-margin-top:90px; }
-  aside { max-width:78ch; padding:16px 20px; background:var(--surface-2); font-size:15px; }
-  aside p { margin:6px 0 0; }
+  .round { margin-top:24px; }
+  #sample { width:min(100%, 360px); }
+  .round details { max-width:none; }
+  .individual td { width:27%; }
+  .individual td:nth-child(2) { width:14%; }
+  .individual th { white-space:normal; }
   .country tbody tr:first-child { background:var(--surface-2); }
   .country tbody th { padding-left:10px; }
   .differs { font-weight:700; }
@@ -276,11 +352,11 @@ function answer(topic, value) {
     caption { padding-top:12px; }
     tr { display:grid; border-top:1px solid var(--border); padding:14px 0; gap:8px 20px; }
     .results tr, .country tr { grid-template-columns:repeat(2,minmax(0,1fr)); }
-    .country td::before { content:attr(data-label); }
+    .individual td::before, .country td::before { content:attr(data-label); }
     output { margin:0; width:100%; }
     .src-table tbody :is(th,td):nth-child(n) { width:auto; padding:0; border:0; text-align:left; }
     .src-table tbody th { grid-column:1/-1; font-weight:600; }
-    .country td::before, .results td::before { display:block; font:11px/1.6 var(--mono); color:var(--text-2); }
+    .individual td::before, .country td::before, .results td::before { display:block; font:11px/1.6 var(--mono); color:var(--text-2); }
     .results td:nth-child(2)::before { content:"Coverage"; }
     .results td:nth-child(3)::before { content:"Agreement"; }
     .results td:nth-child(4)::before { content:"Disagreements"; }
