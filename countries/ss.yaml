@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 728
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession or use is up to five years, a fine, or both. Dealing is up to fourteen years, a fine,
   or both. The death or life sentence is written for a dangerous drug other than cannabis.
@@ -107,10 +107,12 @@ context:
     text: >-
       All recreational use is prohibited: possession or use can bring up to five years, a fine,
       or both, and dealing up to fourteen years. A 2022 Bor bhang case ended with prison terms
-      and SSP 50,000 fines.[@law,eye]
+      and SSP 50,000 fines.[@law,eye] In June 2026 Morobo County [banned smoking it in
+      public](/history/south-sudan-morobo-marijuana-ban-2026/) by local order.[@morobo26]
     sources:
       - law
       - eye
+      - morobo26
   hemp:
     status: none
     text: >-
@@ -207,6 +209,9 @@ context:
       - ocindex25
       - eyeradio26
 sources:
+  morobo26:
+    title: Access Radio Yei — Morobo County Bans Local Brewing and Drug Use in New Order (June 2026)
+    url: https://radioyei.org/news/local/morobo-county-bans-local-brewing-and-drug-use-in-new-order/
   ocindex25:
     title: >-
       Global Organized Crime Index 2025 — South Sudan country profile, cannabis trade (PDF)

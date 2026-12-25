@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 296
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession, growing and gifts are offences; separate rules cover prescribed extracts and
   tinctures.
@@ -157,11 +157,15 @@ context:
       No annual arrest statistics are published. Police posts record a cannabis raid at Abatao on
       28 April 2025 and a second at Takoronga on 19 May 2025.[@kps25a,kps25b] The High Court
       sentenced a two-plant grower on 23 December 2025 to 18 months suspended for two years and a
-      A$600 fine.[@utimawa25] No 2024 cannabis arrest report was found.[@ddo_gov]
+      A$600 fine; the chief justice wrote that lighter penalties could encourage
+      others.[@utimawa25] Two men sentenced for selling that year were fined A$500 and
+      A$600.[@timerita25,taukaro25] No 2024 cannabis arrest report was found.[@ddo_gov]
     sources:
       - kps25a
       - kps25b
       - utimawa25
+      - timerita25
+      - taukaro25
       - ddo_gov
   consequences:
     text: >-
@@ -223,9 +227,20 @@ sources:
     url: https://www.facebook.com/kiribatipolice/posts/1174974514657151/
     locator: "Plantation about two metres high; second drug bust of 2025."
   utimawa25:
-    title: "Forgotten Prisoner — Kiribati: man gets 18 months, suspended, and a $600 fine for two cannabis plants (15 October 2026)"
-    url: https://www.forgottenprisoner.org/news/kiribati-man-gets-suspended-18-months-for-two-cannabis-plants
-    locator: "Sentence 23 December 2025; two plants; 18 months suspended; A$600 fine."
+    type: law
+    title: High Court of Kiribati — Republic v Utimawa [2025] KIHC 79, sentence of 23 December 2025
+    url: https://rms.paclii.org/ki/cases/KIHC/2025/79.html
+    locator: "Two plants for personal use; 18 months suspended for two years; A$600 fine; deterrence."
+  timerita25:
+    type: law
+    title: High Court of Kiribati — Republic v Timerita [2025] KIHC 31, sentence of 4 June 2025
+    url: https://rms.paclii.org/ki/cases/KIHC/2025/31.html
+    locator: "Sale of seven foil-wrapped pieces in 2020; A$500 fine, one month in default."
+  taukaro25:
+    type: law
+    title: High Court of Kiribati — Republic v Taukaro [2025] KIHC 81, sentence of 24 December 2025
+    url: https://rms.paclii.org/ki/cases/KIHC/2025/81.html
+    locator: "Possession, three plants and selling in 2020; A$600 fine, one month in default."
   islandtimes19:
     title: "Island Times — Kiribati police find cocaine and marijuana packages in the Line Islands (31 December 2019)"
     url: https://islandtimes.org/kiribati-police-find-cocaine-and-marijuana-packages-in-the-line-islands/

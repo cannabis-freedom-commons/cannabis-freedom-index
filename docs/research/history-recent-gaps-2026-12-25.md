@@ -79,3 +79,41 @@ To check again:
 - Haiti: the new penal code is due on 1 January 2027, and judges have asked for another delay.
 - Burkina Faso: the drug articles of the penal code adopted on 20 October 2026 were not found.
 - Qatar: a ministerial decision of early 2026 added alkyl nitrites to the drug schedules, not cannabis.
+
+## Second look: local languages and official gazettes (same day)
+
+The countries that came up empty in the three batches were searched again in Korean, Tetum,
+Portuguese, French, Spanish, Dutch, Russian, Arabic, Somali, Amharic, Kirundi and Malagasy, and in
+gazettes, parliament sites and court records where a search led there. Mostly one or two searches
+each; no gazette was read issue by issue.
+
+Added: `ethiopia-controlled-medicines-directive-2025` and `south-sudan-morobo-marijuana-ban-2026`.
+The Kiribati profile now cites the three High Court cannabis sentences of 2025 directly. No score
+changed.
+
+Read, but nothing to add:
+
+- Mali: the penal code of 13 December 2024 has no cannabis or drug-trade offence, only passing
+  mentions of drugs, so the separate drug law still applies.
+- Somalia: the cabinet approved a new penal code in December 2025 and parliament has yet to vote.
+  No text or report on its drug articles was found. Check again.
+- Qatar: decision 59 of 2026 added cychlorphine, an opioid, to Schedule 1 (from a search summary;
+  the newspaper page was blocked).
+- Nicaragua: the June 2026 package changes money-laundering and confiscation rules; nothing about
+  cannabis was reported.
+- Somaliland: parliament papers from 2026 mention the narcotics law only in passing.
+- Libya: the UN's January 2026 report on drug trafficking could not be opened.
+
+Still nothing usable: North Korea, Timor-Leste, Burundi, Comoros, Eritrea, Gabon, Transnistria,
+Aruba, Cook Islands, Turks and Caicos, Angola, São Tomé, British Virgin Islands, Gibraltar, Suriname,
+Curaçao, Turkmenistan, Cabo Verde, Equatorial Guinea, Central African Republic, Guinea-Bissau, Niger,
+Sudan, Guatemala, Guinea, Djibouti, Cameroon, Madagascar, Liberia.
+
+For the enforcement tracker, not added there yet:
+
+- Guinea, 4 November 2026: the Kankan court freed 39 people arrested over cannabis under the Milo
+  bridge, because most had none on them and no evidence was filed
+  (<https://guineenews.org/2026/11/04/kankan-un-dossier-de-drogue-seffondre-devant-le-tribunal-39-prevenus-liberes/>).
+- Kiribati: the fines for selling, [2025] KIHC 31 and 81. The tracker already has KIHC 79.
+- Central African Republic: Bangui police reported 25 kg of cannabis among seizures from January to
+  July 2026.
