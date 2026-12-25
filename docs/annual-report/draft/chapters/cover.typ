@@ -16,6 +16,6 @@
   v(1fr)
   grid(columns: (1fr, auto), align: bottom,
     small[One dot for each of #data.counts.ranked countries. The larger the dot, the more freedom.\
-      #text(fill: green, weight: 600)[Green]: countries where cannabis is legal.],
+      #text(fill: green, weight: 600)[Green]: countries where adults may legally have cannabis, within limits.],
     serif(34pt)[2027])
 })

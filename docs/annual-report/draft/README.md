@@ -18,6 +18,8 @@ checks no longer matches the data. It also draws the map. `ev("<entry id>")[word
 entry and adds its sources to the sources pages.
 It also runs `../check_one_gram.mjs` (what one gram can bring in each country, with the hand-read cases and their laws) and `../check_weights.mjs`, which tests the findings and the ranking under other weights; `chapters/trust.typ` shows the result. `chapters/countries.typ` prints the table of every ranked country from the same data.
 After 31 December, rerun it, reread the text against the new figures and change the date in `main.typ`.
+Search once more for executions in the last days of the year and change the search date in `chapters/4-prohibition.typ`, `chapters/executions.typ` and the web page.
+Keep a copy of the data the final edition was made from (the three CSV files and `report.json`), because later finds change past scores.
 
 Fonts: Instrument Serif and Inter, SIL Open Font License, unpacked by `fonts/make-fonts.mjs` from the site's own copies.
 `IntEx`, `IntGr` and `Instrument SerEx` are their extra letters (accented and Greek), used as fallbacks in `theme.typ`.

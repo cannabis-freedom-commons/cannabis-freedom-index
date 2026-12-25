@@ -52,7 +52,7 @@
 #chart(
   [Cannabis freedom by country, December 2026],
   alt: "World map in five shades of green. The darkest countries are Canada, Uruguay, South Africa, Czechia, Germany and Malta. Most of Africa and Asia is in the lightest shade.",
-  note: [Score out of 100 under national law. The number after each shade is how many of the #n.ranked ranked countries are in it. Where states set their own rules, as in the United States and Australia, the map shows the national score.],
+  note: [Score out of 100 under national law. The number after each shade is how many of the #n.ranked ranked countries are in it. Where states set their own rules, as in the United States and Australia, the map shows an estimate for the whole country.],
   {
     image("../data/world.svg", width: 100%)
     v(5mm)
@@ -80,7 +80,7 @@
   alt: "Columns from 1996 to 2026. Rises peak at 15 in 2018 and shrink to 3 in 2025 and 2026. Falls stay at zero to two for most years after 2005 and reach seven in 2025.",
   note: [Each country counts once a year, however large the change. Recent years are documented more closely, so small falls are easier to spot now than in the past.],
   layout(s => {
-    let h1 = 3.1mm
+    let h1 = 2.3mm
     let col = s.width / x.years.len()
     let top = calc.max(..x.years.map(y => y.up)) * h1
     let low = calc.max(..x.years.map(y => y.down)) * h1
@@ -96,7 +96,7 @@
         if calc.rem(y.year - 1996, 5) == 0 { place(dx: bx - 4mm, dy: base + 1.7mm, box(width: bw + 8mm, align(center, text(size: 7.4pt, fill: soft, str(y.year))))) }
       }
       place(dx: 0mm, dy: base - 12mm, text(size: 8.6pt, weight: 600)[Rose])
-      place(dx: 0mm, dy: base + 25mm, text(size: 8.6pt, weight: 600)[Fell])
+      place(dx: 0mm, dy: base + 19mm, text(size: 8.6pt, weight: 600)[Fell])
     })
   }),
 )
@@ -105,6 +105,8 @@
   The busiest year was 2018, when #x.years.find(y => y.year == 2018).up scores rose. In 2026, #w(x.years.last().up) did. Falls have become more common: #w(x.early.down) in 2017–19, #w(x.late.down) in 2024–26.
 
   Many of these changes were small. Counting only those of two points or more, #big.early.up rises became #w(big.late.up), and #w(big.early.down) falls became #w(big.late.down).
+
+  The years 2017 to 2019 were the peak. Take any three years in a row since then, and there were fewer rises each time: #x.windows.map(r => str(r.up)).slice(0, -1).join(", ") and #x.windows.last().up.
 
   In 2025 more scores fell than rose, for the first time since 2005.
 ]

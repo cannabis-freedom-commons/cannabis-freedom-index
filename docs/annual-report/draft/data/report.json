@@ -233,6 +233,56 @@
    "up": 11,
    "down": 10
   },
+  "windows": [
+   {
+    "from": 2017,
+    "to": 2019,
+    "up": 40,
+    "down": 4
+   },
+   {
+    "from": 2018,
+    "to": 2020,
+    "up": 38,
+    "down": 3
+   },
+   {
+    "from": 2019,
+    "to": 2021,
+    "up": 31,
+    "down": 3
+   },
+   {
+    "from": 2020,
+    "to": 2022,
+    "up": 24,
+    "down": 3
+   },
+   {
+    "from": 2021,
+    "to": 2023,
+    "up": 21,
+    "down": 4
+   },
+   {
+    "from": 2022,
+    "to": 2024,
+    "up": 18,
+    "down": 5
+   },
+   {
+    "from": 2023,
+    "to": 2025,
+    "up": 14,
+    "down": 10
+   },
+   {
+    "from": 2024,
+    "to": 2026,
+    "up": 11,
+    "down": 10
+   }
+  ],
   "freedoms": [
    {
     "name": "possession",
@@ -273,17 +323,17 @@
    },
    {
     "color": "#6ca681",
-    "label": "10 to 20",
+    "label": "10 to under 20",
     "n": 66
    },
    {
     "color": "#478f62",
-    "label": "20 to 30",
+    "label": "20 to under 30",
     "n": 23
    },
    {
     "color": "#1f7042",
-    "label": "30 to 40",
+    "label": "30 to under 40",
     "n": 13
    },
    {
@@ -459,7 +509,239 @@
   "saudi": 45,
   "iran": 4,
   "singapore": 1,
-  "ethiopian": 33
+  "ethiopian": 33,
+  "cases": [
+   {
+    "date": "2026-01-08",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Somali",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-somali-hashish-executions-january-2026",
+    "source": "https://ajel.sa/local/c8v0s2742d",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-04-16",
+    "country": "Singapore",
+    "people": 1,
+    "nationality": null,
+    "offence": "Importing 1,009.1 g of cannabis",
+    "history": "singapore-cannabis-execution-2026",
+    "source": "https://www.cnb.gov.sg/mediaroom/news/execution-of-a-convicted-drug-importer---16-april-2026/",
+    "outlet": "Central Narcotics Bureau"
+   },
+   {
+    "date": "2026-04-21",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://www.hrw.org/news/2026/04/28/saudi-arabia-halt-imminent-executions-of-ethiopian-migrants",
+    "outlet": "Human Rights Watch"
+   },
+   {
+    "date": "2026-06-08",
+    "country": "Saudi Arabia",
+    "people": 2,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://ajel.sa/local/vokmgltoqw",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-06-10",
+    "country": "Saudi Arabia",
+    "people": 2,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://slaati.com/2026/06/10/p2842996.html",
+    "outlet": "Slaati"
+   },
+   {
+    "date": "2026-06-17",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish, second conviction",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://ajel.sa/local/2kd5y7iosr",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-06-23",
+    "country": "Saudi Arabia",
+    "people": 5,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish, according to the authorities. Human Rights Watch reports that a smuggler had forced one of the five to carry khat",
+    "history": "saudi-arabia-ethiopian-hashish-executions-2026",
+    "source": "https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants",
+    "outlet": "Human Rights Watch"
+   },
+   {
+    "date": "2026-06-28",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Somali",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://ajel.sa/local/zojpx9iuh",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-07-27",
+    "country": "Saudi Arabia",
+    "people": 5,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-2026",
+    "source": "https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants",
+    "outlet": "Human Rights Watch"
+   },
+   {
+    "date": "2026-08-01",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://www.egypttelegraph.com/article/266407/%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AD%D8%B4%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D8%B0-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85",
+    "outlet": "Telegraph Misr"
+   },
+   {
+    "date": "2026-08-10",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/zpjcf3dp9",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-08-16",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish and restricted pills",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/mr6gzsu7a",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-08-22",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish, second conviction",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/dygbngs1m",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-08-29",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish, second conviction",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/r3g2vnzf9",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-09-06",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Omani",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/allnpw7rm",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-10-07",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/dcs20ydm4",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-11-05",
+    "country": "Saudi Arabia",
+    "people": 5,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://kanotimes.com.ng/2026/11/05/saudi-arabia-executes-five-ethiopians-for-drug-trafficking/",
+    "outlet": "Kano Times"
+   },
+   {
+    "date": "2026-11-11",
+    "country": "Saudi Arabia",
+    "people": 2,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish and amphetamine tablets",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://news-ajel.com/en/saudi/two-offenders-executed-as-discretionary-punishment-for-smuggling-drugs-into-the-kingdom",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-11-16",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 65 kg of hashish",
+    "history": "iran-ferdows-hashish-execution-2026",
+    "source": "https://www.hra-news.org/2026/hranews/a-b6c35490/",
+    "outlet": "HRANA"
+   },
+   {
+    "date": "2026-11-19",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 75 kg of hashish",
+    "history": "iran-bandar-abbas-hashish-execution-2026",
+    "source": "https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/",
+    "outlet": "HRANA"
+   },
+   {
+    "date": "2026-11-26",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 63 kg of hashish",
+    "history": "iran-babolsar-hashish-execution-2026",
+    "source": "https://www.hra-news.org/2026/hranews/a-58509/",
+    "outlet": "HRANA"
+   },
+   {
+    "date": "2026-12-06",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 70 kg of hashish",
+    "history": "iran-dezful-bisivand-hashish-execution-2026",
+    "source": "https://bciran.org/en/execution-of-amin-bisivand-and-mehdi-neyestani-in-dezful-and-mashhad-prisons/",
+    "outlet": "Breathing in Confinement"
+   },
+   {
+    "date": "2026-12-12",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://en.ksawats.com/336736",
+    "outlet": "Ksawats"
+   }
+  ]
  },
  "tickets": [
   {
@@ -2618,6 +2900,20 @@
     }
    ]
   },
+  "czechia-hhc-banned-2024": {
+   "title": "Czechia bans HHC for the rest of the year after children are poisoned",
+   "date": "2024-03",
+   "sources": [
+    {
+     "title": "Czech Ministry of Health — HHC, HHC-O, THCP byly dočasně zařazeny mezi návykové látky (26 February 2024)",
+     "url": "https://mzd.gov.cz/tiskove-centrum-mz/hhc-hhc-o-thcp-byly-docasne-zarazeny-mezi-navykove-latky/"
+    },
+    {
+     "title": "Czech Ministry of Health — Vláda schválila návrh zařadit nové psychoaktivní látky na seznam regulovaných látek (18 December 2024)",
+     "url": "https://mzd.gov.cz/?p=209063"
+    }
+   ]
+  },
   "kazakhstan-hhc-scheduled-2026": {
    "title": "Kazakhstan bans HHC, a hemp-derived cannabinoid",
    "date": "2026-02-24",
@@ -2629,7 +2925,7 @@
    ]
   },
   "czechia-hhc-banned-2026": {
-   "title": "Czechia bans the semi-synthetic cannabinoid HHC",
+   "title": "Czechia puts HHC back on its main drug list and makes holding it a crime",
    "date": "2026-03-16",
    "sources": [
     {

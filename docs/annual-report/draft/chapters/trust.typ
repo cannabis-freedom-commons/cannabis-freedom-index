@@ -27,6 +27,11 @@
         let x = left + (i + 0.5) * step
         place(dx: x, dy: y(c.low), line(angle: 90deg, length: calc.max(0.3mm, y(c.high) - y(c.low)), stroke: 1pt + ink))
         place(dx: x - 0.5mm, dy: y(c.rank) - 0.5mm, circle(radius: 0.5mm, fill: green))
+        // one line named, so that a reader can see how to read the others
+        if c.id == "CN" {
+          place(dx: x - 62mm, dy: y(c.high) + 1.2mm, box(width: 58mm, align(right, text(size: 8.2pt)[#text(weight: 600)[China] is #c.rank\th with our weights\ and landed between #c.low and #c.high])))
+          place(dx: x - 3.4mm, dy: y(c.high) + 2.4mm, line(end: (3mm, -2.4mm), stroke: 0.5pt + ink))
+        }
       }
     })
   }),
@@ -54,6 +59,14 @@
       table.header(head[Changes counted], head[Rose, 2017–19], head[Rose, 2024–26], head[Fell, 2017–19], head[Fell, 2024–26]),
       ..t.by_size.map(r => (if r.min == 0 [All] else [#r.min points or more], str(r.early.up), str(r.late.up), str(r.early.down), str(r.late.down))).flatten())
   },
+)
+
+#v(10mm)
+#chart(
+  [Scores that rose in every three years since the peak],
+  alt: "Bars for eight overlapping periods. " + data.world.windows.map(r => str(r.from) + " to " + str(r.to) + ": " + str(r.up)).join(", ") + ".",
+  note: [The periods overlap, so one year counts in up to three of them. Their steady fall shows that the slowdown does not depend on the two periods we compare.],
+  bars(data.world.windows.map(r => (str(r.from) + "–" + str(calc.rem(r.to, 100)), r.up, str(r.up))), max: 40, label: 24mm, highlight: _ => false),
 )
 
 #section[A smaller slowdown, still there][

@@ -67,9 +67,12 @@ const world = {
   under_10: scores.filter((r) => +r.score_exact < 10).length, over_50: scores.filter((r) => +r.score_exact > 50).map((r) => r.name), zero: scores.filter((r) => +r.score_exact === 0).length,
   death: scores.filter((r) => r.recreational === "Death penalty").length, regions, years,
   early: { up: span(2017, 2019, "up"), down: span(2017, 2019, "down") }, late: { up: span(last - 2, last, "up"), down: span(last - 2, last, "down") },
+  windows: Array.from({ length: last - 2018 }, (_, i) => 2019 + i).map((y) => ({ from: y - 2, to: y, up: span(y - 2, y, "up"), down: span(y - 2, y, "down") })),
   freedoms: SEG.map((k) => ({ name: k, from: mean([...byYear.get(first).values()].map((r) => +r[k])), to: mean([...byYear.get(last).values()].map((r) => +r[k])) })),
 };
 const must = (ok, text) => { if (!ok) fail.push(`No longer true, change the text: ${text}`); };
+must(world.windows.every((r, i, l) => !i || r.up < l[i - 1].up), "every three years in a row since 2017-19 had fewer rises than the last (chapter 1)");
+must(years.filter((r) => r.year >= 1998).every((r) => span(r.year - 2, r.year, "up") <= world.early.up), "2017-19 had the most rises of any three years (chapter 1)");
 const fell = years.filter((r) => r.down > r.up).map((r) => r.year);
 must(fell.includes(2025) && !fell.some((y) => y > 2005 && y !== 2025), "2025 was the first year since 2005 with more falls than rises (chapter 1)");
 const scoreIn = (id, y) => +at(id, y).score;
@@ -93,7 +96,7 @@ const bin = (v) => Math.min(4, Math.floor(v / 10));
     + shapes.map((s) => `<path d="${draw(s.f)}" fill="${fill(s.c)}" stroke="#fff" stroke-width=".5" stroke-linejoin="round"/>`).join("")
     + dots.map(([[x, y], f]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.2" fill="${f}" stroke="#fff" stroke-width=".6"/>`).join("") + "</svg>\n");
 }
-world.bins = RAMP.map((color, i) => ({ color, label: ["Under 10", "10 to 20", "20 to 30", "30 to 40", "40 or more"][i], n: scores.filter((r) => bin(+r.score_exact) === i).length }));
+world.bins = RAMP.map((color, i) => ({ color, label: ["Under 10", "10 to under 20", "20 to under 30", "30 to under 40", "40 or more"][i], n: scores.filter((r) => bin(+r.score_exact) === i).length }));
 
 // ---------- Chapter 4: one gram, tickets, executions
 const gram = JSON.parse(execFileSync("node", [path.join(root, "docs/annual-report/check_one_gram.mjs")], { encoding: "utf8" }));
@@ -119,7 +122,7 @@ must(["fr", "gb", "pl", "nl"].every((c) => lastYear(c) <= 2017), "France, the UK
 
 const deaths = JSON.parse(fs.readFileSync(path.join(here, "data/executions-2026.json"), "utf8"));
 const killed = (f) => deaths.cases.filter(f).reduce((n, c) => n + c.people, 0);
-const executions = { total: killed(() => true), saudi: killed((c) => c.country === "Saudi Arabia"), iran: killed((c) => c.country === "Iran"), singapore: killed((c) => c.country === "Singapore"), ethiopian: killed((c) => c.nationality === "Ethiopian") };
+const executions = { total: killed(() => true), saudi: killed((c) => c.country === "Saudi Arabia"), iran: killed((c) => c.country === "Iran"), singapore: killed((c) => c.country === "Singapore"), ethiopian: killed((c) => c.nationality === "Ethiopian"), cases: deaths.cases };
 const tickets = csv(path.join(root, "datasets/possession-fine-hours.csv")).filter((r) => +r.year === last).map((r) => ({ country: { jm: "Jamaica", bb: "Barbados", pw: "Palau" }[r.country], hours: (+r.fine * +r.wage_hours) / +r.wage, fine: +r.fine })).sort((a, b) => a.hours - b.hours);
 
 // ---------- Chapter 5: Canada and Sweden, Spain, Malta

@@ -11,7 +11,7 @@
     q([What counts as legal], [We call a country Legal when adults may legally possess cannabis, within limits. The United States is missing because federal law still bans it, whatever a state allows.]),
     q([Past years], [Scores for earlier years are worked out from the dated changes in our history, so they describe today’s countries looking back. A new find in the archives can change them.]),
     q([One gram], [The case is an adult with one gram of herbal cannabis in public, on a first offence. We took the most the written law allows, from each country’s penalty table. Where the table did not answer the question, we read the law or profile by hand.]),
-    q([Executions], [We counted cases with a date and a source that names cannabis. #data.world.death countries in our data have a law that allows death for a cannabis offence. Harm Reduction International keeps its own list for all drugs. The two lists share 27 countries.]),
+    q([Executions], [We counted cases with a date and a source that names cannabis, and list them all after the country table. #data.world.death countries in our data have a law that allows death for a cannabis offence. Harm Reduction International keeps its own list for all drugs. The two lists share 27 countries.]),
     q([What is missing], [Rules of single states, regions and cities, the price of legal cannabis, and how often police act. Three of the recent falls in chapter 1, in Ecuador, Georgia and Thailand, rest mainly on press reports and legal guides.]),
     q([Check it yourself], [Every score, change and source is at #link(site + "/data/")[cannabisfreedom.fyi/data]. If you find a mistake, please tell us. Figures in this draft are provisional and will be run again after 31 December.]),
   )

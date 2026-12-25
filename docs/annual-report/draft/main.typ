@@ -10,5 +10,6 @@
 #include "chapters/5-comparisons.typ"
 #include "chapters/6-watch.typ"
 #include "chapters/countries.typ"
+#include "chapters/executions.typ"
 #include "chapters/trust.typ"
 #include "chapters/sources.typ"
