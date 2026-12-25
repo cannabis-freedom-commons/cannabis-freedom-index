@@ -9,7 +9,7 @@ words:
     meaning: Cannabis as the inalienable holy sacrament; Rastafari representatives told the 2018 select committee the state cannot grant what is already theirs
     sources:
       - iwnsvg
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Up to 2 oz is decriminalised and a licensed medical industry, including traditional growers,
   operates since 2018.
@@ -126,9 +126,14 @@ context:
     text: >-
       The country built one of the Caribbean's first licensed medical cannabis industries in 2018,
       deliberately bringing in traditional hillside growers through an amnesty law and dedicated
-      licence class. The first licences, more than 30, went out in July 2019, and the first export
-      certificate, for a shipment to Germany, was approved in January 2022.
+      licence class.[@mci_act,agriculture] The first licences, more than 30, went out in July
+      2019,[@tni19] and the first export certificate, for a shipment to Germany, was approved in
+      January 2022.[@voice22] In October 2026
+      traditional growers got a [national
+      association](/history/saint-vincent-growers-association-2026/) meant to bring more of them
+      into the legal trade.[@growers26]
     sources:
+      - growers26
       - mci_act
       - agriculture
       - tni19
@@ -211,6 +216,9 @@ context:
       - ons24
       - ons26
 sources:
+  growers26:
+    title: St Vincent Times — St Vincent Forms National Association of Ganja Farmers (30 October 2026)
+    url: https://www.stvincenttimes.com/st-vincent-forms-national-association-of-ganja-farmers/
   ons24:
     title: >-
       One News St Vincent — Have you been guilty of any of these? (30 January 2024)

@@ -9,7 +9,7 @@ dependency:
     constitution, legislature and criminal law. Federal drug law applies there as in the states.
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Unauthorised cannabis possession remains a felony, with probation and other alternatives
   available in qualifying cases. Medical dispensaries began serving patients in December 2016. The
@@ -151,10 +151,13 @@ context:
       against discrimination, subject to exceptions involving safety, essential duties, federal
       permissions or funding, and unauthorised workplace use or possession.[@medicalLaw] A 2022
       amendment also prevents registered medical use from triggering the disability law’s
-      exclusion for illegal-drug users.[@civil22]
+      exclusion for illegal-drug users.[@civil22] Since October 2026 the job protection no longer
+      covers patients who [drive lorries, buses, taxis or app-based
+      rides](/history/puerto-rico-transport-patients-2026/).[@ley204]
     sources:
       - medicalLaw
       - civil22
+      - ley204
   clubs:
     status: none
     text: >-
@@ -205,6 +208,10 @@ context:
       - ndic08
       - metro26
 sources:
+  ley204:
+    title: Puerto Rico — Act 204 of 9 October 2026 (LexJuris copy of the enacted text)
+    url: https://www.lexjuris.com/lexlex/Leyes2026/lexl2026204.htm
+    locator: Section 1, article 24(C)(5) and (D)
   ndic08:
     title: >-
       US National Drug Intelligence Center — Puerto Rico/US Virgin Islands drug market

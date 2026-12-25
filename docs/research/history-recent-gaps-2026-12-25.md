@@ -25,3 +25,29 @@ South Sudan, Liberia. One or two searches each, so this does not prove that noth
 - Venezuela 2021: no record of a final vote was found.
 - Gambia 2020: no record was found of the promised bill being passed.
 - Dominica 2025: the text of the bill was not read, and nothing later than July 2025 was found.
+
+## Second batch (same day)
+
+Same method, for countries whose latest entry was old: Mali, Angola, São Tomé, El Salvador, Guyana,
+Puerto Rico, Saint Vincent, British Virgin Islands, Cuba, Malawi, Gibraltar, Suriname, Curaçao,
+Turkmenistan, Kiribati, Cabo Verde, Equatorial Guinea, Central African Republic and the four French
+departments Martinique, Guadeloupe, French Guiana and Réunion.
+
+Added: `puerto-rico-transport-patients-2026` (with article), `puerto-rico-patient-gun-licence-bill-2026`,
+`cuba-synthetic-cannabinoid-ruling-2025` (with article), `saint-vincent-growers-association-2026`,
+`guyana-hemp-authority-2026`, `malawi-licence-drive-2026`, `el-salvador-medical-cannabis-bill-2019`,
+and the 2020 fixed fine for the four French departments. No score changed.
+
+Searched, nothing newer found: Mali, Angola, São Tomé, British Virgin Islands, Gibraltar, Suriname,
+Curaçao, Turkmenistan, Kiribati, Cabo Verde, Equatorial Guinea, Central African Republic. One or two
+web searches each, so this is not proof that nothing happened.
+
+Caveats:
+
+- The French departments' fine is unscored: no earlier local step has been scored, and scoring this
+  one alone would give them a wrong starting score for every year before 2020.
+- Malawi: no source confirms that the president signed the 2024 local-chamba amendment. The 2026
+  licence figures rest on one trade report.
+- Puerto Rico: House Bill 651 was last seen before the Senate in July 2026. Check its outcome.
+- Cuba: the court's ruling was read in a copy of the official gazette hosted by CiberCuba; the
+  gazette's own site refused the download.

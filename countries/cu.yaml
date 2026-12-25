@@ -9,7 +9,7 @@ words:
     meaning: The Penal Code's own name for the plant — unauthorised cultivation of Cannabis, known as marihuana; the rebels' 1958 order punished smoking marihuana
     sources:
       - ley151
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: Simple cannabis possession can bring six months to two years, a fine or both. Cultivation carries four to ten years; aggravated drug offences can carry life imprisonment or death.
 scores:
   possession: 0
@@ -61,8 +61,14 @@ segments:
       that year to date, 92% with prison sentences.[@oncuba] Those figures cover drugs generally and
       do not establish a cannabis-only imprisonment rate.[@oncuba]
       [689 people were sanctioned in 2023.](https://tracker.cannabisfreedom.fyi/report/cuba-courts-689-sanctioned-2023/)
+      In the first half of 2025, 84% of people tried for drug offences were sent to
+      prison.[@oncuba25] Since August 2025 [any amount of synthetic
+      cannabinoids](/history/cuba-synthetic-cannabinoid-ruling-2025/) can bring the aggravated
+      trafficking range.[@dict476]
     sources:
       - oncuba
+      - oncuba25
+      - dict476
   sharing:
     text: >-
       Article 235(1)(a) includes providing illicit drugs to another person, without requiring
@@ -248,6 +254,13 @@ context:
       - ocindex25
       - oncuba23
 sources:
+  dict476:
+    title: "Cuba — Supreme People's Court, Dictamen 476/2025, Gaceta Oficial Extraordinaria 52 (28 August 2025)"
+    url: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2025-ex52df.pdf
+    locator: Pages 229–232
+  oncuba25:
+    title: OnCuba News — Cuba endurece penas contra el creciente tráfico y consumo del químico (31 August 2025)
+    url: https://oncubanews.com/cuba/cuba-endurece-penas-contra-el-creciente-trafico-y-consumo-del-quimico/
   ocindex25:
     title: >-
       Global Organized Crime Index 2025 — Cuba country profile, cannabis trade (PDF)

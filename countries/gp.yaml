@@ -10,7 +10,7 @@ dependency:
     statute.
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
       French prohibition applies: cannabis use, possession and growing are criminal offences, and the
       only patient route is the restricted national French medical framework. Herb is grown locally
@@ -26,8 +26,9 @@ segments:
   possession:
     text: >-
       Illicit use and possession fall under article L3421-1 of the Code de la santé publique: up
-      to one year in prison and a €3,750 fine, with a national fixed-fine procedure for ordinary
-      use cases.[@csp,sp_use]
+      to one year in prison and a €3,750 fine. Police can close an ordinary use case with a fixed
+      fine of €500, or €400 if paid within 15 days.[@csp,sp_use] The fine [came in at €200 in
+      2020](/history/guadeloupe-fixed-fine-2020/) and [rose in 2026](/history/france-fixed-fine-2026/).
     sources:
       - csp
       - sp_use
@@ -38,7 +39,7 @@ segments:
         term: Drug use
         prison: 1 year
         fine: 3750
-        note: National fixed-fine procedure applies to ordinary use cases
+        note: Ordinary use can be settled with a fixed fine of €500 (€400 within 15 days)
   cultivation:
     text: >-
       Growing cannabis is treated as production of narcotics: up to 20 years imprisonment and a

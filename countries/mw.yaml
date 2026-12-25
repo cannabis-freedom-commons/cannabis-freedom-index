@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 454
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   The 2020 Cannabis Regulation Act legalised cultivation for medical and industrial use,
   including industrial hemp at up to 1% THC, under a licensing authority. Recreational
@@ -141,8 +141,11 @@ context:
       companies and cooperatives for industrial hemp production.[@fa21] A March 2024
       amendment brought the local variety — chamba — into the licensed
       system.[@nation24] By late 2025 the Authority was issuing cultivation, processing
-      and export licences as tobacco earnings declined.[@heka25]
+      and export licences as tobacco earnings declined.[@heka25] It issued 55 licences in the
+      first quarter of 2026 and [planned 130 more](/history/malawi-licence-drive-2026/), while
+      farmers called the fees too high.[@cannabiz26]
     sources:
+      - cannabiz26
       - cra20
       - bg
       - fa21
@@ -314,6 +317,9 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 sources:
+  cannabiz26:
+    title: Cannabiz Africa — Malawi has issued 55 cannabis licenses this year, hopes to double that by December (2026)
+    url: https://cannabiz-africa.com/malawi-has-issued-55-cannabis-licenses-this-year-hopes-to-double-that-by-december/
   openalex:
     title: OpenAlex — works mentioning cannabis or cannabinoids, by author country (datasets/openalex-cannabis-papers.csv)
     url: https://openalex.org/
