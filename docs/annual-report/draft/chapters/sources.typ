@@ -1,6 +1,5 @@
 #import "../theme.typ": *
 #let data = json("../data/report.json")
-#pagebreak()
 #serif(34pt)[Method]
 #v(7mm)
 #{

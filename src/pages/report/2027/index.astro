@@ -1,0 +1,382 @@
+---
+// The 2027 report on the web, at /report/2027/ (/report/ leads to the newest one, astro.config.mjs): its cover, its findings with their charts, and what to watch
+// next. All figures come from the report's own data file (lib/report.js), so the page and the PDF
+// cannot disagree. The wording follows docs/annual-report/draft/chapters; "What to watch" is copied
+// from 6-watch.typ and has to be changed with it.
+import Base from "../../../layouts/Base.astro";
+import { report, reportReleased } from "../../../lib/report.js";
+import { Image } from "astro:assets";
+import fs from "node:fs";
+import cover from "../../../../docs/annual-report/draft/cover.png";
+import { places } from "../../../lib/countries.js";
+
+const base = import.meta.env.BASE_URL;
+const d = report.data, w = d.world, n = d.counts, g = d.gram.counts, ex = d.executions;
+const h = (id) => `${base}history/${id}/`;
+const slug = new Map(places.map((c) => [c.id, c.slug]));
+const country = (id) => `${base}country/${slug.get(id)}/`;
+const words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+const word = (k) => words[k] ?? String(k);
+const Word = (k) => word(k).replace(/^./, (x) => x.toUpperCase());
+const one = (x) => String(Math.round(x * 10) / 10);
+const pct = (x) => `${Math.round(x * 100)}%`;
+const asOf = new Date(d.generated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+// the PDF, offered as a draft until the release
+const pdf = `${base}${report.path}${report.file}`;
+const size = `${(fs.statSync(`docs/annual-report/draft/${report.file}`).size / 1e6).toFixed(1)} MB`;
+
+const peak = { up: Math.max(...w.years.map((y) => y.up)), down: Math.max(...w.years.map((y) => y.down)) };
+const busiest = w.years.find((y) => y.up === peak.up), last = w.years.at(-1);
+const worst = w.years.filter((y) => y.year >= 2010).reduce((a, y) => (y.down > a.down ? y : a));
+const labelled = new Set([busiest.year, last.year]);
+
+const acts = [["get", "Get it"], ["carry", "Carry it in public"], ["grow", "Grow it at home"], ["give", "Give it away"], ["use", "Use it in public"]];
+const states = { yes: "Allowed", some: "Allowed for some, or in some places", fine: "Fine", no: "Crime", none: "No legal source" };
+
+const gram = [
+  ["Legal", g.legal, "green"], ["Not punished", g.tolerated, "green ring"], ["Fine, notice or treatment", g.civil, "ring"],
+  ["A crime, without prison", g.criminal_no_prison, "grey"], ["A crime that can bring prison", g.prison, ""],
+  ["Depends on the state", g.varies, "grey ring"], ["Not clear", g.unclear, "grey ring"],
+];
+const killed = [["Saudi Arabia", ex.saudi], ["Iran", ex.iran], ["Singapore", ex.singapore]];
+const [ca, se] = d.pair, s0 = d.spain[0], s1 = d.spain.at(-1), m = d.malta;
+
+const big = d.weights.by_size.find((r) => r.min === 2), half = d.weights.half;
+const repo = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index";
+
+const watch = [
+  ["1 January", "European Union", "eu-hemp-leaf-tea-thc-2027", "A limit on THC in hemp tea starts to apply."],
+  ["14 January", "Ukraine", "ukraine-medical-pharmacy-dispensing-2026", "Patients can collect cannabis medicine made for them at another pharmacy of the same company."],
+  ["16 January", "Bermuda", "bermuda-medical-cannabis-draft-2026", "Comments close on a plan to let pharmacies fill cannabis prescriptions without a separate government permit."],
+  ["By March", "The Bahamas", "bahamas-cannabis-rollout-2027-announced-2026", "The health minister aims to start a regulated cannabis industry."],
+  ["By March", "Bosnia and Herzegovina", "bosnia-rulebook-delayed-2026", "One of its two halves plans rules for prescribing cannabis, after missing its target for 2026."],
+  ["1 March", "Vietnam", "vietnam-drug-sales-death-penalty-2026", "The rest of the new penal code starts. The end of the death penalty for selling drugs already applies."],
+  ["June", "Ireland", "ireland-medical-review-update-2026", "A review of who can get medical cannabis should be finished."],
+  ["1 July", "Virginia, United States", "virginia-retail-regulations-2026", "The first shops for adults may open."],
+];
+const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, and one gram can mean prison in ${g.prison}. What changed in ${last.year}, from the Cannabis Freedom Index.`;
+---
+<Base title={`${report.title} ${report.edition}`} description={description} noindex={!reportReleased}
+  jsonld={reportReleased ? { "@context": "https://schema.org", "@type": "Report", name: `${report.title} ${report.edition}`, description, inLanguage: "en", license: "https://creativecommons.org/licenses/by/4.0/", publisher: { "@type": "Organization", name: "Cannabis Freedom Index" } } : undefined}>
+  <main class="rp">
+    <section class="rp-cover">
+      <div class="rp-title">
+        <p class="eyebrow">Annual report <span>{reportReleased ? "First edition" : "Preliminary"}</span></p>
+        <h1>The State of Cannabis Freedom <em>{report.edition}</em></h1>
+        <p class="rp-lead">The average country scores {one(w.mean)} out of 100 for cannabis freedom. Ten years ago it scored {one(w.mean_decade_ago)}. The world is a little freer than it was, but reform has lost most of its speed.</p>
+        <p class="front-go">
+          <a class="go solid" href={pdf}>Read the report <span>PDF</span></a>
+          <a class="go" href="#findings">The findings <span aria-hidden="true">↓</span></a>
+        </p>
+        {!reportReleased && <p class="rp-status">This is a preview. The final report comes out in January {report.edition}. These figures are from {asOf} and may still change.</p>}
+      </div>
+      <figure class="rp-paper">
+        <a href={pdf} aria-label={`Read the ${reportReleased ? "report" : "draft report"}, PDF, ${size}`}>
+          <Image src={cover} alt={`The report's cover: ${n.ranked} dots, one for each country. A larger dot means more freedom. The ${n.legal} countries where cannabis is legal are green, and most dots are small.`} widths={[420, 640, 960, cover.width]} sizes="(max-width: 860px) 78vw, 460px" loading="eager" />
+        </a>
+        <figcaption>{reportReleased ? "" : "Draft · "}PDF · {size}</figcaption>
+      </figure>
+    </section>
+
+    <div id="findings" class="rp-findings">
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>Reform has slowed.</h2>
+          <p>Scores rose {w.early.up} times and fell {word(w.early.down)} times in 2017–19. In 2024–26 they rose {w.late.up} times and fell {word(w.late.down)} times. Counting only changes of two points or more, {big.early.up} rises became {word(big.late.up)}, and {word(big.early.down)} falls became {word(big.late.down)}.</p>
+          <p>In 2025 more scores fell than rose, for the first time since 2005. Thailand made cannabis flower <a href={h("thailand-prescription-only-2025")}>prescription-only</a>, and Georgia <a href={h("georgia-prison-for-possession-2025")}>brought back prison</a> for having more than five grams.</p>
+        </div>
+        <figure>
+          <h3>Countries whose score rose or fell each year</h3>
+          <div class="rp-years" role="img" aria-label={`Columns from ${w.years[0].year} to ${last.year}. Rises peak at ${busiest.up} in ${busiest.year} and shrink to ${last.up} in ${last.year}. Falls reach ${worst.down} in ${worst.year}.`} style={`--up:${peak.up};--down:${peak.down}`}>
+            {w.years.map((y) => (
+              <div title={`${y.year}: ${y.up} rose, ${y.down} fell`}>
+                <span class="up"><i style={`--v:${y.up}`}>{labelled.has(y.year) && <b>{y.up}</b>}</i></span>
+                <span class="yr">{(y.year - w.years[0].year) % 5 === 0 && y.year}</span>
+                <span class="down"><i style={`--v:${y.down}`}>{y.year === worst.year && <b>{y.down}</b>}</i></span>
+              </div>
+            ))}
+          </div>
+          <p class="rp-key"><span><i class="dot green"></i>Rose</span><span><i class="dot"></i>Fell</span></p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>Two countries made nearly all of {last.year}’s gains.</h2>
+          <p>Czechia and Grenada legalised possession and home growing. In <a href={h("czechia-home-grow-2026")}>Czechia</a> an adult of 21 or over may grow three plants and keep 100 grams at home. In <a href={h("grenada-decriminalisation-2026")}>Grenada</a> an adult of the same age may have 56 grams.</p>
+          <p>{Word(last.moved.length)} national scores moved in the whole year.</p>
+        </div>
+        <figure>
+          <h3>Every national score that changed in {last.year}</h3>
+          <ul class="rp-moves">
+            {last.moved.map((x) => (
+              <li>
+                <a href={country(x.id)}>{x.name}</a>
+                <span class="rp-line" style={`--a:${Math.min(x.from, x.to) / 60};--b:${Math.max(x.from, x.to) / 60}`} aria-hidden="true">
+                  <i class="dot ring" style={`--x:${x.from / 60}`}></i><i class:list={["dot", { green: x.to > x.from }]} style={`--x:${x.to / 60}`}></i>
+                </span>
+                <span class="rp-num"><span class="visually-hidden">from </span>{one(x.from)} <span aria-hidden="true">→</span><span class="visually-hidden">to</span> <b>{one(x.to)}</b></span>
+              </li>
+            ))}
+          </ul>
+          <p class="rp-key"><span><i class="dot ring"></i>End of {last.year - 1}</span><span><i class="dot green"></i>End of {last.year}, higher</span><span><i class="dot"></i>Lower</span></p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>The hemp loophole is closing.</h2>
+        </div>
+        <div class="rp-body">
+          <p>HHC is usually made from hemp and was sold as a legal alternative to THC, because many drug laws did not name it. Six countries and Macau banned it in 2026, after the United Nations <a href={h("un-hhc-scheduled-2025")}>put it under international control</a>.</p>
+          <p>The United States <a href={h("us-hemp-ban-takes-effect-2026")}>capped THC in hemp products</a> on 11 December. A whole container may now hold no more than 0.4 milligrams, and most intoxicating hemp products lost their legal status that day.</p>
+        </div>
+      </section>
+
+      <section class="rp-f rp-wide">
+        <div class="rp-text">
+          <h2>Legal rarely means you can share it.</h2>
+          <p>Cannabis is legal in {n.legal} countries. In {word(n.give_crime)} of them, giving a friend a gram is a crime. Only Canada and Uruguay allow all five of these ordinary things, at least for some people.</p>
+        </div>
+        <figure>
+          <h3 id="rp-legal">What an adult may do in the {n.legal} countries where cannabis is legal</h3>
+          <div class="rp-scroll" tabindex="0" role="region" aria-labelledby="rp-legal">
+            <table>
+              <thead><tr><th scope="col"><span class="visually-hidden">Country</span></th>{acts.map(([, t]) => <th scope="col">{t}</th>)}</tr></thead>
+              <tbody>
+                {d.rows.map((r) => (
+                  <tr>
+                    <th scope="row"><a href={country(r.id)}>{r.name}</a></th>
+                    {acts.map(([a]) => <td class:list={{ off: !["yes", "some"].includes(r[a][0]) }}><i class:list={["mk", r[a][0]]} aria-hidden="true"></i><span><span class="visually-hidden">{states[r[a][0]]}: </span>{r[a][1]}</span></td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="rp-key">{Object.entries(states).map(([k, t]) => <span><i class={`mk ${k}`}></i>{t}</span>)}</p>
+          <p class="rp-note">For a resident adult without a prescription, under national rules. “No legal source” means no organised legal supply for adults. Fines are the usual ticket or the highest fine.</p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>One gram can mean prison in {g.prison} countries.</h2>
+          <p>That is what the written law allows for an adult with one gram in public, on a first offence. Many people get less: in Finland, Denmark, Norway and Sweden, a case like this normally ends in a fine.</p>
+          <p>In at least {d.gram.five_years} countries the maximum is five years or more.</p>
+        </div>
+        <figure>
+          <h3>What the law allows for one gram</h3>
+          <dl class="rp-tally">
+            {gram.map(([t, k, c]) => <div><dt>{t}</dt><dd><b>{k}</b><span aria-hidden="true">{Array.from({ length: k }, () => <i class={`dot ${c}`}></i>)}</span></dd></div>)}
+          </dl>
+          <p class="rp-note">One dot is one country. “Legal” is Switzerland and ten of the {n.legal} countries above. Luxembourg and South Africa punish carrying cannabis in public.</p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <p class="rp-big">{ex.total}</p>
+          <h2>people, at least, were executed in cannabis cases in {last.year}.</h2>
+          <p>{ex.ethiopian} of the {ex.saudi} people executed in Saudi Arabia were Ethiopian. <a href={h("saudi-arabia-ethiopian-hashish-executions-2026")}>Ten of them</a> died in two days, on 23 June and 27 July.</p>
+          <p>Vietnam <a href={h("vietnam-drug-sales-death-penalty-2026")}>ended the death penalty for selling drugs</a> in December.</p>
+        </div>
+        <figure>
+          <h3>Executions in cannabis cases, {last.year}</h3>
+          <dl class="rp-tally people">
+            {killed.map(([t, k]) => <div><dt>{t}</dt><dd><b>{k}</b><span aria-hidden="true">{Array.from({ length: k }, () => <i class="dot"></i>)}</span></dd></div>)}
+          </dl>
+          <p class="rp-note">One dot is one person. Cases with a known date, up to 12 December. Some also involved other drugs. The true number may be higher, because Iran and Singapore often do not say which drug a case involved.</p>
+        </figure>
+      </section>
+    </div>
+
+    <section class="rp-three" aria-labelledby="rp-three">
+      <h2 id="rp-three">Three surprising comparisons</h2>
+      <div>
+        <article>
+          <p class="rp-pair"><span><b class="green">{Math.round(ca.score)}</b>{ca.name}</span><span><b>{Math.round(se.score)}</b>{se.name}</span></p>
+          <h3>Equally free, except on cannabis</h3>
+          <p>Canada and Sweden share a score of {ca.freedom} out of 10 for general freedom. For cannabis, they are {Math.round(ca.score - se.score)} points out of 100 apart.</p>
+        </article>
+        <article>
+          <p class="rp-pair"><span><b>+{Math.round(s1.euros - 100)}%</b>in euros</span><span><b class="green">−{Math.round(100 - s1.work)}%</b>in work</span></p>
+          <h3>A Spanish gram costs more euros and less work</h3>
+          <p>In {s0.year} a month on the minimum wage was worth {Math.round(s0.grams)} grams. In {s1.year} it was worth {Math.round(s1.grams)}.</p>
+        </article>
+        <article>
+          <p class="rp-pair"><span><b>{pct(m.with)}</b>with it</span><span><b>{pct(m.without)}</b>without it</span></p>
+          <h3>One seizure turned Malta’s statistics around</h3>
+          <p>Hashish made up {pct(m.with)} of the cannabis seized in Malta in 2024, by weight. Take away one shipment and its share falls to {pct(m.without)}.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="rp-watch" aria-labelledby="rp-watch">
+      <h2 id="rp-watch">What to watch in {report.edition}</h2>
+      <ol>
+        {watch.map(([when, where, id, text]) => <li><a href={h(id)}><time>{when}</time><span><b>{where}</b>{text}</span></a></li>)}
+      </ol>
+    </section>
+
+    <section class="rp-watch rp-trust" aria-labelledby="rp-sure">
+      <h2 id="rp-sure">How sure are we?</h2>
+      <div class="rp-cols">
+        <div><h3>The top and the trend hold</h3><p>Our weights for the six freedoms are a choice. We moved them up and down at random {half.draws.toLocaleString("en-GB")} times, each by up to half. Canada and Uruguay stayed among the top three every time, and reform slowed every time.</p></div>
+        <div><h3>Middle places do not</h3><p>{d.weights.sharing_a_score} of the {n.ranked} countries share their score with at least one other. Two more points would move a typical country up {word(d.weights.two_points_more.typical)} places. Read the score, not the place.</p></div>
+        <div><h3>What we have not tested</h3><p>Nobody has scored the same countries a second time without seeing our answers, so we cannot say how often two people would agree. No outside expert has reviewed this edition.</p></div>
+      </div>
+    </section>
+
+    <section class="rp-watch rp-trust" aria-labelledby="rp-about">
+      <h2 id="rp-about">About this report</h2>
+      <div class="rp-cols">
+        <div><h3>Who made it</h3><p>The contributors to the Cannabis Freedom Index, an <a href={repo}>open project</a>. It has no ads and sells nothing. <a href={`${base}support/`}>Donations</a> help with the costs and buy no say in a score or a text.</p></div>
+        <div><h3>Made with AI</h3><p>AI models did most of the research, calculation and writing, directed by a person. The text and charts were made with Claude Opus 5.6 from Anthropic. Early research came from GPT-6.3 Astra from OpenAI. The country profiles and history were researched with these and other models.</p></div>
+        <div><h3>Found a mistake?</h3><p><a href={`${repo}/issues`}>Open an issue on GitHub</a>. A link to the law itself helps most. Issues are public, so leave out anything private.</p></div>
+        <div class="wide"><h3>How to cite it</h3><p>Cannabis Freedom Index ({report.edition}). <em>{report.title} {report.edition}</em>. cannabisfreedom.fyi/report/{report.edition}</p><p>You may reuse the text, charts and data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Data from others keeps its own terms.</p></div>
+      </div>
+    </section>
+
+    <section class="rp-end">
+      <h2>Next year we will ask one question first: <em>can you give a friend a gram?</em></h2>
+      <p class="front-go">
+        <a class="go solid" href={pdf}>Read the report <span>PDF</span></a>
+        <a class="go" href={`${base}data/`}>Get the data</a>
+        <a class="go" href={`${base}#methodology`}>How the scores are made</a>
+        <a class="go" href={`${base}#rankings`}>Every country</a>
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .rp { --green: var(--t5); --gap: clamp(32px, 6vw, 88px); }
+  .rp h1, .rp h2, .rp h3 { font-weight: 400; text-wrap: balance; }
+  .rp figure { margin: 0; min-width: 0; }
+  .rp-cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); align-items: center; padding: clamp(36px, 6vw, 76px) 0 clamp(48px, 7vw, 96px); }
+  .rp-cover h1 { font-size: clamp(46px, 7.2vw, 104px); line-height: .92; letter-spacing: -.025em; margin: 18px 0 0; }
+  .rp-lead { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.5; max-width: 40ch; margin: 28px 0; text-wrap: pretty; }
+  .rp .front-go { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+  .rp-status { color: var(--text-2); max-width: 44ch; margin: 22px 0 0; font-size: 14px; }
+  .rp-paper { justify-self: end; width: min(100%, 460px); }
+  .rp-paper a { display: block; border: 1px solid var(--border); box-shadow: var(--shadow); transition: transform .2s; }
+  .rp-paper a:hover { transform: translateY(-4px); }
+  .rp-paper img { display: block; width: 100%; height: auto; }
+  .rp-paper figcaption { color: var(--text-2); font-size: 13px; margin-top: 16px; }
+
+  .rp-findings { scroll-margin-top: 70px; }
+  .rp-f { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px var(--gap); border-top: 1px solid var(--text); padding: 26px 0 clamp(64px, 9vw, 120px); }
+  .rp-wide { grid-template-columns: minmax(0, 1fr); }
+  .rp-f h2, .rp-three > h2, .rp-watch > h2 { font-size: clamp(32px, 4vw, 54px); line-height: 1.02; margin: 0 0 22px; }
+  .rp-text p:not(.rp-big), .rp-body p { font-size: 17px; line-height: 1.6; max-width: 56ch; margin: 0 0 14px; text-wrap: pretty; }
+  .rp-body { padding-top: 6px; }
+  .rp-text a, .rp-body a { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+  .rp-text a:hover, .rp-body a:hover { text-decoration-color: var(--text); }
+  .rp-big { font: 400 clamp(110px, 17vw, 220px)/.8 var(--display); letter-spacing: -.03em; margin: 8px 0 26px; }
+  .rp-f h3 { font: 600 14px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; margin: 8px 0 24px; }
+  .rp-note { color: var(--text-2); font-size: 13px; line-height: 1.5; margin: 18px 0 0; max-width: 72ch; }
+  .rp-key { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; color: var(--text-2); margin: 20px 0 0; }
+  .rp-key span { display: inline-flex; align-items: center; gap: 8px; }
+
+  .dot { --c: var(--text); display: inline-block; flex: none; width: 11px; height: 11px; border-radius: 50%; background: var(--c); }
+  .dot.green { --c: var(--green); }
+  .dot.grey { --c: var(--muted); }
+  .dot.ring { background: var(--bg); border: 1.5px solid var(--c); }
+
+  .rp-years { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+  .rp-years > div { --u: clamp(7px, .95vw, 12px); min-width: 0; padding: 0 clamp(1px, .18vw, 3px); }
+  .rp-years > div:hover i { opacity: .6; }
+  .rp-years .up { display: flex; align-items: flex-end; height: calc(var(--up) * var(--u) + 22px); }
+  .rp-years .down { display: block; height: calc(var(--down) * var(--u) + 22px); }
+  .rp-years i { position: relative; display: block; width: 100%; height: calc(var(--v) * var(--u)); background: var(--green); border-radius: 2px 2px 0 0; }
+  .rp-years .down i { background: var(--text); border-radius: 0 0 2px 2px; }
+  .rp-years b { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); font: 600 13px/20px Inter, system-ui, sans-serif; }
+  .rp-years .down b { bottom: auto; top: 100%; }
+  .rp-years .yr { display: flex; justify-content: center; height: 24px; align-items: center; font-size: 12px; color: var(--text-2); white-space: nowrap; }
+
+  .rp-moves { list-style: none; margin: 0; padding: 0; }
+  .rp-moves li { display: grid; grid-template-columns: 90px minmax(0, 1fr) 92px; gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--border); }
+  .rp-moves a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .rp-line { position: relative; height: 14px; margin-right: 12px; }
+  .rp-line::before { content: ""; position: absolute; top: 6px; left: calc(var(--a) * 100%); width: calc((var(--b) - var(--a)) * 100%); height: 2px; background: var(--text); }
+  .rp-line .dot { position: absolute; top: 1px; left: calc(var(--x) * 100%); width: 12px; height: 12px; transform: translateX(-50%); }
+  .rp-num { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-2); white-space: nowrap; }
+  .rp-num b { color: var(--text); font-weight: 600; }
+
+  .rp-scroll { overflow-x: auto; }
+  .rp table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .rp thead th { font: 600 13px/1.3 Inter, system-ui, sans-serif; text-transform: none; letter-spacing: 0; text-align: left; color: var(--text); padding: 0 14px 12px 0; border-bottom: 1px solid var(--text); vertical-align: bottom; }
+  .rp tbody th { font: 500 14px/1.4 Inter, system-ui, sans-serif; text-transform: none; letter-spacing: 0; text-align: left; color: var(--text); padding: 13px 14px 13px 0; border-bottom: 1px solid var(--border); }
+  .rp tbody th a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .rp td { padding: 13px 14px 13px 0; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.4; }
+  .rp td.off { color: var(--text-2); }
+  .rp td .mk { float: left; margin: 3px 9px 0 0; }
+  .rp td > span { display: block; overflow: hidden; }
+  .mk { flex: none; display: inline-block; position: relative; width: 13px; height: 13px; border-radius: 50%; }
+  .mk.yes { background: var(--green); }
+  .mk.some { border: 1.5px solid var(--green); background: linear-gradient(90deg, var(--green) 50%, transparent 50%); }
+  .mk.fine { border: 1.5px solid var(--text); }
+  .mk.no::before, .mk.no::after, .mk.none::before { content: ""; position: absolute; left: 0; top: 5.5px; width: 13px; height: 2px; background: var(--text); }
+  .mk.no::before { transform: rotate(45deg); }
+  .mk.no::after { transform: rotate(-45deg); }
+  .mk.none::before { background: var(--muted); }
+
+  .rp-tally { margin: 0; }
+  .rp-tally > div { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 16px; padding: 9px 0; }
+  .rp-tally dt { font-size: 14px; line-height: 20px; }
+  .rp-tally dd { display: grid; grid-template-columns: 44px minmax(0, 1fr); margin: 0; }
+  .rp-tally b { font-weight: 600; line-height: 20px; font-variant-numeric: tabular-nums; }
+  .rp-tally dd > span { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 4px; }
+  .rp-tally.people .dot { width: 15px; height: 15px; }
+  .rp-tally.people dd > span { padding-top: 2px; }
+
+  .rp-three, .rp-watch { border-top: 1px solid var(--text); padding: 26px 0 clamp(64px, 9vw, 120px); }
+  .rp-three > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px clamp(24px, 4vw, 56px); margin-top: 40px; }
+  .rp-three h3 { font-size: 24px; line-height: 1.15; margin: 0 0 10px; }
+  .rp-three article > p:last-child { color: var(--text-2); font-size: 15.5px; line-height: 1.55; margin: 0; }
+  .rp-pair { display: flex; gap: 24px; margin: 0 0 20px; font-size: 13px; color: var(--text-2); }
+  .rp-pair b { display: block; font: 400 clamp(46px, 4.6vw, 62px)/1 var(--display); letter-spacing: -.03em; color: var(--text); margin-bottom: 6px; }
+  .rp-pair b.green { color: var(--green); }
+
+  .rp-watch ol { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); }
+  .rp-watch li { border-top: 1px solid var(--border); }
+  .rp-watch li a { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; padding: 18px 0 22px; height: 100%; }
+  .rp-watch time { font: 400 23px/1.1 var(--display); }
+  .rp-watch b { display: block; font-weight: 600; margin-bottom: 4px; color: var(--text); }
+  .rp-watch span { color: var(--text-2); }
+  .rp-watch a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+
+  .rp-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(24px, 4vw, 56px); margin-top: 32px; }
+  .rp-cols .wide { grid-column: 1 / -1; }
+  .rp-cols h3 { font-size: 24px; line-height: 1.15; margin: 0 0 10px; }
+  .rp-cols p { color: var(--text-2); font-size: 15.5px; line-height: 1.55; margin: 0 0 8px; max-width: 62ch; }
+  .rp-cols a { color: var(--text); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+
+  .rp-end { border-top: 1px solid var(--text); padding: clamp(48px, 7vw, 96px) 0; }
+  .rp-end h2 { font-size: clamp(36px, 5.6vw, 76px); line-height: 1; max-width: 17ch; margin: 0 0 36px; }
+
+  @media (prefers-reduced-motion: reduce) { .rp-paper a { transition: none; } .rp-paper a:hover { transform: none; } }
+  @media (max-width: 860px) {
+    .rp-paper { justify-self: start; width: min(78vw, 460px); }
+    .rp-cover, .rp-f, .rp-watch ol { grid-template-columns: minmax(0, 1fr); }
+    .rp-three > div, .rp-cols { grid-template-columns: minmax(0, 1fr); }
+  }
+  /* phones: the symbols alone, so that all five columns fit; the amounts are read out and on each country's page */
+  @media (max-width: 700px) {
+    .rp table { table-layout: fixed; }
+    .rp thead th { font-size: 11.5px; padding-right: 6px; white-space: normal; }
+    .rp thead th:first-child { width: 29%; }
+    .rp tbody th { font-size: 13.5px; padding-right: 8px; white-space: normal; }
+    .rp td { padding-right: 6px; vertical-align: middle; }
+    .rp td .mk { float: none; display: block; margin: 0; }
+    .rp td > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .rp-scroll { position: relative; overflow: hidden; }
+  }
+  @media (max-width: 480px) {
+    .rp-tally > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .rp-moves li { grid-template-columns: 74px minmax(0, 1fr) 84px; gap: 10px; }
+    .rp-watch li a { grid-template-columns: 88px minmax(0, 1fr); }
+    .rp-watch time { font-size: 20px; }
+  }
+</style>

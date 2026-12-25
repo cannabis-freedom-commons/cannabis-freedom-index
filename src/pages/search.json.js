@@ -6,6 +6,7 @@
 //   n: what is shown and matched   s: the smaller second line, matched too   u: address under the site root
 //   g: words matched but not shown (a history entry's tags)
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
+import { report, reportReleased } from "../lib/report.js";
 import { contextTopics } from "../lib/contexts.js";
 import { datasetPages } from "../lib/dataset-pages.js";
 import { regions } from "../lib/regions.js";
@@ -29,6 +30,7 @@ const rows = [
     ["History", "Laws, rulings and treaties", "history/"], ["Can I?", "Plain answers per country", "can-i/"], ["Compare", "Countries side by side", "compare/"],
     ["Download the data", "Scores, history and yearly panel", "data/"], ["Score changes", "Every score change", "score-changes/"], ["Español", "Leyes del cannabis, país por país", "es/"], ["Français", "Les lois sur le cannabis, pays par pays", "fr/"], ["Português", "As leis da canábis, país a país", "pt/"], ["Deutsch", "Cannabis-Gesetze, Land für Land", "de/"], ["Embed a score", "A score card for your own site", "embed/"], ["Changelog", "Every change to the site, data and text", "changelog/"],
     ["Cannabis law resources", "Accuracy and coverage of cannabis law databases, maps and timelines", "law-resources/"],
+    ...(reportReleased ? [[`${report.title} ${report.edition}`, "The annual report: what changed and what it costs people", report.path]] : []),
     ["Articles", "The longer reads on single events", "articles/"], ["About", "What the project is, its aims and commitments", "about/"], ["Support the index", "Donate in Ethereum", "support/"], ["Did you know?", "Curious cases from the index", "did-you-know/"], ["Culture", "A cultural atlas of cannabis", "culture/"], ["Culture: People", "Officials, preachers, scientists and presidents", "culture/people/"], ["Culture: Stories", "The people behind the laws", "culture/stories/"], ["Sources", "Every source the index cites", "sources/"], ["Research progress", "How much of each country is researched, and what is missing", "research/"], ["Glossary", "The words of cannabis law, explained", "glossary/"], ["Charts", "The history and the scores in charts", "charts/"], ["World map", "Every country coloured by its score, full screen", "map/"], ["Map poster", "The world map as a printable poster", "map/poster/"], ["Context", "Beyond the score: each topic compared across countries", "context/"], ["Datasets", "What others count: use, offences, prices, opinion and more, by country", "datasets/"], ["Regions", "Cannabis laws continent by continent, and in the EU", "region/"],
     ...(surveyDiscoverable ? [
       ["State of Cannabis", "The yearly survey and its results", "survey/"],

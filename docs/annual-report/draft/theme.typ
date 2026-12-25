@@ -10,13 +10,13 @@
 
 #let serif(size, body, fill: ink, leading: 0.32em) = {
   set par(leading: leading, justify: false)
-  text(font: "Instrument Serif", size: size, fill: fill, tracking: -0.01em, hyphenate: false, body)
+  text(font: ("Instrument Serif", "Instrument SerEx"), size: size, fill: fill, tracking: -0.01em, hyphenate: false, body)
 }
 #let small(body, fill: soft) = { set par(leading: 0.55em, justify: false); text(size: 7.6pt, fill: fill, body) }
 
 #let report(title: "", edition: "", status: "", body) = {
   set document(title: title + " " + edition, author: "Cannabis Freedom Index")
-  set text(font: "Inter", size: 9.6pt, fill: ink, lang: "en", region: "gb", number-width: "proportional", hyphenate: false)
+  set text(font: ("Inter", "IntEx", "IntGr"), size: 9.6pt, fill: ink, lang: "en", region: "gb", number-width: "proportional", hyphenate: false)
   set par(leading: 0.78em, spacing: 1.5em, justify: false)
   set page(
     paper: "a4", fill: white, margin: (x: 22mm, top: 24mm, bottom: 24mm),

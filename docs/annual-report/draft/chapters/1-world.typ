@@ -2,6 +2,7 @@
 #let data = json("../data/report.json")
 #let x = data.world
 #let n = data.counts
+#let big = data.weights.by_size.find(r => r.min == 2)
 
 #opener(1)[Where the\ world stands][
   The average country scores #one(x.mean) out of 100 for cannabis freedom. Ten years ago it scored #one(x.mean_decade_ago).
@@ -65,6 +66,8 @@
 
 #section[The wave slows][
   The busiest year was 2018, when #x.years.find(y => y.year == 2018).up scores rose. In 2026, #w(x.years.last().up) did. Falls have become more common: #w(x.early.down) in 2017–19, #w(x.late.down) in 2024–26.
+
+  Many of these changes were small. Counting only those of two points or more, #big.early.up rises became #w(big.late.up), and #w(big.early.down) falls became #w(big.late.down).
 
   In 2025 more scores fell than rose, for the first time since 2005.
 ]

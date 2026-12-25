@@ -9,6 +9,7 @@ import Leaf from "../components/Leaf.astro";
 import { Icon } from "astro-icon/components";
 import { RESULT_KIND_ICONS } from "../lib/search-icons.js";
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
+import { report, reportReleased } from "../lib/report.js";
 import { build } from "../lib/build-info.js";
 
 // `seoTitle` replaces the whole <title> (search-result wording); `jsonld` is one schema.org
@@ -46,6 +47,7 @@ const MENU = [
   { to: "context/", label: "Context" },
   { to: "culture/", label: "Culture", under: ["exhibitions/", "reefer-madness/"] },
   ...(surveyDiscoverable ? [{ to: "survey/", label: "Survey" }] : []),
+  ...(reportReleased ? [{ to: report.path, label: "Report", more: true }] : []),
   { to: "compare/", label: "Compare", more: true },
   { to: "region/", label: "Regions", more: true },
   { to: "datasets/", label: "Datasets", more: true },
@@ -59,7 +61,7 @@ const currentOf = ({ to, under = [] }) => here === to ? "page" : [to, ...under].
 const FOOTER = [
   ["The index", [["#map", "World map"], ["#rankings", "Rankings"], ["can-i/", "Can I?"], ["compare/", "Compare countries"], ["region/", "Regions"], ["#methodology", "How the scores are made"]]],
   ["The story", [["history/", "History"], ["score-changes/", "Score changes"], ["articles/", "Articles"], ["culture/", "Cultural atlas"], ["exhibitions/", "Exhibitions"], ["did-you-know/", "Did you know?"]]],
-  ["The evidence", [["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"], ["embed/", "Embed a score"]]],
+  ["The evidence", [...(reportReleased ? [[report.path, "Annual report"]] : []), ["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"], ["embed/", "Embed a score"]]],
   ["The project", [["about/", "About"], ["support/", "Support the index"], ["changelog/", "Changelog"], ["rss.xml", "RSS feed"], ["llms.txt", "For AI: llms.txt"], ["data/#licence", "Licence"]]],
   ["Other languages", [["es/", "Español"], ["fr/", "Français"], ["pt/", "Português"], ["de/", "Deutsch"]]],
 ];

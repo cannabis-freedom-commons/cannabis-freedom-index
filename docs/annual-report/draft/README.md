@@ -9,10 +9,15 @@ Update the figures and make the PDF, from the repository root:
     node docs/annual-report/draft/build-data.mjs
     cd docs/annual-report/draft
     typst compile --root . --font-path fonts --ignore-system-fonts main.typ state-of-cannabis-freedom-2027.pdf
+    typst compile --root . --font-path fonts --ignore-system-fonts --pages 1 --ppi 160 main.typ cover.png
+
+The site's page `/report/2027/` shows `cover.png` and offers the PDF.
 
 `build-data.mjs` stops when the list of legal countries, a carrying limit, a linked history entry or one of the claims it
 checks no longer matches the data. It also draws the map. `ev("<entry id>")[words]` in a chapter links to that history
 entry and adds its sources to the sources pages.
+It also runs `../check_weights.mjs`, which tests the findings and the ranking under other weights; `chapters/trust.typ` shows the result.
 After 31 December, rerun it, reread the text against the new figures and change the date in `main.typ`.
 
 Fonts: Instrument Serif and Inter, SIL Open Font License, unpacked by `fonts/make-fonts.mjs` from the site's own copies.
+`IntEx`, `IntGr` and `Instrument SerEx` are their extra letters (accented and Greek), used as fallbacks in `theme.typ`.

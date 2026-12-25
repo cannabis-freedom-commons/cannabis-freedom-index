@@ -9,4 +9,5 @@
 #include "chapters/4-prohibition.typ"
 #include "chapters/5-comparisons.typ"
 #include "chapters/6-watch.typ"
+#include "chapters/trust.typ"
 #include "chapters/sources.typ"

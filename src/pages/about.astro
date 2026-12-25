@@ -11,6 +11,7 @@ import { archivedCount } from "../lib/citations.js";
 import { sourceKey } from "../lib/sources.js";
 import { survey } from "../lib/survey.js";
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
+import { report, reportReleased } from "../lib/report.js";
 
 const base = import.meta.env.BASE_URL;
 const repo = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index";
@@ -35,6 +36,7 @@ const layers = [
   ["How it got that way", `${base}history/`, `The timeline has ${num(dated.length)} sourced entries going back to ${oldest}. It covers laws, court rulings and treaties alongside enforcement, public debate, science and culture. You can see which events changed a country's score and by how much. ${num(articles.size)} entries have full articles, and ${getFacts().length} of the strangest are collected as "Did you know?".`],
   ["What the law was written over", `${base}culture/`, `A cultural atlas: ${words} words for the plant and where they come from, ${traditions} traditions, from temple offerings and festival drinks to hemp cloth, coffeeshops and protest marches, and the attitudes and propaganda visible in the record of laws. Every entry is tied to the countries where it is found and to the laws that touched it. People and personal stories are to follow.`],
   ...(surveyDiscoverable ? [["Life under the law", `${base}survey/`, `State of Cannabis, a yearly survey of what people do, what they believe and what they see in the countries they know. The index measures the statute; this measures what it is like to live with it.`]] : []),
+  ...(reportReleased ? [["The year in review", `${base}${report.path}`, `${report.title}, a yearly report: what changed, what "legal" really lets you do, and what prohibition costs people.`]] : []),
   ["Data anyone can build on", `${base}data/`, `Every score, every history entry and a yearly panel since 1900 as open files, for researchers, journalists and other projects, with a plain-text guide for language models.`],
 ];
 const commitments = [

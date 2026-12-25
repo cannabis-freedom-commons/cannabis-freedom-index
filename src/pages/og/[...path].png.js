@@ -11,6 +11,7 @@ import { contextTopics } from "../../lib/contexts.js";
 import { datasetPages } from "../../lib/dataset-pages.js";
 import { regions } from "../../lib/regions.js";
 import { survey, results } from "../../lib/survey.js";
+import { report } from "../../lib/report.js";
 import { getFacts } from "../../lib/facts.js";
 import { renderOg, flagOf, photoOf, collageOf, TIER_HEX } from "../../og/render.js";
 import { openExhibitions, exhibitionPath } from "../../lib/exhibitions.js";
@@ -60,6 +61,7 @@ const cards = {
   history: page("A history of cannabis", "Laws, rulings and treaties, raids, campaigns, trade and culture, country by country, and how each change moved a country's score.", historyFacts),
   "law-resources": page("Cannabis law resources compared", "What 35 collections cover and how five references answered 98 questions about cannabis law in 30 jurisdictions."),
   about: page("What this is, and what it is for", "The law in every country, its history and the lives lived under it: sourced, open and corrected in public.", indexFacts, `ABOUT · ${BRAND}`),
+  "report/2027": page(`${report.title} ${report.edition}`, "What changed in a year, what “legal” really lets you do, and what prohibition costs people.", [[String(report.data.counts.legal), "COUNTRIES WHERE IT IS LEGAL"], [String(report.data.gram.counts.prison), "WHERE A GRAM CAN MEAN PRISON"]], `ANNUAL REPORT · ${BRAND}`),
   "can-i": page("Can I?", "Pick a country and get plain answers: can I carry it, grow it, buy it, use it in public, and what happens if I am caught?"),
   compare: page("Compare countries", "Up to six countries side by side: their scores, exact rules and sources in one table."),
   "score-changes": page("Score changes", "Every change to a score, newest first.", [[num(scored), "SCORE CHANGES"]]),

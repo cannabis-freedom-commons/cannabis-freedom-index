@@ -10,7 +10,7 @@ export const PAGE_ICONS = {
   "#map": "iconoir:map", "#rankings": "iconoir:numbered-list-left", "#methodology": "iconoir:flask",
   "history/": "iconoir:clock-rotate-right", "can-i/": "iconoir:chat-bubble-question", "compare/": "iconoir:git-compare",
   "data/": "iconoir:download", "score-changes/": "iconoir:list", "changelog/": "iconoir:git-commit", "articles/": "iconoir:journal", "about/": "iconoir:info-circle", "embed/": "iconoir:code", "support/": "iconoir:heart", "es/": "iconoir:language", "fr/": "iconoir:language", "pt/": "iconoir:language", "de/": "iconoir:language",
-  "did-you-know/": "iconoir:light-bulb", "survey/": "iconoir:graph-up", "survey/take/": "iconoir:edit-pencil",
+  "report/2027/": "iconoir:journal", "did-you-know/": "iconoir:light-bulb", "survey/": "iconoir:graph-up", "survey/take/": "iconoir:edit-pencil",
   "culture/": "iconoir:palette", "culture/people/": "iconoir:community", "culture/stories/": "iconoir:book", "sources/": "iconoir:bookmark-book", "research/": "iconoir:percentage-circle",
   "glossary/": "iconoir:book-stack", "context/": "iconoir:list", "datasets/": "iconoir:database", "region/": "iconoir:globe", "charts/": "iconoir:stats-report", "map/": "iconoir:map", "map/poster/": "iconoir:media-image",
 };

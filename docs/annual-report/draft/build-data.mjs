@@ -116,7 +116,20 @@ const mt = csv(path.join(root, "datasets/malta-cannabis-seizures.csv")).find((r)
 const kg = { herb: +mt.herb_g / 1000, resin: +mt.resin_g / 1000, port: +mt.resin_freeport_g / 1000 };
 const malta = { ...kg, rest: kg.resin - kg.port, seizures: +mt.resin_count, with: kg.resin / (kg.resin + kg.herb), without: (kg.resin - kg.port) / (kg.resin - kg.port + kg.herb) };
 
+// ---------- Do the findings survive other weights? (docs/annual-report/check_weights.mjs)
+const weights = JSON.parse(execFileSync("node", [path.join(root, "docs/annual-report/check_weights.mjs"), data], { encoding: "utf8", maxBuffer: 1 << 24 }));
+must(weights.half.slower === 1 && weights.any.slower === 1, "the slowdown holds under every set of weights (How sure are we?)");
+must(weights.half.top_two_worst <= 3, "Canada and Uruguay stay in the top three when weights move by up to half (How sure are we?)");
+must(weights.by_size.every((r) => r.late.up < r.early.up && r.late.down > r.early.down), "fewer rises and more falls at every size of change (How sure are we?)");
+
 // ---------- The history entries the text links to, with their sources
+// The report fonts have Latin and Greek letters only. A title in another alphabet is shown in English here.
+const english = { "https://ana.ir/fa/news/1066416/": "Ana News Agency — Death penalty for drug offences cut from eight cases to two (30 June 2026, in Persian)" };
+const shown = (s) => {
+  const title = english[s.url] ?? s.title;
+  if (/(?![\p{Script=Latin}\p{Script=Greek}])\p{L}/u.test(title)) fail.push(`the report fonts cannot show this title, add an English one: ${title}`);
+  return { title, url: s.url };
+};
 const text = fs.readdirSync(path.join(here, "chapters")).filter((f) => f.endsWith(".typ")).map((f) => fs.readFileSync(path.join(here, "chapters", f), "utf8")).join("\n");
 const ids = [...new Set([...text.matchAll(/"([a-z][a-z0-9-]+-20\d\d)"/g)].map((m) => m[1]))];
 const history = new Map(load(fs.readFileSync(path.join(root, "changes.yaml"), "utf8")).map((e) => [e.id, e]));
@@ -125,12 +138,12 @@ for (const id of ids) {
   const e = history.get(id);
   if (!e) { fail.push(`No history entry ${id}`); continue; }
   const all = (e.sources ?? []).filter((s) => s.url), best = all.filter((s) => !/wikipedia\.org/.test(s.url));
-  events[id] = { title: e.title, date: String(e.date instanceof Date ? e.date.toISOString().slice(0, 10) : e.date), sources: (best.length ? best : all).slice(0, 2).map((s) => ({ title: s.title, url: s.url })) };
+  events[id] = { title: e.title, date: String(e.date instanceof Date ? e.date.toISOString().slice(0, 10) : e.date), sources: (best.length ? best : all).slice(0, 2).map(shown) };
 }
 if (fail.length) { console.error(fail.join("\n")); process.exit(1); }
 
 const out = {
-  world, gram: { counts: gram.counts, five_years: gram.prison_five_years_or_more }, executions, tickets, pair, spain, malta, events,
+  world, gram: { counts: gram.counts, five_years: gram.prison_five_years_or_more }, executions, tickets, pair, spain, malta, weights, events,
   generated: new Date().toISOString().slice(0, 10), year: last,
   countries: scores.map((r) => ({ id: r.id, name: r.name, score: +r.score_exact, legal: r.recreational === "Legal" })).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)),
   rows, legal_people_millions: people(legal) / 1e6, legal_people_share: people(legal) / people(scores),
@@ -140,4 +153,4 @@ const out = {
   uruguay: { year: +uy.year, total: +uy.legal_total, routes: [["Shared, from a legal source", +uy.shared_legal], ["Pharmacy", +uy.pharmacy], ["Club", +uy.club], ["Own registered plants", +uy.registered_grow]] },
 };
 fs.writeFileSync(path.join(here, "data/report.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(JSON.stringify({ ...out, countries: out.countries.length, rows: rows.length, events: ids.length, world: { ...world, years: undefined, moved: years.at(-1).moved } }, null, 1));
+console.log(JSON.stringify({ ...out, countries: out.countries.length, rows: rows.length, events: ids.length, weights: { ...weights, half: { ...weights.half, ranges: undefined } }, world: { ...world, years: undefined, moved: years.at(-1).moved } }, null, 1));

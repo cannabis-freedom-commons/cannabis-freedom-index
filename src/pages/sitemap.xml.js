@@ -10,6 +10,7 @@
 // engines ignore it. Pages marked noindex (research, the survey scanner, "your submissions") are
 // left out. scripts/seo-audit.mjs checks after the build that this list and the site agree.
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
+import { report, reportReleased } from "../lib/report.js";
 import { openExhibitions, exhibitionPath } from "../lib/exhibitions.js";
 import { places, countries, changes, articles, subunitsOf, historyPeriods, CHANGE_CATEGORIES, CHANGE_TAGS } from "../lib/countries.js";
 import { SITE } from "../lib/exports.js";
@@ -52,6 +53,7 @@ export function GET({ site }) {
     ...Object.keys(LANGS).flatMap((l) => [[`${l}/`, latest], ...translatedPlaces.map((c) => [`${l}/country/${c.slug}/`, c.details.reviewed])]),
     // pages whose text is their own file
     ["law-resources/", lastChanged("src/pages/law-resources.astro", "docs/annual-report/blind-review/answers.csv", "docs/annual-report/blind-review/evidence.md", "docs/annual-report/law-resources.md")],
+    ...(reportReleased ? [[report.path, lastChanged("src/pages/report/2027/index.astro", "docs/annual-report/draft/data/report.json")]] : []),
     ["about/", page("about.astro")],
     ["support/", page("support.astro")],
     ["embed/", page("embed.astro")],

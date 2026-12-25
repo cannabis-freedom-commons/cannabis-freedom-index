@@ -23,6 +23,8 @@
          grid.cell(stroke: (top: 0.4pt + line-ink), inset: (y: 4.2mm), v(1mm) + text(size: 9pt, weight: 500, str(counter(page).at(here).first()))))
       }).flatten(),
       grid.cell(stroke: (top: 0.4pt + line-ink), inset: (y: 4.6mm), link(ch.at(5).location(), serif(16pt)[What to watch in 2027])),
-      grid.cell(stroke: (top: 0.4pt + line-ink), inset: (y: 5mm), text(size: 9pt, weight: 500, str(counter(page).at(ch.at(5).location()).first()))))
+      grid.cell(stroke: (top: 0.4pt + line-ink), inset: (y: 5mm), text(size: 9pt, weight: 500, str(counter(page).at(ch.at(5).location()).first()))),
+      grid.cell(stroke: (top: 0.4pt + line-ink), inset: (y: 4.6mm), link(query(<sure>).first().location(), serif(16pt)[How sure are we, and who made this?])),
+      grid.cell(stroke: (top: 0.4pt + line-ink), inset: (y: 5mm), text(size: 9pt, weight: 500, str(counter(page).at(query(<sure>).first().location()).first()))))
   }
 })
