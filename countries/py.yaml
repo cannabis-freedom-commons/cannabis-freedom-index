@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 600
 recreational: decriminalised
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Up to 10 g exclusively for personal use may be exempt from punishment, subject to judicial
   assessment. A December 2025 medical THC/CBD pilot regulates specialist prescriptions and
@@ -119,6 +119,14 @@ words:
   - { word: Porro, lang: Paraguayan Spanish, meaning: "a marijuana cigarette (joint, spliff, blunt)", sources: [wiktionary-porro] }
   - { word: Hierba, lang: Paraguayan Spanish, meaning: "literally grass; slang for marijuana", sources: [wiktionary-yerba] }
 context:
+  treatment:
+    text: >-
+      A judge in Paraguay who learns of a drug-dependent person who is not receiving medical
+      care must order their admission to a treatment centre, after hearing them and an expert
+      opinion.[@l1340] A dependent person convicted of any crime is treated before serving the
+      sentence, and the time counts towards it.[@l1340]
+    sources:
+      - l1340
   recreational:
     text: >-
       There is no legal recreational supply. Up to 10 g for exclusively personal use is exempt
@@ -277,7 +285,8 @@ sources:
     type: law
     title: Paraguay — Ley 1340 of 1988 on drug trafficking (text submitted to the WTO)
     url: https://www.importlicensing.wto.org/sites/default/files/members/115/Ley%20No.1340_88%20-%20Modifica%20Ley%20No.35772%20tr%C3%A1fico%20il%C3%ADcito%20de%20estupefacientes%20y%20drogas%20peligrosas_27.10.1988.pdf
-    locator: Articles 14, 27, 30, 33 and 44
+    locator: >-
+      Articles 14, 27, 30, 33 and 44; Articles 28–29
   l1881:
     type: law
     title: Paraguay — Ley 1881 of 24 June 2002, amending Ley 1340 (Justia)

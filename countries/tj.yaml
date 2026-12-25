@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 762
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Small possession and growing are administrative; from about 100 g of dried cannabis, 20 g of
   hashish or five plants they become criminal, with up to twelve years for possession or
@@ -154,6 +154,20 @@ segments:
       - admin128
       - law
 context:
+  treatment:
+    text: >-
+      People in Tajikistan who seek treatment for drug dependence themselves get it free, up
+      to the amount set by the health ministry.[@law] It can be anonymous, except for people
+      facing criminal or administrative charges.[@law] People known to use drugs illegally are
+      placed on a register, and the law also provides for compulsory treatment.[@law]
+    sources:
+      - law
+  youth:
+    text: >-
+      In Tajikistan, someone under 16 can be treated for drug dependence only with the consent
+      of a parent or other legal representative.[@law]
+    sources:
+      - law
   genetics:
     text: >-
       Tajikistan's cannabis stands between two families, the northern one of Europe and Russia
@@ -345,7 +359,7 @@ sources:
     year: 2020
     locator: >-
       Published 9 April 2020; Law 873 of 10 December 1999, amended through 2019; definitions,
-      articles 4, 8–10, 15–19 and commencement resolution
+      articles 4, 8–10, 15–19 and commencement resolution; articles 17–18 on treatment
   amend26:
     type: law
     title: Tajikistan Justice Ministry — drug-law amendments of 16 February 2026

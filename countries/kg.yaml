@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 417
 recreational: decriminalised
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Small personal possession and small unauthorised cultivation are administrative offences. Larger
   amounts and supply remain criminal; the dried-marijuana table sets the small-quantity ceiling at
@@ -139,6 +139,18 @@ segments:
       - rules
       - list
 context:
+  paraphernalia:
+    text: >-
+      Running a place for drug use in Kyrgyzstan, or providing premises for it, carries a
+      fine, corrective work or up to five years in prison.[@criminal]
+    sources:
+      - criminal
+  youth:
+    text: >-
+      Persuading a child to use drugs in Kyrgyzstan carries two to five years in
+      prison.[@criminal] The same penalty applies when it happens in a school.[@criminal]
+    sources:
+      - criminal
   genetics:
     text: >-
       The cannabis of Kyrgyzstan has a genetic make-up not seen in any other country's samples

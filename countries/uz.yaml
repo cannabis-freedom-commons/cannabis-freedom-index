@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 860
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Small personal cannabis holdings can bring a fine or up to fifteen days of administrative
   detention; above 1 g of dried cannabis they become criminal, with up to three years in prison
@@ -185,6 +185,12 @@ segments:
       - kursiv22
       - azattyq2020
 context:
+  paraphernalia:
+    text: >-
+      Running a place for using drugs in Uzbekistan carries three to five years in
+      prison.[@cc276]
+    sources:
+      - cc276
   genetics:
     text: >-
       Uzbekistan has started breeding its own industrial hemp, with research since 2022 and a
@@ -397,7 +403,9 @@ sources:
   cc276:
     title: Uzbekistan — Criminal Code, articles 270–276, edition effective 15 October 2026
     url: https://lex.uz/docs/111457?ONDATE=15.10.2026%2001
-    locator: "Articles 270, 271, 273 and 276; Lex.uz marks the Russian 2026 translations as unofficial. Edition selected to exclude future December 2026 changes."
+    locator: >-
+      Articles 270, 271, 273 and 276; Lex.uz marks the Russian 2026 translations as unofficial.
+      Edition selected to exclude future December 2026 changes; Article 276-2
   admin56:
     title: Uzbekistan — Code of Administrative Responsibility, articles 56 and 187¹, September 2026 edition
     url: https://lex.uz/docs/97661?ONDATE=12.09.2026%2002

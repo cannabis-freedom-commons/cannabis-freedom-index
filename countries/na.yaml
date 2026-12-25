@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 516
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Prohibited under a 1971 Act; over 115 g is presumed dealing. Court challenges by cannabis
   activists have failed so far.
@@ -119,6 +119,14 @@ segments:
     sources:
       - act41
 context:
+  treatment:
+    text: >-
+      A magistrate in Namibia can hold an inquiry into whether someone dependent on drugs
+      should be sent to a rehabilitation centre.[@act41] It starts with a sworn statement, for
+      example from a social worker, that the person's drug use harms them or their
+      family.[@act41]
+    sources:
+      - act41
   production:
     status: none
     text: >-
@@ -268,9 +276,9 @@ sources:
       1971), Schedule Part I (Namibia Legal Information Institute)
     url: https://namiblii.org/akn/na/act/1971/41/eng@1986-01-01
     locator: >-
-      Sections 1–2 offences and tariffs, 4–5 medicine provisions, 8 forfeiture, 10
-      presumptions, Schedule Part I; annotated Namibian consolidation, not the South
-      African replacement law
+      Sections 1–2 offences and tariffs, 4–5 medicine provisions, 8 forfeiture, 10 presumptions,
+      Schedule Part I; annotated Namibian consolidation, not the South African replacement law;
+      sections 29–30 on rehabilitation centres
   gn178:
     title: >-
       Regulations relating to Medicines and Related Substances, Government Notice 178 of 2008

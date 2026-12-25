@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 703
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Possession and personal growing remain crimes: even the lowest cannabis quantity band carries
   up to one year in prison, and up to two plants carries up to six months. Medical cannabis has
@@ -200,6 +200,13 @@ words:
     sources:
       - cbd2021
 context:
+  youth:
+    text: >-
+      Encouraging someone to misuse drugs in Slovakia, or supporting them in it, carries one
+      to five years in prison.[@code] It rises to three to eight years when the person is a
+      child or belongs to another protected group.[@code]
+    sources:
+      - code
   culture:
     text: >-
       [CBD](/culture/language/cbd/) was removed from Slovakia’s psychotropic list in [May
@@ -363,7 +370,8 @@ sources:
   code:
     title: Slov-Lex — Criminal Code 300/2005, consolidated from 18 August 2026
     url: https://static.slov-lex.sk/static/SK/ZZ/2005/300/20260818.html
-    locator: §§ 40a, 135b–135e, 171–173 and 289; annexes 1–2
+    locator: >-
+      §§ 40a, 135b–135e, 171–173 and 289; annexes 1–2; §§ 139 and 174
   road:
     title: Slov-Lex — Road Traffic Act 8/2009, consolidated from 1 October 2026
     url: https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.html

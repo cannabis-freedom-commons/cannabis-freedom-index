@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 112
 recreational: illegal
 medical: none
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Personal possession can bring short custody, restriction of liberty or two to five years in
   prison. A 2025 reform widened sentencing options; growing for drugs and recreational supply remain
@@ -188,6 +188,19 @@ words:
   - { word: Трава, lang: Russian, meaning: "slang for a smokable narcotic", sources: [ru-trava] }
   - { word: Анаша, lang: Russian, meaning: "wild hemp; the narcotic made from it", sources: [ru-anasha] }
 context:
+  paraphernalia:
+    text: >-
+      Providing premises for using drugs in Belarus carries short-term detention, restriction
+      of liberty or two to five years in prison.[@uk332] Running a place for it carries up to
+      seven years in prison and a fine.[@uk332]
+    sources:
+      - uk332
+  youth:
+    text: >-
+      An adult in Belarus who persuades a minor to use drugs faces three to ten years in
+      prison.[@uk331] When the person is an adult the maximum is normally five years.[@uk331]
+    sources:
+      - uk331
   production:
     status: none
     text: >-
@@ -311,6 +324,14 @@ context:
       - law12
       - hemp16
 sources:
+  uk331:
+    type: law
+    title: "Belarus — Criminal Code, Article 331 (statutory text at Zakony-by)"
+    url: https://zakony-by.com/ugolovnyj_kodeks_rb/331.htm
+  uk332:
+    type: law
+    title: "Belarus — Criminal Code, Article 332 (statutory text at Zakony-by)"
+    url: https://zakony-by.com/ugolovnyj_kodeks_rb/332.htm
   bar25:
     title: Belarusian Republican Bar Association — Review of sentences after the 2025 reform
     url: https://brka.by/articles/o-protsessualnykh-vozmozhnostyakh-snizheniya-nakazaniya-po-st-328-uk-respubliki-belarus-v-svyazi-so-/?special=N

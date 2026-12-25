@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 48
 recreational: death
 medical: none
-updated: '2026-10-24'
+updated: '2026-12-25'
 summary: Personal possession and growing are crimes; trafficking can bring death or life imprisonment.
 scores:
   possession: 0
@@ -129,6 +129,28 @@ segments:
     sources:
       - l15
 context:
+  treatment:
+    text: >-
+      A court in Bahrain can send someone dependent on drugs to a treatment centre instead of
+      punishing them for having drugs for personal use.[@l15] A stay there lasts three months
+      to a year.[@l15] Users who come forward for treatment on their own, or whose family asks
+      for it, are not prosecuted.[@l15]
+    sources:
+      - l15
+  paraphernalia:
+    text: >-
+      Running or preparing a place for drug use in Bahrain for payment carries at least ten
+      years in prison and a fine of 3,000 to 30,000 dinars.[@l15] Without payment it carries
+      up to seven years and a fine of 1,000 to 10,000 dinars.[@l15]
+    sources:
+      - l15
+  youth:
+    text: >-
+      Bahrain's drug law treats anyone under 21 as a minor.[@l15] Using a minor to help
+      provide drugs, or a place to use them, for payment raises the penalty to life in
+      prison.[@l15]
+    sources:
+      - l15
   recreational:
     text: >-
       There is no legal recreational supply. Possessing listed plants or seeds for personal

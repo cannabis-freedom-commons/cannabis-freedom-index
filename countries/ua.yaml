@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 804
 recreational: decriminalised
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession of up to 5 g is an administrative offence. Medical cannabis became legal in August
   2024; the first patients received prescribed capsules on 11 June 2026.
@@ -178,6 +178,19 @@ words:
   - { word: Канабіс, say: kanabis, lang: Ukrainian, meaning: "the medical law's loanword", sources: [dispensing2026] }
   - { word: Трава, say: trava, lang: Ukrainian, meaning: "literally grass; colloquial for a natural drug (cannabis)", sources: [wiktionary-trava] }
 context:
+  paraphernalia:
+    text: >-
+      Running a place for illegal drug use in Ukraine, or providing premises for it, carries
+      three to five years in prison.[@kk317] It rises to four to eight years when done for
+      gain or when a minor is involved.[@kk317]
+    sources:
+      - kk317
+  youth:
+    text: >-
+      Persuading a minor to use drugs in Ukraine carries five to twelve years in prison,
+      compared with two to five for an adult.[@kk315]
+    sources:
+      - kk315
   genetics:
     text: >-
       Ukraine keeps a national hemp collection at its Institute of Bast Crops.[@genesys_ua] A
@@ -355,6 +368,14 @@ context:
       - hemptransition
       - narcotics
 sources:
+  kk315:
+    type: law
+    title: "Ukraine — Criminal Code, Article 315 (Protocol.ua)"
+    url: https://protocol.ua/ua/kriminalniy_kodeks_ukraini_stattya_315/
+  kk317:
+    type: law
+    title: "Ukraine — Criminal Code, Article 317 (Protocol.ua)"
+    url: https://protocol.ua/ua/kriminalniy_kodeks_ukraini_stattya_317/
   genesys_ua:
     title: "Genesys — Institute of Bast Crops (UKR015), genebank details"
     url: "https://www.genesys-pgr.org/wiews/UKR015"

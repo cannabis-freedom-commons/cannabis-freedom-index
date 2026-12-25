@@ -9,7 +9,7 @@ dependency:
     Federal drug law applies there as in the states.
 recreational: legal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Adults 21 and over may hold limited amounts, give cannabis away and grow six plants per residence,
   with no more than three flowering. Medical patients have a separate home-growing permit. Commercial
@@ -113,6 +113,26 @@ segments:
       - waiver24
       - extension26
 context:
+  treatment:
+    text: >-
+      A court in Guam can place someone convicted of a drug offence on probation with
+      treatment, if the person and the treatment centre agree.[@ucsa]
+    sources:
+      - ucsa
+  paraphernalia:
+    text: >-
+      Adults aged 21 and over can lawfully have, use and buy pipes and other cannabis
+      accessories in Guam.[@current] Using cannabis openly in public is not allowed and
+      carries a fine of up to $100.[@current]
+    sources:
+      - current
+  youth:
+    text: >-
+      Licensed shops in Guam must not sell or give cannabis to anyone under 21.[@current]
+      Someone under 21 who uses false proof of age to buy it can be fined up to
+      $500.[@current]
+    sources:
+      - current
   recreational:
     text: >-
       Adults 21 and over may hold one ounce of cannabis, eight grams of concentrate or infused
@@ -259,12 +279,15 @@ sources:
     type: law
     title: Guam Judiciary — Cannabis Industry Act, compiled 5 May 2026
     url: https://col.guamcourts.gov/sites/default/files/11gc008_Q.pdf
-    locator: "Sections 8103–8105 and 8108(a)(7)"
+    locator: >-
+      Sections 8103–8105 and 8108(a)(7); sections 8106 and 8107
   ucsa:
     type: law
     title: "Guam — Uniform Controlled Substances Act, 9 GCA chapter 67, compilation 5 December 2024"
     url: https://col.guamcourts.gov/sites/default/files/9gc067.pdf
-    locator: "Sections 67.401.1–67.401.2 and note on marijuana declassification"
+    locator: >-
+      Sections 67.401.1–67.401.2 and note on marijuana declassification; section 67.413 on
+      treatment
   employment24:
     type: law
     title: "Guam — Responsible Cannabis User Employment Protection Act, P.L. 37-119 (22 July 2024)"

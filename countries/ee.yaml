@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 233
 recreational: decriminalised
 medical: limited
-updated: '2026-10-29'
+updated: '2026-12-25'
 summary: >-
   A small quantity for personal use is a misdemeanour, punished by a fine or detention. A large
   quantity, enough to intoxicate at least ten people, carries one to ten years. Medical access
@@ -167,6 +167,13 @@ words:
   - { word: Kanep, lang: Estonian, meaning: "cannabis, hemp (Cannabis sativa)", sources: [wiktionary-kanep] }
   - { word: Marihuaana, lang: Estonian, meaning: "marijuana", sources: [wiktionary-marihuaana] }
 context:
+  youth:
+    text: >-
+      An adult in Estonia who gives or sells a small amount of drugs to someone under 18 faces
+      up to five years in prison.[@karist] Persuading someone under 18 to use drugs carries
+      one to ten years.[@karist]
+    sources:
+      - karist
   recreational:
     text: >-
       There is no legal recreational supply. A small quantity for personal use is a misdemeanour
@@ -348,9 +355,10 @@ sources:
     title: Riigi Teataja — Penal Code (English consolidation)
     url: https://www.riigiteataja.ee/en/akt/526102026007?leiaKehtiv
     locator: >-
-      Sections 47–48: eight-euro fine units from 1 January 2025; adult detention up to thirty days. Section 183: small-quantity supply offences, up to
-      three years. Section 184(1): large-quantity handling, one to ten years. Section 185:
-      giving a small quantity to a minor, up to five years.
+      Sections 47–48: eight-euro fine units from 1 January 2025; adult detention up to thirty
+      days. Section 183: small-quantity supply offences, up to three years. Section 184(1):
+      large-quantity handling, one to ten years. Section 185: giving a small quantity to a
+      minor, up to five years; sections 185 and 187 on people under 18
   riiko:
     title: Supreme Court — 3-1-1-100-13 (3 March 2014)
     url: https://lahend.ee/lahend/1877925

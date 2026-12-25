@@ -3,7 +3,7 @@ region: Oceania
 iso_numeric: 584
 recreational: illegal
 medical: limited
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Cannabis offences carry fines or prison, with higher penalties for larger amounts and repeat
   convictions.
@@ -142,6 +142,13 @@ segments:
     sources:
       - law
 context:
+  youth:
+    text: >-
+      Giving or selling any amount of cannabis to someone under 18 in the Marshall Islands
+      carries five to 15 years in prison, a fine of $25,000 to $50,000, or both.[@law] This
+      comes on top of the ordinary penalty.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       There is no legal way for an adult to buy cannabis, and growing a plant at home is a

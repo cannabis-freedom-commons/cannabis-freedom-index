@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 262
 recreational: illegal
 medical: none
-updated: "2026-10-28"
+updated: '2026-12-25'
 summary: >-
   Illicit use carries up to one year and possession up to ten under the Penal Code; general
   sentencing rules let courts impose just one of the listed penalties.
@@ -98,6 +98,12 @@ segments:
       - cp
       - freezone
 context:
+  youth:
+    text: >-
+      Offering or giving drugs to a minor in Djibouti for their own use carries ten years in
+      prison, twice the term for giving them to an adult.[@cp]
+    sources:
+      - cp
   recreational:
     text: >-
       Cannabis is prohibited across the board: illicit acquisition, possession, offering and

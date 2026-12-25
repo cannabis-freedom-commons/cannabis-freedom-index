@@ -3,7 +3,7 @@ region: North America
 iso_numeric: 591
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: Medical cannabis has a legal framework dating from 2021; licensed CBD sales began in 2026. Recreational cannabis remains illegal.
 scores:
   possession: 1
@@ -96,6 +96,27 @@ segments:
 words:
   - { word: Canyac, lang: Panamanian Spanish, meaning: "local name recorded in the 1935 Judicial Register", atlas: canyac, sources: [wikipa] }
 context:
+  treatment:
+    text: >-
+      In Panama, someone dependent on drugs who is caught with a small amount for personal use
+      is given a treatment measure instead of a fine, weekend detention or community
+      work.[@cp_pa] The court can order treatment in a centre or as an outpatient.[@cp_pa]
+    sources:
+      - cp_pa
+  paraphernalia:
+    text: >-
+      Knowingly using a property for drug use, sale or storage in Panama carries eight to
+      twelve years in prison.[@cp_pa] For the owner or manager of a business open to the
+      public it is ten to fifteen years.[@cp_pa]
+    sources:
+      - cp_pa
+  youth:
+    text: >-
+      Using a minor to buy or sell drugs in Panama doubles the penalty, which is normally ten
+      to fifteen years in prison.[@cp_pa] It also doubles when the offence takes place in or
+      near a school.[@cp_pa]
+    sources:
+      - cp_pa
   research:
     status: licensed
     text: >-
@@ -254,7 +275,8 @@ sources:
     type: law
     title: Panamá — Texto Único del Código Penal (Procuraduría General de la Nación, 2019)
     url: https://ministeriopublico.gob.pa/wp-content/uploads/2016/09/CODIGO-PENAL-2019-FINAL-1.pdf
-    locator: Articles 313, 314 and 318–321
+    locator: >-
+      Articles 313, 314 and 318–321; Article 124 on treatment measures
   resolution126:
     title: "Panama Ministry of Health — Resolution 126, Gaceta Oficial 30669, 9 December 2026"
     url: "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30669/GacetaNo_30669_20261209.pdf"

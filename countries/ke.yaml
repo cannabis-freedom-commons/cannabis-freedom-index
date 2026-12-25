@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 404
 recreational: illegal
 medical: none
-updated: '2026-10-27'
+updated: '2026-12-25'
 summary: >-
   Cannabis held solely for personal use carries up to five years or a fine of up to 100,000
   shillings. Where that is not shown, 1 to 100 grams carries a fine of at least 30 million
@@ -129,6 +129,21 @@ segments:
     sources:
       - cfm
 context:
+  treatment:
+    text: >-
+      A court in Kenya that convicts someone of having cannabis can also send them to a
+      treatment programme, or accept that they enter one voluntarily, for at least six
+      months.[@ndpsa] This comes on top of the prison term or fine.[@ndpsa]
+    sources:
+      - ndpsa
+  paraphernalia:
+    text: >-
+      Letting premises be used for smoking cannabis in Kenya carries at least ten years in
+      prison, a fine of at least 20 million shillings, or both.[@ndpsa] Being found without
+      good reason in a place people go to for using drugs is also an offence.[@ndpsa] Pipes
+      used for a drug offence are confiscated.[@ndpsa]
+    sources:
+      - ndpsa
   recreational:
     text: >-
       There is no legal recreational supply — nothing is lawfully produced or sold. A person who
@@ -275,6 +290,8 @@ sources:
   ndpsa:
     title: Narcotic Drugs and Psychotropic Substances (Control) Act, 1994 (Kenya Law)
     url: https://new.kenyalaw.org/akn/ke/act/1994/4/eng@2022-12-31
+    locator: >-
+      sections 3(2)(c), 5(1) and 20
   act:
     title: Kenya Law — Narcotic Drugs and Psychotropic Substances (Control) Act
     url: https://new.kenyalaw.org/akn/ke/act/1994/4

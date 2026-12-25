@@ -9,7 +9,7 @@ dependency:
     Kingdom answers for it internationally, including under the UN drug conventions.
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession and home growing are crimes, with fines or imprisonment available. Medical
   access is limited to controlled medicines: trained public-health doctors may authorise
@@ -141,6 +141,14 @@ context_not_applicable:
     sources:
       - cpu
 context:
+  paraphernalia:
+    text: >-
+      Knowingly letting someone smoke cannabis in premises you occupy or manage is an offence
+      in Gibraltar.[@law] Selling or giving someone an item for taking drugs illegally carries
+      up to 12 months in prison, a fine, or both.[@law] The offence of having a pipe is
+      written for opium, not cannabis.[@law]
+    sources:
+      - law
   recreational:
     text: >-
       Adult-use supply is prohibited: possession can bring up to twelve months in prison or a
@@ -272,7 +280,7 @@ sources:
     url: https://www.gibraltarlaws.gov.gi/legislations/crimes-act-2011-2856/download
     locator: >-
       Version 23 July 2026; sections 500, 503–508, 518, 524–526; Schedule 5 Part II and Schedule
-      8
+      8; section 520 on articles for taking drugs
   reg:
     type: law
     title: Drugs (Misuse) Regulations 2005 — current consolidated edition

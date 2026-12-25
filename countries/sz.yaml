@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 748
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Illegal, though "Swazi Gold" is a major smallholder cash crop. A 1922 Act and the 1929 Pharmacy
   Act both apply; the Pharmacy Act allows up to fifteen years for possession. Bills to license
@@ -132,6 +132,13 @@ segments:
       - ht
       - bill26
 context:
+  paraphernalia:
+    text: >-
+      Using a pipe to smoke cannabis in Eswatini, keeping a place for smoking it, or regularly
+      visiting one are all offences.[@ohda] Each carries a fine of up to 2,000 emalangeni, up
+      to five years in prison, or both.[@ohda]
+    sources:
+      - ohda
   genetics:
     text: >-
       Eswatini's cannabis is known abroad as Swazi Gold, and over 70% of the small farmers who

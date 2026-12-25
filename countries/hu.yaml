@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 348
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Zero-tolerance policy, toughened further in 2025; diversion is available only for first-time
   small-quantity offenders.
@@ -120,6 +120,22 @@ segments:
     sources:
       - btk
 context:
+  treatment:
+    text: >-
+      Someone caught in Hungary with a small amount of cannabis for personal use can avoid
+      punishment by completing six months of treatment, other care or a prevention
+      course.[@btk] They must admit the offence and, before being charged, reveal its
+      circumstances or make it possible to identify the seller.[@btk] It cannot be used within
+      two years of an earlier case, or more than twice in all.[@btk]
+    sources:
+      - btk
+  youth:
+    text: >-
+      An adult in Hungary who offers or gives drugs to someone under 18 faces five to ten
+      years in prison.[@btk] Trying to persuade someone under 18 to use drugs carries up to
+      two years.[@btk]
+    sources:
+      - btk
   genetics:
     text: >-
       Until the 1860s only peasants grew hemp in Hungary; then Italian varieties came in for
@@ -292,6 +308,8 @@ sources:
   btk:
     title: "2012. évi C. törvény a Büntető Törvénykönyvről (Criminal Code), §§ 176–180, consolidated text (Jogtár)"
     url: https://net.jogtar.hu/jogszabaly?docid=a1200100.tv
+    locator: >-
+      §§ 177, 180 and 181
   pardal20:
     title: Pardal, Decorte, Bone, Parés & Johansson — Mapping Cannabis Social Clubs in Europe, European Journal of Criminology (2020, PDF)
     url: https://cdn.sanity.io/files/6u5teakk/production/f4c3728d3dc15f3ae1e89790c1f62033dcaa4140.pdf?dl=

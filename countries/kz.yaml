@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 398
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Unauthorized possession of even a small amount, without intent to sell, is a criminal offence
   under Article 296, with a fine, corrective work, community service or up to 40 days' arrest.
@@ -160,6 +160,18 @@ segments:
       - zakon
       - current279
 context:
+  paraphernalia:
+    text: >-
+      Running a place for drug use in Kazakhstan, or providing premises for it, carries three
+      to seven years in prison and confiscation of property.[@cc302]
+    sources:
+      - cc302
+  youth:
+    text: >-
+      Persuading a minor to use drugs in Kazakhstan carries seven to ten years in
+      prison.[@cc299] For an adult the penalty ranges from a fine to four years.[@cc299]
+    sources:
+      - cc299
   genetics:
     text: >-
       Kazakhstan's plants belong to a northern family that runs from Europe through Russia to
@@ -313,6 +325,14 @@ context:
       - hemp797
       - hhc26
 sources:
+  cc299:
+    type: law
+    title: "Kazakhstan — Criminal Code of 3 July 2014, Article 299 (kodeksy-kz.com, checked by the site on 14 December 2026)"
+    url: https://kodeksy-kz.com/ka/ugolovnyj_kodeks/299.htm
+  cc302:
+    type: law
+    title: "Kazakhstan — Criminal Code of 3 July 2014, Article 302 (kodeksy-kz.com, checked by the site on 14 December 2026)"
+    url: https://kodeksy-kz.com/ka/ugolovnyj_kodeks/302.htm
   balant24:
     type: journal
     title: "Balant et al. — Hyb-Seq phylogeography of wild-growing and cultivated Cannabis (2024 preprint; published in Plants, People, Planet, 2025)"

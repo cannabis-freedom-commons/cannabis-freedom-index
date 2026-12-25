@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 426
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   First African country to license medical cannabis cultivation (2017), mostly for export. Personal
   use remains illegal although matekoane is widely grown. The 2008 Act has no standalone possession
@@ -115,6 +115,26 @@ answers:
     answer: no
     text: No patient or adult-use purchase route verified
 context:
+  treatment:
+    text: >-
+      When drug use played a part in a crime in Lesotho, the court can order treatment on top
+      of the sentence.[@doa08] It can suspend the penalties if the person promises to complete
+      the treatment.[@doa08]
+    sources:
+      - doa08
+  paraphernalia:
+    text: >-
+      Owners and managers of public places in Lesotho must not allow drug use there, and must
+      report anyone they suspect of it to the police.[@doa08]
+    sources:
+      - doa08
+  youth:
+    text: >-
+      A court in Lesotho can suspend all or part of the penalty for a drug offence when the
+      offender is between 14 and 18.[@doa08] Supplying drugs to a minor, or using a minor to
+      commit the offence, counts against the offender at sentencing.[@doa08]
+    sources:
+      - doa08
   research:
     status: licensed
     text: >-
@@ -247,7 +267,9 @@ sources:
   doa08:
     title: "Lesotho — Drugs of Abuse Act 5 of 2008"
     url: https://lesotholii.org/akn/ls/act/2008/5/eng@2008-05-27
-    locator: "Sections 3, 9, 43, 44, 87–89 and 105–108."
+    locator: >-
+      Sections 3, 9, 43, 44, 87–89 and 105–108; sections 49–51 and 53–57 on aggravation, minors
+      and treatment
   reg2018:
     title: "Lesotho — Drugs of Abuse (Cannabis) Regulations 2018, Legal Notice 40 of 2018"
     url: https://web.archive.org/web/20191214030045if_/https://mjbizdaily.com/wp-content/uploads/2019/07/Lesotho-Cannabis-Regulation-2018-Drugs-of-Abuse-Cannabis-Regulations.pdf

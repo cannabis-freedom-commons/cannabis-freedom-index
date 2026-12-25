@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 795
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis remains illegal. Small-amount possession and use can bring a fine or administrative
   detention; criminal possession carries up to five years.
@@ -132,6 +132,18 @@ answers:
     label: Fine, detention or prison
     text: A fine or up to 15 days’ detention for a small amount; up to five years in prison above it
 context:
+  paraphernalia:
+    text: >-
+      Running a place for using drugs in Turkmenistan carries three to eight years in
+      prison.[@code] Providing premises for it carries up to three years.[@code]
+    sources:
+      - code
+  youth:
+    text: >-
+      Persuading a minor to use drugs in Turkmenistan carries three to ten years in prison,
+      compared with up to five when the person is an adult.[@code]
+    sources:
+      - code
   production:
     status: medical
     text: >-
@@ -260,7 +272,7 @@ sources:
     url: https://mejlis.gov.tm/single-code/27?lang=ru
     locator: >-
       Law of 17 April 2022, commencement article 2; Criminal Code articles 327–330 and 335;
-      effective 1 January 2023; consolidated text with later amendment notes
+      effective 1 January 2023; consolidated text with later amendment notes; articles 331–332
   admin:
     title: Turkmenistan Parliament — Administrative Offences Code
     url: https://mejlis.gov.tm/single-code/20?lang=ru

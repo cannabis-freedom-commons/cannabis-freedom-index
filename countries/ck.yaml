@@ -10,7 +10,7 @@ dependency:
     not by New Zealand's.
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis is illegal under the Narcotics and Misuse of Drugs Act 2004, with up to 20 years for
   growing it, twice New Zealand's maximum. Since 2 July 2024 patients with a prescription may bring
@@ -96,6 +96,13 @@ segments:
       - ib24
       - cin25
 context:
+  paraphernalia:
+    text: >-
+      Having a pipe or other utensil for using cannabis in the Cook Islands carries up to five
+      years in prison, a fine of up to $5,000, or both.[@nmda04] Knowingly letting a home or
+      vehicle be used for a cannabis offence carries up to five years in prison.[@nmda04]
+    sources:
+      - nmda04
   recreational:
     text: >-
       There is no legal way to use cannabis for pleasure in the Cook Islands. Having any can
@@ -225,8 +232,9 @@ sources:
     title: Cook Islands — Narcotics and Misuse of Drugs Act 2004 (PacLII)
     url: https://pacliirms.paclii.org/ck/legis/num_act/namoda2004293
     locator: >-
-      Section 2, "cultivate" and "prohibited plant"; sections 6, 7, 9, 13 and 18; Third Schedule,
-      "cannabis seed"
+      Section 2, "cultivate" and "prohibited plant"; sections 6, 7, 9, 13 and 18; Third
+      Schedule, "cannabis seed; premises and utensils, sections on use of premises and
+      miscellaneous offences
   ta07:
     title: >-
       Cook Islands — Transport Amendment Act 2007 (PacLII)

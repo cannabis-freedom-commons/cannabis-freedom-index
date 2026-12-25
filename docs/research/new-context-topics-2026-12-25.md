@@ -190,6 +190,25 @@ Limits:
 - Togo: the 1998 law. Whether the 2015 penal code changes its penalties for places was not checked.
 - Bhutan: the small amount is the one in Schedule VII of the act.
 
+## Tenth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | bh gu hu ke ls na pa py tj |
+| `paraphernalia` | bh by ck gi gu hr ke kg kz ls pa sz tm ua uz |
+| `youth` | bh by dj ee gu hr hu kg kz ls mh pa sk tj tm ua |
+
+Six new sources: articles 299 and 302 of Kazakhstan's criminal code, 331 and 332 of Belarus's, and 315 and 317 of
+Ukraine's, each on a private legal site.
+
+Limits:
+
+- Cook Islands: the PacLII text of the 2004 act; later amendments were not checked.
+- Namibia: the 1971 act in its 1986 edition. How often magistrates still send people to a centre was not found.
+- Panama: the 2019 consolidation. Uzbekistan: the unofficial Russian translation of the code.
+- Kenya: the act names no separate penalty for owning a pipe; only confiscation was found.
+- Egypt was read but left out: the readable text is the law of 1960, before the changes of 1989.
+
 ## Next countries
 
 Laws already cited but not opened by the plain fetch: cy gm kw (refused), jo tz (address no longer works), me (criminal
