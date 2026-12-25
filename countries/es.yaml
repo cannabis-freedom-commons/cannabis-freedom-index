@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 724
 recreational: partial
 medical: limited
-updated: "2026-12-23"
+updated: "2026-12-25"
 summary: >-
   Private use and cultivation out of public view are not crimes; possession or use in public brings
   fines from €601. Hundreds of cannabis social clubs operate in a legal grey zone.
@@ -35,17 +35,20 @@ segments:
   possession:
     text: >-
       Possession exclusively for personal use in private falls outside the trafficking
-      offence.[@penal,tni] The law gives no general 100 g allowance.[@penal] Unlawful possession in
+      offence.[@penal,tni] It is left unpunished rather than permitted: the 1967 narcotics law allows
+      only medical, scientific, industrial and teaching uses.[@ley17] The law gives no general 100 g
+      allowance.[@penal] Unlawful possession in
       public places or collective transport is a serious administrative offence, even without intent
       to supply, carrying €601–30,000.[@boe] Drugs may be confiscated.[@boe]
     sources:
       - penal
       - tni
       - boe
+      - ley17
     currency: EUR
     penalties:
       - label: Exclusively personal possession in private
-        treatment: legal
+        treatment: tolerated
         note: No statutory gram allowance; evidence of intended supply changes the case
       - label: Unlawful possession in public or collective transport
         treatment: civil
@@ -56,17 +59,19 @@ segments:
   cultivation:
     text: >-
       Private cultivation exclusively for personal use falls outside the supply offence; there is no
-      statutory household plant allowance.[@penal,tni] Growing unlawfully where the plants are
+      statutory household plant allowance.[@penal,tni] No law permits it either: the 1967 narcotics
+      law asks for a permit to grow cannabis, except industrial hemp.[@ley17] Growing unlawfully where the plants are
       visible to the public brings €601–30,000 where it is not already a crime.[@boe] Growing for
       supply can be prosecuted under Article 368.[@penal]
     sources:
       - penal
       - tni
       - boe
+      - ley17
     currency: EUR
     penalties:
       - label: Private cultivation exclusively for personal use
-        treatment: legal
+        treatment: tolerated
         note: No statutory plant cap; this does not authorise collective supply
       - label: Unlawful cultivation visible to the public, where not criminal
         treatment: civil
@@ -108,7 +113,8 @@ segments:
         note: Plus a fine of one to twice the drug’s value; aggravated cases carry higher penalties
   consumption:
     text: >-
-      Private personal consumption is not a criminal offence.[@tni] Public use, including in public
+      Private personal consumption is not a criminal offence, though the 1967 narcotics law does not
+      permit it.[@tni,ley17] Public use, including in public
       establishments and collective transport, carries €601–30,000 under the [2015
       law](/history/spain-public-safety-law-2015/).[@boe] A club’s private status does not settle
       the legality of its supply.[@ebers]
@@ -116,10 +122,11 @@ segments:
       - tni
       - boe
       - ebers
+      - ley17
     currency: EUR
     penalties:
       - label: Private personal consumption
-        treatment: legal
+        treatment: tolerated
       - label: Public consumption or use on collective transport
         treatment: civil
         fine_min: 601
@@ -371,6 +378,10 @@ sources:
   elmundo17:
     title: El Mundo — Luz verde al cannabis medicinal en España (17 October 2026)
     url: https://www.elmundo.es/salud/2026/10/17/6ad24320fdddff917d8b4598.html
+  ley17:
+    title: BOE — Ley 17/1967, de 8 de abril, on narcotics (consolidated)
+    url: https://www.boe.es/buscar/act.php?id=BOE-A-1967-5592
+    locator: "Articles 2, 8, 9 and 22: prohibited substances, permits to grow, industrial hemp, permitted uses"
   penal:
     title: BOE — Criminal Code, Organic Law 10/1995, consolidated April 2026
     url: https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444
