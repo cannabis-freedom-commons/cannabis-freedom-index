@@ -400,13 +400,14 @@ const FOOTER = [
   <script>
     // Hover previews. A link in the page to a country, a history entry or a culture entry shows a
     // small card with what is behind it. The data is /previews/<kind>.json, fetched the first time a
-    // link of that kind is hovered or focused. Not on touch, not in the menus, and not on cards or list rows that already show the same.
+    // link of that kind is hovered or focused. Not on touch, not in the menus, not on links with a tooltip
+    // of their own (data-tip), and not on cards or list rows that already show the same.
     (function () {
       var base = (document.getElementById("siteSearch") || {}).dataset ? document.getElementById("siteSearch").dataset.base : "/";
       var cache = {}, tip = null, timer = 0, current = null;
       var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
       function kindOf(a) {
-        if (!a || a.closest("header, footer, nav, svg, .cu-cards, .reads, .search, .hc, .avg-chart, .c-chart, [data-no-preview]")) return null;
+        if (!a || a.closest("header, footer, nav, svg, .cu-cards, .reads, .search, .hc, .avg-chart, .c-chart, [data-no-preview], [data-tip]")) return null;
         // A row of a list (history, changes, the side lists) already shows what the card would show:
         // only links in running text and short labels get a preview.
         if (a.querySelector("h1, h2, h3, h4, p, div, time, ul, ol, figure, img")) return null;
