@@ -1,0 +1,28 @@
+{
+ "note": "Executions in cannabis cases that could be named by date. Each group once. See ../../research-2026-12-24.md, section 3.",
+ "cases": [
+  {"date": "2026-01-08", "country": "Saudi Arabia", "people": 3, "nationality": "Somali"},
+  {"date": "2026-04-16", "country": "Singapore", "people": 1, "nationality": null},
+  {"date": "2026-04-21", "country": "Saudi Arabia", "people": 3, "nationality": "Ethiopian"},
+  {"date": "2026-06-08", "country": "Saudi Arabia", "people": 2, "nationality": "Ethiopian"},
+  {"date": "2026-06-10", "country": "Saudi Arabia", "people": 2, "nationality": "Ethiopian"},
+  {"date": "2026-06-17", "country": "Saudi Arabia", "people": 1, "nationality": "Saudi"},
+  {"date": "2026-06-23", "country": "Saudi Arabia", "people": 5, "nationality": "Ethiopian"},
+  {"date": "2026-06-28", "country": "Saudi Arabia", "people": 3, "nationality": "Somali"},
+  {"date": "2026-07-27", "country": "Saudi Arabia", "people": 5, "nationality": "Ethiopian"},
+  {"date": "2026-08-01", "country": "Saudi Arabia", "people": 3, "nationality": "Ethiopian"},
+  {"date": "2026-08-10", "country": "Saudi Arabia", "people": 1, "nationality": "Saudi"},
+  {"date": "2026-08-16", "country": "Saudi Arabia", "people": 1, "nationality": "Saudi"},
+  {"date": "2026-08-22", "country": "Saudi Arabia", "people": 1, "nationality": "Saudi"},
+  {"date": "2026-08-29", "country": "Saudi Arabia", "people": 1, "nationality": "Saudi"},
+  {"date": "2026-09-06", "country": "Saudi Arabia", "people": 1, "nationality": "Omani"},
+  {"date": "2026-10-07", "country": "Saudi Arabia", "people": 3, "nationality": "Ethiopian"},
+  {"date": "2026-11-05", "country": "Saudi Arabia", "people": 5, "nationality": "Ethiopian"},
+  {"date": "2026-11-11", "country": "Saudi Arabia", "people": 2, "nationality": "Ethiopian"},
+  {"date": "2026-11-16", "country": "Iran", "people": 1, "nationality": null},
+  {"date": "2026-11-19", "country": "Iran", "people": 1, "nationality": null},
+  {"date": "2026-11-26", "country": "Iran", "people": 1, "nationality": null},
+  {"date": "2026-12-06", "country": "Iran", "people": 1, "nationality": null},
+  {"date": "2026-12-12", "country": "Saudi Arabia", "people": 3, "nationality": "Ethiopian"}
+ ]
+}
