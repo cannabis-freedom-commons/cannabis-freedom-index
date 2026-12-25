@@ -12,5 +12,8 @@ tmp/
 
 # Locally supplied research books; bibliography and review notes live in docs.
 /books/
+
+# Saved copies of laws and other sources (large PDFs), kept on this computer only.
+/docs/research/sources/
 renders/
 /*.mkv
