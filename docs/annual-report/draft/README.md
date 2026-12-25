@@ -1,0 +1,18 @@
+# The State of Cannabis Freedom 2027: Typst draft
+
+- `main.typ` puts the report together, `theme.typ` holds the design, `chapters/` the text.
+- `data/legal-12.json` (rules in the legal countries) and `data/executions-2026.json` are kept by hand. `data/report.json` is generated; don't edit it.
+
+Update the figures and make the PDF, from the repository root:
+
+    node scripts/build-pages.mjs data/scores.csv data/panel.csv data/history.csv
+    node docs/annual-report/draft/build-data.mjs
+    cd docs/annual-report/draft
+    typst compile --root . --font-path fonts --ignore-system-fonts main.typ state-of-cannabis-freedom-2027.pdf
+
+`build-data.mjs` stops when the list of legal countries, a carrying limit, a linked history entry or one of the claims it
+checks no longer matches the data. It also draws the map. `ev("<entry id>")[words]` in a chapter links to that history
+entry and adds its sources to the sources pages.
+After 31 December, rerun it, reread the text against the new figures and change the date in `main.typ`.
+
+Fonts: Instrument Serif and Inter, SIL Open Font License, unpacked by `fonts/make-fonts.mjs` from the site's own copies.
