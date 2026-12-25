@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 108
 recreational: illegal
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession and use are crimes; judges can impose one to five years in prison, a fine, or
   both.
@@ -114,6 +114,18 @@ context_not_applicable:
       sentence.[@hrw,wcadp]
     sources: [hrw, wcadp]
 context:
+  paraphernalia:
+    text: >-
+      Helping others use drugs in Burundi, for example by providing a place for it, carries
+      one to five years in prison and a fine of 50,000 to one million francs.[@cp17]
+    sources:
+      - cp17
+  youth:
+    text: >-
+      In Burundi, the prison term for making drug use easier rises to between ten and 20 years
+      when the user is under 18.[@cp17]
+    sources:
+      - cp17
   recreational:
     text: >-
       There is no legal way to get cannabis. Adults who use it risk one to five years in prison,

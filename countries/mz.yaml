@@ -120,6 +120,28 @@ segments:
     sources:
       - law97
 context:
+  treatment:
+    text: >-
+      People in Mozambique who use drugs and ask a health service for help are guaranteed
+      anonymity.[@palopdrug] Health staff are bound to secrecy and do not have to
+      testify.[@palopdrug]
+    sources:
+      - palopdrug
+  paraphernalia:
+    text: >-
+      The owner or manager of a bar, restaurant, club or hotel in Mozambique who allows drug
+      use there faces 12 to 16 years in prison.[@palopdrug] For other buildings and vehicles
+      used this way, it is eight to 12 years.[@palopdrug]
+    sources:
+      - palopdrug
+  youth:
+    text: >-
+      A minor in Mozambique caught using drugs for the first time can be spared punishment if
+      they promise not to do it again and, if dependent, accept treatment.[@palopdrug]
+      Penalties for dealing rise by a quarter when the drugs are given to minors or meant for
+      them.[@palopdrug]
+    sources:
+      - palopdrug
   recreational:
     text: >-
       Cannabis is prohibited, but personal use and holding fall under the lighter
@@ -252,7 +274,8 @@ sources:
       African countries and Timor-Leste (PDF)
     url: https://www.paced-paloptl.com/uploads/publicacoes_ficheiros/quadro-juridico3edicao.pdf
     locator: >-
-      Penal Code of Mozambique, Law 24/2019, Article 230
+      Penal Code of Mozambique, Law 24/2019, Article 230; Law 3/97, articles 40, 55 and 56 and
+      the article on public places
   codest:
     title: >-
       CodEst — Mozambique road code, table of offences and penalties

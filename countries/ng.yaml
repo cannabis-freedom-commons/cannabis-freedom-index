@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 566
 recreational: illegal
 medical: none
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: >-
   Cannabis possession carries long mandatory prison terms. Cultivation carries life under the NDLEA
   Act; the older Indian Hemp Act prescribes at least 21 years after its amendments. An October 2026
@@ -92,6 +92,13 @@ segments:
     sources:
       - idpc17
 context:
+  paraphernalia:
+    text: >-
+      Knowingly having a pipe or other utensil for smoking cannabis in Nigeria carries at
+      least five years in prison under the Indian Hemp Act.[@iha] An occupier who lets
+      premises be used for smoking it faces at least ten years.[@iha]
+    sources:
+      - iha
   death_penalty:
     text: >-
       The Indian Hemp Act’s death penalty for cultivation was removed on 24 October 1975. The 1984
@@ -297,7 +304,9 @@ sources:
   iha:
     title: Indian Hemp Act (1966 No. 19, 1984 No. 27) — Laws of the Federation of Nigeria (PLAC)
     url: https://lawsofnigeria.placng.org/print.php?sn=202
-    locator: "Section 1 definition; section 2(1) prints a death alternative superseded by the 1975 and 1984 gazetted amendments"
+    locator: >-
+      Section 1 definition; section 2(1) prints a death alternative superseded by the 1975 and
+      1984 gazetted amendments; Possession of utensils and use of premises
   naltf:
     title: "NALTF — Senate receives executive bills to overhaul the drug enforcement framework"
     url: https://naltf.gov.ng/senate-receives-executive-bills-to-overhaul-drug-enforcement-framework-and-expand-transport-safety-mandate/

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 376
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Possession and use for personal consumption are administrative offences carrying a fixed fine, not
   a criminal record, but police issued no such fines between 2022 and 2025. Above 15 g the law
@@ -142,6 +142,21 @@ segments:
       - imcu2026
       - regs2024
 context:
+  paraphernalia:
+    text: >-
+      Having tools for using cannabis in Israel is an offence, with up to three years in
+      prison or a fine when they are only for personal use.[@ddo] Making, importing or selling
+      items such as bongs carries up to five years.[@ddo] It is also an offence to let
+      premises be used for drugs or to regularly visit a place meant for drug use.[@ddo]
+    sources:
+      - ddo
+  youth:
+    text: >-
+      Giving a minor drugs in Israel, or persuading a minor to use them, carries up to 25
+      years in prison or a fine.[@ddo] The same applies to parents, teachers and guardians who
+      let a minor in their care use drugs.[@ddo]
+    sources:
+      - ddo
   recreational:
     text: >-
       There is no legal recreational supply. Possession and use for personal consumption are
@@ -328,7 +343,7 @@ sources:
     url: https://he.wikisource.org/wiki/פקודת_הסמים_המסוכנים
     locator: >-
       Sections 1, 6, 7(a)–(d), 9, 13, 19A, 21, 25 and 31(3); Second Schedule 15 g cannabis and
-      resin.
+      resin; Sections 10 and 10A on tools
   admin_fines:
     title: >-
       Israel — Administrative Offences Regulations (Administrative Fine — Possession of Cannabis and

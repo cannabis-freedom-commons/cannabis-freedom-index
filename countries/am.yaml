@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 51
 recreational: decriminalised
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Small possession and use are administrative offences with heavy fines, raised sharply in May 2026;
   sale and larger-scale growing are criminal. Industrial hemp is licensed at 0.3% THC, while
@@ -172,6 +172,12 @@ segments:
       - hca
       - list1129
 context:
+  paraphernalia:
+    text: >-
+      Running a place for drug use in Armenia, or lending a home, building or car for it,
+      carries a fine, community work or up to two years in prison.[@criminal]
+    sources:
+      - criminal
   genetics:
     text: >-
       Cannabis grows wild in Armenia, and botanists of its Academy of Sciences took part in a

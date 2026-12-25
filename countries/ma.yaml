@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 504
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Law 13-21 (2021) licenses cultivation for medical, cosmetic and industrial use in the Rif
   provinces. Recreational kif remains illegal but is widely tolerated; thousands of growers were
@@ -166,6 +166,25 @@ answers:
     label: Fine or prison
     text: "Use alone carries two months to one year in prison or a fine; possession can be charged far more heavily"
 context:
+  treatment:
+    text: >-
+      Someone caught using cannabis in Morocco is not prosecuted if they agree, after a
+      medical examination, to treatment for as long as their recovery needs.[@law1974] It
+      takes place in a treatment institution or an approved private clinic.[@law1974]
+    sources:
+      - law1974
+  paraphernalia:
+    text: >-
+      Helping others use cannabis in Morocco, for example by providing a place for it, carries
+      two to ten years in prison and a fine.[@law1974]
+    sources:
+      - law1974
+  youth:
+    text: >-
+      The minimum prison term for helping others use drugs in Morocco rises from two to five
+      years when the person helped is 21 or younger.[@law1974]
+    sources:
+      - law1974
   research:
     status: licensed
     text: >-

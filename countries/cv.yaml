@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 132
 recreational: illegal
 medical: limited
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Small personal-use possession, cultivation and consumption are criminal but have a separate
   three-month-or-fine provision. Trafficking has heavier penalties. Scientific growing and
@@ -117,6 +117,26 @@ segments:
       - licensing1992
       - cosmetics2024
 context:
+  treatment:
+    text: >-
+      People in Cabo Verde who use drugs and ask a public or private health service for help
+      are guaranteed anonymity.[@palopdrug] Health staff cannot be made to testify about them
+      or inform the police.[@palopdrug]
+    sources:
+      - palopdrug
+  paraphernalia:
+    text: >-
+      The owner or manager of a bar, restaurant, club or hotel in Cabo Verde who allows drug
+      use there faces two to ten years in prison.[@palopdrug] For other buildings and vehicles
+      regularly used this way, it is one to five years.[@palopdrug]
+    sources:
+      - palopdrug
+  youth:
+    text: >-
+      Penalties for dealing drugs in Cabo Verde rise by a quarter when the drugs are given to
+      minors or meant for them.[@palopdrug]
+    sources:
+      - palopdrug
   recreational:
     text: >-
       Cannabis is prohibited, but small personal-use amounts fall under a separate three-month or
@@ -257,7 +277,8 @@ sources:
       African countries and Timor-Leste (PDF)
     url: https://www.paced-paloptl.com/uploads/publicacoes_ficheiros/quadro-juridico3edicao.pdf
     locator: >-
-      Penal Code of Cabo Verde, Article 303
+      Penal Code of Cabo Verde, Article 303; Law 78/IV/93, articles 8, 21 and the article on
+      public places
   estrada07:
     title: >-
       Cabo Verde — Código da Estrada, as amended by Decreto-Legislativo 1/2007, Boletim

@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 158
 recreational: illegal
 medical: limited
-updated: '2026-12-23'
+updated: '2026-12-25'
 summary: "Category 2 narcotic: up to three years for use; growing for personal use carries one to seven years since 2022, other cultivation at least five."
 scores:
   possession: 0
@@ -148,6 +148,29 @@ segments:
       - nhi24
       - moh2020
 context:
+  treatment:
+    text: >-
+      People found using cannabis in Taiwan are normally sent to a rehabilitation centre for
+      up to two months of observation.[@moj] If they seem likely to go on using, a court can
+      order six months to a year of compulsory rehabilitation.[@moj] Those who seek treatment
+      before they are discovered are not reported, and a case found during that treatment is
+      dropped once.[@moj]
+    sources:
+      - moj
+  paraphernalia:
+    text: >-
+      Having equipment made specifically for using cannabis in Taiwan carries up to one year
+      in prison, detention or a fine of up to 100,000 New Taiwan dollars.[@moj] Selling such
+      equipment carries one to seven years.[@moj]
+    sources:
+      - moj
+  youth:
+    text: >-
+      An adult in Taiwan who sells or gives cannabis to a minor faces up to half more than the
+      ordinary penalty.[@moj] Cases against minors who use cannabis go to the juvenile court,
+      which can order observation or rehabilitation.[@moj]
+    sources:
+      - moj
   production:
     status: none
     text: >-
@@ -334,7 +357,8 @@ sources:
     url: https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=C0000008
     locator: >-
       Articles 2, 4(2), 11, 12 and 17(3): Category 2 classification, transport, possession and
-      possible mitigation
+      possible mitigation; Articles 4–5, 9 and 11 on equipment and minors; Articles 20–21 on
+      rehabilitation
   ts:
     title: Taiwan Scene — What's the deal with Taiwan's cannabis laws? (2022)
     url: https://taiwan-scene.com/2022/04/20/whats-the-deal-with-taiwans-cannabis-laws/

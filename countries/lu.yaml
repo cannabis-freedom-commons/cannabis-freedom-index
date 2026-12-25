@@ -3,7 +3,7 @@ region: Europe
 iso_numeric: 442
 recreational: legal
 medical: legal
-updated: '2026-10-28'
+updated: '2026-12-25'
 summary: >-
   Adults may grow four plants from seed per household and use their harvest at home. Small
   possession elsewhere can bring a €145 warning payment or a criminal fine. There is no legal
@@ -179,6 +179,20 @@ segments:
       - loi2023
       - druglaw
 context:
+  paraphernalia:
+    text: >-
+      Making it easier for others to use cannabis in Luxembourg, for example by providing a
+      place for it, carries a fine of €251 to €25,000.[@loi2023]
+    sources:
+      - loi2023
+  youth:
+    text: >-
+      Using cannabis in front of minors or in a school in Luxembourg carries eight days to six
+      months in prison, a fine of €251 to €2,500, or both.[@loi2023] Offering cannabis to a
+      minor carries six months to two years, a fine of €500 to €25,000, or both.[@loi2023]
+      This also covers cannabis grown legally at home.[@loi2023]
+    sources:
+      - loi2023
   production:
     status: hemp
     text: >-
@@ -336,6 +350,8 @@ sources:
     title: Loi du 10 juillet 2023 (Mémorial A 408), article 7-2
     url: >-
       https://mj.gouvernement.lu/dam-assets/dossiers/cannabis/loi-du-10-juillet-2023-cannabis.pdf
+    locator: >-
+      Article 7-1 penalties for places, minors and schools
   idpc:
     title: IDPC — Growing and smoking weed at home now legal in Luxembourg
     url: https://idpc.net/news/2023/07/growing-and-smoking-weed-at-home-now-legal-in-luxembourg

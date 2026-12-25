@@ -3,7 +3,7 @@ region: South America
 iso_numeric: 604
 recreational: decriminalised
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-25'
 summary: >-
   Ordinary immediate personal possession is exempt up to 8 g of marijuana or 2 g of derivatives.
   Registered medical patients and qualifying caregivers have a separate treatment-needs exemption.
@@ -100,6 +100,19 @@ segments:
       - digemid
       - diris
 context:
+  treatment:
+    text: >-
+      In Peru, a judge can order that someone dependent on drugs who is convicted of a crime
+      is treated in an institution before serving the sentence.[@penal] The time spent there
+      counts towards it.[@penal]
+    sources:
+      - penal
+  youth:
+    text: >-
+      Selling drugs to a minor in Peru, or using a minor to sell them, carries 15 to 25 years
+      in prison.[@penal]
+    sources:
+      - penal
   research:
     status: licensed
     text: >-
@@ -272,6 +285,8 @@ sources:
     title: Penal Code, Articles 296-A and 299 (Congress of Peru)
     url: >-
       https://www2.congreso.gob.pe/sicr/cendocbib/con6_uibd.nsf/DB60F84B5D157DD605258AB3005DEC4B/$FILE/codigo_penal.pdf
+    locator: >-
+      Article 77 on treatment before the sentence; Article 297(5) on minors
   law30681:
     title: Law No. 30681 regulating medicinal and therapeutic cannabis (Congress of Peru)
     url: https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30681-LEY.pdf

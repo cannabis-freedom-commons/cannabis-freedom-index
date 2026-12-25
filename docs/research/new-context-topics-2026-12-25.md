@@ -228,13 +228,33 @@ Limits:
 - China: the public security law only. Letting others use drugs can also be a crime under the criminal code.
 - Saint Vincent: the 2019 amendment, read from a scan with errors in the text layer.
 
+## Twelfth group, 25 December 2026
+
+| Topic | Profiles |
+|---|---|
+| `treatment` | cv ma mz om pe ps tw |
+| `paraphernalia` | am bi cv il lu ma mz ng om ps tw |
+| `youth` | bi cv il lu ma mz pe tw |
+
+No new sources: every sentence uses a law the profile already cites.
+
+Limits:
+
+- Nigeria: the Indian Hemp Act as printed in the 2004 laws. It also orders caning for those under 18, which was
+  left out because its standing next to the later Child Rights Act was not checked.
+- Palestine: the West Bank decree only. Gaza has its own law of 2013.
+- Morocco: the 1974 law as republished by the United Nations. Later changes to the fines were not checked.
+- Mozambique and Cabo Verde: the third edition of the collection of Portuguese-language drug laws.
+- Myanmar was read but left out: the 2018 amendment that changed the rules for users did not open.
+
 ## Next countries
 
-Ninety profiles have none of these three topics yet: al am aw az bi bj bs bw cd cl cr cv cw cy do ec eg eh er fo gf
-gg gl gm gp gq hn il is jo ki kn kp kw la lc li lk lr lt lu ly ma md me mk mm mp mq mu mw mz nc ne ng nr om pe pf pg
-pk pr ps pw qa re ro rw sa sb sm so sr ss sx sy th tn to tv tw tz ve vi xa xk xs xt ye zm.
+78 profiles have none of these three topics yet: al aw az bj bs bw cd cl cr cw cy do ec eg eh er fo gf gg gl gm
+gp gq hn is jo ki kn kp kw la lc li lk lr lt ly md me mk mm mp mq mu mw nc ne nr pf pg pk pr pw qa re ro rw sa
+sb sm so sr ss sx sy th tn to tv tz ve vi xa xk xs xt ye zm.
 
 Searched, with no usable clause found: Eritrea (the 2015 code is not in force), Tuvalu, Malawi, Tonga, Zambia, Sint
 Maarten, Kosovo, DR Congo, Greenland, San Marino, Somaliland, Saint Kitts and Nevis and Egypt (only the 1960 text).
 The cited copy did not open or has no text: Cyprus, Gambia, Guernsey, Kuwait, Lithuania, Mauritius, Moldova, Palau,
 Papua New Guinea, Romania and Venezuela.
+Also closed on this check: Albania (new code), Botswana, Costa Rica, Jordan, Qatar, Saudi Arabia, Sri Lanka and Yemen.
