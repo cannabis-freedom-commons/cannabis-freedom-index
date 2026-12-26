@@ -6,6 +6,7 @@ import fontText from "@fontsource-variable/inter/files/inter-latin-wght-normal.w
 import fontDisplay from "@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2?url";
 import fontDisplayItalic from "@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2?url";
 import Leaf from "../components/Leaf.astro";
+import Cite from "../components/Cite.astro";
 import { Icon } from "astro-icon/components";
 import { RESULT_KIND_ICONS } from "../lib/search-icons.js";
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
@@ -135,6 +136,8 @@ const FOOTER = [
     <a class="icon-btn repo-btn" href={repo} target="_blank" rel="noopener noreferrer" aria-label="Source code on GitHub" title="Source code on GitHub">
       <Icon name="iconoir:github" class="ico" aria-hidden="true" />
     </a>
+    {/* A ready citation of this page or of the site; an address that does not exist cites the site. */}
+    <Cite title={here.startsWith("404") ? undefined : title} url={canonical} path={here} home={new URL(base, canonical).href} />
     <button class="icon-btn" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
       <Icon name="iconoir:half-moon" class="ico theme-moon" aria-hidden="true" /><Icon name="iconoir:sun-light" class="ico theme-sun" aria-hidden="true" />
     </button>

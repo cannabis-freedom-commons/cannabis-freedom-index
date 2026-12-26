@@ -1,0 +1,91 @@
+---
+// "Cite" in the top bar: a ready citation of this page, or of the whole site, as text, BibTeX and a Wikipedia template.
+// `title` is the page's own title; without one (the home page, the 404) only the site is cited.
+import { Icon } from "astro-icon/components";
+import { SITE, citeTitle } from "../lib/page-citation.js";
+import { build } from "../lib/build-info.js";
+const { title, url, path, home } = Astro.props;
+const page = citeTitle(title, path);
+const FORMATS = [["text", "Text"], ["bibtex", "BibTeX"], ["wikipedia", "Wikipedia"]];
+---
+<button class="icon-btn cite-btn" id="citeOpen" type="button" popovertarget="citePop" aria-label={page ? "Cite this page" : `Cite ${SITE}`} title={page ? "Cite this page" : `Cite ${SITE}`}>
+  <Icon name="iconoir:quote" class="ico" aria-hidden="true" />
+</button>
+<div class="cite-pop" id="citePop" popover role="dialog" aria-labelledby="citeHead" data-title={page} data-url={url} data-home={home} data-year={build.date.slice(0, 4)}>
+  <h2 id="citeHead">{page ? "Cite this page" : `Cite ${SITE}`}</h2>
+  {page && (
+    <div class="cite-what" role="group" aria-label="What to cite">
+      <button type="button" data-cite="page" aria-pressed="true">This page</button>
+      <button type="button" data-cite="site" aria-pressed="false">{SITE}</button>
+    </div>
+  )}
+  {FORMATS.map(([id, label]) => (
+    <div class="cite-row"><h3>{label}</h3><button type="button" data-copy={id} aria-label={`Copy ${label}`}>Copy</button></div>
+    <pre data-out={id} tabindex="0" aria-label={`${label} citation`}></pre>
+  ))}
+  <p class="cite-status" id="citeStatus" role="status"></p>
+</div>
+
+<script>
+  import { cite } from "../lib/page-citation.js";
+  const pop = document.getElementById("citePop")!, open = document.getElementById("citeOpen")!;
+  const status = document.getElementById("citeStatus")!;
+  const { title, url, home, year } = pop.dataset;
+  const out = (id: string) => pop.querySelector<HTMLElement>(`[data-out="${id}"]`)!;
+  let whole = !title;
+
+  function fill() {
+    const c = cite(whole ? { url: home!, year } : { title, url: url!, year });
+    out("text").textContent = c.text;
+    out("bibtex").textContent = c.bibtex;
+    out("wikipedia").textContent = c.wikipedia;
+    status.textContent = "";
+    pop.querySelectorAll<HTMLElement>("[data-cite]").forEach((b) => b.setAttribute("aria-pressed", String((b.dataset.cite === "site") === whole)));
+  }
+  // under its button, kept inside the window
+  function place() {
+    const b = open.getBoundingClientRect(), width = document.documentElement.clientWidth;
+    pop.style.top = `${b.bottom + 8}px`;
+    pop.style.right = `${Math.max(12, Math.min(width - b.right, width - pop.offsetWidth - 12))}px`;
+    pop.style.maxHeight = `${innerHeight - b.bottom - 20}px`;
+  }
+  pop.addEventListener("beforetoggle", (e) => { if ((e as ToggleEvent).newState === "open") fill(); });
+  pop.addEventListener("toggle", (e) => { if ((e as ToggleEvent).newState === "open") place(); });
+  addEventListener("resize", () => { if (pop.matches(":popover-open")) place(); });
+
+  pop.addEventListener("click", async (e) => {
+    const b = (e.target as Element).closest<HTMLElement>("button");
+    if (!b) return;
+    if (b.dataset.cite) { whole = b.dataset.cite === "site"; fill(); return; }
+    const from = out(b.dataset.copy!);
+    try {
+      await navigator.clipboard.writeText(from.textContent!);
+      b.textContent = status.textContent = "Copied";
+      setTimeout(() => { b.textContent = "Copy"; status.textContent = ""; }, 1600);
+    } catch {
+      getSelection()!.selectAllChildren(from); // no clipboard access: ready for a copy by hand
+      status.textContent = "Could not copy. The citation is selected.";
+    }
+  });
+</script>
+
+<style is:global>
+  /* The popup and its script stand between two buttons of the bar: both keep the bar's usual distances. */
+  .topbar .cite-pop ~ #themeToggle { margin-left: -12px; }
+  @media (max-width: 899px) { .topbar .icon-btn + .cite-btn, .topbar .cite-pop ~ #themeToggle { margin-left: 0; } }
+</style>
+
+<style>
+  .cite-pop { position: fixed; inset: auto; width: min(460px, calc(100vw - 24px)); margin: 0; padding: 20px; overflow-y: auto; border: 1px solid var(--border); border-radius: var(--r); background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+  h2 { margin: 0 0 14px; font: 400 26px/1.15 var(--display); }
+  .cite-what { display: flex; margin: 0 0 4px; border: 1px solid var(--border); border-radius: var(--r); }
+  .cite-what button { flex: 1 1 auto; padding: 8px 10px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: 13px; cursor: pointer; }
+  .cite-what button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+  .cite-row { display: flex; align-items: center; justify-content: space-between; margin: 14px 0 6px; }
+  h3 { margin: 0; font: 400 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .cite-row button { padding: 5px 12px; border: 1px solid var(--border); border-radius: var(--r); background: none; color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+  .cite-row button:hover { border-color: var(--muted); }
+  pre { margin: 0; padding: 12px; background: var(--surface-2); border-radius: var(--r); color: var(--text); font: 400 12px/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+  pre[data-out="text"] { font: inherit; font-size: 14px; line-height: 1.5; }
+  .cite-status { min-height: 1.4em; margin: 8px 0 0; font-size: 13px; color: var(--text-2); }
+</style>
