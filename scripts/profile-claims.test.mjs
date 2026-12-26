@@ -1081,8 +1081,10 @@ test('Libya and Sudan supply minimums cannot become maximums (#282, #283)', asyn
   const { punishmentText } = await import('../src/lib/penalties.js');
   const ly = country('ly').segments.sharing;
   assert.match(ly.text, /at least ten years/);
-  assert.match(ly.text, /1996 replaced the penalties/);
-  assert.ok(ly.penalties.every((r) => !/Supply with intent|Supply without payment/.test(r.label)));
+  assert.match(ly.text, /1996 replaced that/);
+  // the Supreme Court (712/43, 1035/50) applies Penal Code Article 169 to Article 35 supply
+  const lySale = penaltyRow(ly.penalties.find((r) => /^Sale, supply/.test(r.label)));
+  assert.match(punishmentText(lySale), /3.*15 years/);
   assert.ok(ly.sources.includes('law1996'));
   const sd = country('sd').segments.sharing.penalties[0];
   assert.equal(sd.prison, undefined);

@@ -23645,8 +23645,25 @@
       url: https://lahend.ee/lahend/1877925
       locator: 7.5 grams at 7 to 10 per cent THC treated as enough for ten people.
 
+- id: libya-supreme-court-sale-penalty-2003
+  date: "2003-01-28"
+  category: easing
+  tags: [trafficking, sentencing, court]
+  country: ly
+  title: Libya's Supreme Court cuts a hashish seller's sentence
+  description: >-
+    A man who sold 34.7 grams of hashish to a police informant in 1995 had been given five years and a
+    5,000 dinar fine. The Supreme Court upheld the conviction but applied the milder penalties of 1996,
+    cutting the sentence to twenty-four months and 700 dinars. It also held that a single sale is
+    enough for trafficking, whatever the amount.
+  unscored: The ruling applied the 1996 penalties; the law itself did not change.
+  checked: true
+  sources:
+    - title: Law Society of Libya — Supreme Court, criminal appeal 712/43, 28 January 2003 (Arabic)
+      url: https://lawsociety.ly/ruling/%D8%B7%D8%B9%D9%86-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%B1%D9%82%D9%85-712-43-%D9%82/
+
 - id: libya-narcotics-law-amended-2002
-  date: "2002"
+  date: "2002-02-20"
   category: tightening
   tags: [trafficking, thresholds, sentencing]
   country: ly
@@ -23656,8 +23673,8 @@
     established even for a single act, a small quantity, or when the offender cannot prove another
     purpose. Article 34 keeps death or life imprisonment for importing, producing, promoting or
     trading plants and seeds with intent, but it does not make every small sale capital. It adds
-    aggravating circumstances to Article 35 on supply without restating that article's ordinary
-    sentence.
+    aggravating circumstances to Article 35 on supply and leaves its ordinary sentence, lowered in
+    1996, as it was.
   unscored: "Supplying was already treated as trafficking; sharing is at the floor."
   checked: true
   sources:
@@ -52236,6 +52253,25 @@
   sources:
     - title: "United Nations Treaty Collection — Single Convention on Narcotic Drugs, 1961: status of participants"
       url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-15&chapter=6&clang=_en
+
+- id: libya-supply-penalties-lowered-1996
+  date: "1996-06-05"
+  category: easing
+  tags: [trafficking, sentencing]
+  country: ly
+  title: Libya lowers the penalty for selling drugs
+  description: >-
+    Selling cannabis had meant life or at least ten years in prison since 1990. Law 19 of 1996 replaced
+    that with the penalties of the Penal Code's Article 169: three to fifteen years and a fine of
+    1,000–5,000 dinars, with life in wartime and death where harm results. It no longer mattered
+    whether the person meant to deal.
+  unscored: Supplying cannabis still meant years in prison; sharing stays at the floor.
+  checked: true
+  sources:
+    - title: Law Society of Libya — Law No. 19 of 1996 amending the narcotics law (Arabic)
+      url: https://lawsociety.ly/legislation/قانون-رقم-19-لسنة-1996-م-بشأن-تعديل-بعض-أحكام/
+    - title: DCAF Libya legal database — Penal Code, Article 169 (Arabic)
+      url: https://security-legislation.ly/latest-laws/penal-code/
 
 - id: libya-1988-convention-1996
   date: "1996-07-22"

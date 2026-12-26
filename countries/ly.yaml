@@ -3,7 +3,7 @@ region: Africa
 iso_numeric: 434
 recreational: death
 medical: none
-updated: '2026-12-24'
+updated: '2026-12-26'
 summary: >-
   Cannabis is banned in every form. Personal use or possession carries three to fifteen years;
   import, production or cultivation with intent to traffic carries death or life, and death is
@@ -88,26 +88,41 @@ segments:
       - libyaobserver26a
   sharing:
     text: >-
-      The original Article 35 prescribed life or a term of at least ten years, plus a 5,000–20,000
-      dinar fine, for paid supply or trafficking.[@law7] Law 19 of 1996 replaced the penalties in
-      Articles 34, 35 and 44 with the Penal Code’s Article 169 penalties, according to how serious the
-      offence is.[@law1996] Article 169 provides imprisonment and a 1,000–5,000 dinar fine, life in
-      wartime, or death where harm results.[@penal169] The 2002 amendment then replaced Article 34 and
-      added aggravating circumstances to Article 35 without restating its ordinary sentence, so the
-      current band for paid or unpaid supply is unsettled.[@law2002] Reported sentences are long: in
-      May 2026 a Tripoli court gave three dealers in cocaine, hashish and pills twenty years and an
-      8,000 dinar fine, but the report does not name the article applied.[@ean26] The 2002 text
-      prescribes death or life for importing, producing, manufacturing or promoting drugs, or trading
-      listed plants or seeds, with trafficking intent; death is mandatory with its specified
-      aggravations.[@law2002]
+      Selling, buying or holding cannabis to deal in it carries three to fifteen years and a
+      1,000–5,000 dinar fine, paid or not.[@law1996,penal169,penal] The 1990 law set life or at least
+      ten years in Article 35, but Law 19 of 1996 replaced that with the penalties of the Penal Code’s
+      Article 169.[@law7,law1996] The Supreme Court applied the lower penalty to a hashish sale in 2003,
+      and in 2005 upheld three years and 1,000 dinars for an 80-dinar sale.[@sc712,sc1035] Courts kept to
+      this range after the 2002 amendment: the Supreme Court left standing sentences of ten years and of
+      three years and one month in 2006.[@sc155,sc670] Article 169 also allows life in wartime and death
+      where harm results.[@penal169] The 1990 law sets life for aggravated supply, such as involving a
+      minor or a repeat offence, and the 2002 law added to that list; the rulings found do not say
+      whether the 1996 change covers it.[@law7,law2002] In May 2026 a Tripoli court gave three dealers in
+      cocaine, hashish and pills twenty years and an 8,000 dinar fine, above the ordinary range; the
+      report does not name the article applied.[@ean26] Importing, producing or promoting drugs, or
+      trading listed plants or seeds, with intent to traffic carries death or life under the 2002 text,
+      and death is mandatory with its specified aggravations.[@law2002]
     sources:
       - law7
       - law1996
       - penal169
+      - penal
+      - sc712
+      - sc1035
+      - sc155
+      - sc670
       - law2002
       - ean26
     currency: LYD
     penalties:
+      - label: Sale, supply or possession for dealing
+        treatment: criminal
+        term: Trafficking
+        prison_min: 3 years
+        prison: 15 years
+        fine_min: 1000
+        fine: 5000
+        note: Article 35 with Penal Code Article 169, first paragraph; that article also allows life in wartime and death where harm results
       - label: Import, production or promotion with intent
         treatment: criminal
         term: Trafficking
@@ -169,12 +184,15 @@ context:
       promoting drugs, or planting or trading Table 5 plants or seeds, with intent to traffic; the
       court may choose life instead. Death becomes mandatory where an Article 35(2) aggravating fact
       applies, such as a prior drug conviction, a minor, a school or an organised gang.[@law7,law2002]
-      Simple possession and ordinary sale do not carry death.[@law7] No recent cannabis execution was
+      Simple possession does not carry death, and an ordinary sale does so only where harm
+      results.[@law7,law1996,penal169] No recent cannabis execution was
       found; the executions resumed in eastern Libya in August 2026 concerned military cases, while
       recent drug death sentences concerned pills.[@hrw_exec26,amnesty_exec26]
     sources:
       - law7
       - law2002
+      - law1996
+      - penal169
       - hrw_exec26
       - amnesty_exec26
   production:
@@ -277,6 +295,26 @@ sources:
     locator: >-
       Articles 1–3: replaces penalties in drug-law Articles 34, 35 and 44 with Penal Code Article 169;
       no trafficking-intent requirement; commencement on gazette publication
+  sc712:
+    type: law
+    title: "Libya — Supreme Court, criminal appeal 712/43, 28 January 2003 (Arabic)"
+    url: https://lawsociety.ly/ruling/%D8%B7%D8%B9%D9%86-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%B1%D9%82%D9%85-712-43-%D9%82/
+    locator: "Sale of 34.7 g of hashish; Law 19 of 1996 is the more lenient law; sentence corrected under Penal Code Article 169, first paragraph."
+  sc1035:
+    type: law
+    title: "Libya — Supreme Court, criminal appeal 1035/50, 3 January 2005 (Arabic)"
+    url: https://lawsociety.ly/ruling/%D8%B7%D8%B9%D9%86-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%B1%D9%82%D9%85-1035-50-%D9%82/
+    locator: "Article 169 penalty applied through Article 1 of Law 19 of 1996; three years and 1,000 dinars upheld."
+  sc155:
+    type: law
+    title: "Libya — Supreme Court, criminal appeal 155/52, 26 April 2006 (Arabic)"
+    url: https://lawsociety.ly/ruling/%D8%B7%D8%B9%D9%86-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%B1%D9%82%D9%85-155-52%D9%82/
+    locator: "Charged under Articles 35 and 35 bis as amended in 2002 and Penal Code Article 169; ten years and 5,000 dinars; appeal rejected."
+  sc670:
+    type: law
+    title: "Libya — Supreme Court, criminal appeal 670/52, 21 March 2006 (Arabic)"
+    url: https://lawsociety.ly/ruling/%D8%B7%D8%B9%D9%86-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D8%B1%D9%82%D9%85-670-52-%D9%82/
+    locator: "Hashish sale of December 2004, charged under Article 35 and Penal Code Article 169(1); three years and one month and 1,000 dinars; appeal rejected."
   law7:
     title: "Libya — Law No. 7 of 1990 on narcotic drugs and psychotropic substances (Arabic)"
     url: https://lawsociety.ly/legislation/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%b1%d9%82%d9%85-7-%d9%84%d8%b3%d9%86%d8%a9-1990-%d9%85-%d8%a8%d8%b4%d8%a3%d9%86-%d8%a7%d9%84%d9%85%d8%ae%d8%af%d8%b1%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%a4%d8%ab/
@@ -293,7 +331,7 @@ sources:
     type: law
     title: "Libya — Penal Code, consolidated text with the 1975 amendment (DCAF Legal Databases)"
     url: https://security-legislation.ly/latest-laws/penal-code/
-    locator: "Article 169 as replaced by Law No. 80 of 1975."
+    locator: "Article 169 as replaced by Law No. 80 of 1975; the Arabic text sets a fine of 1,000–5,000 dinars, the English translation misprints it as 100–1,000."
   ean26:
     title: "Ean Libya — Three convicted of drug trafficking in Tripoli (Arabic, 5 May 2026)"
     url: https://www.eanlibya.com/%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D8%AA%D8%AC%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA/
