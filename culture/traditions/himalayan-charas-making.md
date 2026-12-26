@@ -57,6 +57,8 @@ Working on the standing plant came last, as "a more uncommon method, by which a 
 | Passing the hands up the plant | Standing | Commission, 1894: uncommon, choice quality |
 | Rubbing the living tops | Standing | Reporters in Himachal Pradesh, 2016: the method they saw |
 
+The polished balls once sold in Kathmandu became famous as [temple balls](/culture/traditions/temple-balls/).
+
 Travellers' tales add workers who ran through the fields in leather aprons, or naked, to collect resin on their skin. The botanists Robert Clarke and Mark Merlin report them as popular legends. The same authors describe Nepal as the best-known source of hand-rubbed hashish, but note that most Nepalis smoked ganja or drank [bhang](/culture/language/bhang/) instead; charas was the expensive kind.[@1]
 
 ## An old craft, a newer trade

@@ -35,7 +35,7 @@ sources:
     locator: pp. 247–255, especially pp. 249–254
 ---
 
-*Freak Street* is the travellers' name for Jhochhen in Kathmandu. During the 1960s and early 1970s, its lodges, cafés and licensed cannabis shops became a destination on the overland hippie trail. People came to buy hashish, stay cheaply and meet other travellers. Nepali shopkeepers and café owners built businesses around that demand.
+*Freak Street* is the travellers' name for Jhochhen in Kathmandu. During the 1960s and early 1970s, its lodges, cafés and licensed cannabis shops became a destination on the overland hippie trail. People came to buy hashish, including the polished [temple balls](/culture/traditions/temple-balls/), stay cheaply and meet other travellers. Nepali shopkeepers and café owners built businesses around that demand.
 
 The nickname can make the neighbourhood sound like a foreign enclave invented from nothing. Jhochhen was also a place where residents worked, served food and adapted to a changing tourist economy. Its cannabis market ended as a lawful business, but its social life did not end with it.
 

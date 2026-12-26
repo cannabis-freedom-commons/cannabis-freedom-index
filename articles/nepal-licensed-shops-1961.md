@@ -16,7 +16,7 @@ In the 1960s Westerners pilgrimaged to Nepal for its cannabis and the region's h
 
 ## A couple of bucks bought everything
 
-A couple of dollars covered food, lodging and some of the best pot on the planet.[@1] Each outlet curated a psychedelic menu: fresh buds, brownies, opium-laced joints called Chinese Crackers, and charas packed as conker-sized temple balls of hand-rolled resin.[@1]
+A couple of dollars covered food, lodging and some of the best pot on the planet.[@1] Each outlet curated a psychedelic menu: fresh buds, brownies, opium-laced joints called Chinese Crackers, and charas packed as conker-sized [temple balls](/culture/traditions/temple-balls/) of hand-rolled resin.[@1]
 
 Nepalese charas was recognised as among the best available, and the country became a gateway for every ganja lover.[@2] Demand from outside markets pushed hashish production up and opened smuggling routes through India to the wider world.[@2]
 

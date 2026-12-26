@@ -55,7 +55,7 @@ In the nineteenth century much of the charas smoked in northern India came from 
 
 Bengal’s Board [recommended taxing cannabis preparations in 1798](/history/india-bhang-tax-1798/). Later, charas was sold through licensed shops under provincial excise systems, alongside [ganja](/culture/language/ganja/) and [bhang](/culture/language/bhang/). Provinces experimented. The Central Provinces [banned its sale in 1925](/history/india-central-provinces-charas-1925/), saw smuggling take over, and licensed it again in 1935 with shops at Nagpur and Jubbulpore.
 
-Nepal kept the system longest. Nepalese charas had a reputation as the best available as early as the 1700s, and until the 1970s licensed dealers sold it in Kathmandu, latterly to the Western travellers of the [hippie trail](https://en.wikipedia.org/wiki/Hippie_trail), on the lane still nicknamed Freak Street. Nepal cancelled every licence in 1973 and banned cannabis outright in 1976.
+Nepal kept the system longest. Nepalese charas had a reputation as the best available as early as the 1700s, and until the 1970s licensed dealers sold it in Kathmandu, latterly to the Western travellers of the [hippie trail](https://en.wikipedia.org/wiki/Hippie_trail), on the lane still nicknamed Freak Street, where the prized form was the polished [temple ball](/culture/traditions/temple-balls/). Nepal cancelled every licence in 1973 and banned cannabis outright in 1976.
 
 ## The sacred smoke
 
