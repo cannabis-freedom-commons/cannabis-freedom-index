@@ -1,0 +1,21 @@
+{
+  "note": "Read by hand from the laws cited in each country profile, 24 December 2026; the public-use fines were labelled one by one as fixed or highest on 26 December. state: yes | some | fine | no | none. max_years: the longest written prison term for supplying cannabis, 99 = life. max_lower: the longest term when a magistrate tries the case, where the law sets one.",
+  "rows": [
+    {"id":"CA","get":["yes","Licensed shops"],"carry":["yes","30 g",30],"grow":["some","4 a home, not in Quebec"],"give":["yes","30 g, unpaid"],"use":["some","Depends on province"]},
+    {"id":"UY","get":["some","Pharmacy or club, residents"],"carry":["yes","40 g counts as own use",40],"grow":["some","6, registered residents"],"give":["some","If legally obtained"],"use":["yes","Where tobacco is allowed"]},
+    {"id":"DE","get":["some","Clubs, residents"],"carry":["yes","25 g",25],"grow":["some","3 each, residents"],"give":["no","Crime"],"use":["yes","Away from children"],"max_years":3},
+    {"id":"MT","get":["some","Associations, residents"],"carry":["yes","7 g",7],"grow":["yes","4 a home"],"give":["no","Crime"],"use":["fine","€235 fine"],"max_years":99,"max_lower":10},
+    {"id":"CZ","get":["none","No shop or club"],"carry":["yes","25 g, from age 21",25],"grow":["yes","3 each, from age 21"],"give":["no","Crime"],"use":["yes","Where smoking is allowed"],"max_years":1},
+    {"id":"GD","get":["none","No shop or club"],"carry":["yes","56 g, from age 21",56],"grow":["some","4 a home, registered"],"give":["no","Crime"],"use":["fine","EC$300 ticket, or court"],"max_years":20,"max_lower":5},
+    {"id":"DM","get":["none","No shop or club"],"carry":["yes","28 g",28],"grow":["yes","3 each"],"give":["no","Crime"],"use":["fine","EC$1,500 fine"],"max_years":14,"max_lower":3},
+    {"id":"LC","get":["none","No shop or club"],"carry":["yes","30 g",30],"grow":["yes","4 a home"],"give":["no","Crime"],"use":["fine","Fine up to EC$1,500"],"max_years":14,"max_lower":3},
+    {"id":"TT","get":["none","No shop or club"],"carry":["yes","30 g",30],"grow":["yes","4 each"],"give":["no","Crime"],"use":["fine","TT$2,000 ticket, or court"],"max_years":99,"max_lower":10},
+    {"id":"AG","get":["none","No shop or club"],"carry":["yes","15 g",15],"grow":["yes","4 a home"],"give":["no","Crime"],"use":["fine","Fine up to EC$2,000"],"max_years":7,"max_lower":2},
+    {"id":"ZA","get":["none","No shop or club"],"carry":["no","Crime"],"grow":["yes","In private, no limit"],"give":["no","Crime"],"use":["no","Crime"],"max_years":25},
+    {"id":"LU","get":["none","No shop or club"],"carry":["fine","€145 ticket, up to 3 g"],"grow":["yes","4 a home"],"give":["no","Crime"],"use":["fine","€145 ticket"],"max_years":5}
+  ],
+  "sources": {
+    "CA":["cas8","cas12","justice"],"UY":["law","d39","uy1494","sndmar"],"DE":["kcang","bmg"],"MT":["cap537","cap101"],"CZ":["z167","z40"],"GD":["act","cap84a"],
+    "DM":["act2020","act1988"],"LC":["act302","cult_regs"],"TT":["act24","dda"],"AG":["act18","cap283"],"ZA":["prince","dda","act"],"LU":["loi2023","druglaw"]
+  }
+}

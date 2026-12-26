@@ -30,7 +30,7 @@
 )
 
 #section[The same grade][
-  Canada and Sweden share a score of #ca.freedom for 2023, the newest year in the Human Freedom Index. It looks at courts, speech, religion, movement and trade. Their incomes per person are close too.
+  Canada and Sweden share a score of #ca.freedom in the Human Freedom Index 2025, whose newest figures are for 2023. It looks at courts, speech, religion, movement and trade. Their incomes per person are close too.
 ]
 
 #section[Two different evenings][

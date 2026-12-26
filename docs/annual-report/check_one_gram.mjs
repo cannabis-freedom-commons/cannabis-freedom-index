@@ -13,14 +13,16 @@ const files = fs.readdirSync(path.join(root, "countries"), { withFileTypes: true
   .filter((f) => f.endsWith(".yaml") && fs.existsSync(path.join(root, "countries", f)));
 // The standard is the most the written law allows, so a country where a court may choose a fine still
 // counts under prison. Prison includes any other custody under criminal law, such as weekend arrest.
-// Profiles whose table alone does not answer the question, read by hand on 24 and 25 December 2026.
+// Profiles whose table alone does not answer the question, read by hand on 24 to 26 December 2026.
 // The case is one gram of herbal cannabis, an adult's first offence, carried in public.
 const READ = {
-  ca: "legal", mk: "tolerated", al: "tolerated", ec: "tolerated", cr: "tolerated", la: "tolerated", th: "tolerated", // carrying your own small amount is not punished
+  ca: "legal", mk: "tolerated", al: "tolerated", ec: "tolerated", cr: "tolerated", th: "tolerated", // carrying your own small amount is not punished
+  la: "civil", // Penal Code art. 320: under 5 g for own use, "regarded as victims and … sent for treatment"
   bo: "civil", es: "civil", br: "civil", hr: "civil", vn: "civil", // fine, notice, compulsory treatment, counselling or detention outside criminal law
   cl: "criminal_no_prison", gy: "criminal_no_prison", ie: "criminal_no_prison", sm: "criminal_no_prison", ve: "criminal_no_prison",
   sv: "tolerated", // the Constitutional Chamber took own use out of criminal punishment in 2012
   fi: "prison", dk: "prison", no: "prison", // the statute allows prison; the usual outcome is a fine
+  nl: "prison", // Opium Act art. 11(1): custody of up to one month; prosecutors normally let up to 5 g go (Aanwijzing Opiumwet)
   bg: "prison", // Criminal Code art. 354a(3): one to six years; only a case the court finds minor ends in a fine, (5)
   be: "prison", // Royal Decree of 6 September 2017, art. 61 § 2, 2°: on the public highway the stricter level applies, six months to three years
   is: "prison", // Act 65/1974, art. 5: fines or prison up to six years; the usual outcome is a fine
@@ -32,6 +34,9 @@ const READ = {
   au: "varies", us: "varies", ba: "varies", fm: "varies", // depends on the state or entity
   hn: "unclear",
 };
+// Counted under prison because the statute allows it, although official policy or practice, as our profiles
+// describe it, normally ends one gram without custody.
+const MILDER = ["dk", "fi", "is", "nl", "no", "se"];
 // Not a crime in these countries, but the police or a court may still lock someone up for days or weeks.
 const DETENTION = ["az", "cn", "ee", "hr", "ru", "tm", "ua", "uz"];
 const out = { amount, ranked: 0, legal: [], tolerated: [], civil: [], detention: [], criminal_no_prison: [], prison: [], life_or_death: [], varies: [], unclear: [] };
@@ -56,6 +61,7 @@ for (const f of files) {
 out.detention = out.civil.filter((id) => DETENTION.includes(id));
 out.civil = out.civil.filter((id) => !DETENTION.includes(id));
 if (out.detention.length !== DETENTION.length) throw new Error("a country with detention is no longer in the civil group: " + DETENTION);
+if (MILDER.some((id) => !out.prison.includes(id))) throw new Error("a country with a milder official practice is no longer in the prison group");
 const longest = Object.entries(terms).sort((a, b) => b[1] - a[1]);
 const counts = Object.fromEntries(Object.entries(out).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, v.length]));
-console.log(JSON.stringify({ counts, ...out, prison_two_years_or_more: longest.filter(([, d]) => d >= 730).length, prison_five_years_or_more: longest.filter(([, d]) => d >= 1825).length, longest: longest.slice(0, 15) }, null, 1));
+console.log(JSON.stringify({ counts, ...out, milder_practice: MILDER, prison_two_years_or_more: longest.filter(([, d]) => d >= 730).length, prison_five_years_or_more: longest.filter(([, d]) => d >= 1825).length, longest: longest.slice(0, 15) }, null, 1));

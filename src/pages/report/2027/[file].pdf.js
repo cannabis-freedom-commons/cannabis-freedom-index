@@ -6,5 +6,5 @@ import { report } from "../../../lib/report.js";
 export const getStaticPaths = () => [{ params: { file: report.file.replace(/\.pdf$/, "") } }];
 
 export function GET() {
-  return new Response(fs.readFileSync(path.join(process.cwd(), "docs/annual-report/draft", report.file)), { headers: { "Content-Type": "application/pdf" } });
+  return new Response(fs.readFileSync(path.join(process.cwd(), "docs/annual-report/2027", report.file)), { headers: { "Content-Type": "application/pdf" } });
 }

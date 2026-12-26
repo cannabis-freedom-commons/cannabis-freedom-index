@@ -51,7 +51,7 @@ export function GET({ site }) {
     ...Object.keys(LANGS).flatMap((l) => [[`${l}/`, latest], ...translatedPlaces.map((c) => [`${l}/country/${c.slug}/`, c.details.reviewed])]),
     // pages whose text is their own file
     ["law-resources/", lastChanged("src/pages/law-resources.astro", "docs/annual-report/blind-review/answers.csv", "docs/annual-report/blind-review/evidence.md", "docs/annual-report/law-resources.md")],
-    ...(reportReleased ? [[report.path, lastChanged("src/pages/report/2027/index.astro", "docs/annual-report/draft/data/report.json")]] : []),
+    ...(reportReleased ? [[report.path, lastChanged("src/pages/report/2027/index.astro", "docs/annual-report/2027/data/report.json")]] : []),
     ["about/", page("about.astro")],
     ["support/", page("support.astro")],
     ["embed/", page("embed.astro")],

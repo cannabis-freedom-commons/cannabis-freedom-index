@@ -1,6 +1,7 @@
 // typst compile --root . --font-path fonts --ignore-system-fonts main.typ state-of-cannabis-freedom-2027.pdf
 #import "theme.typ": *
-#show: report.with(title: "The State of Cannabis Freedom", edition: "2027", status: "Draft, data of 25 December 2026")
+#let version = json("version.json").version
+#show: report.with(title: "The State of Cannabis Freedom", edition: "2027", status: "Version " + version + " (draft), data of 25 December 2026")
 #include "chapters/cover.typ"
 #include "chapters/contents.typ"
 #include "chapters/1-world.typ"

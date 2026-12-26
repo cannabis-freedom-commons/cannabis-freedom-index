@@ -10,7 +10,7 @@ import Cite from "../components/Cite.astro";
 import { Icon } from "astro-icon/components";
 import { RESULT_KIND_ICONS } from "../lib/search-icons.js";
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
-import { report, reportReleased } from "../lib/report.js";
+import { report, reportShown } from "../lib/report.js";
 import { build } from "../lib/build-info.js";
 
 // `seoTitle` replaces the whole <title> (search-result wording); `jsonld` is one schema.org
@@ -48,7 +48,7 @@ const MENU = [
   { to: "context/", label: "Context" },
   { to: "culture/", label: "Culture", under: ["exhibitions/", "reefer-madness/"] },
   ...(surveyDiscoverable ? [{ to: "survey/", label: "Survey" }] : []),
-  ...(reportReleased ? [{ to: report.path, label: "Report", more: true }] : []),
+  ...(reportShown ? [{ to: report.path, label: "Report", more: true }] : []),
   { to: "compare/", label: "Compare", more: true },
   { to: "region/", label: "Regions", more: true },
   { to: "datasets/", label: "Datasets", more: true },
@@ -62,7 +62,7 @@ const currentOf = ({ to, under = [] }) => here === to ? "page" : [to, ...under].
 const FOOTER = [
   ["The index", [["#map", "World map"], ["#rankings", "Rankings"], ["can-i/", "Can I?"], ["compare/", "Compare countries"], ["region/", "Regions"], ["#methodology", "How the scores are made"]]],
   ["The story", [["history/", "History"], ["score-changes/", "Score changes"], ["articles/", "Articles"], ["culture/", "Cultural atlas"], ["exhibitions/", "Exhibitions"], ["did-you-know/", "Did you know?"]]],
-  ["The evidence", [...(reportReleased ? [[report.path, "Annual report"]] : []), ["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"], ["embed/", "Embed a score"]]],
+  ["The evidence", [...(reportShown ? [[report.path, "Annual report"]] : []), ["charts/", "Charts"], ["context/", "Context by topic"], ["datasets/", "Datasets"], ["sources/", "Sources"], ["glossary/", "Glossary"], ["data/", "Download the data"], ["embed/", "Embed a score"]]],
   ["The project", [["about/", "About"], ["support/", "Support the index"], ["changelog/", "Changelog"], ["rss.xml", "RSS feed"], ["llms.txt", "For AI: llms.txt"], ["data/#licence", "Licence"]]],
   ["Other languages", [["es/", "Español"], ["fr/", "Français"], ["pt/", "Português"], ["de/", "Deutsch"]]],
 ];
@@ -214,8 +214,8 @@ const FOOTER = [
       var dialog = document.getElementById("siteSearch"), input = document.getElementById("searchInput");
       var list = document.getElementById("searchResults"), hint = document.getElementById("searchHint"), none = document.getElementById("searchNone"), count = document.getElementById("searchCount");
       var rows = null, fuse = null, loading = null, shown = [], active = 0;
-      // offered before anything is typed
-      var START = ["#map", "#rankings", "can-i/", "compare/", "history/", "charts/", "context/", "culture/"];
+      // offered before anything is typed; "report/" is the newest yearly report, once it is in the index
+      var START = ["#map", "#rankings", "can-i/", "compare/", "history/", "charts/", "context/", "culture/", "report/"];
       var KIND = { c: "Country", p: "Page", u: "Culture", a: "Article", h: "History" }, ORDER = { c: 0, p: 1, u: 1, a: 2, h: 3 };
       var icons = document.getElementById("searchIcons"), KIND_ICON = JSON.parse(icons.dataset.kinds), ICON = {};
       function fold(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
@@ -235,7 +235,7 @@ const FOOTER = [
         input.removeAttribute("aria-activedescendant");
         if (!fuse) { shown = []; draw(); count.textContent = words.length ? "Searching…" : ""; return; }
         if (!words.length) {
-          shown = START.map(function (u) { return rows.find(function (r) { return r.t === "p" && r.u === u; }); }).filter(Boolean); active = 0;
+          shown = START.map(function (u) { return rows.find(function (r) { return r.t === "p" && (r.u === u || (u === "report/" && r.u.indexOf(u) === 0)); }); }).filter(Boolean); active = 0;
           none.hidden = true; count.textContent = "Good places to start"; draw(); return;
         }
         // In Fuse's extended search, words separated by spaces must all match (each one fuzzily).

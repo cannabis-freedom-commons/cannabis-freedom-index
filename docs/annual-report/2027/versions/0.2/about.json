@@ -1,0 +1,11 @@
+{
+ "version": "0.2",
+ "final": false,
+ "saved": "2026-12-26",
+ "commit": "c6e7f4df8c643b014ac7e508aedd25b7bd3211a1",
+ "uncommitted_changes": true,
+ "sha256": {
+  "scores.csv": "7ecde57bc11509c116c24328b42377ad49bf7ecbbdb3a55110a1c112d32a151b",
+  "panel.csv": "386ef7a5edcae3ae82f0f154db19eee525fb0047370cde91a7337b904bdd4532"
+ }
+}

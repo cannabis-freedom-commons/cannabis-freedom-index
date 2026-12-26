@@ -14,6 +14,8 @@ should be able to see what changed.
 
 ## Where to pick up the work
 
+- [The report itself](2027/README.md): the working version, how to build it and how its versions are kept.
+  [What changed and what is open before release](2027/VERSIONS.md).
 - [What does a THC test prove?](driving-and-sentences.md) checks six driving rules.
   The second investigation separates possible death penalties from recorded outcomes.
 - [What does a possession ticket cost in time?](penalties.md) compares three notices

@@ -1,13 +1,13 @@
 ---
 // The 2027 report on the web, at /report/2027/ (/report/ leads to the newest one, astro.config.mjs): its cover, its findings with their charts, and what to watch
 // next. All figures come from the report's own data file (lib/report.js), so the page and the PDF
-// cannot disagree. The wording follows docs/annual-report/draft/chapters; "What to watch" is copied
-// from 6-watch.typ and has to be changed with it.
+// cannot disagree. The wording follows docs/annual-report/2027/chapters; "What to watch" is copied
+// from 6-next.typ and has to be changed with it.
 import Base from "../../../layouts/Base.astro";
 import { report, reportReleased } from "../../../lib/report.js";
 import { Image } from "astro:assets";
 import fs from "node:fs";
-import cover from "../../../../docs/annual-report/draft/cover.png";
+import cover from "../../../../docs/annual-report/2027/cover.png";
 import { places } from "../../../lib/countries.js";
 
 const base = import.meta.env.BASE_URL;
@@ -24,7 +24,7 @@ const asOf = new Date(d.generated).toLocaleDateString("en-GB", { day: "numeric",
 
 // the PDF, offered as a draft until the release
 const pdf = `${base}${report.path}${report.file}`;
-const size = `${(fs.statSync(`docs/annual-report/draft/${report.file}`).size / 1e6).toFixed(1)} MB`;
+const size = `${(fs.statSync(`docs/annual-report/2027/${report.file}`).size / 1e6).toFixed(1)} MB`;
 
 const peak = { up: Math.max(...w.years.map((y) => y.up)), down: Math.max(...w.years.map((y) => y.down)) };
 const busiest = w.years.find((y) => y.up === peak.up), last = w.years.at(-1);
@@ -47,11 +47,16 @@ const hundred = [
   ["live where it depends on the state, or is not clear", living.varies.of_100 + living.unclear.of_100, "grey ring"],
   ["are not punished, although it is not legal", living.tolerated.of_100, "green ring"], ["may carry it legally", living.legal.of_100, "green"],
 ];
-const c = d.caught, num = (x) => x.toLocaleString("en-GB"), few = c.rows.slice(0, 5), rest = c.rows.slice(5);
-const cases = [...few.map((r) => [r.name, r.offences]), [`${Word(rest.length)} others`, rest.reduce((a, r) => a + r.offences, 0)]];
+const num = (x) => x.toLocaleString("en-GB");
+const c = d.caught, police = [["2023", c.germany_before], ["2024", c.rows.find((r) => r.id === "de").offences]];
 const killed = [["Saudi Arabia", ex.saudi], ["Iran", ex.iran], ["Singapore", ex.singapore]];
-const uy = { shared: d.uruguay.routes[0][1], others: one(d.uruguay.routes.slice(1).reduce((a, [, v]) => a + v, 0)) };
-const [ca, se] = d.pair, s0 = d.spain[0], s1 = d.spain.at(-1), m = d.malta;
+const shared = d.uruguay.groups[0], uy = { all: shared.all, legal: shared.legal, others: one(d.uruguay.routes.slice(1).reduce((a, [, v]) => a + v, 0)) };
+const ca0 = d.canada[0], ca1 = d.canada.at(-1);
+const canada = [["Legal shop", "legal"], ["Friends or family", "social"], ["Illegal seller", "illegal"], ["Their own plants", "grown"]].map(([name, k]) => ({ name, from: ca0[k], to: ca1[k] }));
+const early = w.windows[0], late = w.windows.at(-1), medical = d.access_rises.early.filter((r) => r.medical).length;
+const twoGains = last.moved.filter((x) => ["CZ", "GD"].includes(x.id)).reduce((a, x) => a + x.to - x.from, 0);
+const ticket = (name) => d.tickets.find((t) => t.country === name), jm = ticket("Jamaica"), pw = ticket("Palau");
+const s0 = d.spain[0], s1 = d.spain.at(-1), m = d.malta;
 
 const big = d.weights.by_size.find((r) => r.min === 2), half = d.weights.half;
 const repo = "https://github.com/cannabis-freedom-commons/cannabis-freedom-index";
@@ -61,12 +66,12 @@ const watch = [
   ["14 January", "Ukraine", "ukraine-medical-pharmacy-dispensing-2026", "Patients can collect cannabis medicine made for them at another pharmacy of the same company."],
   ["16 January", "Bermuda", "bermuda-medical-cannabis-draft-2026", "Comments close on a plan to let pharmacies fill cannabis prescriptions without a separate government permit."],
   ["1 March", "Vietnam", "vietnam-drug-sales-death-penalty-2026", "The rest of the new penal code starts. The end of the death penalty for selling drugs already applies."],
-  ["1 July", "Virginia, United States", "virginia-retail-regulations-2026", "The first shops for adults may open."],
+  ["1 July", "Virginia, United States", "virginia-retail-regulations-2026", "The first shops for adults may open. The state has approved rules for up to 163 of them."],
 ];
 const aims = [
   ["By March", "The Bahamas", "bahamas-cannabis-rollout-2027-announced-2026", "The health minister aims to start a regulated cannabis industry."],
   ["By March", "Bosnia and Herzegovina", "bosnia-rulebook-delayed-2026", "One of its two halves plans rules for prescribing cannabis, after missing its target for 2026."],
-  ["June", "Ireland", "ireland-medical-review-update-2026", "A review of who can get medical cannabis should be finished."],
+  ["June", "Ireland", "ireland-medical-review-update-2026", "A review of who can get medical cannabis should be finished. Only three new patients joined the national programme in 2026, up to early December."],
 ];
 const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, and one gram can mean prison in ${g.prison}. What changed in ${last.year}, from the Cannabis Freedom Index.`;
 ---
@@ -75,66 +80,80 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
   <main class="rp">
     <section class="rp-cover">
       <div class="rp-title">
-        <p class="eyebrow">Annual report <span>{reportReleased ? "First edition" : "Preliminary"}</span></p>
+        <p class="eyebrow">Annual report <span>{report.versionLabel}</span></p>
         <h1>The State of Cannabis Freedom <em>{report.edition}</em></h1>
-        <p class="rp-lead">Six in ten people live where one gram of cannabis can mean prison. The average country scores {one(w.mean)} out of 100 for cannabis freedom. Ten years ago it scored {one(w.mean_decade_ago)}. Reform has lost most of its speed.</p>
+        <p class="rp-lead">Your neighbour can grow cannabis. You have nowhere to grow it. Can they give you a gram? In {word(n.give_crime)} of the {word(n.legal)} countries where cannabis is legal, that is a crime, even for free.</p>
         <p class="front-go">
           <a class="go solid" href={pdf}>Read the report <span>PDF</span></a>
           <a class="go" href="#findings">The findings <span aria-hidden="true">↓</span></a>
         </p>
-        {!reportReleased && <p class="rp-status">This is a preview. The final report comes out in January {report.edition}. These figures are from {asOf} and may still change.</p>}
+        {!reportReleased && <p class="rp-status">This is a preview. The final report comes out in January {report.edition}. This is version {report.version} (<a href="#versions">what changed</a>). Its figures are from {asOf} and may still change.</p>}
       </div>
       <figure class="rp-paper">
         <a href={pdf} aria-label={`Read the ${reportReleased ? "report" : "draft report"}, PDF, ${size}`}>
           <Image src={cover} alt={`The report's cover: ${n.ranked} dots, one for each country. A larger dot means more freedom. The ${n.legal} countries where cannabis is legal are green, and most dots are small.`} widths={[420, 640, 960, cover.width]} sizes="(max-width: 860px) 78vw, 460px" loading="eager" />
         </a>
-        <figcaption>{reportReleased ? "" : "Draft · "}PDF · {size}</figcaption>
+        <figcaption>{report.versionLabel} · PDF · {size}</figcaption>
       </figure>
     </section>
 
     <div id="findings" class="rp-findings">
-      <section class="rp-f">
+      <section class="rp-f rp-wide">
         <div class="rp-text">
-          <h2>Six in ten people live where one gram can mean prison.</h2>
-          <p>That is five billion people in {g.prison} countries. Many would get less: in the Nordic countries, a case like this normally ends in a fine.</p>
-          <p>Another {one(living.detention.people / 1e9)} billion live where it is not a crime, but the state can still detain them, for days in some countries and up to three months in others. Most of them live in China.</p>
+          <h2>In {word(n.give_crime)} of the {word(n.legal)} legal countries, giving a gram away is a crime.</h2>
+          <p>About {Math.round(d.legal_people_millions)} million people live where cannabis is legal. All {word(n.grow)} countries let adults grow it at home. In {word(n.legal - n.get)} of them there is no shop, pharmacy or club, so someone who cannot grow has no legal way to get it without a prescription.</p>
+          <p>Only Canada and Uruguay have a legal way to do all five of these ordinary things, at least for some people.</p>
         </div>
         <figure>
-          <h3>If the world were 100 people, each with one gram in public</h3>
-          <div class="rp-hundred" aria-hidden="true">{hundred.flatMap(([, k, m]) => Array.from({ length: k }, () => <i class={`dot ${m}`}></i>))}</div>
-          <dl class="rp-tally rp-hkey">
-            {hundred.map(([t, k, m]) => <div><dt><i class={`dot ${m}`} aria-hidden="true"></i><b>{k}</b></dt><dd>{t}</dd></div>)}
-          </dl>
-          <p class="rp-note">Adults, first offence, herbal cannabis. This is the most the written law allows. Prison includes other custody under criminal law.</p>
+          <h3 id="rp-legal">What an adult may do in the {n.legal} countries where cannabis is legal</h3>
+          <div class="rp-scroll" tabindex="0" role="region" aria-labelledby="rp-legal">
+            <table>
+              <thead><tr><th scope="col"><span class="visually-hidden">Country</span></th>{acts.map(([, t]) => <th scope="col">{t}</th>)}</tr></thead>
+              <tbody>
+                {d.rows.map((r) => (
+                  <tr>
+                    <th scope="row"><a href={country(r.id)}>{r.name}</a></th>
+                    {acts.map(([a]) => <td class:list={{ off: !["yes", "some"].includes(r[a][0]) }}><i class:list={["mk", r[a][0]]} aria-hidden="true"></i><span><span class="visually-hidden">{states[r[a][0]]}: </span>{r[a][1]}</span></td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="rp-key">{Object.entries(states).map(([k, t]) => <span><i class={`mk ${k}`}></i>{t}</span>)}</p>
+          <p class="rp-note">For a resident adult without a prescription, under national rules. “No shop or club” means no organised legal supply for adults; growing at home may still be allowed. In Uruguay a person has to choose one source: a pharmacy, a club or their own registered plants. A ticket is a fixed amount that ends the matter. “Up to” is the highest fine a court may set.</p>
+          <p class="rp-note">We call a country legal when national law lets an adult have cannabis and gives them a way to get it without a prescription or a personal permit. Belize lets an adult have 10 grams, but has no lawful way to get them. If we counted it, a gift would be a crime in 11 of 13 countries.</p>
         </figure>
       </section>
 
       <section class="rp-f">
         <div class="rp-text">
-          <h2>Reform has slowed.</h2>
-          <p>Scores rose {w.early.up} times and fell {word(w.early.down)} times in 2017–19. In 2024–26 they rose {w.late.up} times and fell {word(w.late.down)} times. Counting only changes of two points or more, {big.early.up} rises became {word(big.late.up)}, and {word(big.early.down)} falls became {word(big.late.down)}.</p>
-          <p>The years 2017 to 2019 were the peak. Take any three years in a row since then, and there were fewer rises each time: {w.windows.slice(0, -1).map((r) => r.up).join(", ")} and {w.windows.at(-1).up}.</p>
-          <p>In 2025 more scores fell than rose, for the first time since 2005. Thailand made cannabis flower <a href={h("thailand-prescription-only-2025")}>prescription-only</a>, and Georgia <a href={h("georgia-prison-for-possession-2025")}>brought back prison</a> for having more than five grams.</p>
+          <h2>When shops opened in Canada, friends stopped being the main source.</h2>
+          <p>In {ca0.year}, before the first legal shop opened, {ca0.social}% of the people who used cannabis usually got it from friends or family. In {ca1.year} it was {ca1.social}%, although giving up to 30 grams stayed legal all along.</p>
+          <p>In Uruguay, sharing is still the most common way. There, {uy.all}% mostly get cannabis from someone who shares it. In {uy.legal}% of all cases it had first been obtained legally. That is more than pharmacies, clubs and registered plants together, at {uy.others}%.</p>
         </div>
         <figure>
-          <h3>Countries whose score rose or fell each year</h3>
-          <div class="rp-years" role="img" aria-label={`Columns from ${w.years[0].year} to ${last.year}. Rises peak at ${busiest.up} in ${busiest.year} and shrink to ${last.up} in ${last.year}. Falls reach ${worst.down} in ${worst.year}.`} style={`--up:${peak.up};--down:${peak.down}`}>
-            {w.years.map((y) => (
-              <div title={`${y.year}: ${y.up} rose, ${y.down} fell`}>
-                <span class="up"><i style={`--v:${y.up}`}>{labelled.has(y.year) && <b>{y.up}</b>}</i></span>
-                <span class="yr">{(y.year - w.years[0].year) % 5 === 0 && y.year}</span>
-                <span class="down"><i style={`--v:${y.down}`}>{y.year === worst.year && <b>{y.down}</b>}</i></span>
-              </div>
+          <h3>Where people in Canada usually get their cannabis, {ca0.year} and {ca1.year}</h3>
+          <ul class="rp-moves rp-long">
+            {canada.map((x) => (
+              <li>
+                <span>{x.name}</span>
+                <span class="rp-line" style={`--a:${Math.min(x.from ?? x.to, x.to) / 80};--b:${Math.max(x.from ?? x.to, x.to) / 80}`} aria-hidden="true">
+                  {x.from != null && <i class="dot ring" style={`--x:${x.from / 80}`}></i>}<i class="dot green" style={`--x:${x.to / 80}`}></i>
+                </span>
+                <span class="rp-num">{x.from == null ? <span class="visually-hidden">not yet open, then </span> : <><span class="visually-hidden">from </span>{x.from}% <span aria-hidden="true">→</span><span class="visually-hidden">to</span> </>}<b>{x.to}%</b></span>
+              </li>
             ))}
-          </div>
-          <p class="rp-key"><span><i class="dot green"></i>Rose</span><span><i class="dot"></i>Fell</span></p>
+          </ul>
+          <p class="rp-key"><span><i class="dot ring"></i>{ca0.year}</span><span><i class="dot green"></i>{ca1.year}</span></p>
+          <p class="rp-note">Percent of people who used cannabis in the past year. The {ca0.year} survey ended before legal sales began. A small group named another source. The two countries asked different questions, so compare each only with itself. Sources: Canadian Cannabis Survey; Uruguay’s second evaluation of its cannabis law, {d.uruguay.year} figures, towns of 10,000 people or more.</p>
         </figure>
       </section>
 
       <section class="rp-f">
         <div class="rp-text">
           <h2>Two countries made nearly all of {last.year}’s gains.</h2>
-          <p>Czechia and Grenada legalised possession and home growing. In <a href={h("czechia-home-grow-2026")}>Czechia</a> an adult of 21 or over may grow three plants and keep 100 grams at home. In <a href={h("grenada-decriminalisation-2026")}>Grenada</a> an adult of the same age may have 56 grams.</p>
+          <p>Czechia and Grenada gained {one(twoGains)} of the {one(last.gained)} points added around the world.</p>
+          <p>Both legalised having and growing cannabis. Sharing it and getting it legally stayed as they were. In <a href={h("czechia-home-grow-2026")}>Czechia</a> an adult of 21 or over may grow three plants and keep 100 grams at home. In <a href={h("grenada-decriminalisation-2026")}>Grenada</a> an adult of the same age may have 56 grams.</p>
           <p>{Word(last.moved.length)} national scores moved in the whole year.</p>
         </div>
         <figure>
@@ -164,36 +183,72 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
         </div>
       </section>
 
-      <section class="rp-f rp-wide">
+      <section class="rp-f">
         <div class="rp-text">
-          <h2>Legal rarely means you can share it.</h2>
-          <p>Cannabis is legal in {n.legal} countries. In {word(n.give_crime)} of them, giving a friend a gram is a crime. Only Canada and Uruguay have a legal way to do all five of these ordinary things, at least for some people.</p>
-          <p>In Uruguay, {uy.shared}% of the adults who had used cannabis in the past year mostly got it from someone who shared legal cannabis. Pharmacies, clubs and registered plants came to {uy.others}% together.</p>
+          <h2>No country has made sharing safer since 2022.</h2>
+          <p>Over ten years, {d.decade.up} countries raised their rating for having cannabis. In {d.decade.never_moved} of them, the rating for giving it to someone never moved.</p>
+          <p>Most of these reforms were written for a person alone with their own cannabis. A shared joint has two people in it. Where the law still says “supply”, one of them can face the punishment meant for a dealer.</p>
         </div>
         <figure>
-          <h3 id="rp-legal">What an adult may do in the {n.legal} countries where cannabis is legal</h3>
-          <div class="rp-scroll" tabindex="0" role="region" aria-labelledby="rp-legal">
-            <table>
-              <thead><tr><th scope="col"><span class="visually-hidden">Country</span></th>{acts.map(([, t]) => <th scope="col">{t}</th>)}</tr></thead>
-              <tbody>
-                {d.rows.map((r) => (
-                  <tr>
-                    <th scope="row"><a href={country(r.id)}>{r.name}</a></th>
-                    {acts.map(([a]) => <td class:list={{ off: !["yes", "some"].includes(r[a][0]) }}><i class:list={["mk", r[a][0]]} aria-hidden="true"></i><span><span class="visually-hidden">{states[r[a][0]]}: </span>{r[a][1]}</span></td>)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p class="rp-key">{Object.entries(states).map(([k, t]) => <span><i class={`mk ${k}`}></i>{t}</span>)}</p>
-          <p class="rp-note">For a resident adult without a prescription, under national rules. “No shop or club” means no organised legal supply for adults; growing at home may still be allowed. In Uruguay a person has to choose one source: a pharmacy, a club or their own registered plants. Fines are the usual ticket or the highest fine.</p>
+          <h3>Every change in the sharing rating since {d.decade.from}</h3>
+          <ul class="rp-moves rp-long">
+            {d.sharing.map((x) => (
+              <li>
+                <span><a href={country(x.id)}>{x.name}</a> <small>{x.year}</small></span>
+                <span class="rp-line" style={`--a:${Math.min(x.from, x.to) / 5};--b:${Math.max(x.from, x.to) / 5}`} aria-hidden="true">
+                  <i class="dot ring" style={`--x:${x.from / 5}`}></i><i class:list={["dot", { green: x.to > x.from }]} style={`--x:${x.to / 5}`}></i>
+                </span>
+                <span class="rp-num"><span class="visually-hidden">from </span>{x.from} <span aria-hidden="true">→</span><span class="visually-hidden">to</span> <b>{x.to}</b></span>
+              </li>
+            ))}
+          </ul>
+          <p class="rp-key"><span><i class="dot ring"></i>Before</span><span><i class="dot green"></i>Easier to give</span><span><i class="dot"></i>Harder</span></p>
+          <p class="rp-note">Points out of 10. A 5 means an adult may legally give a limited amount.</p>
         </figure>
       </section>
 
       <section class="rp-f">
         <div class="rp-text">
-          <h2>One gram can mean prison in {g.prison} countries.</h2>
-          <p>That is what the written law allows for an adult with one gram in public, on a first offence. Many people get less: in Finland, Denmark, Iceland, Norway and Sweden, a case like this normally ends in a fine.</p>
+          <h2>Reform slowed because a wave of medical laws ended.</h2>
+          <p>Scores rose {early.up} times in 2017–19 and {late.up} times in 2024–26. In {early.access} of those {early.up} early rises, legal access was the only thing that improved, and {medical} of these were a medical law or a medicine reaching patients. In 2024–26 only {word(late.access)} rises were of that kind.</p>
+          <p>The other rises became rarer too, from {early.up - early.access} to {word(late.up - late.access)}. Counting only changes of two points or more, {big.early.up} rises became {word(big.late.up)}, and {word(big.early.down)} falls became {word(big.late.down)}.</p>
+          <p>In 2025 more scores fell than rose, for the first time since 2005. Thailand made cannabis flower <a href={h("thailand-prescription-only-2025")}>prescription-only</a>, and Georgia <a href={h("georgia-prison-for-possession-2025")}>brought back prison</a> for having more than five grams. All {word(d.fell25.length)} countries that fell are still where the fall left them.</p>
+        </div>
+        <figure>
+          <h3>Countries whose score rose or fell each year</h3>
+          <div class="rp-years" role="img" aria-label={`Columns from ${w.years[0].year} to ${last.year}. Rises peak at ${busiest.up} in ${busiest.year} and shrink to ${last.up} in ${last.year}. Falls reach ${worst.down} in ${worst.year}.`} style={`--up:${peak.up};--down:${peak.down}`}>
+            {w.years.map((y) => (
+              <div title={`${y.year}: ${y.up} rose, ${y.down} fell`}>
+                <span class="up"><i style={`--v:${y.up}`}>{labelled.has(y.year) && <b>{y.up}</b>}</i></span>
+                <span class="yr">{(y.year - w.years[0].year) % 5 === 0 && y.year}</span>
+                <span class="down"><i style={`--v:${y.down}`}>{y.year === worst.year && <b>{y.down}</b>}</i></span>
+              </div>
+            ))}
+          </div>
+          <p class="rp-key"><span><i class="dot green"></i>Rose</span><span><i class="dot"></i>Fell</span></p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>Six in ten people live where one gram can mean prison.</h2>
+          <p>That is five billion people in {g.prison} countries. This is what the law allows. Many people would get less.</p>
+          <p>Another {one(living.detention.people / 1e9)} billion live where it is not a crime, but the state can still detain them, for days in some countries and up to three months in others. Most of them live in China.</p>
+        </div>
+        <figure>
+          <h3>If the world were 100 people, each with one gram in public</h3>
+          <div class="rp-hundred" aria-hidden="true">{hundred.flatMap(([, k, m]) => Array.from({ length: k }, () => <i class={`dot ${m}`}></i>))}</div>
+          <dl class="rp-tally rp-hkey">
+            {hundred.map(([t, k, m]) => <div><dt><i class={`dot ${m}`} aria-hidden="true"></i><b>{k}</b></dt><dd>{t}</dd></div>)}
+          </dl>
+          <p class="rp-note">Adults, first offence, herbal cannabis. This is the most the written law allows. Prison includes other custody under criminal law.</p>
+        </figure>
+      </section>
+
+      <section class="rp-f">
+        <div class="rp-text">
+          <h2>{g.prison} countries allow a cell for one gram.</h2>
+          <p>What a person really gets can be very different. The Netherlands is one of the {g.prison}: its law allows a month in custody. In practice, police take up to five grams away and prosecutors let the case go. In Denmark, Finland, Iceland, Norway and Sweden, a case like this normally ends in a fine.</p>
           <p>In at least {d.gram.five_years} countries the maximum is five years or more.</p>
         </div>
         <figure>
@@ -207,16 +262,16 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
 
       <section class="rp-f">
         <div class="rp-text">
-          <h2>In Europe, police record a cannabis use offence every minute.</h2>
-          <p>{c.countries} countries counted {num(c.total)} offences in {c.year}. More than half were in Spain, where having cannabis in public is not a crime but brings <a href={country("ES")}>a fine of at least €601</a>.</p>
-          <p>Germany made possession <a href={h("germany-cannabis-act-2024")}>legal for adults</a> in April 2024. Police there recorded {num(c.germany_before)} offences in 2023 and {num(c.rows.find((r) => r.id === "de").offences)} in 2024.</p>
+          <h2>Germany changed its law. The police wrote up far fewer people.</h2>
+          <p>Germany made having cannabis <a href={h("germany-cannabis-act-2024")}>legal for adults</a> on 1 April 2024. The offences did not disappear: the old law still applied for the first three months, and having more than the limit is still an offence.</p>
+          <p>There is no fair total for Europe. Some countries count offences, others count people, arrests or convictions, and the EU’s drugs agency warns against comparing them.</p>
         </div>
         <figure>
-          <h3>Offences of using cannabis or having it for yourself, {c.year}</h3>
+          <h3>Offences of using cannabis or having it for yourself in Germany</h3>
           <dl class="rp-bars">
-            {cases.map(([t, k]) => <div><dt>{t}</dt><dd><span aria-hidden="true" style={`--v:${k / cases[0][1]}`}></span><b>{num(k)}</b></dd></div>)}
+            {police.map(([t, k]) => <div><dt>{t}</dt><dd><span aria-hidden="true" style={`--v:${k / police[0][1]}`}></span><b>{num(k)}</b></dd></div>)}
           </dl>
-          <p class="rp-note">Dealing is not included. An offence is not a conviction, and one person can be counted more than once. France, the United Kingdom, Poland and the Netherlands have not sent this figure for years. Source: <a href={`${base}datasets/cannabis-offences/`}>EU Drugs Agency</a>.</p>
+          <p class="rp-note">Recorded by the police, without dealing. An offence is not a conviction, and one person can be counted more than once. Source: <a href={`${base}datasets/cannabis-offences/`}>EU Drugs Agency</a>.</p>
         </figure>
       </section>
 
@@ -241,9 +296,9 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
       <h2 id="rp-three">Three surprising comparisons</h2>
       <div>
         <article>
-          <p class="rp-pair"><span><b class="green">{Math.round(ca.score)}</b>{ca.name}</span><span><b>{Math.round(se.score)}</b>{se.name}</span></p>
-          <h3>Equally free, except on cannabis</h3>
-          <p>Canada and Sweden share a score of {ca.freedom} out of 10 in the Human Freedom Index for 2023. For cannabis, they are {Math.round(ca.score - se.score)} points out of 100 apart.</p>
+          <p class="rp-pair"><span><b class="green">{Math.round(jm.hours * 60)} min</b>{jm.country}</span><span><b>{Math.round(pw.hours)} h</b>{pw.country}</span></p>
+          <h3>Two tickets, both for {jm.fine} dollars</h3>
+          <p>In Jamaica the dollars are Jamaican, in Palau they are American. This is how long someone on the minimum wage works to pay the fixed fine for a gram.</p>
         </article>
         <article>
           <p class="rp-pair"><span><b>+{Math.round(s1.euros - 100)}%</b>in euros</span><span><b class="green">−{Math.round(100 - s1.work)}%</b>in work</span></p>
@@ -271,24 +326,37 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
     <section class="rp-watch rp-trust" aria-labelledby="rp-sure">
       <h2 id="rp-sure">How sure are we?</h2>
       <div class="rp-cols">
-        <div><h3>The top and the trend hold</h3><p>Our weights for the six freedoms are a choice. We moved them up and down at random {half.draws.toLocaleString("en-GB")} times, each by up to half. Canada and Uruguay stayed among the top three every time, and reform slowed every time.</p></div>
+        <div><h3>The top and the trend hold</h3><p>Our weights for the six freedoms are a choice. We moved them up and down at random {half.draws.toLocaleString("en-GB")} times, each by up to half. Canada and Uruguay stayed among the top three every time. Other weights cannot change how many scores rose or fell either: in {num(d.rubric.compared)} yearly comparisons, no country gained on one freedom while it lost on another.</p></div>
         <div><h3>Middle places do not</h3><p>{d.weights.sharing_a_score} of the {n.ranked} countries share their score with at least one other. Two more points would move a typical country up {word(d.weights.two_points_more.typical)} places. Read the score, not the place.</p></div>
         <div><h3>What we have not tested</h3><p>Nobody has scored the same countries a second time without seeing our answers, so we cannot say how often two people would agree. No outside expert has reviewed this edition.</p></div>
       </div>
+    </section>
+
+    <section class="rp-watch rp-trust" aria-labelledby="rp-versions" id="versions">
+      <h2 id="rp-versions">What changed in each version</h2>
+      {report.history.map((v) => (
+        <div class="rp-version">
+          <h3>Version {v.version}<time datetime={v.date}>{new Date(v.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time></h3>
+          <div>
+            <p>{v.summary}</p>
+            {v.groups.map(([name, items]) => <><h4>{name}</h4><ul>{items.map((t) => <li>{t}</li>)}</ul></>)}
+          </div>
+        </div>
+      ))}
     </section>
 
     <section class="rp-watch rp-trust" aria-labelledby="rp-about">
       <h2 id="rp-about">About this report</h2>
       <div class="rp-cols">
         <div><h3>Who made it</h3><p>The contributors to the Cannabis Freedom Index, an <a href={repo}>open project</a>. It has no ads and sells nothing. <a href={`${base}support/`}>Donations</a> help with the costs and buy no say in a score or a text.</p></div>
-        <div><h3>Made with AI</h3><p>AI models did most of the research, calculation and writing, directed by a person. The text and charts were made with Claude Opus 5.6 from Anthropic. Early research came from GPT-6.3 Astra from OpenAI. The country profiles and history were researched with these and other models.</p></div>
+        <div><h3>Made with AI</h3><p>AI models did most of the research, calculation and writing, directed by a person. The text and charts were made with Claude Opus 5.6 from Anthropic. GPT-6.3 Astra from OpenAI did early research and reviewed a draft. The country profiles and history were researched with these and other models.</p></div>
         <div><h3>Found a mistake?</h3><p><a href={`${repo}/issues`}>Open an issue on GitHub</a>. A link to the law itself helps most. Issues are public, so leave out anything private.</p></div>
         <div class="wide"><h3>How to cite it</h3><p>Cannabis Freedom Index ({report.edition}). <em>{report.title} {report.edition}</em>. cannabisfreedom.fyi/report/{report.edition}</p><p>You may reuse the text, charts and data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Data from others keeps its own terms.</p></div>
       </div>
     </section>
 
     <section class="rp-end">
-      <h2>Next year we will ask one question first: <em>can you give a friend a gram?</em></h2>
+      <h2>Next year we will ask the same question first: <em>can you give a friend a gram?</em></h2>
       <p class="front-go">
         <a class="go solid" href={pdf}>Read the report <span>PDF</span></a>
         <a class="go" href={`${base}data/`}>Get the data</a>
@@ -347,6 +415,9 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
 
   .rp-moves { list-style: none; margin: 0; padding: 0; }
   .rp-moves li { display: grid; grid-template-columns: 90px minmax(0, 1fr) 92px; gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--border); }
+  .rp-long li { grid-template-columns: 170px minmax(0, 1fr) 92px; }
+  .rp-long li > span:first-child { font-size: 14px; line-height: 1.35; }
+  .rp-long small { color: var(--text-2); font-size: 12.5px; white-space: nowrap; }
   .rp-moves a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .rp-line { position: relative; height: 14px; margin-right: 12px; }
   .rp-line::before { content: ""; position: absolute; top: 6px; left: calc(var(--a) * 100%); width: calc((var(--b) - var(--a)) * 100%); height: 2px; background: var(--text); }
@@ -414,13 +485,23 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
   .rp-cols p { color: var(--text-2); font-size: 15.5px; line-height: 1.55; margin: 0 0 8px; max-width: 62ch; }
   .rp-cols a { color: var(--text); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; }
 
+  .rp-version { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px var(--gap); border-top: 1px solid var(--border); padding: 24px 0 32px; }
+  .rp-version h3 { font-size: 24px; line-height: 1.15; margin: 0; }
+  .rp-version h3 time { display: block; font: 400 14px/1.4 Inter, system-ui, sans-serif; color: var(--text-2); margin-top: 8px; }
+  .rp-version h4 { font: 600 14px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; margin: 20px 0 8px; }
+  .rp-version p, .rp-version li { font-size: 15.5px; line-height: 1.55; max-width: 62ch; margin: 0; }
+  .rp-version ul { margin: 0; padding-left: 18px; color: var(--text-2); }
+  .rp-version li { border: 0; }
+  .rp-version li + li { margin-top: 8px; }
+  .rp-status a { text-decoration: underline; text-underline-offset: 3px; }
+
   .rp-end { border-top: 1px solid var(--text); padding: clamp(48px, 7vw, 96px) 0; }
   .rp-end h2 { font-size: clamp(36px, 5.6vw, 76px); line-height: 1; max-width: 17ch; margin: 0 0 36px; }
 
   @media (prefers-reduced-motion: reduce) { .rp-paper a { transition: none; } .rp-paper a:hover { transform: none; } }
   @media (max-width: 860px) {
     .rp-paper { justify-self: start; width: min(78vw, 460px); }
-    .rp-cover, .rp-f, .rp-watch ol { grid-template-columns: minmax(0, 1fr); }
+    .rp-cover, .rp-f, .rp-watch ol, .rp-version { grid-template-columns: minmax(0, 1fr); }
     .rp-three > div, .rp-cols { grid-template-columns: minmax(0, 1fr); }
   }
   /* phones: the symbols alone, so that all five columns fit; the amounts are read out and on each country's page */
@@ -440,6 +521,7 @@ const description = `Cannabis is legal in ${n.legal} of ${n.ranked} countries, a
     .rp-hundred { grid-template-columns: repeat(10, minmax(0, 1fr)); max-width: 320px; }
     .rp-bars > div { grid-template-columns: 96px minmax(0, 1fr); }
     .rp-moves li { grid-template-columns: 74px minmax(0, 1fr) 84px; gap: 10px; }
+    .rp-moves.rp-long li { grid-template-columns: 116px minmax(0, 1fr) 84px; }
     .rp-watch li a { grid-template-columns: 88px minmax(0, 1fr); }
     .rp-watch time { font-size: 20px; }
   }

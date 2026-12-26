@@ -2,6 +2,8 @@
 import { Icon } from "astro-icon/components";
 import Base from "../layouts/Base.astro";
 import DidYouKnow from "../components/DidYouKnow.astro";
+import ReportBanner from "./ReportBanner.astro";
+import { reportShown } from "../lib/report.js";
 import Changes from "../components/Changes.astro";
 import AboutHint from "../components/AboutHint.astro";
 import Tools from "./Tools.astro";
@@ -208,6 +210,7 @@ const columnGroups = [["Shown by default", BASE_COLUMNS], ...["Score segments", 
     )}
     {/* The opening: the question, the answer in one number with its history, then what just changed. */}
     {!view && <section class="front">
+      {reportShown && <ReportBanner />}
       {/* While the yearly survey is open, the page starts with an invitation to it. A browser that
           has already answered is shown the way back to its answers instead (see the script). */}
       {surveyDiscoverable && survey.open && (

@@ -1,0 +1,7216 @@
+{
+ "world": {
+  "mean": 13.385204081632653,
+  "mean_decade_ago": 10.936224489795919,
+  "by_people": 12.365125467951648,
+  "under_10": 88,
+  "over_50": [
+   "Canada",
+   "Uruguay"
+  ],
+  "zero": 10,
+  "death": 28,
+  "regions": [
+   {
+    "name": "North America",
+    "n": 23,
+    "mean": 23.97826086956522
+   },
+   {
+    "name": "South America",
+    "n": 12,
+    "mean": 22.083333333333332
+   },
+   {
+    "name": "Europe",
+    "n": 45,
+    "mean": 18.42222222222222
+   },
+   {
+    "name": "Oceania",
+    "n": 14,
+    "mean": 11.607142857142858
+   },
+   {
+    "name": "Africa",
+    "n": 54,
+    "mean": 8.648148148148149
+   },
+   {
+    "name": "Asia",
+    "n": 48,
+    "mean": 7.260416666666667
+   }
+  ],
+  "years": [
+   {
+    "year": 1996,
+    "up": 1,
+    "down": 5
+   },
+   {
+    "year": 1997,
+    "up": 1,
+    "down": 5
+   },
+   {
+    "year": 1998,
+    "up": 3,
+    "down": 2
+   },
+   {
+    "year": 1999,
+    "up": 1,
+    "down": 5
+   },
+   {
+    "year": 2000,
+    "up": 0,
+    "down": 3
+   },
+   {
+    "year": 2001,
+    "up": 8,
+    "down": 4
+   },
+   {
+    "year": 2002,
+    "up": 2,
+    "down": 2
+   },
+   {
+    "year": 2003,
+    "up": 3,
+    "down": 3
+   },
+   {
+    "year": 2004,
+    "up": 2,
+    "down": 4
+   },
+   {
+    "year": 2005,
+    "up": 0,
+    "down": 2
+   },
+   {
+    "year": 2006,
+    "up": 5,
+    "down": 3
+   },
+   {
+    "year": 2007,
+    "up": 1,
+    "down": 0
+   },
+   {
+    "year": 2008,
+    "up": 2,
+    "down": 0
+   },
+   {
+    "year": 2009,
+    "up": 5,
+    "down": 1
+   },
+   {
+    "year": 2010,
+    "up": 1,
+    "down": 0
+   },
+   {
+    "year": 2011,
+    "up": 3,
+    "down": 0
+   },
+   {
+    "year": 2012,
+    "up": 4,
+    "down": 1
+   },
+   {
+    "year": 2013,
+    "up": 8,
+    "down": 1
+   },
+   {
+    "year": 2014,
+    "up": 4,
+    "down": 0
+   },
+   {
+    "year": 2015,
+    "up": 7,
+    "down": 4
+   },
+   {
+    "year": 2016,
+    "up": 8,
+    "down": 1
+   },
+   {
+    "year": 2017,
+    "up": 11,
+    "down": 1
+   },
+   {
+    "year": 2018,
+    "up": 15,
+    "down": 1
+   },
+   {
+    "year": 2019,
+    "up": 14,
+    "down": 2
+   },
+   {
+    "year": 2020,
+    "up": 9,
+    "down": 0
+   },
+   {
+    "year": 2021,
+    "up": 8,
+    "down": 1
+   },
+   {
+    "year": 2022,
+    "up": 7,
+    "down": 2
+   },
+   {
+    "year": 2023,
+    "up": 6,
+    "down": 1
+   },
+   {
+    "year": 2024,
+    "up": 5,
+    "down": 2
+   },
+   {
+    "year": 2025,
+    "up": 3,
+    "down": 7
+   },
+   {
+    "year": 2026,
+    "up": 3,
+    "down": 1,
+    "moved": [
+     {
+      "name": "Grenada",
+      "id": "GD",
+      "from": 11,
+      "to": 38.5
+     },
+     {
+      "name": "Czechia",
+      "id": "CZ",
+      "from": 28.5,
+      "to": 44
+     },
+     {
+      "name": "Ukraine",
+      "id": "UA",
+      "from": 19,
+      "to": 20
+     },
+     {
+      "name": "Moldova",
+      "id": "MD",
+      "from": 21.5,
+      "to": 20.5
+     }
+    ]
+   }
+  ],
+  "early": {
+   "up": 40,
+   "down": 4
+  },
+  "late": {
+   "up": 11,
+   "down": 10
+  },
+  "windows": [
+   {
+    "from": 2017,
+    "to": 2019,
+    "up": 40,
+    "down": 4
+   },
+   {
+    "from": 2018,
+    "to": 2020,
+    "up": 38,
+    "down": 3
+   },
+   {
+    "from": 2019,
+    "to": 2021,
+    "up": 31,
+    "down": 3
+   },
+   {
+    "from": 2020,
+    "to": 2022,
+    "up": 24,
+    "down": 3
+   },
+   {
+    "from": 2021,
+    "to": 2023,
+    "up": 21,
+    "down": 4
+   },
+   {
+    "from": 2022,
+    "to": 2024,
+    "up": 18,
+    "down": 5
+   },
+   {
+    "from": 2023,
+    "to": 2025,
+    "up": 14,
+    "down": 10
+   },
+   {
+    "from": 2024,
+    "to": 2026,
+    "up": 11,
+    "down": 10
+   }
+  ],
+  "freedoms": [
+   {
+    "name": "possession",
+    "from": 1.1938775510204083,
+    "to": 1.4846938775510203
+   },
+   {
+    "name": "cultivation",
+    "from": 0.8724489795918368,
+    "to": 1.1326530612244898
+   },
+   {
+    "name": "enforcement",
+    "from": 1.8316326530612246,
+    "to": 2.122448979591837
+   },
+   {
+    "name": "sharing",
+    "from": 0.7244897959183674,
+    "to": 0.7653061224489796
+   },
+   {
+    "name": "consumption",
+    "from": 1.163265306122449,
+    "to": 1.3112244897959184
+   },
+   {
+    "name": "access",
+    "from": 0.2193877551020408,
+    "to": 0.5204081632653061
+   }
+  ],
+  "bins": [
+   {
+    "color": "#95bfa4",
+    "label": "Under 10",
+    "n": 88
+   },
+   {
+    "color": "#6ca681",
+    "label": "10 to under 20",
+    "n": 66
+   },
+   {
+    "color": "#478f62",
+    "label": "20 to under 30",
+    "n": 23
+   },
+   {
+    "color": "#1f7042",
+    "label": "30 to under 40",
+    "n": 13
+   },
+   {
+    "color": "#0b4424",
+    "label": "40 or more",
+    "n": 6
+   }
+  ]
+ },
+ "gram": {
+  "counts": {
+   "legal": 10,
+   "tolerated": 14,
+   "civil": 20,
+   "detention": 8,
+   "criminal_no_prison": 9,
+   "prison": 130,
+   "life_or_death": 0,
+   "varies": 4,
+   "unclear": 1
+  },
+  "five_years": 45,
+  "living": [
+   {
+    "group": "prison",
+    "countries": 130,
+    "people": 5010351288,
+    "share": 0.6108617846415274,
+    "of_100": 61
+   },
+   {
+    "group": "detention",
+    "countries": 8,
+    "people": 1649240650,
+    "share": 0.20107533960248591,
+    "of_100": 20
+   },
+   {
+    "group": "criminal_no_prison",
+    "countries": 9,
+    "people": 157405554,
+    "share": 0.019190877465861296,
+    "of_100": 2
+   },
+   {
+    "group": "civil",
+    "countries": 20,
+    "people": 491590145,
+    "share": 0.0599346464999576,
+    "of_100": 6
+   },
+   {
+    "group": "varies",
+    "countries": 4,
+    "people": 372653046,
+    "share": 0.04543384119130874,
+    "of_100": 5
+   },
+   {
+    "group": "unclear",
+    "countries": 1,
+    "people": 11005850,
+    "share": 0.0013418326951642986,
+    "of_100": 0
+   },
+   {
+    "group": "tolerated",
+    "countries": 14,
+    "people": 368037018,
+    "share": 0.04487105528270615,
+    "of_100": 4
+   },
+   {
+    "group": "legal",
+    "countries": 10,
+    "people": 141819468,
+    "share": 0.017290622620988565,
+    "of_100": 2
+   }
+  ]
+ },
+ "caught": {
+  "year": 2024,
+  "countries": 16,
+  "total": 538239,
+  "rows": [
+   {
+    "id": "es",
+    "name": "Spain",
+    "offences": 294071
+   },
+   {
+    "id": "tr",
+    "name": "Türkiye",
+    "offences": 83744
+   },
+   {
+    "id": "de",
+    "name": "Germany",
+    "offences": 61670
+   },
+   {
+    "id": "be",
+    "name": "Belgium",
+    "offences": 34294
+   },
+   {
+    "id": "it",
+    "name": "Italy",
+    "offences": 27503
+   },
+   {
+    "id": "gr",
+    "name": "Greece",
+    "offences": 8359
+   },
+   {
+    "id": "cz",
+    "name": "Czechia",
+    "offences": 7688
+   },
+   {
+    "id": "pt",
+    "name": "Portugal",
+    "offences": 6637
+   },
+   {
+    "id": "hr",
+    "name": "Croatia",
+    "offences": 5874
+   },
+   {
+    "id": "hu",
+    "name": "Hungary",
+    "offences": 3266
+   },
+   {
+    "id": "si",
+    "name": "Slovenia",
+    "offences": 2733
+   },
+   {
+    "id": "lu",
+    "name": "Luxembourg",
+    "offences": 880
+   },
+   {
+    "id": "lt",
+    "name": "Lithuania",
+    "offences": 682
+   },
+   {
+    "id": "cy",
+    "name": "Cyprus",
+    "offences": 602
+   },
+   {
+    "id": "sk",
+    "name": "Slovakia",
+    "offences": 235
+   },
+   {
+    "id": "mt",
+    "name": "Malta",
+    "offences": 1
+   }
+  ],
+  "germany_before": 173945,
+  "per_minute": 1.0212488615664845
+ },
+ "executions": {
+  "total": 50,
+  "saudi": 45,
+  "iran": 4,
+  "singapore": 1,
+  "ethiopian": 33,
+  "cases": [
+   {
+    "date": "2026-01-08",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Somali",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-somali-hashish-executions-january-2026",
+    "source": "https://ajel.sa/local/c8v0s2742d",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-04-16",
+    "country": "Singapore",
+    "people": 1,
+    "nationality": null,
+    "offence": "Importing 1,009.1 g of cannabis",
+    "history": "singapore-cannabis-execution-2026",
+    "source": "https://www.cnb.gov.sg/mediaroom/news/execution-of-a-convicted-drug-importer---16-april-2026/",
+    "outlet": "Central Narcotics Bureau"
+   },
+   {
+    "date": "2026-04-21",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://www.hrw.org/news/2026/04/28/saudi-arabia-halt-imminent-executions-of-ethiopian-migrants",
+    "outlet": "Human Rights Watch"
+   },
+   {
+    "date": "2026-06-08",
+    "country": "Saudi Arabia",
+    "people": 2,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://ajel.sa/local/vokmgltoqw",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-06-10",
+    "country": "Saudi Arabia",
+    "people": 2,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://slaati.com/2026/06/10/p2842996.html",
+    "outlet": "Slaati"
+   },
+   {
+    "date": "2026-06-17",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish, second conviction",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://ajel.sa/local/2kd5y7iosr",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-06-23",
+    "country": "Saudi Arabia",
+    "people": 5,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish, according to the authorities. Human Rights Watch reports that a smuggler had forced one of the five to carry khat",
+    "history": "saudi-arabia-ethiopian-hashish-executions-2026",
+    "source": "https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants",
+    "outlet": "Human Rights Watch"
+   },
+   {
+    "date": "2026-06-28",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Somali",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://ajel.sa/local/zojpx9iuh",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-07-27",
+    "country": "Saudi Arabia",
+    "people": 5,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-2026",
+    "source": "https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants",
+    "outlet": "Human Rights Watch"
+   },
+   {
+    "date": "2026-08-01",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-hashish-executions-april-august-2026",
+    "source": "https://www.egypttelegraph.com/article/266407/%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AD%D8%B4%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D8%B0-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85",
+    "outlet": "Telegraph Misr"
+   },
+   {
+    "date": "2026-08-10",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/zpjcf3dp9",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-08-16",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish and restricted pills",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/mr6gzsu7a",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-08-22",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish, second conviction",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/dygbngs1m",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-08-29",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Saudi",
+    "offence": "Dealing in hashish, second conviction",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/r3g2vnzf9",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-09-06",
+    "country": "Saudi Arabia",
+    "people": 1,
+    "nationality": "Omani",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-citizen-hashish-execution-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/allnpw7rm",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-10-07",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://english.ajel.sa/saudi-arabia/dcs20ydm4",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-11-05",
+    "country": "Saudi Arabia",
+    "people": 5,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://kanotimes.com.ng/2026/11/05/saudi-arabia-executes-five-ethiopians-for-drug-trafficking/",
+    "outlet": "Kano Times"
+   },
+   {
+    "date": "2026-11-11",
+    "country": "Saudi Arabia",
+    "people": 2,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish and amphetamine tablets",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://news-ajel.com/en/saudi/two-offenders-executed-as-discretionary-punishment-for-smuggling-drugs-into-the-kingdom",
+    "outlet": "Ajel"
+   },
+   {
+    "date": "2026-11-16",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 65 kg of hashish",
+    "history": "iran-ferdows-hashish-execution-2026",
+    "source": "https://www.hra-news.org/2026/hranews/a-b6c35490/",
+    "outlet": "HRANA"
+   },
+   {
+    "date": "2026-11-19",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 75 kg of hashish",
+    "history": "iran-bandar-abbas-hashish-execution-2026",
+    "source": "https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/",
+    "outlet": "HRANA"
+   },
+   {
+    "date": "2026-11-26",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 63 kg of hashish",
+    "history": "iran-babolsar-hashish-execution-2026",
+    "source": "https://www.hra-news.org/2026/hranews/a-58509/",
+    "outlet": "HRANA"
+   },
+   {
+    "date": "2026-12-06",
+    "country": "Iran",
+    "people": 1,
+    "nationality": null,
+    "offence": "Selling 70 kg of hashish",
+    "history": "iran-dezful-bisivand-hashish-execution-2026",
+    "source": "https://bciran.org/en/execution-of-amin-bisivand-and-mehdi-neyestani-in-dezful-and-mashhad-prisons/",
+    "outlet": "Breathing in Confinement"
+   },
+   {
+    "date": "2026-12-12",
+    "country": "Saudi Arabia",
+    "people": 3,
+    "nationality": "Ethiopian",
+    "offence": "Smuggling hashish",
+    "history": "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026",
+    "source": "https://en.ksawats.com/336736",
+    "outlet": "Ksawats"
+   }
+  ]
+ },
+ "tickets": [
+  {
+   "country": "Jamaica",
+   "hours": 1.1764705882352942,
+   "fine": 500
+  },
+  {
+   "country": "Barbados",
+   "hours": 18.674136321195142,
+   "fine": 200
+  },
+  {
+   "country": "Palau",
+   "hours": 100,
+   "fine": 500
+  }
+ ],
+ "pair": [
+  {
+   "name": "Canada",
+   "score": 53,
+   "freedom": 8.74,
+   "segments": [
+    6,
+    4,
+    6,
+    5,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Sweden",
+   "score": 11,
+   "freedom": 8.74,
+   "segments": [
+    1,
+    1,
+    2,
+    1,
+    0,
+    1
+   ]
+  }
+ ],
+ "spain": [
+  {
+   "year": 2014,
+   "price": 4.68,
+   "wage": 753,
+   "grams": 160.8974358974359,
+   "euros": 100,
+   "real": 100,
+   "work": 100
+  },
+  {
+   "year": 2015,
+   "price": 4.58,
+   "wage": 757,
+   "grams": 165.28384279475983,
+   "euros": 97.86324786324786,
+   "real": 98.35534663162949,
+   "work": 97.3461369102056
+  },
+  {
+   "year": 2016,
+   "price": 4.96,
+   "wage": 764,
+   "grams": 154.03225806451613,
+   "euros": 105.98290598290599,
+   "real": 106.73220346110452,
+   "work": 104.45697409048196
+  },
+  {
+   "year": 2017,
+   "price": 5.16,
+   "wage": 826,
+   "grams": 160.07751937984494,
+   "euros": 110.25641025641026,
+   "real": 108.9059846097513,
+   "work": 100.51219966474206
+  },
+  {
+   "year": 2018,
+   "price": 5.22,
+   "wage": 859,
+   "grams": 164.5593869731801,
+   "euros": 111.53846153846155,
+   "real": 108.35692330942521,
+   "work": 97.77469329273754
+  },
+  {
+   "year": 2019,
+   "price": 5.06,
+   "wage": 1050,
+   "grams": 207.5098814229249,
+   "euros": 108.11965811965811,
+   "real": 104.3062589125134,
+   "work": 77.53724053724054
+  },
+  {
+   "year": 2020,
+   "price": 5.09,
+   "wage": 1108,
+   "grams": 217.68172888015718,
+   "euros": 108.76068376068378,
+   "real": 105.26422059719283,
+   "work": 73.91407479403868
+  },
+  {
+   "year": 2021,
+   "price": 5.72,
+   "wage": 1108,
+   "grams": 193.7062937062937,
+   "euros": 122.22222222222223,
+   "real": 114.7439081324823,
+   "work": 83.06257521058966
+  },
+  {
+   "year": 2022,
+   "price": 5.92,
+   "wage": 1126,
+   "grams": 190.2027027027027,
+   "euros": 126.49572649572652,
+   "real": 109.563127019466,
+   "work": 84.5926128341759
+  },
+  {
+   "year": 2023,
+   "price": 6.22,
+   "wage": 1167,
+   "grams": 187.62057877813507,
+   "euros": 132.9059829059829,
+   "real": 111.18763930948947,
+   "work": 85.75681673368048
+  },
+  {
+   "year": 2024,
+   "price": 6.31,
+   "wage": 1323,
+   "grams": 209.66719492868464,
+   "euros": 134.82905982905984,
+   "real": 109.7518701090053,
+   "work": 76.73944221563269
+  }
+ ],
+ "malta": {
+  "herb": 213.86094,
+  "resin": 4315.65481,
+  "port": 4300,
+  "rest": 15.654809999999998,
+  "seizures": 20,
+  "with": 0.9527850322631068,
+  "without": 0.06820799879746814
+ },
+ "weights": {
+  "half": {
+   "draws": 1000,
+   "correlation": 0.9946874473423902,
+   "first": {
+    "name": "Canada",
+    "share": 0.848
+   },
+   "top_two_worst": 3,
+   "slower": 1,
+   "ranges": [
+    {
+     "id": "CA",
+     "name": "Canada",
+     "rank": 1,
+     "low": 1,
+     "high": 2,
+     "worst": 3
+    },
+    {
+     "id": "UY",
+     "name": "Uruguay",
+     "rank": 2,
+     "low": 1,
+     "high": 3,
+     "worst": 3
+    },
+    {
+     "id": "ZA",
+     "name": "South Africa",
+     "rank": 3,
+     "low": 2,
+     "high": 3,
+     "worst": 3
+    },
+    {
+     "id": "CZ",
+     "name": "Czechia",
+     "rank": 4,
+     "low": 4,
+     "high": 5,
+     "worst": 7
+    },
+    {
+     "id": "DE",
+     "name": "Germany",
+     "rank": 5,
+     "low": 4,
+     "high": 5,
+     "worst": 5
+    },
+    {
+     "id": "MT",
+     "name": "Malta",
+     "rank": 6,
+     "low": 6,
+     "high": 7,
+     "worst": 11
+    },
+    {
+     "id": "CO",
+     "name": "Colombia",
+     "rank": 7,
+     "low": 6,
+     "high": 14,
+     "worst": 15
+    },
+    {
+     "id": "DM",
+     "name": "Dominica",
+     "rank": 7,
+     "low": 7,
+     "high": 9,
+     "worst": 14
+    },
+    {
+     "id": "GD",
+     "name": "Grenada",
+     "rank": 7,
+     "low": 7,
+     "high": 9,
+     "worst": 14
+    },
+    {
+     "id": "LC",
+     "name": "Saint Lucia",
+     "rank": 7,
+     "low": 7,
+     "high": 9,
+     "worst": 14
+    },
+    {
+     "id": "TT",
+     "name": "Trinidad and Tobago",
+     "rank": 7,
+     "low": 7,
+     "high": 9,
+     "worst": 14
+    },
+    {
+     "id": "AG",
+     "name": "Antigua and Barbuda",
+     "rank": 12,
+     "low": 11,
+     "high": 14,
+     "worst": 16
+    },
+    {
+     "id": "LU",
+     "name": "Luxembourg",
+     "rank": 12,
+     "low": 11,
+     "high": 14,
+     "worst": 16
+    },
+    {
+     "id": "NL",
+     "name": "Netherlands",
+     "rank": 14,
+     "low": 7,
+     "high": 17,
+     "worst": 18
+    },
+    {
+     "id": "JM",
+     "name": "Jamaica",
+     "rank": 15,
+     "low": 14,
+     "high": 16,
+     "worst": 18
+    },
+    {
+     "id": "TH",
+     "name": "Thailand",
+     "rank": 16,
+     "low": 14,
+     "high": 19,
+     "worst": 20
+    },
+    {
+     "id": "US",
+     "name": "United States",
+     "rank": 17,
+     "low": 12,
+     "high": 19,
+     "worst": 20
+    },
+    {
+     "id": "KN",
+     "name": "Saint Kitts and Nevis",
+     "rank": 18,
+     "low": 15,
+     "high": 19,
+     "worst": 20
+    },
+    {
+     "id": "ES",
+     "name": "Spain",
+     "rank": 19,
+     "low": 18,
+     "high": 20,
+     "worst": 20
+    },
+    {
+     "id": "CH",
+     "name": "Switzerland",
+     "rank": 20,
+     "low": 18,
+     "high": 22,
+     "worst": 23
+    },
+    {
+     "id": "AR",
+     "name": "Argentina",
+     "rank": 21,
+     "low": 20,
+     "high": 28,
+     "worst": 30
+    },
+    {
+     "id": "MX",
+     "name": "Mexico",
+     "rank": 21,
+     "low": 20,
+     "high": 28,
+     "worst": 30
+    },
+    {
+     "id": "CL",
+     "name": "Chile",
+     "rank": 23,
+     "low": 22,
+     "high": 25,
+     "worst": 26
+    },
+    {
+     "id": "IT",
+     "name": "Italy",
+     "rank": 23,
+     "low": 21,
+     "high": 26,
+     "worst": 29
+    },
+    {
+     "id": "IL",
+     "name": "Israel",
+     "rank": 25,
+     "low": 21,
+     "high": 29,
+     "worst": 30
+    },
+    {
+     "id": "PT",
+     "name": "Portugal",
+     "rank": 25,
+     "low": 21,
+     "high": 30,
+     "worst": 32
+    },
+    {
+     "id": "BE",
+     "name": "Belgium",
+     "rank": 27,
+     "low": 25,
+     "high": 30,
+     "worst": 31
+    },
+    {
+     "id": "BZ",
+     "name": "Belize",
+     "rank": 27,
+     "low": 21,
+     "high": 32,
+     "worst": 35
+    },
+    {
+     "id": "CR",
+     "name": "Costa Rica",
+     "rank": 27,
+     "low": 25,
+     "high": 31,
+     "worst": 32
+    },
+    {
+     "id": "VC",
+     "name": "Saint Vincent and the Grenadines",
+     "rank": 30,
+     "low": 25,
+     "high": 31,
+     "worst": 33
+    },
+    {
+     "id": "SI",
+     "name": "Slovenia",
+     "rank": 31,
+     "low": 30,
+     "high": 34,
+     "worst": 38
+    },
+    {
+     "id": "BR",
+     "name": "Brazil",
+     "rank": 32,
+     "low": 30,
+     "high": 35,
+     "worst": 37
+    },
+    {
+     "id": "AU",
+     "name": "Australia",
+     "rank": 33,
+     "low": 30,
+     "high": 39,
+     "worst": 41
+    },
+    {
+     "id": "AT",
+     "name": "Austria",
+     "rank": 33,
+     "low": 31,
+     "high": 38,
+     "worst": 41
+    },
+    {
+     "id": "BB",
+     "name": "Barbados",
+     "rank": 33,
+     "low": 32,
+     "high": 38,
+     "worst": 40
+    },
+    {
+     "id": "PE",
+     "name": "Peru",
+     "rank": 36,
+     "low": 34,
+     "high": 40,
+     "worst": 42
+    },
+    {
+     "id": "AM",
+     "name": "Armenia",
+     "rank": 37,
+     "low": 35,
+     "high": 43,
+     "worst": 43
+    },
+    {
+     "id": "KG",
+     "name": "Kyrgyzstan",
+     "rank": 37,
+     "low": 35,
+     "high": 43,
+     "worst": 43
+    },
+    {
+     "id": "MD",
+     "name": "Moldova",
+     "rank": 37,
+     "low": 35,
+     "high": 44,
+     "worst": 47
+    },
+    {
+     "id": "HR",
+     "name": "Croatia",
+     "rank": 40,
+     "low": 37,
+     "high": 43,
+     "worst": 43
+    },
+    {
+     "id": "EE",
+     "name": "Estonia",
+     "rank": 40,
+     "low": 37,
+     "high": 43,
+     "worst": 43
+    },
+    {
+     "id": "UA",
+     "name": "Ukraine",
+     "rank": 40,
+     "low": 36,
+     "high": 44,
+     "worst": 46
+    },
+    {
+     "id": "DK",
+     "name": "Denmark",
+     "rank": 43,
+     "low": 36,
+     "high": 44,
+     "worst": 46
+    },
+    {
+     "id": "NZ",
+     "name": "New Zealand",
+     "rank": 43,
+     "low": 36,
+     "high": 44,
+     "worst": 46
+    },
+    {
+     "id": "ME",
+     "name": "Montenegro",
+     "rank": 45,
+     "low": 43,
+     "high": 49,
+     "worst": 54
+    },
+    {
+     "id": "EC",
+     "name": "Ecuador",
+     "rank": 46,
+     "low": 45,
+     "high": 48,
+     "worst": 49
+    },
+    {
+     "id": "FM",
+     "name": "Micronesia",
+     "rank": 46,
+     "low": 45,
+     "high": 49,
+     "worst": 54
+    },
+    {
+     "id": "PY",
+     "name": "Paraguay",
+     "rank": 46,
+     "low": 45,
+     "high": 48,
+     "worst": 49
+    },
+    {
+     "id": "MK",
+     "name": "North Macedonia",
+     "rank": 49,
+     "low": 45,
+     "high": 55,
+     "worst": 63
+    },
+    {
+     "id": "GY",
+     "name": "Guyana",
+     "rank": 50,
+     "low": 49,
+     "high": 54,
+     "worst": 57
+    },
+    {
+     "id": "IS",
+     "name": "Iceland",
+     "rank": 50,
+     "low": 49,
+     "high": 53,
+     "worst": 55
+    },
+    {
+     "id": "NO",
+     "name": "Norway",
+     "rank": 50,
+     "low": 49,
+     "high": 53,
+     "worst": 55
+    },
+    {
+     "id": "PW",
+     "name": "Palau",
+     "rank": 50,
+     "low": 49,
+     "high": 54,
+     "worst": 58
+    },
+    {
+     "id": "GE",
+     "name": "Georgia",
+     "rank": 54,
+     "low": 50,
+     "high": 64,
+     "worst": 69
+    },
+    {
+     "id": "GH",
+     "name": "Ghana",
+     "rank": 54,
+     "low": 54,
+     "high": 59,
+     "worst": 67
+    },
+    {
+     "id": "NI",
+     "name": "Nicaragua",
+     "rank": 54,
+     "low": 54,
+     "high": 59,
+     "worst": 67
+    },
+    {
+     "id": "GB",
+     "name": "United Kingdom",
+     "rank": 57,
+     "low": 52,
+     "high": 64,
+     "worst": 66
+    },
+    {
+     "id": "BW",
+     "name": "Botswana",
+     "rank": 58,
+     "low": 57,
+     "high": 66,
+     "worst": 68
+    },
+    {
+     "id": "LT",
+     "name": "Lithuania",
+     "rank": 58,
+     "low": 52,
+     "high": 69,
+     "worst": 72
+    },
+    {
+     "id": "SM",
+     "name": "San Marino",
+     "rank": 58,
+     "low": 57,
+     "high": 66,
+     "worst": 68
+    },
+    {
+     "id": "FI",
+     "name": "Finland",
+     "rank": 61,
+     "low": 58,
+     "high": 67,
+     "worst": 69
+    },
+    {
+     "id": "FR",
+     "name": "France",
+     "rank": 61,
+     "low": 58,
+     "high": 67,
+     "worst": 69
+    },
+    {
+     "id": "GR",
+     "name": "Greece",
+     "rank": 61,
+     "low": 58,
+     "high": 67,
+     "worst": 69
+    },
+    {
+     "id": "IE",
+     "name": "Ireland",
+     "rank": 61,
+     "low": 58,
+     "high": 67,
+     "worst": 69
+    },
+    {
+     "id": "LI",
+     "name": "Liechtenstein",
+     "rank": 61,
+     "low": 58,
+     "high": 67,
+     "worst": 69
+    },
+    {
+     "id": "PL",
+     "name": "Poland",
+     "rank": 61,
+     "low": 55,
+     "high": 72,
+     "worst": 74
+    },
+    {
+     "id": "AL",
+     "name": "Albania",
+     "rank": 67,
+     "low": 60,
+     "high": 71,
+     "worst": 74
+    },
+    {
+     "id": "AZ",
+     "name": "Azerbaijan",
+     "rank": 67,
+     "low": 58,
+     "high": 74,
+     "worst": 78
+    },
+    {
+     "id": "KZ",
+     "name": "Kazakhstan",
+     "rank": 67,
+     "low": 60,
+     "high": 71,
+     "worst": 74
+    },
+    {
+     "id": "LV",
+     "name": "Latvia",
+     "rank": 67,
+     "low": 60,
+     "high": 71,
+     "worst": 74
+    },
+    {
+     "id": "FJ",
+     "name": "Fiji",
+     "rank": 71,
+     "low": 65,
+     "high": 76,
+     "worst": 79
+    },
+    {
+     "id": "IN",
+     "name": "India",
+     "rank": 71,
+     "low": 66,
+     "high": 76,
+     "worst": 79
+    },
+    {
+     "id": "MA",
+     "name": "Morocco",
+     "rank": 71,
+     "low": 66,
+     "high": 74,
+     "worst": 77
+    },
+    {
+     "id": "TJ",
+     "name": "Tajikistan",
+     "rank": 71,
+     "low": 58,
+     "high": 78,
+     "worst": 102
+    },
+    {
+     "id": "LA",
+     "name": "Laos",
+     "rank": 75,
+     "low": 74,
+     "high": 77,
+     "worst": 82
+    },
+    {
+     "id": "NP",
+     "name": "Nepal",
+     "rank": 75,
+     "low": 74,
+     "high": 77,
+     "worst": 82
+    },
+    {
+     "id": "AD",
+     "name": "Andorra",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "AO",
+     "name": "Angola",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "BS",
+     "name": "Bahamas",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "BA",
+     "name": "Bosnia and Herzegovina",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "CI",
+     "name": "Côte d'Ivoire",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "SV",
+     "name": "El Salvador",
+     "rank": 77,
+     "low": 73,
+     "high": 133,
+     "worst": 140
+    },
+    {
+     "id": "GQ",
+     "name": "Equatorial Guinea",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "SZ",
+     "name": "Eswatini",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "HN",
+     "name": "Honduras",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "XK",
+     "name": "Kosovo",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "LB",
+     "name": "Lebanon",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "LS",
+     "name": "Lesotho",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "MW",
+     "name": "Malawi",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "MH",
+     "name": "Marshall Islands",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "MC",
+     "name": "Monaco",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "MZ",
+     "name": "Mozambique",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "PA",
+     "name": "Panama",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "RO",
+     "name": "Romania",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "SC",
+     "name": "Seychelles",
+     "rank": 77,
+     "low": 77,
+     "high": 103,
+     "worst": 106
+    },
+    {
+     "id": "SK",
+     "name": "Slovakia",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "SB",
+     "name": "Solomon Islands",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "SE",
+     "name": "Sweden",
+     "rank": 77,
+     "low": 76,
+     "high": 106,
+     "worst": 109
+    },
+    {
+     "id": "TO",
+     "name": "Tonga",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "TR",
+     "name": "Türkiye",
+     "rank": 77,
+     "low": 77,
+     "high": 103,
+     "worst": 106
+    },
+    {
+     "id": "VU",
+     "name": "Vanuatu",
+     "rank": 77,
+     "low": 77,
+     "high": 84,
+     "worst": 87
+    },
+    {
+     "id": "RU",
+     "name": "Russia",
+     "rank": 102,
+     "low": 76,
+     "high": 109,
+     "worst": 139
+    },
+    {
+     "id": "UZ",
+     "name": "Uzbekistan",
+     "rank": 102,
+     "low": 76,
+     "high": 109,
+     "worst": 139
+    },
+    {
+     "id": "KH",
+     "name": "Cambodia",
+     "rank": 104,
+     "low": 81,
+     "high": 111,
+     "worst": 118
+    },
+    {
+     "id": "ER",
+     "name": "Eritrea",
+     "rank": 104,
+     "low": 101,
+     "high": 133,
+     "worst": 136
+    },
+    {
+     "id": "HU",
+     "name": "Hungary",
+     "rank": 104,
+     "low": 101,
+     "high": 133,
+     "worst": 136
+    },
+    {
+     "id": "PK",
+     "name": "Pakistan",
+     "rank": 104,
+     "low": 81,
+     "high": 111,
+     "worst": 118
+    },
+    {
+     "id": "VE",
+     "name": "Venezuela",
+     "rank": 104,
+     "low": 78,
+     "high": 140,
+     "worst": 143
+    },
+    {
+     "id": "CN",
+     "name": "China",
+     "rank": 109,
+     "low": 82,
+     "high": 142,
+     "worst": 148
+    },
+    {
+     "id": "BJ",
+     "name": "Benin",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "BO",
+     "name": "Bolivia",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "BI",
+     "name": "Burundi",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "CV",
+     "name": "Cabo Verde",
+     "rank": 110,
+     "low": 106,
+     "high": 140,
+     "worst": 146
+    },
+    {
+     "id": "CM",
+     "name": "Cameroon",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "CF",
+     "name": "Central African Republic",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "TD",
+     "name": "Chad",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "CG",
+     "name": "Congo",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "DJ",
+     "name": "Djibouti",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "CD",
+     "name": "DR Congo",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "ET",
+     "name": "Ethiopia",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "GA",
+     "name": "Gabon",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "GM",
+     "name": "Gambia",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "GT",
+     "name": "Guatemala",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "GN",
+     "name": "Guinea",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "GW",
+     "name": "Guinea-Bissau",
+     "rank": 110,
+     "low": 106,
+     "high": 140,
+     "worst": 146
+    },
+    {
+     "id": "HT",
+     "name": "Haiti",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "KI",
+     "name": "Kiribati",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "LR",
+     "name": "Liberia",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "MG",
+     "name": "Madagascar",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "ML",
+     "name": "Mali",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "NA",
+     "name": "Namibia",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "NE",
+     "name": "Niger",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "WS",
+     "name": "Samoa",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "ST",
+     "name": "São Tomé and Príncipe",
+     "rank": 110,
+     "low": 106,
+     "high": 140,
+     "worst": 146
+    },
+    {
+     "id": "SN",
+     "name": "Senegal",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "LK",
+     "name": "Sri Lanka",
+     "rank": 110,
+     "low": 107,
+     "high": 142,
+     "worst": 147
+    },
+    {
+     "id": "SR",
+     "name": "Suriname",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "TL",
+     "name": "Timor-Leste",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "TG",
+     "name": "Togo",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "ZW",
+     "name": "Zimbabwe",
+     "rank": 110,
+     "low": 107,
+     "high": 120,
+     "worst": 121
+    },
+    {
+     "id": "MU",
+     "name": "Mauritius",
+     "rank": 141,
+     "low": 107,
+     "high": 143,
+     "worst": 150
+    },
+    {
+     "id": "RS",
+     "name": "Serbia",
+     "rank": 141,
+     "low": 109,
+     "high": 142,
+     "worst": 150
+    },
+    {
+     "id": "BT",
+     "name": "Bhutan",
+     "rank": 143,
+     "low": 116,
+     "high": 149,
+     "worst": 153
+    },
+    {
+     "id": "BG",
+     "name": "Bulgaria",
+     "rank": 143,
+     "low": 116,
+     "high": 149,
+     "worst": 153
+    },
+    {
+     "id": "MN",
+     "name": "Mongolia",
+     "rank": 143,
+     "low": 116,
+     "high": 149,
+     "worst": 153
+    },
+    {
+     "id": "PS",
+     "name": "Palestine",
+     "rank": 143,
+     "low": 116,
+     "high": 149,
+     "worst": 153
+    },
+    {
+     "id": "TZ",
+     "name": "Tanzania",
+     "rank": 143,
+     "low": 116,
+     "high": 149,
+     "worst": 153
+    },
+    {
+     "id": "PG",
+     "name": "Papua New Guinea",
+     "rank": 148,
+     "low": 142,
+     "high": 153,
+     "worst": 153
+    },
+    {
+     "id": "IR",
+     "name": "Iran",
+     "rank": 149,
+     "low": 143,
+     "high": 159,
+     "worst": 163
+    },
+    {
+     "id": "DZ",
+     "name": "Algeria",
+     "rank": 150,
+     "low": 147,
+     "high": 156,
+     "worst": 157
+    },
+    {
+     "id": "BF",
+     "name": "Burkina Faso",
+     "rank": 150,
+     "low": 149,
+     "high": 158,
+     "worst": 159
+    },
+    {
+     "id": "CY",
+     "name": "Cyprus",
+     "rank": 150,
+     "low": 148,
+     "high": 161,
+     "worst": 162
+    },
+    {
+     "id": "DO",
+     "name": "Dominican Republic",
+     "rank": 150,
+     "low": 147,
+     "high": 156,
+     "worst": 157
+    },
+    {
+     "id": "JO",
+     "name": "Jordan",
+     "rank": 150,
+     "low": 147,
+     "high": 156,
+     "worst": 157
+    },
+    {
+     "id": "KE",
+     "name": "Kenya",
+     "rank": 150,
+     "low": 148,
+     "high": 159,
+     "worst": 159
+    },
+    {
+     "id": "RW",
+     "name": "Rwanda",
+     "rank": 150,
+     "low": 148,
+     "high": 159,
+     "worst": 159
+    },
+    {
+     "id": "TM",
+     "name": "Turkmenistan",
+     "rank": 150,
+     "low": 148,
+     "high": 159,
+     "worst": 159
+    },
+    {
+     "id": "TV",
+     "name": "Tuvalu",
+     "rank": 150,
+     "low": 149,
+     "high": 158,
+     "worst": 159
+    },
+    {
+     "id": "UG",
+     "name": "Uganda",
+     "rank": 150,
+     "low": 147,
+     "high": 156,
+     "worst": 157
+    },
+    {
+     "id": "BY",
+     "name": "Belarus",
+     "rank": 160,
+     "low": 156,
+     "high": 161,
+     "worst": 172
+    },
+    {
+     "id": "SD",
+     "name": "Sudan",
+     "rank": 160,
+     "low": 156,
+     "high": 161,
+     "worst": 172
+    },
+    {
+     "id": "MM",
+     "name": "Myanmar",
+     "rank": 162,
+     "low": 158,
+     "high": 163,
+     "worst": 164
+    },
+    {
+     "id": "BD",
+     "name": "Bangladesh",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "CU",
+     "name": "Cuba",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "EG",
+     "name": "Egypt",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "MR",
+     "name": "Mauritania",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "NG",
+     "name": "Nigeria",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "KP",
+     "name": "North Korea",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "SO",
+     "name": "Somalia",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "KR",
+     "name": "South Korea",
+     "rank": 163,
+     "low": 162,
+     "high": 174,
+     "worst": 174
+    },
+    {
+     "id": "SY",
+     "name": "Syria",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "TN",
+     "name": "Tunisia",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "ZM",
+     "name": "Zambia",
+     "rank": 163,
+     "low": 163,
+     "high": 165,
+     "worst": 165
+    },
+    {
+     "id": "VN",
+     "name": "Vietnam",
+     "rank": 174,
+     "low": 162,
+     "high": 184,
+     "worst": 185
+    },
+    {
+     "id": "IQ",
+     "name": "Iraq",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "JP",
+     "name": "Japan",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "LY",
+     "name": "Libya",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "MY",
+     "name": "Malaysia",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "OM",
+     "name": "Oman",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "QA",
+     "name": "Qatar",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "SS",
+     "name": "South Sudan",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "TW",
+     "name": "Taiwan",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "AE",
+     "name": "United Arab Emirates",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "YE",
+     "name": "Yemen",
+     "rank": 175,
+     "low": 174,
+     "high": 176,
+     "worst": 177
+    },
+    {
+     "id": "AF",
+     "name": "Afghanistan",
+     "rank": 185,
+     "low": 175,
+     "high": 186,
+     "worst": 186
+    },
+    {
+     "id": "PH",
+     "name": "Philippines",
+     "rank": 185,
+     "low": 176,
+     "high": 186,
+     "worst": 186
+    },
+    {
+     "id": "BH",
+     "name": "Bahrain",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "BN",
+     "name": "Brunei",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "KM",
+     "name": "Comoros",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "ID",
+     "name": "Indonesia",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "KW",
+     "name": "Kuwait",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "MV",
+     "name": "Maldives",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "NR",
+     "name": "Nauru",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "SA",
+     "name": "Saudi Arabia",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "SL",
+     "name": "Sierra Leone",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    },
+    {
+     "id": "SG",
+     "name": "Singapore",
+     "rank": 187,
+     "low": 187,
+     "high": 187,
+     "worst": 187
+    }
+   ]
+  },
+  "any": {
+   "draws": 1000,
+   "correlation": 0.9754044827661651,
+   "first": {
+    "name": "Canada",
+    "share": 0.627
+   },
+   "top_two_worst": 5,
+   "slower": 1
+  },
+  "sharing_a_score": 171,
+  "two_points_more": {
+   "typical": 7,
+   "most": 39
+  },
+  "by_size": [
+   {
+    "min": 0,
+    "early": {
+     "up": 40,
+     "down": 4
+    },
+    "late": {
+     "up": 11,
+     "down": 10
+    }
+   },
+   {
+    "min": 2,
+    "early": {
+     "up": 20,
+     "down": 4
+    },
+    "late": {
+     "up": 8,
+     "down": 7
+    }
+   },
+   {
+    "min": 5,
+    "early": {
+     "up": 8,
+     "down": 2
+    },
+    "late": {
+     "up": 4,
+     "down": 3
+    }
+   },
+   {
+    "min": 10,
+    "early": {
+     "up": 6,
+     "down": 0
+    },
+    "late": {
+     "up": 3,
+     "down": 1
+    }
+   }
+  ]
+ },
+ "events": {
+  "thailand-decriminalisation-2022": {
+   "title": "Thailand removes cannabis from its narcotics list",
+   "date": "2022-06-09",
+   "sources": [
+    {
+     "title": "Tilleke & Gibbins — Thailand Removes Cannabis from the Narcotics List (June 2022)",
+     "url": "https://www.tilleke.com/insights/thailand-removes-cannabis-from-the-narcotics-list-whats-next-for-the-industry/"
+    }
+   ]
+  },
+  "thailand-prescription-only-2025": {
+   "title": "Thailand makes cannabis flower prescription-only",
+   "date": "2025-06-26",
+   "sources": [
+    {
+     "title": "The Thaiger — Cannabis in Thailand 2026, the new medical-only rules",
+     "url": "https://thethaiger.com/guides/cannabis/cannabis-thailand-2026-medical-rules"
+    },
+    {
+     "title": "Tilleke & Gibbins — Thailand's cannabis reset: dispensaries to clinics",
+     "url": "https://www.tilleke.com/insights/thailands-cannabis-reset-dispensaries-to-clinics/"
+    }
+   ]
+  },
+  "georgia-prison-for-possession-2025": {
+   "title": "Georgia brings back prison for possessing more than 5 g",
+   "date": "2025-07-02",
+   "sources": [
+    {
+     "title": "Civil.ge — Georgian Dream Criminalizes Small Marijuana Possession (2 July 2025)",
+     "url": "https://civil.ge/archives/689664"
+    }
+   ]
+  },
+  "uganda-narcotics-commencement-2025": {
+   "title": "Uganda's narcotics law comes into force",
+   "date": "2025-04-14",
+   "sources": [
+    {
+     "title": "ULII — Narcotic Drugs and Psychotropic Substances (Control) Act, Cap. 37 (Commencement) Instrument, 2025",
+     "url": "https://ulii.org/en/akn/ug/act/si/2025/42/eng@2025-04-14"
+    },
+    {
+     "title": "ULII — Narcotic Drugs and Psychotropic Substances (Control) Act, 2024",
+     "url": "https://ulii.org/akn/ug/act/2024/2/eng@2024-02-23"
+    }
+   ]
+  },
+  "czechia-home-grow-2026": {
+   "title": "Czechia legalises possession and home growing",
+   "date": "2026-01-01",
+   "sources": [
+    {
+     "title": "Expats.cz — Inside Czechia's 2026 cannabis law",
+     "url": "https://www.expats.cz/czech-news/article/inside-czechia-s-2026-cannabis-laws-how-much-can-you-legally-grow-and-possess"
+    }
+   ]
+  },
+  "czechia-tightening-plan-2026": {
+   "title": "Czechia's new government announces a tougher drug policy",
+   "date": "2026-06-08",
+   "sources": [
+    {
+     "title": "Advokátní deník (ČTK) — Navrhovaná změna protidrogové politiky představuje návrat před rok 1989 (10 June 2026)",
+     "url": "https://advokatnidenik.cz/2026/06/10/navrhovana-zmena-protidrogove-politiky-predstavuje-navrat-pred-rok-1989/"
+    }
+   ]
+  },
+  "grenada-decriminalisation-2026": {
+   "title": "Grenada legalises possession and home growing",
+   "date": "2026-02-20",
+   "sources": [
+    {
+     "title": "Virgin Islands News Online — Grenadian parliament approves amendment to marijuana legislation",
+     "url": "https://www.virginislandsnewsonline.com/en/news/grenadian-parliament-approves-amendment-to-marijuana-legislation"
+    },
+    {
+     "title": "Parliament of Grenada — Drug Abuse (Prevention and Control) (Amendment) Act, No. 1 of 2026 (assented 13 February, published 20 February 2026)",
+     "url": "https://grenadaparliament.gd/wp-content/uploads/2026/02/Act-No.-1-of-2026-Drug-Abuse-Prevention-and-Control-Amendment-Act-2026.pdf"
+    }
+   ]
+  },
+  "ukraine-first-medical-dispensing-2026": {
+   "title": "Ukraine’s first patients receive prescribed cannabis capsules",
+   "date": "2026-06-11",
+   "sources": [
+    {
+     "title": "Ukraine Ministry of Health — First dispensing, 11 June 2026",
+     "url": "https://moz.gov.ua/en/in-ukraine-the-first-dispensing-of-medical-cannabis-products-has-been-carried-out"
+    }
+   ]
+  },
+  "moldova-drug-penalties-2026": {
+   "title": "Moldova raises small-possession fines and lengthens supply sentences",
+   "date": "2026-08-28",
+   "sources": [
+    {
+     "title": "Moldova — Law 173 of 30 July 2026, in force 28 August 2026 (statutory text at Bizlex)",
+     "url": "https://bizlex.ru/ro/document/173-30-07-2026-lege-pentru-modificarea-unor-acte-normative-privind-prevenirea-s-i-combaterea-circulat-iei-ilegale-a"
+    }
+   ]
+  },
+  "indonesia-prison-minimums-removed-2026": {
+   "title": "Indonesia removes minimum prison terms for cannabis offences",
+   "date": "2026-01-02",
+   "sources": [
+    {
+     "title": "Indonesia — Law 1 of 2026 on Penal Adjustments, official gazette text",
+     "url": "https://jdihdprd.bandungkab.go.id/asset/file_hukum/No_1_Tahun_2026__69df0feee34a76.73084363.pdf"
+    },
+    {
+     "title": "Supreme Court of Indonesia — Implikasi UU Penyesuaian Pidana terhadap perbuatan pidana narkotika (28 January 2026)",
+     "url": "https://marinews.mahkamahagung.go.id/artikel/implikasi-uu-penyesuaian-pidana-terhadap-perbuatan-pidana-0NL"
+    }
+   ]
+  },
+  "us-medical-schedule-iii-2026": {
+   "title": "The US moves state-licensed medical cannabis to Schedule III",
+   "date": "2026-04-28",
+   "sources": [
+    {
+     "title": "Gibson Dunn — DEA downschedules state medical marijuana to Schedule III; expedited hearing set to consider broader rescheduling (29 April 2026)",
+     "url": "https://www.gibsondunn.com/dea-downschedules-state-medical-marijuana-to-schedule-iii-expedited-hearing-set-to-consider-broader-rescheduling/"
+    }
+   ]
+  },
+  "us-alabama-medical-sales-open-2026": {
+   "title": "Alabama opens its first medical cannabis dispensary",
+   "date": "2026-06-04",
+   "sources": [
+    {
+     "title": "Alabama Medical Cannabis Commission — Patients, Caregivers & Physicians",
+     "url": "https://amcc.alabama.gov/patients/"
+    }
+   ]
+  },
+  "illinois-doubled-possession-limits-2026": {
+   "title": "Illinois doubles adult cannabis possession limits",
+   "date": "2026-06-12",
+   "sources": [
+    {
+     "title": "Illinois — 410 ILCS 705/10-10, P.A. 104-463 effective 12 June 2026",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=041007050K10-10"
+    },
+    {
+     "title": "Illinois Cannabis Regulation Oversight Officer — FAQs, gifts and possession",
+     "url": "https://cannabis.illinois.gov/about/faqs.html"
+    }
+   ]
+  },
+  "georgia-tiny-resin-prison-ruling-2026": {
+   "title": "Georgia’s top court bars prison in a tiny cannabis-resin case",
+   "date": "2026-06-24",
+   "sources": [
+    {
+     "title": "Constitutional Court of Georgia — Paata Cherkezishvili v Parliament, judgment 1/2/882",
+     "url": "https://constcourt.ge/ka/judicial-acts?legal=20023"
+    },
+    {
+     "title": "Constitutional Court of Georgia — Paata Cherkezishvili v Parliament, Claim No. 882 (24 June 2026)",
+     "url": "https://www.constcourt.ge/en/media/news/the-first-board-of-the-constit.html"
+    }
+   ]
+  },
+  "ireland-health-referral-scheme-2026": {
+   "title": "Ireland begins health referrals for eligible first drug offences",
+   "date": "2026-09-01",
+   "sources": [
+    {
+     "title": "An Garda Síochána — Health Referral Scheme, 31 August 2026",
+     "url": "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2026/september/31-08-2026-an-garda-siochana-will-implement-the-health-referral-scheme-from-1st-september-2026.html"
+    }
+   ]
+  },
+  "massachusetts-question-8-rejected-2026": {
+   "title": "Massachusetts voters reject a bid to end adult-use cannabis sales",
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "title": "Massachusetts voters reject cannabis legalization rollback measure (Newsletter: November 4, 2026) - Marijuana Moment",
+     "url": "https://www.marijuanamoment.net/massachusetts-voters-reject-cannabis-legalization-rollback-measure-newsletter-november-4-2026/"
+    },
+    {
+     "title": "Secretary of the Commonwealth of Massachusetts — 2026 ballot questions",
+     "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-ballot-questions.htm"
+    }
+   ]
+  },
+  "idaho-hjr4-rejected-2026": {
+   "title": "Idaho keeps the right to put cannabis legalisation on the ballot",
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "title": "NORML — Idaho voters reject HJR 4, 4 November 2026",
+     "url": "https://norml.org/blog/2026/11/04/idaho-voters-reject-effort-hjr-4-to-ban-future-voter-initiated-marijuana-legalization-campaigns/"
+    }
+   ]
+  },
+  "vietnam-drug-sales-death-penalty-2026": {
+   "title": "Vietnam ends the death penalty for drug sales",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "title": "Supreme People’s Court of Vietnam — Instructions 732/TANDTC-PC, 3 December 2026",
+     "url": "https://thuvienphapluat.vn/cong-van/Trach-nhiem-hinh-su/Cong-van-732-TANDTC-PC-2026-ap-dung-mot-so-quy-dinh-cua-Bo-luat-Hinh-su-va-Bo-luat-To-tung-hinh-su-736691.aspx?tab=3"
+    },
+    {
+     "title": "Voice of Vietnam — Revised Penal Code abolishes death penalty for six offences, 11 December 2026",
+     "url": "https://english.vov.vn/en/politics/domestic/revised-penal-code-abolishes-death-penalty-for-six-offences-post1357598.vov"
+    }
+   ]
+  },
+  "netherlands-hhc-banned-2026": {
+   "title": "The Netherlands puts HHC on its hard-drugs list",
+   "date": "2026-01-28",
+   "sources": [
+    {
+     "title": "Besluit van 19 januari 2026, Stb. 2026, 11 — HHC and other substances added to Opium Act lists I and II",
+     "url": "https://www.njb.nl/wetgeving/staatsbladen/lijst-i-en-ii-opiumwet/"
+    },
+    {
+     "title": "Eerste Kamer — Draft decree amending Opium Act lists I and II, with explanatory note (19 September 2025)",
+     "url": "https://eerstekamer.nl/9370000/1/j4nvi0xeni9vr2l_j9vvkfvj6b325az/vmqxl4pgbiky/f=/vmqxl51erplm.pdf"
+    }
+   ]
+  },
+  "maldives-third-amendment-commencement-2026": {
+   "title": "The drug law's death penalty and whole-life sentences take effect",
+   "date": "2026-03",
+   "sources": [
+    {
+     "title": "eTruth — Maldives confronts drug crisis with harsher laws and a push for recovery",
+     "url": "https://etruth.mv/maldives-confronts-drug-crisis-with-harsher-laws-and-a-push-for-recovery/"
+    },
+    {
+     "title": "The Edition — Life sentences for drug traffickers extended to death",
+     "url": "https://edition.mv/news/46417"
+    }
+   ]
+  },
+  "greece-hemp-flower-ban-2026": {
+   "title": "Greece bans buying and using dried hemp flower",
+   "date": "2026-05-20",
+   "sources": [
+    {
+     "title": "Ν. 5302/2026, άρθρο 43 (ΦΕΚ Α' 78/20-05-2026), text on Taxheaven",
+     "url": "https://www.taxheaven.gr/law/5302/2026/arthro/43"
+    }
+   ]
+  },
+  "armenia-penalty-increase-2026": {
+   "title": "Armenia doubles the fines for small possession and use",
+   "date": "2026-05-21",
+   "sources": [
+    {
+     "title": "Armenia — Law HO-196-N of 21 May 2026 amending the Criminal Code",
+     "url": "https://arlis.am/hy/acts/225380"
+    },
+    {
+     "title": "Armenia — Law HO-197-N of 21 May 2026 amending the Administrative Offences Code",
+     "url": "https://arlis.am/hy/acts/225382"
+    }
+   ]
+  },
+  "uzbekistan-public-use-penalties-2026": {
+   "title": "Uzbekistan introduces detention for public drug use",
+   "date": "2026-06-12",
+   "sources": [
+    {
+     "title": "Uzbekistan — Law ZRU-1151 of 11 June 2026",
+     "url": "https://lex.uz/ru/docs/8276699"
+    },
+    {
+     "title": "Uzbekistan — Presidential Decree UP-207 of 3 November 2025, original edition",
+     "url": "https://lex.uz/ru/docs/7818779?ONDATE=08.11.2025"
+    }
+   ]
+  },
+  "sweden-thca-banned-2026": {
+   "title": "Sweden bans THCA",
+   "date": "2026-07-14",
+   "sources": [
+    {
+     "title": "Swedish Government — narcotics classifications effective 14 July 2026 (11 June 2026)",
+     "url": "https://www.regeringen.se/pressmeddelanden/2026/06/regeringen-narkotikaklassar-18-substanser/"
+    }
+   ]
+  },
+  "germany-flower-reimbursement-ended-2026": {
+   "title": "German health insurers stop paying for cannabis flower",
+   "date": "2026-07-30",
+   "sources": [
+    {
+     "title": "German Federal Health Ministry — Cannabis Act FAQ, medical reimbursement",
+     "url": "https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz"
+    },
+    {
+     "title": "Kassenärztliche Bundesvereinigung — Cannabisarzneimittel",
+     "url": "https://www.kbv.de/praxis/verordnungen/arzneimittel/cannabis"
+    }
+   ]
+  },
+  "france-fixed-fine-2026": {
+   "title": "France raises the on-the-spot drug-use fine to €500",
+   "date": "2026-08-20",
+   "sources": [
+    {
+     "title": "Légifrance — Code de la santé publique, article L3421-1, in force 20 August 2026",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724736/2026-08-20"
+    },
+    {
+     "title": "Légifrance — Law 2026-798 of 18 August 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054707332"
+    }
+   ]
+  },
+  "tanzania-seed-possession-law-2026": {
+   "title": "Tanzania extends its cannabis prohibition to seeds",
+   "date": "2026-10-02",
+   "sources": [
+    {
+     "title": "Tanzania — Act 6 of 2026, Part VIII, sections 42–43",
+     "url": "https://oagmis.oag.go.tz/portal/acts/341/download"
+    },
+    {
+     "title": "Drug Control and Enforcement Act, Cap. 95, section 11",
+     "url": "https://elibrary.osg.go.tz/server/api/core/bitstreams/1438371a-253b-4360-8c28-a9abed3572d0/content"
+    }
+   ]
+  },
+  "trinidad-cannabis-act-assented-2026": {
+   "title": "Trinidad and Tobago approves age restrictions on cannabis",
+   "date": "2026-11-20",
+   "sources": [
+    {
+     "title": "Trinidad and Tobago — Act No. 25 of 2026",
+     "url": "https://www.ttparliament.org/wp-content/uploads/2026/09/a2026-25g.pdf"
+    },
+    {
+     "title": "Parliament of Trinidad and Tobago — Bill status, assent awaiting proclamation",
+     "url": "https://www.ttparliament.org/publication/the-miscellaneous-provisions-alcohol-cannabis-dangerous-drugs-gambling-and-tobacco-bill-2026/"
+    }
+   ]
+  },
+  "us-hemp-ban-takes-effect-2026": {
+   "title": "US caps THC in finished hemp products at 0.4 mg per container",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "title": "US Intoxicating Hemp Ban Hits $30bn Industry, but Enforcement Remains on Hold — Business of Cannabis",
+     "url": "https://businessofcannabis.com/us-intoxicating-hemp-ban/"
+    },
+    {
+     "title": "Congressional Research Service — Changes to the Statutory Definition of Hemp, IF13136",
+     "url": "https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html"
+    }
+   ]
+  },
+  "czechia-hhc-banned-2024": {
+   "title": "Czechia bans HHC for the rest of the year after children are poisoned",
+   "date": "2024-03",
+   "sources": [
+    {
+     "title": "Czech Ministry of Health — HHC, HHC-O, THCP byly dočasně zařazeny mezi návykové látky (26 February 2024)",
+     "url": "https://mzd.gov.cz/tiskove-centrum-mz/hhc-hhc-o-thcp-byly-docasne-zarazeny-mezi-navykove-latky/"
+    },
+    {
+     "title": "Czech Ministry of Health — Vláda schválila návrh zařadit nové psychoaktivní látky na seznam regulovaných látek (18 December 2024)",
+     "url": "https://mzd.gov.cz/?p=209063"
+    }
+   ]
+  },
+  "kazakhstan-hhc-scheduled-2026": {
+   "title": "Kazakhstan bans HHC, a hemp-derived cannabinoid",
+   "date": "2026-02-24",
+   "sources": [
+    {
+     "title": "Kazakhstan — Government resolution 470 of 2019, list of narcotic drugs, psychotropic substances and precursors, as amended on 24 February 2026 (in Russian)",
+     "url": "https://old.adilet.zan.kz/rus/docs/P1900000470"
+    }
+   ]
+  },
+  "czechia-hhc-banned-2026": {
+   "title": "Czechia puts HHC back on its main drug list and makes holding it a crime",
+   "date": "2026-03-16",
+   "sources": [
+    {
+     "title": "Advokátní deník (ČTK) — Vláda zařadila konopný HHC na seznam zakázaných látek, držení bude trestné (17 March 2026)",
+     "url": "https://advokatnidenik.cz/2026/03/17/vlada-zaradila-konopny-hhc-na-seznam-zakazanych-latek-drzeni-bude-trestne/"
+    },
+    {
+     "title": "ČT24 — Psychomodulační látky (topic page; ČTK report of 23 January 2024)",
+     "url": "https://ct24.ceskatelevize.cz/tema/psychomodulacni-latky-16599"
+    }
+   ]
+  },
+  "portugal-hhc-control-2026": {
+   "title": "Portugal brings HHC under its controlled-drug law",
+   "date": "2026-05-09",
+   "sources": [
+    {
+     "title": "Diário da República — Law 19-F/2026, articles 3 and 7",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei/19-f-2026-1114077553"
+    }
+   ]
+  },
+  "kuwait-hhc-scheduled-2026": {
+   "title": "Kuwait adds HHC to its controlled psychotropics",
+   "date": "2026-05-31",
+   "sources": [
+    {
+     "title": "Kuwait Al-Youm No. 1793 — Health Ministry Decision 165/2026 on updated drug schedules (reproduced PDF)",
+     "url": "https://mesferlaw.com/wp-content/uploads/2026/06/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D9%82%D9%85-%D9%A1%D9%A6%D9%A5-%D9%84%D8%B3%D9%86%D8%A9-%D9%A2%D9%A0%D9%A2%D9%A6-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%AC%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%81%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-%D9%A1%D9%A5%D9%A9-%D9%84%D8%B3%D9%86%D8%A9-%D9%A2%D9%A0%D9%A2%D9%A5.pdf"
+    }
+   ]
+  },
+  "kyrgyzstan-hhc-controls-2026": {
+   "title": "Kyrgyzstan brings HHC and new synthetic drugs under control",
+   "date": "2026-08-14",
+   "sources": [
+    {
+     "title": "24.kg — New drugs and their analogues added to Kyrgyzstan's controlled substances list (18 August 2026)",
+     "url": "https://24.kg/english/385642_New_drugs_their_analogues_added_to_Kyrgyzstans_controlled_substances_list/"
+    },
+    {
+     "title": "Kyrgyzstan — Resolution No. 551 of 14 August 2026 amending the controlled-drug lists",
+     "url": "https://aqlex.ai/doc/230024646"
+    }
+   ]
+  },
+  "macau-hhc-control-2026": {
+   "title": "Macau adds HHC to its controlled drugs",
+   "date": "2026-08-18",
+   "sources": [
+    {
+     "title": "Law 12/2026 — HHC and other additions to controlled-drug schedules",
+     "url": "https://bo.dsaj.gov.mo/bo/i/2026/33/lei12.asp"
+    },
+    {
+     "title": "Law 17/2009 — consolidated drug offences and schedules",
+     "url": "https://bo.dsaj.gov.mo/bo/i/2009/32/lei17.asp"
+    }
+   ]
+  },
+  "un-hhc-scheduled-2025": {
+   "title": "HHC becomes the first semi-synthetic cannabinoid under UN control",
+   "date": "2025-12-06",
+   "sources": [
+    {
+     "title": "UNODC — CND decision on international control of hexahydrocannabinol (HHC) and carisoprodol enters into force (6 December 2025)",
+     "url": "https://www.unodc.org/LSS/Announcement/Details/0c4632e4-ba34-4eef-9647-8a752a8ca1a5"
+    },
+    {
+     "title": "WHO — UN Commission approves WHO recommendations to place psychoactive substances under international control (13 March 2025)",
+     "url": "https://www.who.int/news/item/13-03-2025-un-commission-approves-who-recommendations-to-place-psychoactive-substances-under-international-control"
+    }
+   ]
+  },
+  "us-fourth-circuit-hhc-rule-2026": {
+   "title": "US appeals court strikes down the DEA’s rule listing HHC in Schedule I",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "title": "US Court of Appeals for the Fourth Circuit — Bluestar Operations v. DEA, 2 December 2026",
+     "url": "https://www.ca4.uscourts.gov/opinions/261691.P.pdf"
+    }
+   ]
+  },
+  "spain-supreme-court-cbd-flower-2026": {
+   "title": "Spain's top court treats low-THC CBD flower as a drug for trafficking law",
+   "date": "2026-04-23",
+   "sources": [
+    {
+     "title": "El Salto — Una nueva sentencia del Tribunal Supremo condena las flores de CBD como si fueran droga, 25 May 2026",
+     "url": "https://www.elsaltodiario.com/cannabis/tribunal-supremo-condena-flores-cbd-fueran-droga-no-lo-son"
+    }
+   ]
+  },
+  "us-dea-first-dispensary-registrations-2026": {
+   "title": "US registers more than 900 medical cannabis dispensaries",
+   "date": "2026-10-30",
+   "sources": [
+    {
+     "title": "DEA Officially Grants Federal Registration And Protections To More Than 900 Medical Marijuana Dispensaries - Marijuana Moment",
+     "url": "https://www.marijuanamoment.net/dea-officially-grants-federal-registration-and-protections-to-more-than-900-medical-marijuana-dispensaries/"
+    },
+    {
+     "title": "DEA Warns Medical Marijuana Businesses To Only Obtain Products From Federally Registered Companies - Marijuana Moment",
+     "url": "https://www.marijuanamoment.net/dea-warns-medical-marijuana-businesses-to-only-obtain-products-from-federally-registered-companies/"
+    }
+   ]
+  },
+  "dea-judge-schedule-i-recommendation-2026": {
+   "title": "US judge recommends keeping non-medical cannabis in Schedule I",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "title": "US Drug Enforcement Administration — Recommended decision on proposed marijuana rescheduling, 18 December 2026",
+     "url": "https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_RD.pdf"
+    },
+    {
+     "title": "Marijuana Moment — DEA judge rejects Trump administration proposal to reschedule non-medical marijuana, 18 December 2026",
+     "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
+    }
+   ]
+  },
+  "ireland-medical-review-update-2026": {
+   "title": "Ireland reports just three new medical cannabis registrations in 2026",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "title": "The Marijuana Herald — Ireland to Complete Medical Marijuana Access Review in June 2027, 10 December 2026",
+     "url": "https://themarijuanaherald.com/2026/12/ireland-to-complete-medical-marijuana-access-review-in-june-2027/"
+    }
+   ]
+  },
+  "saint-lucia-cannabis-bills-passed-2026": {
+   "title": "Saint Lucia’s parliament backs cannabis licences and a growers’ amnesty",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "title": "St. Lucia Times — Parliament passes landmark cannabis laws, 18 December 2026",
+     "url": "https://stluciatimes.com/186905/2026/12/parliament-passes-landmark-cannabis-laws/"
+    }
+   ]
+  },
+  "germany-cannabis-act-2024": {
+   "title": "Germany legalises possession and home growing",
+   "date": "2024-04-01",
+   "sources": [
+    {
+     "title": "Bundesgesundheitsministerium — FAQ zum Cannabisgesetz",
+     "url": "https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz"
+    }
+   ]
+  },
+  "saudi-arabia-hashish-executions-april-august-2026": {
+   "title": "Saudi Arabia executes thirteen Ethiopians and Somalis for smuggling hashish",
+   "date": "2026-08-01",
+   "sources": [
+    {
+     "title": "Human Rights Watch — Saudi Arabia: Halt Imminent Executions of Ethiopian Migrants (28 April 2026)",
+     "url": "https://www.hrw.org/news/2026/04/28/saudi-arabia-halt-imminent-executions-of-ethiopian-migrants"
+    },
+    {
+     "title": "Ajel News — Two Ethiopians executed in Najran for smuggling hashish (8 June 2026)",
+     "url": "https://ajel.sa/local/vokmgltoqw"
+    }
+   ]
+  },
+  "saudi-arabia-ethiopian-hashish-executions-oct-dec-2026": {
+   "title": "Saudi Arabia executes thirteen more Ethiopians in hashish cases",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ajel News — Three Ethiopians executed in Asir for smuggling hashish, 7 October 2026",
+     "url": "https://english.ajel.sa/saudi-arabia/dcs20ydm4"
+    },
+    {
+     "title": "Kano Times — Saudi Arabia executes five Ethiopians for drug trafficking, 5 November 2026",
+     "url": "https://kanotimes.com.ng/2026/11/05/saudi-arabia-executes-five-ethiopians-for-drug-trafficking/"
+    }
+   ]
+  },
+  "saudi-arabia-somali-hashish-executions-january-2026": {
+   "title": "Saudi Arabia executes three Somalis for smuggling hashish",
+   "date": "2026-01-08",
+   "sources": [
+    {
+     "title": "Ajel — Three Somalis executed in Najran for smuggling hashish (8 January 2026, in Arabic)",
+     "url": "https://ajel.sa/local/c8v0s2742d"
+    },
+    {
+     "title": "Ajel — Three Somalis executed in Najran for smuggling hashish (28 June 2026, in Arabic)",
+     "url": "https://ajel.sa/local/zojpx9iuh"
+    }
+   ]
+  },
+  "saudi-arabia-citizen-hashish-execution-2026": {
+   "title": "Saudi Arabia executes five citizens and an Omani in hashish cases",
+   "date": "2026-09-06",
+   "sources": [
+    {
+     "title": "Ajel — Man executed in Madinah for dealing in hashish (17 June 2026, in Arabic)",
+     "url": "https://ajel.sa/local/2kd5y7iosr"
+    },
+    {
+     "title": "Ajel — Saudi Arabia executes drug trafficker in Eastern Province after legal process (10 August 2026)",
+     "url": "https://english.ajel.sa/saudi-arabia/zpjcf3dp9"
+    }
+   ]
+  },
+  "saudi-arabia-ethiopian-hashish-executions-2026": {
+   "title": "Saudi Arabia executes ten Ethiopians in hashish cases",
+   "date": "2026-07-27",
+   "sources": [
+    {
+     "title": "Human Rights Watch — Saudi Arabia, new executions of Ethiopian migrants",
+     "url": "https://www.hrw.org/news/2026/07/28/saudi-arabia-new-executions-of-ethiopian-migrants"
+    }
+   ]
+  },
+  "saudi-arabia-execution-record-2025": {
+   "title": "Saudi Arabia sets a new execution record, with hashish cases prominent",
+   "date": "2025-12-31",
+   "sources": [
+    {
+     "title": "Human Rights Watch — Saudi Arabia: Record Number of Executions in 2025 (13 January 2026)",
+     "url": "https://www.hrw.org/news/2026/01/13/saudi-arabia-record-number-of-executions-in-2025"
+    }
+   ]
+  },
+  "singapore-cannabis-execution-2026": {
+   "title": "Singapore executes a cannabis importer",
+   "date": "2026-04-16",
+   "sources": [
+    {
+     "title": "Central Narcotics Bureau — Execution of a convicted drug importer, 16 April 2026",
+     "url": "https://www.cnb.gov.sg/mediaroom/news/execution-of-a-convicted-drug-importer---16-april-2026/"
+    }
+   ]
+  },
+  "iran-ferdows-hashish-execution-2026": {
+   "title": "Iran executes a man over selling 65 kg of hashish",
+   "date": "2026-11-16",
+   "sources": [
+    {
+     "title": "HRANA — Report on the execution of five prisoners in different prisons (17 November 2026, in Persian)",
+     "url": "https://www.hra-news.org/2026/hranews/a-b6c35490/"
+    }
+   ]
+  },
+  "iran-bandar-abbas-hashish-execution-2026": {
+   "title": "Iran hangs a man over selling 75 kg of hashish",
+   "date": "2026-11-19",
+   "sources": [
+    {
+     "title": "Hrana — Two prisoners executed in Bandar Abbas prison, 20 November 2026",
+     "url": "https://www.en-hrana.org/two-prisoners-executed-in-bandar-abbas-prison-2/"
+    }
+   ]
+  },
+  "iran-babolsar-hashish-execution-2026": {
+   "title": "Iran executes a man over selling 63 kg of hashish",
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "title": "HRANA — A prisoner is executed in Babolsar prison (6 December 2026, in Persian)",
+     "url": "https://www.hra-news.org/2026/hranews/a-58509/"
+    }
+   ]
+  },
+  "iran-dezful-bisivand-hashish-execution-2026": {
+   "title": "Iran hangs a man over selling 70 kg of hashish",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "title": "Breathing in Confinement — Execution of Amin Bisivand and Mehdi Neyestani in Dezful and Mashhad prisons, 18 December 2026",
+     "url": "https://bciran.org/en/execution-of-amin-bisivand-and-mehdi-neyestani-in-dezful-and-mashhad-prisons/"
+    }
+   ]
+  },
+  "vietnam-death-sentence-commutations-2026": {
+   "title": "Vietnam commutes thousands of death sentences to life imprisonment",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "title": "Death Penalty Information Center — Vietnam commutes thousands of death sentences, 30 November 2026",
+     "url": "https://deathpenaltyinfo.org/vietnam-commutes-thousands-of-death-sentences-10-days-after-the-national-assembly-approves-revised-penal-code-eliminating-death-penalty-for-six-offenses"
+    }
+   ]
+  },
+  "egypt-sohag-hashish-death-sentences-2026": {
+   "title": "Egypt court sentences three people to death over hashish dealing",
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "title": "Youm7 — Death by hanging for three defendants in hashish trafficking in Sohag, 4 November 2026 (Arabic)",
+     "url": "https://www.youm7.com/story/2026/11/4/%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D9%85-%D8%B4%D9%86%D9%82%D8%A7-%D9%843-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%B4%D9%8A%D8%B4-%D8%A8%D8%B3%D9%88%D9%87%D8%A7%D8%AC/7606366"
+    }
+   ]
+  },
+  "kuwait-lebanese-cannabis-death-sentences-2026": {
+   "title": "Kuwait sentences two Lebanese men to death over cannabis dealing",
+   "date": "2026-11-01",
+   "sources": [
+    {
+     "title": "Al Rai — Criminal court sentences two Lebanese and an Indian to death over drug use and trafficking, 1 November 2026 (Arabic)",
+     "url": "https://www.alraimedia.com/ampArticle/1784646"
+    }
+   ]
+  },
+  "botswana-low-level-possession-amendment-2025": {
+   "title": "Botswana excludes imprisonment for possession of 60 grams or less",
+   "date": "2025-12-22",
+   "sources": [
+    {
+     "title": "Botswana Attorney General's Chambers — Act 26 of 2025, section 4",
+     "url": "https://e-laws.botswanalaws.com/PDF/Bulletin/Botswana2025pdf/026.pdf"
+    },
+    {
+     "title": "Botswana Attorney General's Chambers — Act 26 of 2025 commencement record (S.I. 163/2025)",
+     "url": "https://e-laws.botswanalaws.com/act-bulletin-2025/act-26-of-2025-illicit-traffic-in-narcotic-drugs-and-psychotropic-substances-amendment-act/"
+    }
+   ]
+  },
+  "eu-hemp-leaf-tea-thc-2027": {
+   "title": "The EU caps THC in hemp-leaf tea from 2027",
+   "date": "2026-08-18",
+   "sources": [
+    {
+     "title": "EUR-Lex — Commission Regulation (EU) 2026/1828",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/1828/oj/eng"
+    }
+   ]
+  },
+  "ukraine-medical-pharmacy-dispensing-2026": {
+   "title": "Ukraine approves wider pharmacy collection for cannabis medicines",
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "title": "Kyiv24 — Ukraine updates licensing rules for cannabis and OST medicines, November 2026",
+     "url": "https://kyiv24.com/en/cabinet-changes-rules-for-medical/"
+    },
+    {
+     "title": "Medplatforma — Five changes to controlled-substances licensing from 14 January 2027",
+     "url": "https://medplatforma.com.ua/news/133052-14-sichnia-2027-roku-naberut-chynnosti-piat-zmin-u-litsenzuvanni-pidkontrolnykh-rechovyn"
+    }
+   ]
+  },
+  "bermuda-medical-cannabis-draft-2026": {
+   "title": "Bermuda proposes pharmacy access without a separate cannabis permit",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "title": "Introduction of the Draft Medical Cannabis Bill 2026 for Consultation - Government of Bermuda",
+     "url": "https://www.gov.bm/news/introduction-of-the-draft-medical-cannabis-bill-2026-for-consultation"
+    }
+   ]
+  },
+  "virginia-retail-regulations-2026": {
+   "title": "Virginia approves rules for an initial 163 cannabis shops",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "title": "Virginia Adopts Final Adult-Use Cannabis Regulations: How Many Licenses and When Can You Apply? • Vicente LLP",
+     "url": "https://vicentellp.com/insights/virginia-final-cannabis-regulations-license-caps-fees/"
+    }
+   ]
+  },
+  "bahamas-cannabis-rollout-2027-announced-2026": {
+   "title": "The Bahamas sets its cannabis rollout for early 2027",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "title": "ZNS Bahamas — Cannabis Rollout Set For 1st Quarter of 2027, 8 December 2026",
+     "url": "https://znsbahamas.com/cannabis-rollout-set-for-1st-quarter-of-2027/"
+    }
+   ]
+  },
+  "bosnia-rulebook-delayed-2026": {
+   "title": "Bosnia's medical-cannabis prescribing rules slip into 2027",
+   "date": "2026-09-21",
+   "sources": [
+    {
+     "title": "Bosnia and Herzegovina Ministry of Civil Affairs — second follow-up meeting on medical cannabis (22 September 2026)",
+     "url": "https://www.mcp.gov.ba/hr/portal/objava/odrzan-drugi-follow-up-sastanak-o-primjeni-kanabisa-u-medicinske-svrhe-1790073591914"
+    }
+   ]
+  },
+  "thailand-cannabis-control-bill-review-2026": {
+   "title": "Thailand’s legal advisers clear a medical-only cannabis bill",
+   "date": "2026-11",
+   "sources": [
+    {
+     "title": "Thairath — Traditional medicine department reports Council of State review of the Cannabis Control Bill",
+     "url": "https://en.thairath.co.th/scoop/theissue/2975240"
+    }
+   ]
+  },
+  "south-africa-draft-regulations-2026": {
+   "title": "South Africa publishes draft limits for private cannabis",
+   "date": "2026-02-02",
+   "sources": [
+    {
+     "title": "Department of Justice and Constitutional Development — Invitation for public comments on the draft Cannabis Regulations (Government Gazette No. 54061, 2 February 2026)",
+     "url": "https://www.justice.gov.za/legislation/invitations/20260202-InviteToComment-Draft%20Cannabis%20Regulations.pdf"
+    }
+   ]
+  },
+  "germany-second-evaluation-2026": {
+   "title": "Germany's second evaluation of the Cannabis Act, and ministers call it a mistake",
+   "date": "2026-04-01",
+   "sources": [
+    {
+     "title": "Universität Tübingen — Neue Zwischenergebnisse zur Evaluation des Konsumcannabisgesetzes (KCanG) (1 April 2026)",
+     "url": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/attempto-online/newsfullview-attempto/article/neue-zwischenergebnisse-zur-evaluation-des-konsumcannabisgesetzes-kcang"
+    },
+    {
+     "title": "Bundesgesundheitsministerium — Zweite Evaluation zur Cannabis-Teillegalisierung (1 April 2026)",
+     "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweite-evaluation-zur-cannabis-teillegalisierung-01-04-26"
+    }
+   ]
+  },
+  "iran-drug-law-amendment-eight-to-two-2026": {
+   "title": "Iran says drug-law amendment would cut capital offences from eight to two",
+   "date": "2026-06-30",
+   "sources": [
+    {
+     "title": "Ana News Agency — Death penalty for drug offences cut from eight cases to two (30 June 2026, in Persian)",
+     "url": "https://ana.ir/fa/news/1066416/"
+    },
+    {
+     "title": "IranWire — Iran Considers Easing Death Penalty Criteria for Drug Offenses (24 June 2026)",
+     "url": "https://iranwire.com/en/news/154139-iran-considers-easing-death-penalty-criteria-for-drug-offenses"
+    }
+   ]
+  }
+ },
+ "generated": "2026-12-25",
+ "year": 2026,
+ "countries": [
+  {
+   "id": "CA",
+   "name": "Canada",
+   "score": 53,
+   "legal": true,
+   "freedoms": [
+    6,
+    4,
+    6,
+    5,
+    5,
+    6
+   ],
+   "gram": "legal",
+   "change": 38
+  },
+  {
+   "id": "UY",
+   "name": "Uruguay",
+   "score": 52,
+   "legal": true,
+   "freedoms": [
+    6,
+    4,
+    6,
+    4,
+    7,
+    4
+   ],
+   "gram": "legal",
+   "change": 3
+  },
+  {
+   "id": "ZA",
+   "name": "South Africa",
+   "score": 49,
+   "legal": true,
+   "freedoms": [
+    6,
+    6,
+    6,
+    3,
+    3,
+    1
+   ],
+   "gram": "prison",
+   "change": 38
+  },
+  {
+   "id": "CZ",
+   "name": "Czechia",
+   "score": 44,
+   "legal": true,
+   "freedoms": [
+    6,
+    4,
+    6,
+    1,
+    5,
+    1
+   ],
+   "gram": "legal",
+   "change": 15.5
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "score": 43.5,
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    5,
+    3
+   ],
+   "gram": "legal",
+   "change": 24
+  },
+  {
+   "id": "MT",
+   "name": "Malta",
+   "score": 41,
+   "legal": true,
+   "freedoms": [
+    4,
+    4,
+    6,
+    2,
+    3,
+    4
+   ],
+   "gram": "legal",
+   "change": 20
+  },
+  {
+   "id": "CO",
+   "name": "Colombia",
+   "score": 38.5,
+   "legal": false,
+   "freedoms": [
+    4,
+    5,
+    4,
+    2,
+    5,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 0
+  },
+  {
+   "id": "DM",
+   "name": "Dominica",
+   "score": 38.5,
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 27.5
+  },
+  {
+   "id": "GD",
+   "name": "Grenada",
+   "score": 38.5,
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 27.5
+  },
+  {
+   "id": "LC",
+   "name": "Saint Lucia",
+   "score": 38.5,
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 27.5
+  },
+  {
+   "id": "TT",
+   "name": "Trinidad and Tobago",
+   "score": 38.5,
+   "legal": true,
+   "freedoms": [
+    5,
+    4,
+    6,
+    1,
+    3,
+    0
+   ],
+   "gram": "legal",
+   "change": 33
+  },
+  {
+   "id": "AG",
+   "name": "Antigua and Barbuda",
+   "score": 37,
+   "legal": true,
+   "freedoms": [
+    4,
+    4,
+    6,
+    1,
+    3,
+    1
+   ],
+   "gram": "legal",
+   "change": 26
+  },
+  {
+   "id": "LU",
+   "name": "Luxembourg",
+   "score": 37,
+   "legal": true,
+   "freedoms": [
+    4,
+    4,
+    6,
+    1,
+    3,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 18.5
+  },
+  {
+   "id": "NL",
+   "name": "Netherlands",
+   "score": 36.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    6,
+    2,
+    5,
+    5
+   ],
+   "gram": "tolerated",
+   "change": 0
+  },
+  {
+   "id": "JM",
+   "name": "Jamaica",
+   "score": 34.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    4,
+    4,
+    2,
+    3,
+    4
+   ],
+   "gram": "civil",
+   "change": 4
+  },
+  {
+   "id": "TH",
+   "name": "Thailand",
+   "score": 34,
+   "legal": false,
+   "freedoms": [
+    3,
+    5,
+    4,
+    1,
+    2,
+    3
+   ],
+   "gram": "tolerated",
+   "change": 28.5
+  },
+  {
+   "id": "US",
+   "name": "United States",
+   "score": 33.5,
+   "legal": false,
+   "freedoms": [
+    4,
+    3,
+    2,
+    4,
+    3,
+    5
+   ],
+   "gram": "varies",
+   "change": 0
+  },
+  {
+   "id": "KN",
+   "name": "Saint Kitts and Nevis",
+   "score": 32.5,
+   "legal": false,
+   "freedoms": [
+    4,
+    3,
+    5,
+    1,
+    3,
+    1
+   ],
+   "gram": "civil",
+   "change": 21.5
+  },
+  {
+   "id": "ES",
+   "name": "Spain",
+   "score": 31,
+   "legal": false,
+   "freedoms": [
+    3,
+    3,
+    4,
+    2,
+    3,
+    3
+   ],
+   "gram": "civil",
+   "change": 0
+  },
+  {
+   "id": "CH",
+   "name": "Switzerland",
+   "score": 29.5,
+   "legal": false,
+   "freedoms": [
+    4,
+    1,
+    5,
+    3,
+    2,
+    2
+   ],
+   "gram": "tolerated",
+   "change": 6.5
+  },
+  {
+   "id": "AR",
+   "name": "Argentina",
+   "score": 26,
+   "legal": false,
+   "freedoms": [
+    3,
+    3,
+    3,
+    1,
+    3,
+    1
+   ],
+   "gram": "prison",
+   "change": 6
+  },
+  {
+   "id": "MX",
+   "name": "Mexico",
+   "score": 26,
+   "legal": false,
+   "freedoms": [
+    3,
+    3,
+    3,
+    1,
+    3,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 9.5
+  },
+  {
+   "id": "CL",
+   "name": "Chile",
+   "score": 25.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    3,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
+  },
+  {
+   "id": "IT",
+   "name": "Italy",
+   "score": 25.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    2,
+    2
+   ],
+   "gram": "civil",
+   "change": 2.5
+  },
+  {
+   "id": "IL",
+   "name": "Israel",
+   "score": 25,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    3,
+    3
+   ],
+   "gram": "civil",
+   "change": 5.5
+  },
+  {
+   "id": "PT",
+   "name": "Portugal",
+   "score": 25,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    5,
+    1,
+    3,
+    1
+   ],
+   "gram": "civil",
+   "change": 1
+  },
+  {
+   "id": "BE",
+   "name": "Belgium",
+   "score": 24.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    2,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BZ",
+   "name": "Belize",
+   "score": 24.5,
+   "legal": false,
+   "freedoms": [
+    4,
+    1,
+    4,
+    1,
+    3,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 13.5
+  },
+  {
+   "id": "CR",
+   "name": "Costa Rica",
+   "score": 24.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    4,
+    1,
+    3,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 2.5
+  },
+  {
+   "id": "VC",
+   "name": "Saint Vincent and the Grenadines",
+   "score": 24,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    3,
+    2
+   ],
+   "gram": "civil",
+   "change": 13
+  },
+  {
+   "id": "SI",
+   "name": "Slovenia",
+   "score": 23,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    2,
+    2
+   ],
+   "gram": "civil",
+   "change": 1
+  },
+  {
+   "id": "BR",
+   "name": "Brazil",
+   "score": 22.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "civil",
+   "change": 9
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
+   "score": 22,
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    3,
+    1,
+    2,
+    3
+   ],
+   "gram": "varies",
+   "change": 0
+  },
+  {
+   "id": "AT",
+   "name": "Austria",
+   "score": 22,
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    4,
+    1,
+    2,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BB",
+   "name": "Barbados",
+   "score": 22,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    4,
+    1,
+    2,
+    1
+   ],
+   "gram": "civil",
+   "change": 11
+  },
+  {
+   "id": "PE",
+   "name": "Peru",
+   "score": 21,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    3,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 1
+  },
+  {
+   "id": "AM",
+   "name": "Armenia",
+   "score": 20.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 2.5
+  },
+  {
+   "id": "KG",
+   "name": "Kyrgyzstan",
+   "score": 20.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 2.5
+  },
+  {
+   "id": "MD",
+   "name": "Moldova",
+   "score": 20.5,
+   "legal": false,
+   "freedoms": [
+    3,
+    2,
+    3,
+    0,
+    2,
+    0
+   ],
+   "gram": "civil",
+   "change": -1
+  },
+  {
+   "id": "HR",
+   "name": "Croatia",
+   "score": 20,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "detention",
+   "change": 0
+  },
+  {
+   "id": "EE",
+   "name": "Estonia",
+   "score": 20,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "detention",
+   "change": 1
+  },
+  {
+   "id": "UA",
+   "name": "Ukraine",
+   "score": 20,
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "detention",
+   "change": 1
+  },
+  {
+   "id": "DK",
+   "name": "Denmark",
+   "score": 19.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    4,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "NZ",
+   "name": "New Zealand",
+   "score": 19.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    4,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 6.5
+  },
+  {
+   "id": "ME",
+   "name": "Montenegro",
+   "score": 18,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
+  },
+  {
+   "id": "EC",
+   "name": "Ecuador",
+   "score": 17.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "tolerated",
+   "change": -4.5
+  },
+  {
+   "id": "FM",
+   "name": "Micronesia",
+   "score": 17.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    2,
+    2,
+    0
+   ],
+   "gram": "varies",
+   "change": 0
+  },
+  {
+   "id": "PY",
+   "name": "Paraguay",
+   "score": 17.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 1
+  },
+  {
+   "id": "MK",
+   "name": "North Macedonia",
+   "score": 17,
+   "legal": false,
+   "freedoms": [
+    3,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "tolerated",
+   "change": 5
+  },
+  {
+   "id": "GY",
+   "name": "Guyana",
+   "score": 16.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 7.5
+  },
+  {
+   "id": "IS",
+   "name": "Iceland",
+   "score": 16.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "NO",
+   "name": "Norway",
+   "score": 16.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 4.5
+  },
+  {
+   "id": "PW",
+   "name": "Palau",
+   "score": 16.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    2,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
+  },
+  {
+   "id": "GE",
+   "name": "Georgia",
+   "score": 15.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    3,
+    0
+   ],
+   "gram": "civil",
+   "change": 2
+  },
+  {
+   "id": "GH",
+   "name": "Ghana",
+   "score": 15.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 13.5
+  },
+  {
+   "id": "NI",
+   "name": "Nicaragua",
+   "score": 15.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
+   "score": 15,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "BW",
+   "name": "Botswana",
+   "score": 14.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 3.5
+  },
+  {
+   "id": "LT",
+   "name": "Lithuania",
+   "score": 14.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": -4.5
+  },
+  {
+   "id": "SM",
+   "name": "San Marino",
+   "score": 14.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 2.5
+  },
+  {
+   "id": "FI",
+   "name": "Finland",
+   "score": 14,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "FR",
+   "name": "France",
+   "score": 14,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 3
+  },
+  {
+   "id": "GR",
+   "name": "Greece",
+   "score": 14,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "IE",
+   "name": "Ireland",
+   "score": 14,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "criminal_no_prison",
+   "change": 3
+  },
+  {
+   "id": "LI",
+   "name": "Liechtenstein",
+   "score": 14,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "PL",
+   "name": "Poland",
+   "score": 14,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    3
+   ],
+   "gram": "prison",
+   "change": 3
+  },
+  {
+   "id": "AL",
+   "name": "Albania",
+   "score": 13.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 0
+  },
+  {
+   "id": "AZ",
+   "name": "Azerbaijan",
+   "score": 13.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
+  },
+  {
+   "id": "KZ",
+   "name": "Kazakhstan",
+   "score": 13.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "LV",
+   "name": "Latvia",
+   "score": 13.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
+  },
+  {
+   "id": "FJ",
+   "name": "Fiji",
+   "score": 13,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "IN",
+   "name": "India",
+   "score": 13,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MA",
+   "name": "Morocco",
+   "score": 13,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "TJ",
+   "name": "Tajikistan",
+   "score": 13,
+   "legal": false,
+   "freedoms": [
+    2,
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
+  },
+  {
+   "id": "LA",
+   "name": "Laos",
+   "score": 12,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 0
+  },
+  {
+   "id": "NP",
+   "name": "Nepal",
+   "score": 12,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "AD",
+   "name": "Andorra",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "AO",
+   "name": "Angola",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BS",
+   "name": "Bahamas",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BA",
+   "name": "Bosnia and Herzegovina",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "varies",
+   "change": 0
+  },
+  {
+   "id": "CI",
+   "name": "Côte d'Ivoire",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "SV",
+   "name": "El Salvador",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    2,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   "gram": "tolerated",
+   "change": 0
+  },
+  {
+   "id": "GQ",
+   "name": "Equatorial Guinea",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SZ",
+   "name": "Eswatini",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "HN",
+   "name": "Honduras",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "unclear",
+   "change": 0
+  },
+  {
+   "id": "XK",
+   "name": "Kosovo",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "LB",
+   "name": "Lebanon",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "LS",
+   "name": "Lesotho",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MW",
+   "name": "Malawi",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MH",
+   "name": "Marshall Islands",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MC",
+   "name": "Monaco",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MZ",
+   "name": "Mozambique",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "PA",
+   "name": "Panama",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "RO",
+   "name": "Romania",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SC",
+   "name": "Seychelles",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "SK",
+   "name": "Slovakia",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "SB",
+   "name": "Solomon Islands",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SE",
+   "name": "Sweden",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TO",
+   "name": "Tonga",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TR",
+   "name": "Türkiye",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "VU",
+   "name": "Vanuatu",
+   "score": 11,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "RU",
+   "name": "Russia",
+   "score": 10.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
+  },
+  {
+   "id": "UZ",
+   "name": "Uzbekistan",
+   "score": 10.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
+  },
+  {
+   "id": "KH",
+   "name": "Cambodia",
+   "score": 10,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "ER",
+   "name": "Eritrea",
+   "score": 10,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "HU",
+   "name": "Hungary",
+   "score": 10,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "PK",
+   "name": "Pakistan",
+   "score": 10,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "VE",
+   "name": "Venezuela",
+   "score": 10,
+   "legal": false,
+   "freedoms": [
+    2,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
+  },
+  {
+   "id": "CN",
+   "name": "China",
+   "score": 9.5,
+   "legal": false,
+   "freedoms": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
+  },
+  {
+   "id": "BJ",
+   "name": "Benin",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BO",
+   "name": "Bolivia",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "civil",
+   "change": 0
+  },
+  {
+   "id": "BI",
+   "name": "Burundi",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "CV",
+   "name": "Cabo Verde",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "CM",
+   "name": "Cameroon",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "CF",
+   "name": "Central African Republic",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TD",
+   "name": "Chad",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "CG",
+   "name": "Congo",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "DJ",
+   "name": "Djibouti",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "CD",
+   "name": "DR Congo",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "ET",
+   "name": "Ethiopia",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "GA",
+   "name": "Gabon",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "GM",
+   "name": "Gambia",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "GT",
+   "name": "Guatemala",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "GN",
+   "name": "Guinea",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "GW",
+   "name": "Guinea-Bissau",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "HT",
+   "name": "Haiti",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "KI",
+   "name": "Kiribati",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "LR",
+   "name": "Liberia",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MG",
+   "name": "Madagascar",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "ML",
+   "name": "Mali",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "NA",
+   "name": "Namibia",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "NE",
+   "name": "Niger",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "WS",
+   "name": "Samoa",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "ST",
+   "name": "São Tomé and Príncipe",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SN",
+   "name": "Senegal",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "LK",
+   "name": "Sri Lanka",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SR",
+   "name": "Suriname",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TL",
+   "name": "Timor-Leste",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TG",
+   "name": "Togo",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "ZW",
+   "name": "Zimbabwe",
+   "score": 9,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MU",
+   "name": "Mauritius",
+   "score": 8.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    1
+   ],
+   "gram": "prison",
+   "change": 3
+  },
+  {
+   "id": "RS",
+   "name": "Serbia",
+   "score": 8.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -2.5
+  },
+  {
+   "id": "BT",
+   "name": "Bhutan",
+   "score": 7.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BG",
+   "name": "Bulgaria",
+   "score": 7.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MN",
+   "name": "Mongolia",
+   "score": 7.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "PS",
+   "name": "Palestine",
+   "score": 7.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TZ",
+   "name": "Tanzania",
+   "score": 7.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "PG",
+   "name": "Papua New Guinea",
+   "score": 6.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -4.5
+  },
+  {
+   "id": "IR",
+   "name": "Iran",
+   "score": 6,
+   "legal": false,
+   "freedoms": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "gram": "criminal_no_prison",
+   "change": 0
+  },
+  {
+   "id": "DZ",
+   "name": "Algeria",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0.5
+  },
+  {
+   "id": "BF",
+   "name": "Burkina Faso",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "CY",
+   "name": "Cyprus",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "DO",
+   "name": "Dominican Republic",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "JO",
+   "name": "Jordan",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "KE",
+   "name": "Kenya",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 4.5
+  },
+  {
+   "id": "RW",
+   "name": "Rwanda",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TM",
+   "name": "Turkmenistan",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "detention",
+   "change": 0
+  },
+  {
+   "id": "TV",
+   "name": "Tuvalu",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -3.5
+  },
+  {
+   "id": "UG",
+   "name": "Uganda",
+   "score": 5.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -3.5
+  },
+  {
+   "id": "BY",
+   "name": "Belarus",
+   "score": 4.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "SD",
+   "name": "Sudan",
+   "score": 4.5,
+   "legal": false,
+   "freedoms": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MM",
+   "name": "Myanmar",
+   "score": 4,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BD",
+   "name": "Bangladesh",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": -2
+  },
+  {
+   "id": "CU",
+   "name": "Cuba",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "EG",
+   "name": "Egypt",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MR",
+   "name": "Mauritania",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "NG",
+   "name": "Nigeria",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "KP",
+   "name": "North Korea",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SO",
+   "name": "Somalia",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "KR",
+   "name": "South Korea",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 1
+  },
+  {
+   "id": "SY",
+   "name": "Syria",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TN",
+   "name": "Tunisia",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "ZM",
+   "name": "Zambia",
+   "score": 3,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "VN",
+   "name": "Vietnam",
+   "score": 2.5,
+   "legal": false,
+   "freedoms": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "civil",
+   "change": -1
+  },
+  {
+   "id": "IQ",
+   "name": "Iraq",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "JP",
+   "name": "Japan",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -1
+  },
+  {
+   "id": "LY",
+   "name": "Libya",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MY",
+   "name": "Malaysia",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "OM",
+   "name": "Oman",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "QA",
+   "name": "Qatar",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SS",
+   "name": "South Sudan",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "TW",
+   "name": "Taiwan",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "AE",
+   "name": "United Arab Emirates",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 2
+  },
+  {
+   "id": "YE",
+   "name": "Yemen",
+   "score": 2,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "AF",
+   "name": "Afghanistan",
+   "score": 1,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "PH",
+   "name": "Philippines",
+   "score": 1,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BH",
+   "name": "Bahrain",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "BN",
+   "name": "Brunei",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "KM",
+   "name": "Comoros",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -9
+  },
+  {
+   "id": "ID",
+   "name": "Indonesia",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "KW",
+   "name": "Kuwait",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "MV",
+   "name": "Maldives",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "NR",
+   "name": "Nauru",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -7.5
+  },
+  {
+   "id": "SA",
+   "name": "Saudi Arabia",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  },
+  {
+   "id": "SL",
+   "name": "Sierra Leone",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": -2
+  },
+  {
+   "id": "SG",
+   "name": "Singapore",
+   "score": 0,
+   "legal": false,
+   "freedoms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gram": "prison",
+   "change": 0
+  }
+ ],
+ "az": [
+  "AF",
+  "AL",
+  "DZ",
+  "AD",
+  "AO",
+  "AG",
+  "AR",
+  "AM",
+  "AU",
+  "AT",
+  "AZ",
+  "BS",
+  "BH",
+  "BD",
+  "BB",
+  "BY",
+  "BE",
+  "BZ",
+  "BJ",
+  "BT",
+  "BO",
+  "BA",
+  "BW",
+  "BR",
+  "BN",
+  "BG",
+  "BF",
+  "BI",
+  "CV",
+  "KH",
+  "CM",
+  "CA",
+  "CF",
+  "TD",
+  "CL",
+  "CN",
+  "CO",
+  "KM",
+  "CG",
+  "CR",
+  "CI",
+  "HR",
+  "CU",
+  "CY",
+  "CZ",
+  "DK",
+  "DJ",
+  "DM",
+  "DO",
+  "CD",
+  "EC",
+  "EG",
+  "SV",
+  "GQ",
+  "ER",
+  "EE",
+  "SZ",
+  "ET",
+  "FJ",
+  "FI",
+  "FR",
+  "GA",
+  "GM",
+  "GE",
+  "DE",
+  "GH",
+  "GR",
+  "GD",
+  "GT",
+  "GN",
+  "GW",
+  "GY",
+  "HT",
+  "HN",
+  "HU",
+  "IS",
+  "IN",
+  "ID",
+  "IR",
+  "IQ",
+  "IE",
+  "IL",
+  "IT",
+  "JM",
+  "JP",
+  "JO",
+  "KZ",
+  "KE",
+  "KI",
+  "XK",
+  "KW",
+  "KG",
+  "LA",
+  "LV",
+  "LB",
+  "LS",
+  "LR",
+  "LY",
+  "LI",
+  "LT",
+  "LU",
+  "MG",
+  "MW",
+  "MY",
+  "MV",
+  "ML",
+  "MT",
+  "MH",
+  "MR",
+  "MU",
+  "MX",
+  "FM",
+  "MD",
+  "MC",
+  "MN",
+  "ME",
+  "MA",
+  "MZ",
+  "MM",
+  "NA",
+  "NR",
+  "NP",
+  "NL",
+  "NZ",
+  "NI",
+  "NE",
+  "NG",
+  "KP",
+  "MK",
+  "NO",
+  "OM",
+  "PK",
+  "PW",
+  "PS",
+  "PA",
+  "PG",
+  "PY",
+  "PE",
+  "PH",
+  "PL",
+  "PT",
+  "QA",
+  "RO",
+  "RU",
+  "RW",
+  "KN",
+  "LC",
+  "VC",
+  "WS",
+  "SM",
+  "ST",
+  "SA",
+  "SN",
+  "RS",
+  "SC",
+  "SL",
+  "SG",
+  "SK",
+  "SI",
+  "SB",
+  "SO",
+  "ZA",
+  "KR",
+  "SS",
+  "ES",
+  "LK",
+  "SD",
+  "SR",
+  "SE",
+  "CH",
+  "SY",
+  "TW",
+  "TJ",
+  "TZ",
+  "TH",
+  "TL",
+  "TG",
+  "TO",
+  "TT",
+  "TN",
+  "TR",
+  "TM",
+  "TV",
+  "UG",
+  "UA",
+  "AE",
+  "GB",
+  "US",
+  "UY",
+  "UZ",
+  "VU",
+  "VE",
+  "VN",
+  "YE",
+  "ZM",
+  "ZW"
+ ],
+ "rows": [
+  {
+   "id": "CA",
+   "get": [
+    "yes",
+    "Licensed shops"
+   ],
+   "carry": [
+    "yes",
+    "30 g",
+    30
+   ],
+   "grow": [
+    "some",
+    "4 a home, not in Quebec"
+   ],
+   "give": [
+    "yes",
+    "30 g, unpaid"
+   ],
+   "use": [
+    "some",
+    "Depends on province"
+   ],
+   "name": "Canada",
+   "visitors": "open",
+   "sources": [
+    {
+     "title": "Cannabis Act, section 8 (current to 30 September 2026)",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/C-24.5/section-8.html"
+    },
+    {
+     "title": "Cannabis Act, section 12 (current to 30 September 2026)",
+     "url": "https://laws-lois.justice.gc.ca/eng/acts/C-24.5/section-12.html"
+    },
+    {
+     "title": "Department of Justice Canada — Cannabis legalization and regulation",
+     "url": "https://www.justice.gc.ca/eng/cj-jp/cannabis/"
+    }
+   ]
+  },
+  {
+   "id": "UY",
+   "get": [
+    "some",
+    "Pharmacy or club, residents"
+   ],
+   "carry": [
+    "yes",
+    "40 g counts as own use",
+    40
+   ],
+   "grow": [
+    "some",
+    "6, registered residents"
+   ],
+   "give": [
+    "some",
+    "If legally obtained"
+   ],
+   "use": [
+    "yes",
+    "Where tobacco is allowed"
+   ],
+   "name": "Uruguay",
+   "visitors": "residents",
+   "sources": [
+    {
+     "title": "Ley N° 19.172 — Regulación y control del cannabis (IMPO)",
+     "url": "https://www.impo.com.uy/bases/leyes/19172-2013"
+    },
+    {
+     "title": "Decreto N° 120/014, artículo 39 (IMPO)",
+     "url": "https://www.impo.com.uy/bases/decretos/120-2014/39"
+    },
+    {
+     "title": "Decreto-Ley N° 14.294, articles 30, 31 and 34, as amended (IMPO)",
+     "url": "https://www.impo.com.uy/bases/decretos-ley/14294-1974"
+    },
+    {
+     "title": "Secretaría Nacional de Drogas / Observatorio Uruguayo de Drogas — Regulación del mercado de cannabis en Uruguay: segunda evaluación de la Ley 19.172 (March 2026, PDF)",
+     "url": "https://www.gub.uy/junta-nacional-drogas/sites/junta-nacional-drogas/files/documentos/publicaciones/Regulacion_mar2026_0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "DE",
+   "get": [
+    "some",
+    "Clubs, residents"
+   ],
+   "carry": [
+    "yes",
+    "25 g",
+    25
+   ],
+   "grow": [
+    "some",
+    "3 each, residents"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "yes",
+    "Away from children"
+   ],
+   "max_years": 3,
+   "name": "Germany",
+   "visitors": "residents",
+   "sources": [
+    {
+     "title": "Konsumcannabisgesetz (KCanG) — full text",
+     "url": "https://www.gesetze-im-internet.de/kcang/"
+    },
+    {
+     "title": "Bundesgesundheitsministerium — FAQ zum Cannabisgesetz",
+     "url": "https://www.bundesgesundheitsministerium.de/themen/cannabis/faq-cannabisgesetz"
+    }
+   ]
+  },
+  {
+   "id": "MT",
+   "get": [
+    "some",
+    "Associations, residents"
+   ],
+   "carry": [
+    "yes",
+    "7 g",
+    7
+   ],
+   "grow": [
+    "yes",
+    "4 a home"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "€235"
+   ],
+   "max_years": 99,
+   "max_lower": 10,
+   "name": "Malta",
+   "visitors": "residents",
+   "sources": [
+    {
+     "title": "Malta — Drug Dependence (Treatment not Imprisonment) Act, Cap. 537, current consolidation",
+     "url": "https://legislation.mt/eli/cap/537/eng/pdf"
+    },
+    {
+     "title": "Malta — Dangerous Drugs Ordinance, Cap. 101, current consolidation",
+     "url": "https://legislation.mt/eli/cap/101/eng/pdf"
+    }
+   ]
+  },
+  {
+   "id": "CZ",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "yes",
+    "25 g, from age 21",
+    25
+   ],
+   "grow": [
+    "yes",
+    "3 each, from age 21"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "yes",
+    "Where smoking is allowed"
+   ],
+   "max_years": 1,
+   "name": "Czechia",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Addictive Substances Act 167/1998 — current text (Zákony pro lidi)",
+     "url": "https://www.zakonyprolidi.cz/cs/1998-167"
+    },
+    {
+     "title": "Criminal Code 40/2009 — current text (Zákony pro lidi)",
+     "url": "https://www.zakonyprolidi.cz/cs/2009-40"
+    }
+   ]
+  },
+  {
+   "id": "GD",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "yes",
+    "56 g, from age 21",
+    56
+   ],
+   "grow": [
+    "some",
+    "4 a home, registered"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "EC$300 ticket"
+   ],
+   "max_years": 20,
+   "max_lower": 5,
+   "name": "Grenada",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Parliament of Grenada — Drug Abuse (Prevention and Control) (Amendment) Act, No. 1 of 2026 (PDF)",
+     "url": "https://grenadaparliament.gd/wp-content/uploads/2026/02/Act-No.-1-of-2026-Drug-Abuse-Prevention-and-Control-Amendment-Act-2026.pdf"
+    },
+    {
+     "title": "Grenada — Drug Abuse (Prevention and Control) Act, Chapter 84A (Act No. 7 of 1992)",
+     "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap84A-DRUG-ABUSE-PREVENTION-AND-CONTROL-ACT.pdf"
+    }
+   ]
+  },
+  {
+   "id": "DM",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "yes",
+    "28 g",
+    28
+   ],
+   "grow": [
+    "yes",
+    "3 each"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "EC$1,500"
+   ],
+   "max_years": 14,
+   "max_lower": 3,
+   "name": "Dominica",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Drugs (Prevention of Misuse) (Amendment) Act 16 of 2020 — Government of Dominica",
+     "url": "https://dominica.gov.dm/laws/2020/Drug%20Prevention%20%28Amendment%29%20Act%202020.pdf"
+    },
+    {
+     "title": "Drugs (Prevention of Misuse) Act, Chapter 40:07 — Government of Dominica",
+     "url": "https://www.dominica.gov.dm/laws/chapters/chap40-07.pdf"
+    }
+   ]
+  },
+  {
+   "id": "LC",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "yes",
+    "30 g",
+    30
+   ],
+   "grow": [
+    "yes",
+    "4 a home"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "EC$1,500"
+   ],
+   "max_years": 14,
+   "max_lower": 3,
+   "name": "Saint Lucia",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Saint Lucia — Drugs (Prevention of Misuse) Act, Cap. 3.02, revised edition as at 31 December 2021",
+     "url": "https://www.oas.org/ext/Portals/33/adam/Content/8SZdQwarRkKsfviRCd7ESA/Text/20250114-12%20-%20Drugs%20(Prevention%20of%20Misuse)%20Act%20-%20Cap.3.02-1.pdf"
+    },
+    {
+     "title": "Drugs (Prevention of Misuse) (Cannabis Cultivation) Regulations, SI 208 of 2021",
+     "url": "https://npc.govt.lc/files/documents/gazettesx/2021/12/Extraordinary%20Gazette%20December%2022,%202021.pdf"
+    }
+   ]
+  },
+  {
+   "id": "TT",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "yes",
+    "30 g",
+    30
+   ],
+   "grow": [
+    "yes",
+    "4 each"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "TT$2,000 ticket"
+   ],
+   "max_years": 99,
+   "max_lower": 10,
+   "name": "Trinidad and Tobago",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Dangerous Drugs (Amendment) Act, 2019 (Act No. 24 of 2019), Parliament of Trinidad and Tobago",
+     "url": "https://www.ttparliament.org/wp-content/uploads/2021/10/a2019-24.pdf"
+    },
+    {
+     "title": "Dangerous Drugs Act, Chapter 11:25 — text before the 2019 amendment (Ministry of Legal Affairs)",
+     "url": "https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/11.25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "AG",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "yes",
+    "15 g",
+    15
+   ],
+   "grow": [
+    "yes",
+    "4 a home"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "EC$2,000"
+   ],
+   "max_years": 7,
+   "max_lower": 2,
+   "name": "Antigua and Barbuda",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Antigua and Barbuda — Misuse of Drugs (Amendment) Act, 2018 (No. 3 of 2018, PDF)",
+     "url": "https://copolad.eu/wp-content/uploads/attachments/Misuse-of-Drugs-Amendment-Act-2018.pdf"
+    },
+    {
+     "title": "Antigua and Barbuda — Misuse of Drugs Act, Cap. 283",
+     "url": "http://laws.gov.ag/wp-content/uploads/2018/08/cap-283.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ZA",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "no",
+    "Crime"
+   ],
+   "grow": [
+    "yes",
+    "In private, no limit"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "no",
+    "Crime"
+   ],
+   "max_years": 25,
+   "name": "South Africa",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Constitutional Court — Minister of Justice and Constitutional Development v Prince [2018] ZACC 30, 18 September 2018 (PDF)",
+     "url": "https://collections.concourt.org.za/bitstreams/37f05063-5402-45ef-bed8-ceb66730ed3d/download"
+    },
+    {
+     "title": "Government Gazette No. 14143, 15 July 1992 — Drugs and Drug Trafficking Act, No. 140 of 1992 (PDF)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a1401992.pdf"
+    },
+    {
+     "title": "Cannabis for Private Purposes Act 7 of 2024 — full text",
+     "url": "https://lawlibrary.org.za/akn/za/act/2024/7/eng@2024-06-03"
+    }
+   ]
+  },
+  {
+   "id": "LU",
+   "get": [
+    "none",
+    "No shop or club"
+   ],
+   "carry": [
+    "fine",
+    "€145 ticket, up to 3 g"
+   ],
+   "grow": [
+    "yes",
+    "4 a home"
+   ],
+   "give": [
+    "no",
+    "Crime"
+   ],
+   "use": [
+    "fine",
+    "€145 ticket"
+   ],
+   "max_years": 5,
+   "name": "Luxembourg",
+   "visitors": "none",
+   "sources": [
+    {
+     "title": "Loi du 10 juillet 2023 (Mémorial A 408), article 7-2",
+     "url": "https://mj.gouvernement.lu/dam-assets/dossiers/cannabis/loi-du-10-juillet-2023-cannabis.pdf"
+    },
+    {
+     "title": "Legilux — Drug law of 19 February 1973, consolidated 21 July 2023",
+     "url": "https://legilux.public.lu/eli/etat/leg/loi/1973/02/19/n1/consolide/20230721"
+    }
+   ]
+  }
+ ],
+ "legal_people_millions": 207.253757,
+ "legal_people_share": 0.0252683679441603,
+ "counts": {
+  "ranked": 196,
+  "legal": 12,
+  "get": 4,
+  "carry": 10,
+  "grow": 12,
+  "give": 2,
+  "give_crime": 10,
+  "use": 4,
+  "use_fine": 7,
+  "visitors": 1,
+  "all_five": 2
+ },
+ "decade": {
+  "from": 2016,
+  "up": 28,
+  "both": [
+   "Canada",
+   "Ghana",
+   "Malta",
+   "South Africa",
+   "Thailand",
+   "Trinidad and Tobago"
+  ],
+  "same": 22
+ },
+ "uruguay": {
+  "year": 2024,
+  "total": 37.4,
+  "routes": [
+   [
+    "Shared, from a legal source",
+    20.9
+   ],
+   [
+    "Pharmacy",
+    9.4
+   ],
+   [
+    "Club",
+    4.2
+   ],
+   [
+    "Own registered plants",
+    2.9
+   ]
+  ]
+ }
+}

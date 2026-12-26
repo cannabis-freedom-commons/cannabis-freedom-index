@@ -1,0 +1,26 @@
+[
+  {
+    "version": "0.2",
+    "date": "2026-12-26",
+    "summary": "A new edition, after an AI model reviewed the first draft twice. It has a new order and follows one question, a gram for a neighbour, from start to end.",
+    "groups": [
+      ["Corrected", [
+        "One gram can mean prison in 131 countries. Version 0.1 said 130. The Netherlands moved from “not punished” to “prison possible”, because its law allows a month in custody. Laos moved from “not punished” to “fine or treatment”.",
+        "Scores rose 39 times in 2017–19. Version 0.1 said 40. A medical law in Ecuador belongs in 2020.",
+        "We took out the claim that police in Europe record a cannabis use offence every minute. The countries count different things, so their figures cannot be added up. Germany before and after its new law is shown instead."
+      ]],
+      ["Added", [
+        "Where people in Canada and Uruguay get their cannabis.",
+        "Every change in the sharing rating since 2016, and the reason reform slowed: a wave of medical laws ended.",
+        "A written rule for when we call a country legal, and who falls just outside it."
+      ]],
+      ["Taken out", ["The comparison of Canada and Sweden."]]
+    ]
+  },
+  {
+    "version": "0.1",
+    "date": "2026-12-25",
+    "summary": "The first complete draft.",
+    "groups": []
+  }
+]

@@ -1,0 +1,62 @@
+---
+// The invitation to the yearly report, at the top of the home page (lib/report.js says when it shows).
+// Its picture is the report's cover: one dot for each country, the freest first, larger for more
+// freedom, green where cannabis is legal. Colours are the page's own turned around, so that it
+// stands out on both themes.
+import { report } from "../lib/report.js";
+
+const base = import.meta.env.BASE_URL;
+const { counts, countries } = report.data;
+const words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+const word = (k) => words[k] ?? String(k);
+
+const COLS = 28, CELL = 20;
+const dots = countries.map((c, i) => {
+  const col = i % COLS, row = Math.floor(i / COLS);
+  return { x: (col + 0.5) * CELL, y: (row + 0.5) * CELL, r: Math.max(0.9, CELL * 0.62 * Math.sqrt(c.score / 100)).toFixed(2), legal: c.legal, step: col + row };
+});
+const height = Math.ceil(countries.length / COLS) * CELL;
+---
+<a class="rb" href={`${base}${report.path}`} data-no-preview>
+  <span class="rb-text">
+    <strong class="rb-title">{report.title} <b>{report.edition}</b></strong>
+    <span class="rb-line">In {word(counts.give_crime)} of the {word(counts.legal)} countries where cannabis is legal, giving a friend a gram is still a crime. <span class="rb-more">Our yearly report shows what changed and what it costs people.</span></span>
+    <span class="rb-go">Read the report <span aria-hidden="true">→</span></span>
+  </span>
+  <svg class="rb-dots" viewBox={`0 0 ${COLS * CELL} ${height}`} preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    {dots.map((d) => <circle cx={d.x} cy={d.y} r={d.r} class={d.legal ? "legal" : undefined} style={`--s:${d.step}`} />)}
+  </svg>
+</a>
+
+<style>
+  .rb {
+    --rb-green: #1f7a43;
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 38%); align-items: center;
+    gap: clamp(24px, 4vw, 64px); margin: 0 0 clamp(28px, 4vw, 48px); padding: 24px clamp(20px, 2.4vw, 32px);
+    border-radius: var(--r); background: var(--text); color: var(--bg); text-decoration: none;
+  }
+  :global(:root[data-theme="light"]) .rb { --rb-green: #3fae62; }
+  .rb-text { display: flex; flex-direction: column; align-items: flex-start; }
+  .rb-title { margin: 0 0 12px; font: 400 clamp(32px, 3.9vw, 54px)/1 var(--display); letter-spacing: -.02em; text-wrap: balance; }
+  .rb-title b { font-weight: 400; color: var(--rb-green); }
+  .rb-line { max-width: 66ch; font-size: 15px; line-height: 1.45; text-wrap: pretty; }
+  .rb-go { margin-top: 18px; padding: 9px 15px; border-radius: var(--r); background: var(--bg); color: var(--text); font: 500 12px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+  .rb-go span { display: inline-block; transition: translate .2s; }
+  .rb:hover .rb-go span { translate: 4px 0; }
+  .rb:focus-visible { outline: 2px solid var(--rb-green); outline-offset: 3px; }
+  .rb-dots { display: block; width: 100%; height: auto; aspect-ratio: 4; }
+  .rb-dots circle { fill: currentColor; transform-box: fill-box; transform-origin: center; }
+  .rb-dots .legal { fill: var(--rb-green); }
+  @media (prefers-reduced-motion: no-preference) {
+    .rb-dots circle { animation: rb-in .4s cubic-bezier(.2, .8, .3, 1) backwards; animation-delay: calc(var(--s) * 18ms); }
+    @keyframes rb-in { from { transform: scale(0); } }
+  }
+  /* on a phone only the first sentence, with the first rows of dots under it */
+  @media (max-width: 760px) {
+    .rb { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 18px; }
+    .rb-title { font-size: clamp(28px, 8vw, 40px); margin-bottom: 8px; }
+    .rb-more { display: none; }
+    .rb-go { margin-top: 14px; }
+    .rb-dots { aspect-ratio: 28 / 3; }
+  }
+</style>
