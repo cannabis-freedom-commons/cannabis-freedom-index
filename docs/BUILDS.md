@@ -32,3 +32,11 @@ commit statistics, changelog diffs, research counts, social cards and map poster
 there by their inputs. Branch changes and new commits update the history caches; poster inputs
 include its template, renderer, fonts, data and dependency lockfile. Removing caches is safe
 but makes the next build slower.
+
+## Telling search engines about changes
+
+Every deploy compares the text of each page in the sitemap with the live version
+(`scripts/indexnow.mjs`, against `/page-hashes.json`) and, once the new version is up, sends the
+addresses that changed to [IndexNow](https://www.indexnow.org), which Bing and others read. Nothing
+has to be done by hand. The key is the file `public/<key>.txt`; it is public by design, so keep
+exactly one. The changelog is left out of the sitemap, and so is never sent.

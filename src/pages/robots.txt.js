@@ -1,5 +1,5 @@
 // Everything may be crawled except page fragments (pieces of HTML a page fetches on demand, not
-// pages of their own); the sitemap lists every page, and llms.txt is the guide for language models.
+// pages of their own); the sitemap lists every page but the changelog, and llms.txt is the guide for language models.
 import { SITE } from "../lib/exports.js";
 
 export function GET({ site }) {

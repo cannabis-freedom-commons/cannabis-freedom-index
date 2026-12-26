@@ -1,6 +1,6 @@
 // A check of the built site (dist/) for what search engines and link previews read, run after the
 // build in the deploy workflow:
-//   - the sitemap lists every indexable page, and no page marked noindex or missing from the build
+//   - the sitemap lists every indexable page except the changelog, and no page marked noindex or missing from the build
 //   - each page has a title, a description and a canonical address that is its own
 //   - every og:image a page advertises exists in the build as a PNG
 //   - every JSON-LD block parses, and every URL in it on this site resolves
@@ -64,7 +64,9 @@ for (const file of pages) {
   if (/<meta http-equiv="refresh"/i.test(html)) continue; // a redirect
   if (!noindex) indexable.add(url);
   if (noindex && listed.has(url)) report("sitemap lists a noindex page", url);
-  if (!noindex && !listed.has(url)) report("indexable page missing from the sitemap", url);
+  const changelog = url.startsWith(`${BASE}changelog/`); // left out on purpose (src/pages/sitemap.xml.js)
+  if (changelog && listed.has(url)) report("sitemap lists a changelog page", url);
+  if (!noindex && !changelog && !listed.has(url)) report("indexable page missing from the sitemap", url);
 
   const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.trim();
   if (!title) report("page without a title", url);

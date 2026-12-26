@@ -23,6 +23,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.changed }}
     steps:
       # the whole history: the changelog is built from it (src/lib/gitlog.js)
       - uses: actions/checkout@v7
@@ -64,6 +66,20 @@ jobs:
         env:
           SITE: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      # which pages changed since the live version, for the indexnow job below (scripts/indexnow.mjs)
+      - id: indexnow
+        run: |
+          node scripts/indexnow.mjs dist indexnow.json
+          if [ -f indexnow.json ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+        env:
+          SITE: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - if: steps.indexnow.outputs.changed == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow
+          path: indexnow.json
+          retention-days: 7
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
@@ -77,3 +93,19 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Tell Bing and the other IndexNow search engines which pages changed, once they are live. The site
+  # is already up by now, so a failure here is shown but does not fail the deployment.
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.indexnow == 'true'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: indexnow
+      - run: |
+          curl --fail-with-body --silent --show-error --max-time 30 --retry 3 --retry-delay 20 --retry-all-errors \
+            -H "Content-Type: application/json; charset=utf-8" --data-binary @indexnow.json \
+            -w "IndexNow answered HTTP %{http_code}\n" https://api.indexnow.org/indexnow

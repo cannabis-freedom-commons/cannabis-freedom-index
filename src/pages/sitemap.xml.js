@@ -4,11 +4,11 @@
 //   - a page made from every profile (home, rankings, maps, comparisons, downloads): the latest review
 //   - a page whose content is one file (an article, a culture entry, the about page): that file's
 //     last commit (src/lib/lastmod.js); an article's history entry the same
-//   - a changelog page: its commit
 // Lists of history entries (decades, kinds, tags) and other hubs get no date: no single change
 // stands for them, and a date that is not the page's own would mislead. No <priority>: search
 // engines ignore it. Pages marked noindex (research, the survey scanner, "your submissions") are
-// left out. scripts/seo-audit.mjs checks after the build that this list and the site agree.
+// left out, and so is the changelog: over a thousand pages nobody searches for, which would compete
+// with the profiles for a crawler's time. scripts/seo-audit.mjs checks after the build that this list and the site agree.
 import { surveyDiscoverable } from "../lib/survey-visibility.js";
 import { report, reportReleased } from "../lib/report.js";
 import { openExhibitions, exhibitionPath } from "../lib/exhibitions.js";
@@ -19,7 +19,6 @@ import { CULTURE_SECTIONS, cultureEntries } from "../lib/culture.js";
 import { contextTopics } from "../lib/contexts.js";
 import { datasetPages } from "../lib/dataset-pages.js";
 import { regions } from "../lib/regions.js";
-import { commits, pageCount, pageOf } from "../lib/gitlog.js";
 import { lastChanged } from "../lib/lastmod.js";
 import { LANGS } from "../lib/i18n.js";
 import { translatedPlaces } from "../lib/translations.js";
@@ -29,7 +28,6 @@ export function GET({ site }) {
   const latest = places.map((c) => c.details.reviewed).sort().at(-1);
   const page = (file) => lastChanged(`src/pages/${file}`);
   const later = (...dates) => dates.filter(Boolean).sort().at(-1) ?? null;
-  const committed = commits.filter((c) => c.short !== "uncommitted");
   // [path, last change (YYYY-MM-DD) or null]
   const pages = [
     // made from every profile
@@ -80,11 +78,6 @@ export function GET({ site }) {
     // the atlas and the history: a culture entry is its file; an entry with a long read, its article
     ...cultureEntries.map((e) => [e.url, later(lastChanged(`culture/${e.entry.id}.md`), e.written?.toISOString().slice(0, 10))]),
     ...changes.map((ch) => [`history/${ch.id}/`, articles.has(ch.id) ? lastChanged(`articles/${ch.id}.md`) : null]),
-    // the changelog
-    ["changelog/", committed[0]?.date.slice(0, 10) ?? null],
-    // its later pages, each dated by the newest commit it lists
-    ...Array.from({ length: pageCount() - 1 }, (_, i) => [`changelog/page/${i + 2}/`, pageOf(i + 2)[0]?.date.slice(0, 10) ?? null]),
-    ...committed.map((c) => [`changelog/${c.short}/`, c.date.slice(0, 10)]),
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
