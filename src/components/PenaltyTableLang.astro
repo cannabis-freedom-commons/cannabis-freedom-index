@@ -2,7 +2,7 @@
 // The penalty table (PenaltyTable.astro) in another language. Terms and notes exist only in English,
 // so it shows amounts, treatment, punishment and fine. `own` is the country's translations.
 import { TREATMENT, penaltyLayout } from "../lib/penalties.js";
-import { ui, translate, amountText, termText, caneText, fineText } from "../lib/i18n.js";
+import { ui, translate, amountText, translatedPunishmentLines, fineText } from "../lib/i18n.js";
 const { penalties, lang, own } = Astro.props;
 const t = ui(lang);
 const { treatment, fines, groups } = penaltyLayout(penalties.rows);
@@ -23,7 +23,8 @@ const parts = (r) => {
       <tbody>
         {head.group && <tr class="pen-group"><td colspan={2 + !treatment + fines} lang={head.lang}>{head.group}</td></tr>}
         {g.rows.map(({ r }) => {
-          const p = parts(r), punishment = termText(lang, r), cane = caneText(lang, r), fine = fineText(lang, r, penalties.currency);
+          const [punishment, cane] = translatedPunishmentLines(lang, r);
+          const p = parts(r), fine = fineText(lang, r, penalties.currency);
           return (
             <tr>
               <td data-label={t.amount}>{p.lines.map((l) => <span class="pen-line" lang={p.lang}>{l}</span>)}{p.repeat && <span class="pen-note">{p.repeat}</span>}</td>

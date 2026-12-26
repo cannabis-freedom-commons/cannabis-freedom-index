@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { penaltyLayout, penaltyRow, penaltySummary } from "../src/lib/penalties.js";
+import { penaltyLayout, penaltyRow, penaltySummary, punishmentLines } from "../src/lib/penalties.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
@@ -1038,6 +1038,13 @@ test('Singapore separates actual possession from three rebuttable trafficking tr
   assert.ok(c.segments.possession.penalties.every((r) => r.term === 'Possession' && !r.death));
   assert.ok(c.segments.possession.penalties.every((r) => /Above 15 g of plant material, 10 g of resin or 30 g of mixture.*unless rebutted/.test(r.note)));
   assert.deepEqual(c.segments.sharing.penalties.map((r) => !!r.death), [false, false, true]);
+});
+
+test('a fine with corporal punishment still has a visible first punishment line', () => {
+  const row = (fields) => penaltyRow({ treatment: 'criminal', fine: 100, ...fields });
+  assert.deepEqual(punishmentLines(row({})), []);
+  assert.deepEqual(punishmentLines(row({ caning: [10, 74] })), ['10–74 strokes of the cane']);
+  assert.deepEqual(punishmentLines(row({ caning: [6, 6], prison: '2 years' })), ['Up to 2 years', 'and 6 strokes of the cane']);
 });
 
 test('penalty tables say what every step shares once, and lose nothing', () => {

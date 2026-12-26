@@ -72,7 +72,7 @@ export function penaltyRow(row) {
 }
 
 // How the punishment reads in the table: "Up to 3 years", "At least 5 years", "6 months – 5 years", "10–20 years",
-// "Death penalty"; strokes of the cane go on their own line (punishmentExtra)
+// "Death penalty"; strokes of the cane go on their own line (punishmentLines)
 export function punishmentText(r) {
   if (r.death) {
     const alternatives = [r.life && "life imprisonment", r.prison && punishmentText({ ...r, death: false, life: null })].filter(Boolean);
@@ -89,7 +89,18 @@ export function punishmentText(r) {
   const [a, ua] = r.prisonMin.text.split(" "), [b, ub] = r.prison.text.split(" ");
   return ua.replace(/s$/, "") === ub.replace(/s$/, "") ? `${a}–${b} ${ub}` : `${r.prisonMin.text} – ${r.prison.text}`;
 }
-export const punishmentExtra = (r) => (r.caning ? `and ${r.caning[0] === r.caning[1] ? r.caning[0] : `${r.caning[0]}–${r.caning[1]}`} strokes of the cane` : null);
+
+// The phone layout hides empty punishment cells. When there is no prison term,
+// the number of strokes belongs on the first line, even if a fine is also shown.
+const strokes = (n, extra) => `${extra ? "and " : ""}${n} strokes of the cane`;
+export function punishmentLines(r, term = punishmentText(r), format = strokes) {
+  const lines = term ? [term] : [];
+  if (r.caning) {
+    const [min, max] = r.caning;
+    lines.push(format(min === max ? min : `${min}–${max}`, Boolean(term)));
+  }
+  return lines;
+}
 
 // How the table is laid out so that nothing is said twice: what every step shares (treatment, the
 // law's term, parts of the note) is lifted out of the rows to the table, or to the group's heading.

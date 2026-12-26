@@ -908,9 +908,9 @@ table.cani tr[hidden] { display: none; }
 @media (max-width: 1199px) {
   table.cani { min-width: 0; table-layout: fixed; }
   table.cani thead th, table.cani th[scope="row"] { white-space: normal; padding-left: 8px; padding-right: 8px; overflow-wrap: break-word; }
-  table.cani td a { padding: 10px 8px; }
+  table.cani td a { padding: 10px 8px; overflow-wrap: anywhere; }
 }
-/* phones: a card per country, the four yes/no answers in a row and the penalty under them */
+/* Phones: keep each answer and its qualifications together in one full-width link. */
 @media (max-width: 760px) {
   .cani-filters { flex-wrap: nowrap; }
   .cani-filters input[type="search"] { flex: 1 1 0; width: auto; }
@@ -920,17 +920,14 @@ table.cani tr[hidden] { display: none; }
   table.cani { display: block; min-width: 0; }
   table.cani thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   table.cani tbody { display: block; }
-  table.cani tbody tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding: 14px 0 16px; border-bottom: 1px solid var(--border); }
+  table.cani tbody tr:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 14px 0 16px; border-bottom: 1px solid var(--border); }
   table.cani tbody tr:hover { background: none; }
   table.cani th[scope="row"] { display: block; grid-column: 1 / -1; min-width: 0; padding: 0 0 2px; border: 0; font-size: 16px; }
   table.cani th[scope="row"] a { display: block; padding: 4px 0; }
-  table.cani tbody td { display: block; border: 0; border-top: 3px solid var(--a); }
-  table.cani td::before { content: attr(data-q); display: block; padding: 7px 8px 0; font: 400 11px var(--mono); color: var(--text-2); }
-  table.cani td a { padding: 2px 8px 9px; }
-  table.cani td small { display: none; }
-  table.cani td:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; border-top: 0; border-left: 3px solid var(--a); }
-  table.cani td:last-child::before { padding: 0 0 0 10px; }
-  table.cani td:last-child a { padding: 8px 10px; }
+  table.cani tbody td { display: block; border-bottom: 0; }
+  table.cani td a { display: grid; grid-template-columns: 5rem minmax(0, 1fr); align-items: baseline; padding: 9px 10px; }
+  table.cani td a::before { content: attr(data-q); grid-row: span 2; font: 400 12px var(--mono); color: var(--text-2); }
+  table.cani td small { font-size: 13px; line-height: 1.4; }
 }
 
 /* Event page: the article on the left, the country it belongs to on the right */
@@ -2408,6 +2405,11 @@ button.sv-row .sv-chip { font: 400 11px var(--mono); text-transform: uppercase; 
 /* search leads the top bar, with its shortcut beside the icon */
 .topbar .search-btn { display: inline-flex; align-items: center; width: auto; margin: 0 0 0 auto; gap: 8px; padding: 0 4px; }
 .topbar .nav { margin-left: 0; }
+/* Leave room for the longer Ctrl K shortcut just above the menu breakpoint. */
+@media (min-width: 900px) and (max-width: 999px) {
+  .topbar { padding-inline: 20px; }
+  .topbar .nav { gap: 12px; }
+}
 .search-key { padding: 2px 6px; border: 1px solid var(--border); border-radius: var(--r); font: 400 11px var(--mono); color: var(--muted); white-space: nowrap; }
 .search-btn:hover .search-key { color: var(--text); border-color: var(--muted); }
 @media (max-width: 899px) {
@@ -2643,11 +2645,12 @@ button.sv-row .sv-chip { font: 400 11px var(--mono); text-transform: uppercase; 
 .past-head .topbar-here { opacity: 1; visibility: visible; transform: none; }
 @media (max-width: 899px) {
   .topbar-here { padding-left: 0; border-left: 0; font-size: 19px; }
-  .past-head .topbar .brand-name { display: none; }
-  body:not(.past-head) .topbar-here { display: none; } /* it would squeeze the site's name into two lines */
   .topbar .brand { min-height: 44px; }
 }
-@media (min-width: 900px) and (max-width: 1239px) { .past-head .topbar .brand-name { display: none; } }
+/* Swap the names in place so the hidden one doesn't push controls off screen. */
+@media (max-width: 1239px) {
+  body:not(.past-head) .topbar-here, .past-head .topbar .brand-name { display: none; }
+}
 @media (prefers-reduced-motion: reduce) { .topbar-here { transition: none; } }
 
 /* World average and country charts: the score tiers as faint bands behind the line, named at the left edge, where the line is high */

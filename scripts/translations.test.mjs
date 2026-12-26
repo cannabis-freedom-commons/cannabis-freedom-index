@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as yaml from "js-yaml";
-import { LANGS, ui, translate, amountText, termText, caneText, fineText } from "../src/lib/i18n.js";
+import { LANGS, ui, translate, amountText, termText, translatedPunishmentLines, fineText } from "../src/lib/i18n.js";
 import { QUESTIONS, ANSWER_LABEL } from "../src/lib/answers.js";
 import { TREATMENT, penaltyRow } from "../src/lib/penalties.js";
 import { TIERS } from "../src/lib/tiers.js";
@@ -62,6 +62,7 @@ test("amounts, terms, caning and fines read correctly", () => {
   assert.equal(termText("de", row({ prison: "20 years", life: "possible" })), "Bis zu 20 Jahre oder lebenslange Haft");
   assert.equal(termText("pt", row({ death: true, life: "possible" })), "Pena de morte ou prisão perpétua");
   assert.equal(termText("de", row({})), null);
-  assert.equal(caneText("es", row({ caning: [3, 9] })), "y 3–9 golpes de vara");
+  assert.deepEqual(translatedPunishmentLines("es", row({ caning: [3, 9] })), ["3–9 golpes de vara"]);
+  assert.deepEqual(translatedPunishmentLines("es", row({ prison: "1 year", caning: [3, 9] })), ["Hasta 1 año", "y 3–9 golpes de vara"]);
   assert.match(fineText("de", row({ fine: 30000 }), "EUR"), /^Bis zu 30\.000\s€$/);
 });

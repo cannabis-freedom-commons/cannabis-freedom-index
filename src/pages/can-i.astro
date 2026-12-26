@@ -7,7 +7,7 @@ import { SEGMENTS } from "../lib/countries.js";
 import { SEGMENT_IDS } from "../lib/segment-ids.js";
 
 const base = import.meta.env.BASE_URL;
-// the questions in a word or two, over each answer on a phone, where the table becomes a card per country
+// Short labels beside each answer in the phone layout.
 const SHORT = { carry: "Carry", grow: "Grow", buy: "Buy", public: "In public", caught: "If caught" };
 const rows = [...places]
   .sort((a, b) => a.name.localeCompare(b.name))
@@ -53,8 +53,8 @@ const rows = [...places]
               <tr data-name={c.name.toLowerCase()} data-region={c.region}>
                 <th scope="row"><a href={`${base}country/${c.slug}/`}><span class="flag">{c.flag}</span> {c.name}</a></th>
                 {answers.map((x) => (
-                  <td class={`a-${x.answer}`} data-q={SHORT[x.id]}>
-                    <a href={`${base}country/${c.slug}/#seg-${x.seg}`} data-tip={x.why} data-tip-head={`${c.name} · ${x.name} ${x.score}/10`}>
+                  <td class={`a-${x.answer}`}>
+                    <a href={`${base}country/${c.slug}/#seg-${x.seg}`} data-q={SHORT[x.id]} data-tip={x.why} data-tip-head={`${c.name} · ${x.name} ${x.score}/10`}>
                       <b>{x.label}</b>
                       <small>{x.text}</small>
                     </a>

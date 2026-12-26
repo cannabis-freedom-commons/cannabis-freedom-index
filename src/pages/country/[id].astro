@@ -50,7 +50,11 @@ const alternates = alternatesOf(c); // the essentials in other languages, where 
 </Base>
 <style>
   .page-bar-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; }
-  @media (max-width: 560px) { .page-bar-links { flex: 1 0 100%; flex-wrap: nowrap; gap: 14px; } .page-bar-links .btn { margin-left: auto; padding-inline: 12px; font-size: 13px; white-space: nowrap; } }
+  @media (max-width: 560px) {
+    .page-bar .back { margin-right: auto; }
+    .page-bar-links { display: contents; }
+    .page-bar-links .btn { flex-basis: 100%; justify-content: center; }
+  }
   .page-keep { margin: clamp(40px, 5vw, 64px) 0 0; color: var(--text-2); }
   .page-keep a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 </style>

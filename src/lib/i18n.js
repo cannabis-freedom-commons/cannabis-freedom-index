@@ -5,6 +5,8 @@
 // Both look a text up by its English original, so a text that has changed since it was
 // translated is not found and is shown in English instead of in an outdated translation.
 
+import { punishmentLines } from "./penalties.js";
+
 export const LANGS = { es: "Español", fr: "Français", pt: "Português", de: "Deutsch" };
 
 const UI = {
@@ -128,13 +130,13 @@ const UNITS = {
 };
 const PHRASE = {
   es: { upto: (x) => `Hasta ${x}`, over: (x) => `Más de ${x}`, both: (a, b) => `Más de ${a} y hasta ${b}`, least: (x) => `Al menos ${x}`, any: "Cualquier cantidad", anyPlant: "Cualquier planta", repeat: (n) => `${n}.ª infracción`,
-    life: "Cadena perpetua", lifePossible: "Posible cadena perpetua", death: "Pena de muerte", or: "o", to: (a) => `De ${a} a cadena perpetua`, cane: (n) => `y ${n} golpes de vara` },
+    life: "Cadena perpetua", lifePossible: "Posible cadena perpetua", death: "Pena de muerte", or: "o", to: (a) => `De ${a} a cadena perpetua`, cane: (n, extra) => `${extra ? "y " : ""}${n} golpes de vara` },
   fr: { upto: (x) => `Jusqu'à ${x}`, over: (x) => `Plus de ${x}`, both: (a, b) => `Plus de ${a} et jusqu'à ${b}`, least: (x) => `Au moins ${x}`, any: "Toute quantité", anyPlant: "Tout plant", repeat: (n) => `${n}e infraction`,
-    life: "Réclusion à perpétuité", lifePossible: "Réclusion à perpétuité possible", death: "Peine de mort", or: "ou", to: (a) => `De ${a} à la perpétuité`, cane: (n) => `et ${n} coups de canne` },
+    life: "Réclusion à perpétuité", lifePossible: "Réclusion à perpétuité possible", death: "Peine de mort", or: "ou", to: (a) => `De ${a} à la perpétuité`, cane: (n, extra) => `${extra ? "et " : ""}${n} coups de canne` },
   pt: { upto: (x) => `Até ${x}`, over: (x) => `Mais de ${x}`, both: (a, b) => `Mais de ${a} e até ${b}`, least: (x) => `Pelo menos ${x}`, any: "Qualquer quantidade", anyPlant: "Qualquer planta", repeat: (n) => `${n}.ª infração`,
-    life: "Prisão perpétua", lifePossible: "Prisão perpétua possível", death: "Pena de morte", or: "ou", to: (a) => `De ${a} a prisão perpétua`, cane: (n) => `e ${n} vergastadas` },
+    life: "Prisão perpétua", lifePossible: "Prisão perpétua possível", death: "Pena de morte", or: "ou", to: (a) => `De ${a} a prisão perpétua`, cane: (n, extra) => `${extra ? "e " : ""}${n} vergastadas` },
   de: { upto: (x) => `Bis zu ${x}`, over: (x) => `Über ${x}`, both: (a, b) => `Über ${a} und bis zu ${b}`, least: (x) => `Mindestens ${x}`, any: "Jede Menge", anyPlant: "Jede Pflanze", repeat: (n) => `${n}. Vergehen`,
-    life: "Lebenslange Haft", lifePossible: "Lebenslange Haft möglich", death: "Todesstrafe", or: "oder", to: (a) => `${a} bis lebenslang`, cane: (n) => `und ${n} Stockhiebe` },
+    life: "Lebenslange Haft", lifePossible: "Lebenslange Haft möglich", death: "Todesstrafe", or: "oder", to: (a) => `${a} bis lebenslang`, cane: (n, extra) => `${extra ? "und " : ""}${n} Stockhiebe` },
 };
 const number = (lang, n) => new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }).format(n);
 const counted = (lang, value, unit) => { const u = UNITS[lang][unit]; return `${number(lang, value)} ${value === 1 ? u[0] : u[1]}`; };
@@ -167,7 +169,7 @@ export function termText(lang, r) {
   const [a, ua] = split(r.prisonMin), [, ub] = split(r.prison);
   return ua === ub ? `${number(lang, a)}–${term(lang, r.prison)}` : `${term(lang, r.prisonMin)} – ${term(lang, r.prison)}`;
 }
-export const caneText = (lang, r) => (r.caning ? PHRASE[lang].cane(r.caning[0] === r.caning[1] ? r.caning[0] : `${r.caning[0]}–${r.caning[1]}`) : null);
+export const translatedPunishmentLines = (lang, r) => punishmentLines(r, termText(lang, r), PHRASE[lang].cane);
 export function fineText(lang, r, currency) {
   const money = (n) => new Intl.NumberFormat(lang, { style: "currency", currency, minimumFractionDigits: 0, maximumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
   const p = PHRASE[lang];

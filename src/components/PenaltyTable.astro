@@ -2,7 +2,7 @@
 // A segment's penalty steps as a plain table (src/lib/penalties.js), under its text on a country's or
 // a state's page. `penalties` is { rows, currency, summary }. What all steps share stands once above
 // the table or a group's heading, and columns with nothing of their own are left out (penaltyLayout).
-import { TREATMENT, penaltyLayout, punishmentText, punishmentExtra, formatFine } from "../lib/penalties.js";
+import { TREATMENT, penaltyLayout, punishmentLines, formatFine } from "../lib/penalties.js";
 const { penalties } = Astro.props;
 const { treatment, term, notes, fines, groups } = penaltyLayout(penalties.rows);
 const columns = 2 + !treatment + fines;
@@ -23,7 +23,8 @@ const small = (...parts) => parts.filter(Boolean).join(" · ") || null;
     <tbody>
       {g.name && <tr class="pen-group"><td colspan={columns}>{g.name}{small(g.term, ...g.notes) && <span class="pen-note">{small(g.term, ...g.notes)}</span>}</td></tr>}
       {g.rows.map(({ r, term, note }) => {
-        const punishment = punishmentText(r), extra = punishmentExtra(r), below = small(treatment && term, note);
+        const [punishment, extra] = punishmentLines(r);
+        const below = small(treatment && term, note);
         return (
           <tr>
             <td data-label="Amount">{r.lines && r.repeat === 1 ? r.lines.map((l) => <span class="pen-line">{l}</span>) : r.amount}{below && <span class="pen-note">{below}</span>}</td>

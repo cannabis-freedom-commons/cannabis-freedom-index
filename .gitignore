@@ -9,6 +9,7 @@ dist/
 tmp/
 .cache/
 .DS_Store
+.commandcode
 
 # Locally supplied research books; bibliography and review notes live in docs.
 /books/
