@@ -3,7 +3,7 @@ region: Asia
 iso_numeric: 764
 recreational: illegal
 medical: legal
-updated: '2026-12-24'
+updated: '2026-12-26'
 summary: >-
   Flower has been a controlled herb since November 2022 and since June 2025 requires a prescription,
   which narrowed the dispensary boom to medical supply. From 2026 licences are limited to qualifying
@@ -223,6 +223,20 @@ context:
     sources:
       - tilleke
       - thaiger
+  genetics:
+    text: >-
+      Thailand still has old local cannabis of its own.[@issr25,hkr26] A 2025 study compared the DNA of 50 samples
+      grown by farmers in several provinces: named local varieties, unnamed landraces, university
+      breeding lines and hemp.[@issr25] They fell into four clear groups, a baseline the authors want used for
+      conservation and medical breeding.[@issr25] The best studied is Hang Kra Rok, “squirrel tail”; its
+      Sakon Nakhon form proved closely related to the two others tested, but distinct.[@issr25]
+      Agronomists at Kasetsart University call it a critical genetic resource.[@hkr26] In 2026 they found that
+      its Bangkok and Sakon Nakhon forms can be self-pollinated for all-female seed without losing
+      flower yield or THC.[@hkr26] Traditional Thai plants have narrow leaflets and are rich in THC
+      rather than CBD.[@hkr26]
+    sources:
+      - issr25
+      - hkr26
   black_market:
     text: >-
       The best-documented illegal trade is export.[@ks25] In March 2025 police at Chiang Mai airport seized more than
@@ -332,6 +346,14 @@ sources:
     title: "Thailand — Land Traffic Act B.E. 2522, sections 43, 43 bis and 160 tris"
     url: https://www.peesirilaw.com/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4/%E0%B8%88%E0%B8%A3%E0%B8%B2%E0%B8%88%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B8%81-2522.html
     locator: "Sections 43(2), 43 bis and 160 tris."
+  issr25:
+    title: "Journal of Medical Globalization 4(3) — Kraisittipanit et al., Unraveling the genetic diversity of local Thai Cannabis strains using ISSR markers (September 2025)"
+    url: https://he01.tci-thaijo.org/index.php/JMedGlob/article/download/291816/193384/1456339
+    locator: "Abstract; Tables 1 and 4: 50 samples, four groups, similarity of the Hang Krarok forms."
+  hkr26:
+    title: "Agriculture and Natural Resources 60 — Srikul et al., Self-pollination and intercrossing in the Thai Hang Kra Rok landrace (2026)"
+    url: https://doi.org/10.34044/j.anres.2026.60.5.12
+    locator: "Abstract, introduction and materials: Bangkok and Sakon Nakhon accessions."
   tilleke:
     title: "Tilleke & Gibbins — Thailand's cannabis reset: dispensaries to clinics"
     url: https://www.tilleke.com/insights/thailands-cannabis-reset-dispensaries-to-clinics/
