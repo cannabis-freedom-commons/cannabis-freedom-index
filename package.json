@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "test": "node --test scripts/history-links.test.cjs scripts/answers.test.mjs scripts/profile-claims.test.mjs scripts/use-freedom-ratio.test.mjs scripts/history-scope.test.cjs scripts/context-coverage.test.mjs scripts/chart-semantics.test.cjs scripts/survey.test.mjs scripts/books-status.test.cjs scripts/law-watch.test.mjs scripts/follow.test.mjs scripts/translations.test.mjs scripts/donations.test.mjs scripts/page-citation.test.mjs scripts/indexnow.test.mjs",
+    "test": "node --test scripts/history-links.test.cjs scripts/quiet-redirects.test.mjs scripts/answers.test.mjs scripts/profile-claims.test.mjs scripts/use-freedom-ratio.test.mjs scripts/history-scope.test.cjs scripts/context-coverage.test.mjs scripts/chart-semantics.test.cjs scripts/survey.test.mjs scripts/books-status.test.cjs scripts/law-watch.test.mjs scripts/follow.test.mjs scripts/translations.test.mjs scripts/donations.test.mjs scripts/page-citation.test.mjs scripts/indexnow.test.mjs",
     "prebuild": "npm test",
     "build": "astro build",
     "prebuild:quick": "npm test",
